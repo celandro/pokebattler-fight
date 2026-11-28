@@ -124,12 +124,12 @@
         "RAID_LEVEL_MEGA_ENHANCED_4": {
             "title": "Super Mega Tier",
             "subtitle": "Super Mega Raid",
-            "intro": "Super Mega Raids are Tier 7 raids. Their mechanics are still under active research and assumptions may change as more data is verified."
+            "intro": "Super Mega Raids have a shield wall that the boss raises partway through. Their mechanics are still under active research and may change as more data is verified."
         },
         "RAID_LEVEL_MEGA_ENHANCED_5": {
             "title": "Super Mega Legendary Tier",
             "subtitle": "Super Mega Legendary Raid",
-            "intro": "Super Mega Legendary Raids (Tier 7) have 12 shields and the boss is invulnerable while shielded. Only Mega Pokemon can break shields and deal damage, so a Mega is required - Primals cannot break shields and are excluded from all raid results."
+            "intro": "Super Mega Legendary Raids have 7 shields (tier 4) or 8 (tier 5), and the boss takes much less damage while shielded. Only a true Mega's charged attack breaks a shield, so bringing a Mega is strongly recommended. Primals and Ditto cannot break shields and are excluded from raid results."
         },
         "RAID_LEVEL_ULTRA_BEAST": {
             "title": "Ultra Beast Tier",
@@ -464,9 +464,9 @@
         },
         "superMegaWarning": {
             "title": "Super Mega Raid Warning",
-            "invulnerable": "During the enrage phase the boss is INVULNERABLE while it has any shields left — no Pokemon can damage it until every shield is broken.",
-            "shieldBreaking": "Only a true Mega Evolution's charge move can break a shield, and each player can break at most one shield per enrage. You can NOT use Primals: Primal Groudon and Primal Kyogre cannot break shields, so they are excluded from the suggested counters.",
-            "playersNeeded": "As of July 11th, Mega Mewtwo raids require 10 players using a Mega to break the shield.",
+            "invulnerable": "During the enrage phase the boss takes much less damage (about a quarter) while it has any shields left. The shields stay up until every one is broken.",
+            "shieldBreaking": "Only a true Mega Evolution's charged attack can break a shield, and each trainer breaks one. Primals (Primal Groudon, Primal Kyogre) and Ditto cannot break shields, so they are excluded from the suggested counters.",
+            "playersNeeded": "Each trainer's Mega is sent in automatically when the boss raises its shields. Tier 4 bosses have 7 shields and tier 5 bosses have 8.",
             "megaMewtwoX": "Exception: Mega Mewtwo X using Dynamic Punch breaks TWO shields instead of one.",
             "research": "Please share raid logs and findings in the Pokebattler Raid Party Discord research channel:"
         }
@@ -511,8 +511,8 @@
         "details": "Attackers are aggregated using a ranking algorithm that gives points based on performance, at level 40 with no friend or weather boost ordered by estimator. 5 points are given for a first place showing, 4 points for a second place, 3 points for a fourth place, 2 points for an 8th place, 1 point for a 16th place. Points are then weighted by the tier, (10x for tier 5/mega, 4x for tier 3 and 0x for tier 1)",
         "superMega": {
             "helpTitle": "How to beat Super Mega raids",
-            "helpBody": "Super Mega bosses enrage partway through and raise shields. While the shields are up the boss is invulnerable and can ONLY be damaged by a true Mega evolution's charge move (for example Mega Rayquaza — Primals like Primal Groudon and Primal Kyogre do NOT count). Bring a Mega in your last team slot so it auto-swaps in when the boss enrages and breaks a shield with its charge move. Primals and non-Megas still deal great damage but cannot break shields, so a mythical Super Mega boss with about 12 shields needs a full lobby of roughly 12 or more players all bringing Megas.",
-            "primalNote": "Note: the suggested counter list excludes Primals. Primals deal strong damage but cannot break a Super Mega boss's shields — only true Mega evolutions can."
+            "helpBody": "Super Mega bosses enrage partway through and raise shields. While the shields are up the boss takes much less damage (about a quarter), but it is not immune. Each shield is broken by one trainer's true Mega charged attack (for example Mega Rayquaza). Primals like Primal Groudon and Primal Kyogre do not count, and neither does Ditto. Tier 4 bosses have 7 shields and tier 5 bosses have 8, and they stay up until every one is broken. Bringing a Mega is strongly recommended: put one in your last team slot and it is sent in automatically when the boss raises its shields. With 7 or 8 trainers each bringing a Mega, the shields come down and the win is easy. Strong, boosted groups can win with fewer Megas, but it is hard.",
+            "primalNote": "Note: the suggested counter list excludes Primals and Ditto. They deal strong damage but cannot break a Super Mega boss's shields. Only true Mega evolutions can."
         }
     },
     "raidAttackerDetails": {
