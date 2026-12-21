@@ -170,7 +170,8 @@
         "groups": {
             "battle": "Battle",
             "team": "Your team",
-            "subscriber": "Subscriber settings"
+            "subscriber": "Subscriber settings",
+            "subscriberHint": "Included with a subscription, or unlocked with coins, as on pokebattler.com"
         },
         "weather": "Weather",
         "weatherSetByHost": "Set by the host",
@@ -190,7 +191,57 @@
         "partySizeLockedHint": "2 trainers. 3 or 4 need a subscription",
         "partySizeOption": "{{count}} trainers",
         "badges": {
-            "subscribers": "Subscribers"
+            "subscribers": "Subscribers",
+            "subscribeOrCoins": "Subscribe or coins"
+        },
+        "soloTechniques": "Solo raid techniques",
+        "soloTechniquesHint": "All off by default. Turn on the ones you will actually execute.",
+        "soloTechniqueTypes": {
+            "CATCH_TANK": {
+                "label": "Catch Tank",
+                "description": "Swap in a tank to absorb a big boss charge move, then fire back a fast charge move with the energy gained."
+            },
+            "TICK_PERFECT_CAST": {
+                "label": "Tick-Perfect Cast",
+                "description": "Time the last fast-move tap just before casting so the charge move avoids the energy-resolve delay."
+            },
+            "REJOIN": {
+                "label": "Rejoin",
+                "description": "A 6.5-7 second rejoin that only uses potions to get back into the fight quickly."
+            },
+            "EXECUTE": {
+                "label": "Execute",
+                "description": "Finish the boss with a short-animation or low-cost charge move."
+            },
+            "COMBO_CHARGE_MOVE": {
+                "label": "Combo Charge Move",
+                "description": "Cast a small charge move when the boss's incoming charge move would overflow your energy."
+            },
+            "ADVANCED_REJOIN": {
+                "label": "Advanced Rejoin",
+                "description": "A 5.5 second rejoin: swipe to the party and buffer the animation with a heal-bag tap on the way out."
+            },
+            "CHARGE_MOVE_DELAY": {
+                "label": "Charge Move Delay",
+                "description": "Against 1-bar bosses, hold your charge move so the boss is forced into fast moves instead."
+            },
+            "DOUBLE_BATTLE_PARTY": {
+                "label": "Double Battle Party",
+                "description": "Two identical battle parties: every other rejoin is about 40% shorter."
+            }
+        },
+        "unlock": {
+            "body": "These come with a subscription; party sizes of 3 and 4 follow your plan. Without one, {{price}} coins unlock Mega level and solo raid techniques for {{minutes}} minutes, up to {{cap}} times a day. Everything above is free.",
+            "bodyNoOffer": "These come with a subscription; party sizes of 3 and 4 follow your plan. Without one, coins unlock Mega level and solo raid techniques for a while. Everything above is free.",
+            "subscribe": "Subscribe",
+            "coins": "{{minutes}} min · {{price}} coins",
+            "active": "Unlocked with coins: {{minutes}} min left",
+            "getCoins": "Get coins",
+            "errors": {
+                "notEnoughCoins": "Not enough coins: this needs {{price}} and you have {{balance}}.",
+                "dailyCap": "You have used all {{cap}} unlocks for today. Subscribe, or come back tomorrow.",
+                "general": "Could not unlock with coins. Please try again."
+            }
         }
     },
     "bossCounters": {
@@ -217,7 +268,8 @@
                 "mega": "Mega",
                 "legendary": "Legendary"
             },
-            "partySize": "party of {{count}}"
+            "partySize": "party of {{count}}",
+            "soloTechniques": "{{count}} solo techniques"
         }
     }
 }
