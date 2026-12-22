@@ -31,6 +31,9 @@
       "dark": "",
       "system": "Requires app restart"
     },
+    "artStyleWarnings": {
+      "default": ""
+    },
     "disclaimerText": "Having issues linking? Email admin@pokebattler.com both of your Pokebattler user ids",
     "raidCounterSettings": "Raid Counter Settings",
     "pushNotificationSettings": "Push Notification Settings",
@@ -102,9 +105,118 @@
         "name": "Raid Starting",
         "description": "Raid starting now"
       }
+    },
+    "liveStatus": {
+      "name": "লাইভ রেইডের অবস্থা",
+      "description": "লক স্ক্রিন ও Dynamic Island-এ আপনার রেইড পার্টির অগ্রগতি দেখায়।"
+    }
+  },
+  "simulationSettings": {
+    "title": "সিমুলেশন সেটিংস",
+    "reset": "রিসেট",
+    "groups": {
+      "battle": "ব্যাটল",
+      "team": "আপনার দল",
+      "subscriber": "সাবস্ক্রাইবার সেটিংস",
+      "subscriberHint": "সাবস্ক্রিপশনে অন্তর্ভুক্ত, অথবা pokebattler.com-এর মতো কয়েন দিয়ে আনলক করুন"
+    },
+    "weather": "আবহাওয়া",
+    "weatherSetByHost": "হোস্ট ঠিক করেছেন",
+    "friendship": "বন্ধুত্ব",
+    "sortBy": "সাজান",
+    "team": "দল",
+    "includeShadow": "শ্যাডো সহ",
+    "includeMegas": "মেগা সহ",
+    "includeLegendary": "লেজেন্ডারি সহ",
+    "adventureEffect": "অ্যাডভেঞ্চার ইফেক্ট",
+    "megaLevel": "মেগা লেভেল",
+    "maxBattleNote": "ম্যাক্স ব্যাটলে মেগা ও শ্যাডো সেটিংসের বদলে আপনার ম্যাক্স ব্যাটল ভূমিকা প্রযোজ্য হয়।",
+    "partyPower": "পার্টি পাওয়ার",
+    "partyPowerHint": "২ জনের পার্টির জন্য চার্জড অ্যাটাক বুস্ট",
+    "partySize": "পার্টির আকার",
+    "partySizeHint": "পার্টি পাওয়ারের জন্য, আপনার প্ল্যানের সীমা পর্যন্ত",
+    "partySizeLockedHint": "২ জন ট্রেনার। ৩ বা ৪ জনে সাবস্ক্রিপশন লাগে",
+    "partySizeOption": "{{count}} জন ট্রেনার",
+    "badges": {
+      "subscribers": "সাবস্ক্রাইবার",
+      "subscribeOrCoins": "সাবস্ক্রিপশন বা কয়েন"
+    },
+    "soloTechniques": "একক রেইডের কৌশল",
+    "soloTechniquesHint": "ডিফল্টে সব বন্ধ। যেগুলো সত্যিই করবেন সেগুলো চালু করুন।",
+    "soloTechniqueTypes": {
+      "CATCH_TANK": {
+        "label": "ক্যাচ ট্যাঙ্ক",
+        "description": "বসের বড় চার্জ মুভ সামলাতে একটি ট্যাঙ্ক নামান, তারপর পাওয়া এনার্জি দিয়ে চার্জ মুভে পাল্টা দিন।"
+      },
+      "TICK_PERFECT_CAST": {
+        "label": "নিখুঁত টিকে প্রয়োগ",
+        "description": "চার্জ মুভ দেওয়ার ঠিক আগে শেষ ফাস্ট মুভে ট্যাপ করুন, যাতে এনার্জি হিসাবের দেরি এড়ানো যায়।"
+      },
+      "REJOIN": {
+        "label": "পুনরায় যোগ",
+        "description": "শুধু পোশন ব্যবহার করে ৬.৫-৭ সেকেন্ডে দ্রুত লড়াইয়ে ফেরা।"
+      },
+      "EXECUTE": {
+        "label": "শেষ আঘাত",
+        "description": "ছোট অ্যানিমেশন বা কম খরচের চার্জ মুভ দিয়ে বসকে শেষ করুন।"
+      },
+      "COMBO_CHARGE_MOVE": {
+        "label": "কম্বো চার্জ মুভ",
+        "description": "বসের আসন্ন চার্জ মুভে আপনার এনার্জি উপচে পড়বে এমন হলে ছোট একটি চার্জ মুভ দিন।"
+      },
+      "ADVANCED_REJOIN": {
+        "label": "উন্নত পুনরায় যোগ",
+        "description": "৫.৫ সেকেন্ডে পুনরায় যোগ: পার্টিতে সোয়াইপ করুন এবং বেরোনোর সময় হিল ব্যাগে ট্যাপ করে অ্যানিমেশন বাফার করুন।"
+      },
+      "CHARGE_MOVE_DELAY": {
+        "label": "চার্জ মুভ বিলম্ব",
+        "description": "১-বার বসের বিরুদ্ধে চার্জ মুভ ধরে রাখুন, যাতে বস ফাস্ট মুভ ব্যবহার করতে বাধ্য হয়।"
+      },
+      "DOUBLE_BATTLE_PARTY": {
+        "label": "ডাবল ব্যাটল পার্টি",
+        "description": "দুটি একই ব্যাটল পার্টি: প্রতি দ্বিতীয় পুনরায় যোগ প্রায় ৪০% ছোট।"
+      }
+    },
+    "unlock": {
+      "body": "এগুলো সাবস্ক্রিপশনের সঙ্গে আসে; ৩ ও ৪ জনের পার্টি আপনার প্ল্যান অনুযায়ী। সাবস্ক্রিপশন ছাড়া {{price}} কয়েনে {{minutes}} মিনিটের জন্য মেগা লেভেল ও একক রেইডের কৌশল আনলক হয়, দিনে সর্বোচ্চ {{cap}} বার। উপরের সবকিছু বিনামূল্যে।",
+      "bodyNoOffer": "এগুলো সাবস্ক্রিপশনের সঙ্গে আসে; ৩ ও ৪ জনের পার্টি আপনার প্ল্যান অনুযায়ী। সাবস্ক্রিপশন ছাড়া কয়েন দিয়ে কিছু সময়ের জন্য মেগা লেভেল ও একক রেইডের কৌশল আনলক করা যায়। উপরের সবকিছু বিনামূল্যে।",
+      "subscribe": "সাবস্ক্রাইব",
+      "coins": "{{minutes}} মিনিট · {{price}} কয়েন",
+      "active": "কয়েন দিয়ে আনলক: {{minutes}} মিনিট বাকি",
+      "getCoins": "কয়েন নিন",
+      "errors": {
+        "notEnoughCoins": "যথেষ্ট কয়েন নেই: লাগবে {{price}}, আপনার আছে {{balance}}।",
+        "dailyCap": "আজকের {{cap}}টি আনলকই ব্যবহার করেছেন। সাবস্ক্রাইব করুন বা কাল আসুন।",
+        "general": "কয়েন দিয়ে আনলক করা যায়নি। আবার চেষ্টা করুন।"
+      }
     }
   },
   "bossCounters": {
-    "myPokemonTab": "সিমুলেটর"
+    "myPokemonTab": "সিমুলেটর",
+    "settingsButton": "সেটিংস",
+    "quick": {
+      "team": "দল",
+      "weather": "আবহাওয়া",
+      "friendship": "বন্ধুত্ব",
+      "partyPower": "পার্টি পাওয়ার",
+      "on": "চালু",
+      "off": "বন্ধ"
+    },
+    "alsoApplied": "আরও প্রযোজ্য: {{list}}।",
+    "change": "বদলান",
+    "summary": {
+      "sortedBy": "{{sort}} অনুযায়ী",
+      "included": "{{list}} সহ",
+      "excluded": "{{list}} বাদ",
+      "maxBattleRole": "{{role}} ভূমিকা",
+      "listAnd": "{{head}} ও {{last}}",
+      "names": {
+        "shadow": "শ্যাডো",
+        "mega": "মেগা",
+        "legendary": "লেজেন্ডারি"
+      },
+      "partySize": "{{count}} জনের পার্টি",
+      "soloTechniques": "{{count}}টি একক কৌশল"
+    }
   }
 }

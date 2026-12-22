@@ -41,6 +41,7 @@
       "goldfish": "CaptGoldfish"
     },
     "artStyleWarnings": {
+      "default": "",
       "goldfish": "Stilisierte Grafiken für ausgewählte Pokémon verfügbar"
     },
     "disclaimerText": "Probleme beim Verknüpfen? Schick beide Pokebattler-Nutzer-IDs per E-Mail an admin@pokebattler.com",
@@ -144,7 +145,11 @@
         "description": "Bosse, für die Hosts gesucht werden, Raids, über die du benachrichtigt werden wolltest, und weitere Neuigkeiten vom Raid-Markt."
       }
     },
-    "pausedOffline": "Pausiert, solange du auf der Raid-Seite offline bist – stelle den Schalter dort um, um Raid-Benachrichtigungen fortzusetzen."
+    "pausedOffline": "Pausiert, solange du auf der Raid-Seite offline bist – stelle den Schalter dort um, um Raid-Benachrichtigungen fortzusetzen.",
+    "liveStatus": {
+      "name": "Live-Raidstatus",
+      "description": "Zeigt den Fortschritt deines Raid-Teams auf dem Sperrbildschirm und in der Dynamic Island an."
+    }
   },
   "betaProgram": {
     "title": "Beta-Programm",
@@ -163,7 +168,112 @@
     },
     "unreachable": "Die Beta-Server waren nicht erreichbar, daher nutzt diese Sitzung die Produktion. Schalte den Schalter aus, um bei der Produktion zu bleiben."
   },
+  "simulationSettings": {
+    "title": "Simulationseinstellungen",
+    "reset": "Zurücksetzen",
+    "groups": {
+      "battle": "Kampf",
+      "team": "Dein Team",
+      "subscriber": "Abo-Einstellungen",
+      "subscriberHint": "Im Abo enthalten oder mit Münzen freischaltbar, wie auf pokebattler.com"
+    },
+    "weather": "Wetter",
+    "weatherSetByHost": "Vom Host festgelegt",
+    "friendship": "Freundschaft",
+    "sortBy": "Sortieren",
+    "team": "Team",
+    "includeShadow": "Mit Crypto",
+    "includeMegas": "Mit Mega",
+    "includeLegendary": "Mit Legendär",
+    "adventureEffect": "Abenteuereffekt",
+    "megaLevel": "Mega-Level",
+    "maxBattleNote": "In Dyna-Kämpfen ersetzt deine Rolle im Dyna-Kampf die Mega- und Crypto-Einstellungen.",
+    "partyPower": "Gruppenpower",
+    "partyPowerHint": "Stärkere Lade-Attacke bei 2 Trainern",
+    "partySize": "Gruppengröße",
+    "partySizeHint": "Für Gruppenpower, bis zum Limit deines Tarifs",
+    "partySizeLockedHint": "2 Trainer. Für 3 oder 4 ist ein Abo nötig",
+    "partySizeOption": "{{count}} Trainer",
+    "badges": {
+      "subscribers": "Abonnenten",
+      "subscribeOrCoins": "Abo oder Münzen"
+    },
+    "soloTechniques": "Solo-Raid-Techniken",
+    "soloTechniquesHint": "Standardmäßig alle aus. Aktiviere nur die, die du wirklich ausführst.",
+    "soloTechniqueTypes": {
+      "CATCH_TANK": {
+        "label": "Catch-Tank",
+        "description": "Wechsle einen Tank ein, um eine starke Lade-Attacke des Bosses abzufangen, und kontere dann mit der gewonnenen Energie mit einer Lade-Attacke."
+      },
+      "TICK_PERFECT_CAST": {
+        "label": "Tick-genauer Einsatz",
+        "description": "Time das letzte Tippen der Sofort-Attacke kurz vor dem Einsatz, damit die Lade-Attacke die Verzögerung der Energieberechnung vermeidet."
+      },
+      "REJOIN": {
+        "label": "Wiedereintritt",
+        "description": "Ein Wiedereintritt in 6,5-7 Sekunden, der nur Tränke nutzt, um schnell wieder mitzukämpfen."
+      },
+      "EXECUTE": {
+        "label": "Finisher",
+        "description": "Besiege den Boss mit einer Lade-Attacke mit kurzer Animation oder geringen Kosten."
+      },
+      "COMBO_CHARGE_MOVE": {
+        "label": "Kombo-Lade-Attacke",
+        "description": "Setze eine kleine Lade-Attacke ein, wenn die eingehende Lade-Attacke des Bosses deine Energie überlaufen ließe."
+      },
+      "ADVANCED_REJOIN": {
+        "label": "Profi-Wiedereintritt",
+        "description": "Wiedereintritt in 5,5 Sekunden: Wische zum Team und puffere beim Rausgehen die Animation mit einem Tipp auf die Heiltasche."
+      },
+      "CHARGE_MOVE_DELAY": {
+        "label": "Lade-Attacke verzögern",
+        "description": "Halte bei Bossen mit 1 Energiebalken deine Lade-Attacke zurück, damit der Boss stattdessen Sofort-Attacken nutzen muss."
+      },
+      "DOUBLE_BATTLE_PARTY": {
+        "label": "Doppelte Kampfgruppe",
+        "description": "Zwei identische Kampfgruppen: Jeder zweite Wiedereintritt ist etwa 40 % kürzer."
+      }
+    },
+    "unlock": {
+      "body": "Diese sind im Abo enthalten; Gruppengrößen von 3 und 4 richten sich nach deinem Tarif. Ohne Abo schalten {{price}} Münzen Mega-Level und Solo-Raid-Techniken für {{minutes}} Minuten frei, bis zu {{cap}}-mal pro Tag. Alles oben ist kostenlos.",
+      "bodyNoOffer": "Diese sind im Abo enthalten; Gruppengrößen von 3 und 4 richten sich nach deinem Tarif. Ohne Abo schalten Münzen Mega-Level und Solo-Raid-Techniken für eine Weile frei. Alles oben ist kostenlos.",
+      "subscribe": "Abonnieren",
+      "coins": "{{minutes}} Min · {{price}} Münzen",
+      "active": "Mit Münzen freigeschaltet: noch {{minutes}} Min",
+      "getCoins": "Münzen holen",
+      "errors": {
+        "notEnoughCoins": "Nicht genug Münzen: Du brauchst {{price}} und hast {{balance}}.",
+        "dailyCap": "Du hast heute alle {{cap}} Freischaltungen genutzt. Abonniere oder komm morgen wieder.",
+        "general": "Freischalten mit Münzen fehlgeschlagen. Bitte versuche es erneut."
+      }
+    }
+  },
   "bossCounters": {
-    "myPokemonTab": "Simulator"
+    "myPokemonTab": "Simulator",
+    "settingsButton": "Optionen",
+    "quick": {
+      "team": "Team",
+      "weather": "Wetter",
+      "friendship": "Freundschaft",
+      "partyPower": "Gruppenpower",
+      "on": "An",
+      "off": "Aus"
+    },
+    "alsoApplied": "Außerdem aktiv: {{list}}.",
+    "change": "Ändern",
+    "summary": {
+      "sortedBy": "sortiert nach {{sort}}",
+      "included": "mit {{list}}",
+      "excluded": "ohne {{list}}",
+      "maxBattleRole": "Rolle: {{role}}",
+      "listAnd": "{{head}} und {{last}}",
+      "names": {
+        "shadow": "Crypto",
+        "mega": "Mega",
+        "legendary": "Legendär"
+      },
+      "partySize": "{{count}}er-Gruppe",
+      "soloTechniques": "Solo-Techniken: {{count}}"
+    }
   }
 }

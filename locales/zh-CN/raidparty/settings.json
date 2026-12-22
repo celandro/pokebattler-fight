@@ -31,6 +31,9 @@
       "dark": "",
       "system": "Requires app restart"
     },
+    "artStyleWarnings": {
+      "default": ""
+    },
     "disclaimerText": "Having issues linking? Email admin@pokebattler.com both of your Pokebattler user ids",
     "raidCounterSettings": "Raid Counter Settings",
     "pushNotificationSettings": "Push Notification Settings",
@@ -102,9 +105,118 @@
         "name": "Raid Starting",
         "description": "Raid starting now"
       }
+    },
+    "liveStatus": {
+      "name": "团体战实时状态",
+      "description": "在锁定屏幕和灵动岛上显示团体战队伍的进度。"
+    }
+  },
+  "simulationSettings": {
+    "title": "模拟设置",
+    "reset": "重置",
+    "groups": {
+      "battle": "对战",
+      "team": "你的队伍",
+      "subscriber": "订阅者设置",
+      "subscriberHint": "订阅即包含，也可像在 pokebattler.com 上一样用硬币解锁"
+    },
+    "weather": "天气",
+    "weatherSetByHost": "由房主设定",
+    "friendship": "好友等级",
+    "sortBy": "排序方式",
+    "team": "队伍",
+    "includeShadow": "包含暗影",
+    "includeMegas": "包含Mega",
+    "includeLegendary": "包含传说",
+    "adventureEffect": "冒险效果",
+    "megaLevel": "Mega等级",
+    "maxBattleNote": "在极巨对战中，Mega和暗影设置由你的极巨对战角色取代。",
+    "partyPower": "团队力量",
+    "partyPowerHint": "2人组队时强化大招",
+    "partySize": "组队人数",
+    "partySizeHint": "用于团队力量，上限依你的方案",
+    "partySizeLockedHint": "2位训练家。3或4位需订阅",
+    "partySizeOption": "{{count}}位训练家",
+    "badges": {
+      "subscribers": "订阅者",
+      "subscribeOrCoins": "订阅或硬币"
+    },
+    "soloTechniques": "单刷团体战技巧",
+    "soloTechniquesHint": "默认全部关闭。只开启你实际会执行的技巧。",
+    "soloTechniqueTypes": {
+      "CATCH_TANK": {
+        "label": "接招坦克",
+        "description": "换上坦克承受首领的强力大招，再用获得的能量放出大招回击。"
+      },
+      "TICK_PERFECT_CAST": {
+        "label": "精准帧释放",
+        "description": "在释放前一刻点出最后一次小招，让大招避开能量结算延迟。"
+      },
+      "REJOIN": {
+        "label": "重新加入",
+        "description": "只使用伤药，6.5-7秒内快速重返战斗。"
+      },
+      "EXECUTE": {
+        "label": "收尾",
+        "description": "用动画短或能量消耗低的大招解决首领。"
+      },
+      "COMBO_CHARGE_MOVE": {
+        "label": "连携大招",
+        "description": "当首领即将打出的大招会让你能量溢出时，先放一个小消耗大招。"
+      },
+      "ADVANCED_REJOIN": {
+        "label": "进阶重新加入",
+        "description": "5.5秒重新加入：滑到队伍界面，离开时点回复背包预输入动画。"
+      },
+      "CHARGE_MOVE_DELAY": {
+        "label": "延后放大招",
+        "description": "对付单格能量首领时，保留大招，迫使首领使用小招。"
+      },
+      "DOUBLE_BATTLE_PARTY": {
+        "label": "双对战队伍",
+        "description": "两支相同的对战队伍：每隔一次的重新加入约缩短40%。"
+      }
+    },
+    "unlock": {
+      "body": "订阅即可使用这些功能；3人和4人组队依你的方案而定。未订阅时，{{price}}硬币可解锁Mega等级和单刷技巧{{minutes}}分钟，每天最多{{cap}}次。以上内容均免费。",
+      "bodyNoOffer": "订阅即可使用这些功能；3人和4人组队依你的方案而定。未订阅时，可用硬币暂时解锁Mega等级和单刷技巧。以上内容均免费。",
+      "subscribe": "订阅",
+      "coins": "{{minutes}}分钟 · {{price}}硬币",
+      "active": "已用硬币解锁：剩余{{minutes}}分钟",
+      "getCoins": "获取硬币",
+      "errors": {
+        "notEnoughCoins": "硬币不足：需要{{price}}，你有{{balance}}。",
+        "dailyCap": "今天的{{cap}}次解锁已用完。请订阅或明天再来。",
+        "general": "无法用硬币解锁，请重试。"
+      }
     }
   },
   "bossCounters": {
-    "myPokemonTab": "模拟器"
+    "myPokemonTab": "模拟器",
+    "settingsButton": "设置",
+    "quick": {
+      "team": "队伍",
+      "weather": "天气",
+      "friendship": "好友等级",
+      "partyPower": "团队力量",
+      "on": "开",
+      "off": "关"
+    },
+    "alsoApplied": "同时应用：{{list}}。",
+    "change": "更改",
+    "summary": {
+      "sortedBy": "按{{sort}}排序",
+      "included": "包含{{list}}",
+      "excluded": "排除{{list}}",
+      "maxBattleRole": "{{role}}角色",
+      "listAnd": "{{head}}和{{last}}",
+      "names": {
+        "shadow": "暗影",
+        "mega": "Mega",
+        "legendary": "传说"
+      },
+      "partySize": "{{count}}人组队",
+      "soloTechniques": "{{count}}项单刷技巧"
+    }
   }
 }

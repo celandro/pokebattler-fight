@@ -31,6 +31,9 @@
       "dark": "",
       "system": "Requires app restart"
     },
+    "artStyleWarnings": {
+      "default": ""
+    },
     "disclaimerText": "Having issues linking? Email admin@pokebattler.com both of your Pokebattler user ids",
     "raidCounterSettings": "Raid Counter Settings",
     "pushNotificationSettings": "Push Notification Settings",
@@ -102,9 +105,118 @@
         "name": "Raid Starting",
         "description": "Raid starting now"
       }
+    },
+    "liveStatus": {
+      "name": "Canlı akın durumu",
+      "description": "Akın grubunun ilerlemesini Kilit Ekranı'nda ve Dynamic Island'da gösterir."
+    }
+  },
+  "simulationSettings": {
+    "title": "Simülasyon ayarları",
+    "reset": "Sıfırla",
+    "groups": {
+      "battle": "Savaş",
+      "team": "Takımın",
+      "subscriber": "Abone ayarları",
+      "subscriberHint": "Abonelikle gelir veya pokebattler.com'daki gibi jetonla açılır"
+    },
+    "weather": "Hava durumu",
+    "weatherSetByHost": "Ev sahibi belirler",
+    "friendship": "Arkadaşlık",
+    "sortBy": "Sıralama",
+    "team": "Takım",
+    "includeShadow": "Gölge dahil",
+    "includeMegas": "Mega dahil",
+    "includeLegendary": "Efsanevi dahil",
+    "adventureEffect": "Macera etkisi",
+    "megaLevel": "Mega seviyesi",
+    "maxBattleNote": "Max Savaşlarında Mega ve Gölge ayarlarının yerini Max Savaşı rolün alır.",
+    "partyPower": "Grup Gücü",
+    "partyPowerHint": "2 kişilik grup için güçlü saldırı desteği",
+    "partySize": "Grup boyutu",
+    "partySizeHint": "Grup Gücü için, planının sınırına kadar",
+    "partySizeLockedHint": "2 eğitmen. 3 veya 4 için abonelik gerekir",
+    "partySizeOption": "{{count}} eğitmen",
+    "badges": {
+      "subscribers": "Aboneler",
+      "subscribeOrCoins": "Abonelik veya jeton"
+    },
+    "soloTechniques": "Tek kişilik akın teknikleri",
+    "soloTechniquesHint": "Varsayılan olarak hepsi kapalı. Gerçekten uygulayacaklarını aç.",
+    "soloTechniqueTypes": {
+      "CATCH_TANK": {
+        "label": "Yakalama tankı",
+        "description": "Patronun güçlü bir saldırısını karşılamak için bir tank sok, sonra kazandığın enerjiyle güçlü saldırıyla karşılık ver."
+      },
+      "TICK_PERFECT_CAST": {
+        "label": "Tam tikte kullanım",
+        "description": "Güçlü saldırı enerji hesaplama gecikmesine takılmasın diye son hızlı saldırı dokunuşunu kullanımdan hemen önceye denk getir."
+      },
+      "REJOIN": {
+        "label": "Geri dönüş",
+        "description": "Savaşa hızla dönmek için yalnızca iksir kullanan 6,5-7 saniyelik dönüş."
+      },
+      "EXECUTE": {
+        "label": "Bitiriş",
+        "description": "Patronu kısa animasyonlu veya düşük maliyetli bir güçlü saldırıyla bitir."
+      },
+      "COMBO_CHARGE_MOVE": {
+        "label": "Güçlü saldırı kombosu",
+        "description": "Patronun gelen güçlü saldırısı enerjini taşıracaksa küçük bir güçlü saldırı kullan."
+      },
+      "ADVANCED_REJOIN": {
+        "label": "Gelişmiş dönüş",
+        "description": "5,5 saniyelik dönüş: takıma kaydır ve çıkarken iyileştirme çantasına dokunarak animasyonu öne al."
+      },
+      "CHARGE_MOVE_DELAY": {
+        "label": "Saldırıyı geciktirme",
+        "description": "1 çubuklu patronlara karşı güçlü saldırını beklet; patron hızlı saldırı kullanmak zorunda kalsın."
+      },
+      "DOUBLE_BATTLE_PARTY": {
+        "label": "Çift savaş takımı",
+        "description": "İki aynı savaş takımı: her iki dönüşten biri yaklaşık %40 daha kısa."
+      }
+    },
+    "unlock": {
+      "body": "Bunlar abonelikle gelir; 3 ve 4 kişilik gruplar planına bağlıdır. Abonelik olmadan {{price}} jeton, Mega seviyesini ve tek kişilik akın tekniklerini {{minutes}} dakika açar, günde en fazla {{cap}} kez. Yukarıdaki her şey ücretsizdir.",
+      "bodyNoOffer": "Bunlar abonelikle gelir; 3 ve 4 kişilik gruplar planına bağlıdır. Abonelik olmadan jeton, Mega seviyesini ve tek kişilik akın tekniklerini bir süreliğine açar. Yukarıdaki her şey ücretsizdir.",
+      "subscribe": "Abone ol",
+      "coins": "{{minutes}} dk · {{price}} jeton",
+      "active": "Jetonla açıldı: {{minutes}} dk kaldı",
+      "getCoins": "Jeton al",
+      "errors": {
+        "notEnoughCoins": "Yeterli jeton yok: {{price}} gerekiyor, sende {{balance}} var.",
+        "dailyCap": "Bugünkü {{cap}} açma hakkının tümünü kullandın. Abone ol veya yarın gel.",
+        "general": "Jetonla açılamadı. Lütfen tekrar dene."
+      }
     }
   },
   "bossCounters": {
-    "myPokemonTab": "Simülatör"
+    "myPokemonTab": "Simülatör",
+    "settingsButton": "Ayarlar",
+    "quick": {
+      "team": "Takım",
+      "weather": "Hava",
+      "friendship": "Arkadaşlık",
+      "partyPower": "Grup Gücü",
+      "on": "Açık",
+      "off": "Kapalı"
+    },
+    "alsoApplied": "Ayrıca uygulanan: {{list}}.",
+    "change": "Değiştir",
+    "summary": {
+      "sortedBy": "sıralama: {{sort}}",
+      "included": "{{list}} dahil",
+      "excluded": "{{list}} hariç",
+      "maxBattleRole": "rol: {{role}}",
+      "listAnd": "{{head}} ve {{last}}",
+      "names": {
+        "shadow": "Gölge",
+        "mega": "Mega",
+        "legendary": "Efsanevi"
+      },
+      "partySize": "{{count}} kişilik grup",
+      "soloTechniques": "{{count}} solo teknik"
+    }
   }
 }

@@ -31,6 +31,9 @@
       "dark": "",
       "system": "Requires app restart"
     },
+    "artStyleWarnings": {
+      "default": ""
+    },
     "disclaimerText": "Having issues linking? Email admin@pokebattler.com both of your Pokebattler user ids",
     "raidCounterSettings": "Raid Counter Settings",
     "pushNotificationSettings": "Push Notification Settings",
@@ -102,9 +105,118 @@
         "name": "Raid Starting",
         "description": "Raid starting now"
       }
+    },
+    "liveStatus": {
+      "name": "สถานะเรดแบบสด",
+      "description": "แสดงความคืบหน้าของปาร์ตี้เรดบนหน้าจอล็อกและใน Dynamic Island"
+    }
+  },
+  "simulationSettings": {
+    "title": "ตั้งค่าการจำลอง",
+    "reset": "รีเซ็ต",
+    "groups": {
+      "battle": "การต่อสู้",
+      "team": "ทีมของคุณ",
+      "subscriber": "ตั้งค่าสำหรับสมาชิก",
+      "subscriberHint": "รวมอยู่ในการสมัครสมาชิก หรือปลดล็อกด้วยเหรียญเหมือนบน pokebattler.com"
+    },
+    "weather": "สภาพอากาศ",
+    "weatherSetByHost": "โฮสต์เป็นผู้กำหนด",
+    "friendship": "ความเป็นเพื่อน",
+    "sortBy": "เรียงตาม",
+    "team": "ทีม",
+    "includeShadow": "รวมชาโดว์",
+    "includeMegas": "รวมเมก้า",
+    "includeLegendary": "รวมในตำนาน",
+    "adventureEffect": "เอฟเฟกต์ผจญภัย",
+    "megaLevel": "เลเวลเมก้า",
+    "maxBattleNote": "ในแม็กซ์แบทเทิล บทบาทแม็กซ์แบทเทิลของคุณจะใช้แทนการตั้งค่าเมก้าและชาโดว์",
+    "partyPower": "พลังปาร์ตี้",
+    "partyPowerHint": "เสริมท่าชาร์จสำหรับปาร์ตี้ 2 คน",
+    "partySize": "ขนาดปาร์ตี้",
+    "partySizeHint": "สำหรับพลังปาร์ตี้ สูงสุดตามแพ็กเกจของคุณ",
+    "partySizeLockedHint": "เทรนเนอร์ 2 คน ส่วน 3-4 คนต้องสมัครสมาชิก",
+    "partySizeOption": "เทรนเนอร์ {{count}} คน",
+    "badges": {
+      "subscribers": "สมาชิก",
+      "subscribeOrCoins": "สมัครหรือใช้เหรียญ"
+    },
+    "soloTechniques": "เทคนิคเรดคนเดียว",
+    "soloTechniquesHint": "ปิดทั้งหมดเป็นค่าเริ่มต้น เปิดเฉพาะเทคนิคที่คุณจะใช้จริง",
+    "soloTechniqueTypes": {
+      "CATCH_TANK": {
+        "label": "แทงก์รับท่า",
+        "description": "สลับแทงก์เข้ามารับท่าชาร์จแรงของบอส แล้วสวนกลับด้วยท่าชาร์จจากพลังงานที่ได้"
+      },
+      "TICK_PERFECT_CAST": {
+        "label": "ปล่อยตรงจังหวะติ๊ก",
+        "description": "กะจังหวะแตะท่าโจมตีปกติครั้งสุดท้ายก่อนปล่อย เพื่อให้ท่าชาร์จเลี่ยงความหน่วงในการคิดพลังงาน"
+      },
+      "REJOIN": {
+        "label": "กลับเข้าสู้",
+        "description": "กลับเข้าสู้ใน 6.5-7 วินาที โดยใช้แค่โพชั่นเพื่อกลับมาอย่างรวดเร็ว"
+      },
+      "EXECUTE": {
+        "label": "ปิดฉาก",
+        "description": "จัดการบอสด้วยท่าชาร์จที่แอนิเมชันสั้นหรือใช้พลังงานน้อย"
+      },
+      "COMBO_CHARGE_MOVE": {
+        "label": "คอมโบท่าชาร์จ",
+        "description": "ปล่อยท่าชาร์จเล็กเมื่อท่าชาร์จของบอสที่กำลังมาจะทำให้พลังงานคุณล้น"
+      },
+      "ADVANCED_REJOIN": {
+        "label": "กลับเข้าสู้ขั้นสูง",
+        "description": "กลับเข้าสู้ใน 5.5 วินาที: ปัดไปที่ปาร์ตี้และบัฟเฟอร์แอนิเมชันด้วยการแตะกระเป๋ารักษาขณะออก"
+      },
+      "CHARGE_MOVE_DELAY": {
+        "label": "หน่วงท่าชาร์จ",
+        "description": "เมื่อสู้บอสหลอด 1 ช่อง ให้เก็บท่าชาร์จไว้เพื่อบังคับให้บอสใช้ท่าปกติแทน"
+      },
+      "DOUBLE_BATTLE_PARTY": {
+        "label": "ทีมต่อสู้คู่",
+        "description": "ทีมต่อสู้เหมือนกันสองทีม: การกลับเข้าสู้ทุกครั้งเว้นครั้งจะสั้นลงประมาณ 40%"
+      }
+    },
+    "unlock": {
+      "body": "ฟีเจอร์เหล่านี้รวมอยู่ในการสมัครสมาชิก ปาร์ตี้ 3 และ 4 คนขึ้นกับแพ็กเกจ หากไม่ได้สมัคร {{price}} เหรียญจะปลดล็อกเลเวลเมก้าและเทคนิคเรดคนเดียว {{minutes}} นาที สูงสุดวันละ {{cap}} ครั้ง ทุกอย่างด้านบนใช้ฟรี",
+      "bodyNoOffer": "ฟีเจอร์เหล่านี้รวมอยู่ในการสมัครสมาชิก ปาร์ตี้ 3 และ 4 คนขึ้นกับแพ็กเกจ หากไม่ได้สมัคร เหรียญจะปลดล็อกเลเวลเมก้าและเทคนิคเรดคนเดียวได้ชั่วระยะหนึ่ง ทุกอย่างด้านบนใช้ฟรี",
+      "subscribe": "สมัครสมาชิก",
+      "coins": "{{minutes}} นาที · {{price}} เหรียญ",
+      "active": "ปลดล็อกด้วยเหรียญ: เหลือ {{minutes}} นาที",
+      "getCoins": "รับเหรียญ",
+      "errors": {
+        "notEnoughCoins": "เหรียญไม่พอ: ต้องใช้ {{price}} แต่คุณมี {{balance}}",
+        "dailyCap": "คุณใช้การปลดล็อกครบ {{cap}} ครั้งของวันนี้แล้ว สมัครสมาชิกหรือกลับมาพรุ่งนี้",
+        "general": "ปลดล็อกด้วยเหรียญไม่สำเร็จ โปรดลองอีกครั้ง"
+      }
     }
   },
   "bossCounters": {
-    "myPokemonTab": "ตัวจำลอง"
+    "myPokemonTab": "ตัวจำลอง",
+    "settingsButton": "ตั้งค่า",
+    "quick": {
+      "team": "ทีม",
+      "weather": "อากาศ",
+      "friendship": "ความเป็นเพื่อน",
+      "partyPower": "พลังปาร์ตี้",
+      "on": "เปิด",
+      "off": "ปิด"
+    },
+    "alsoApplied": "ใช้ด้วย: {{list}}",
+    "change": "เปลี่ยน",
+    "summary": {
+      "sortedBy": "เรียงตาม {{sort}}",
+      "included": "รวม {{list}}",
+      "excluded": "ไม่รวม {{list}}",
+      "maxBattleRole": "บทบาท {{role}}",
+      "listAnd": "{{head}} และ {{last}}",
+      "names": {
+        "shadow": "ชาโดว์",
+        "mega": "เมก้า",
+        "legendary": "ในตำนาน"
+      },
+      "partySize": "ปาร์ตี้ {{count}} คน",
+      "soloTechniques": "เทคนิคคนเดียว {{count}} อย่าง"
+    }
   }
 }

@@ -31,6 +31,9 @@
       "dark": "",
       "system": "Requires app restart"
     },
+    "artStyleWarnings": {
+      "default": ""
+    },
     "disclaimerText": "Having issues linking? Email admin@pokebattler.com both of your Pokebattler user ids",
     "raidCounterSettings": "Raid Counter Settings",
     "pushNotificationSettings": "Push Notification Settings",
@@ -102,9 +105,118 @@
         "name": "Raid Starting",
         "description": "Raid starting now"
       }
+    },
+    "liveStatus": {
+      "name": "실시간 레이드 상태",
+      "description": "잠금 화면과 Dynamic Island에 레이드 파티의 진행 상황을 표시합니다."
+    }
+  },
+  "simulationSettings": {
+    "title": "시뮬레이션 설정",
+    "reset": "초기화",
+    "groups": {
+      "battle": "배틀",
+      "team": "내 팀",
+      "subscriber": "구독자 설정",
+      "subscriberHint": "구독에 포함되며, pokebattler.com처럼 코인으로도 잠금 해제할 수 있습니다"
+    },
+    "weather": "날씨",
+    "weatherSetByHost": "호스트가 설정",
+    "friendship": "우정 레벨",
+    "sortBy": "정렬 기준",
+    "team": "팀",
+    "includeShadow": "그림자 포함",
+    "includeMegas": "메가 포함",
+    "includeLegendary": "전설 포함",
+    "adventureEffect": "어드벤처 효과",
+    "megaLevel": "메가 레벨",
+    "maxBattleNote": "맥스배틀에서는 메가와 그림자 설정 대신 맥스배틀 역할이 적용됩니다.",
+    "partyPower": "파티 파워",
+    "partyPowerHint": "2인 파티의 스페셜 어택 강화",
+    "partySize": "파티 인원",
+    "partySizeHint": "파티 파워용, 요금제 한도까지",
+    "partySizeLockedHint": "트레이너 2명. 3~4명은 구독 필요",
+    "partySizeOption": "트레이너 {{count}}명",
+    "badges": {
+      "subscribers": "구독자",
+      "subscribeOrCoins": "구독 또는 코인"
+    },
+    "soloTechniques": "솔로 레이드 테크닉",
+    "soloTechniquesHint": "기본값은 모두 꺼짐입니다. 실제로 사용할 것만 켜세요.",
+    "soloTechniqueTypes": {
+      "CATCH_TANK": {
+        "label": "캐치 탱커",
+        "description": "탱커로 교체해 보스의 강한 스페셜 어택을 받아낸 뒤, 얻은 에너지로 스페셜 어택을 되돌려 줍니다."
+      },
+      "TICK_PERFECT_CAST": {
+        "label": "틱 단위 발동",
+        "description": "발동 직전에 마지막 노말 어택을 탭해 스페셜 어택이 에너지 반영 지연을 피하게 합니다."
+      },
+      "REJOIN": {
+        "label": "재참가",
+        "description": "상처약만 사용해 6.5~7초 만에 배틀에 빠르게 복귀합니다."
+      },
+      "EXECUTE": {
+        "label": "마무리",
+        "description": "애니메이션이 짧거나 비용이 낮은 스페셜 어택으로 보스를 마무리합니다."
+      },
+      "COMBO_CHARGE_MOVE": {
+        "label": "콤보 스페셜 어택",
+        "description": "보스의 스페셜 어택을 맞으면 에너지가 넘칠 때 작은 스페셜 어택을 사용합니다."
+      },
+      "ADVANCED_REJOIN": {
+        "label": "고급 재참가",
+        "description": "5.5초 재참가: 파티로 스와이프하고 나가면서 회복 가방을 탭해 애니메이션을 선입력합니다."
+      },
+      "CHARGE_MOVE_DELAY": {
+        "label": "스페셜 어택 지연",
+        "description": "게이지 1칸 보스에게는 스페셜 어택을 아껴 보스가 노말 어택을 쓰도록 만듭니다."
+      },
+      "DOUBLE_BATTLE_PARTY": {
+        "label": "더블 배틀 파티",
+        "description": "동일한 배틀 파티 2개: 두 번 중 한 번의 재참가가 약 40% 짧아집니다."
+      }
+    },
+    "unlock": {
+      "body": "구독에 포함된 기능이며, 파티 인원 3~4명은 요금제에 따릅니다. 구독이 없으면 {{price}}코인으로 메가 레벨과 솔로 레이드 테크닉을 {{minutes}}분 동안 해제할 수 있습니다(하루 최대 {{cap}}회). 위의 항목은 모두 무료입니다.",
+      "bodyNoOffer": "구독에 포함된 기능이며, 파티 인원 3~4명은 요금제에 따릅니다. 구독이 없으면 코인으로 메가 레벨과 솔로 레이드 테크닉을 잠시 해제할 수 있습니다. 위의 항목은 모두 무료입니다.",
+      "subscribe": "구독",
+      "coins": "{{minutes}}분 · {{price}}코인",
+      "active": "코인으로 해제됨: {{minutes}}분 남음",
+      "getCoins": "코인 받기",
+      "errors": {
+        "notEnoughCoins": "코인이 부족합니다: {{price}}개가 필요한데 {{balance}}개 있습니다.",
+        "dailyCap": "오늘의 잠금 해제 {{cap}}회를 모두 사용했습니다. 구독하거나 내일 다시 오세요.",
+        "general": "코인으로 잠금 해제하지 못했습니다. 다시 시도해 주세요."
+      }
     }
   },
   "bossCounters": {
-    "myPokemonTab": "시뮬레이터"
+    "myPokemonTab": "시뮬레이터",
+    "settingsButton": "설정",
+    "quick": {
+      "team": "팀",
+      "weather": "날씨",
+      "friendship": "우정 레벨",
+      "partyPower": "파티 파워",
+      "on": "켬",
+      "off": "끔"
+    },
+    "alsoApplied": "추가 적용: {{list}}.",
+    "change": "변경",
+    "summary": {
+      "sortedBy": "{{sort}} 순",
+      "included": "{{list}} 포함",
+      "excluded": "{{list}} 제외",
+      "maxBattleRole": "{{role}} 역할",
+      "listAnd": "{{head}} 및 {{last}}",
+      "names": {
+        "shadow": "그림자",
+        "mega": "메가",
+        "legendary": "전설"
+      },
+      "partySize": "{{count}}인 파티",
+      "soloTechniques": "솔로 테크닉 {{count}}개"
+    }
   }
 }

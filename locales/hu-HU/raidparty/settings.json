@@ -38,10 +38,94 @@
         "description": "Raid starting now"
       }
     },
+    "liveStatus": {
+      "name": "Élő raidállapot",
+      "description": "A raidcsapatod előrehaladását mutatja a zárolási képernyőn és a Dynamic Islanden."
+    },
     "groups": {
       "raidParty": {
         "description": "Tájékoztatja a razziákról, amelyek érdekelheti.",
         "name": "Raid parti"
+      }
+    }
+  },
+  "simulationSettings": {
+    "title": "Szimulációs beállítások",
+    "reset": "Alaphelyzet",
+    "groups": {
+      "battle": "Csata",
+      "team": "A csapatod",
+      "subscriber": "Előfizetői beállítások",
+      "subscriberHint": "Előfizetéssel jár, vagy érmékkel oldható fel, mint a pokebattler.com oldalon"
+    },
+    "weather": "Időjárás",
+    "weatherSetByHost": "A házigazda állítja",
+    "friendship": "Barátság",
+    "sortBy": "Rendezés",
+    "team": "Csapat",
+    "includeShadow": "Árnyékkal",
+    "includeMegas": "Mega is",
+    "includeLegendary": "Legendásokkal",
+    "adventureEffect": "Kalandhatás",
+    "megaLevel": "Mega szint",
+    "maxBattleNote": "Max csatákban a Mega és Árnyék beállítások helyett a Max csata szereped számít.",
+    "partyPower": "Csapaterő",
+    "partyPowerHint": "Erősebb töltött támadás 2 fős csapatnak",
+    "partySize": "Csapatméret",
+    "partySizeHint": "A Csapaterőhöz, a csomagod korlátjáig",
+    "partySizeLockedHint": "2 edző. 3 vagy 4 főhöz előfizetés kell",
+    "partySizeOption": "{{count}} edző",
+    "badges": {
+      "subscribers": "Előfizetők",
+      "subscribeOrCoins": "Előfizetés vagy érmék"
+    },
+    "soloTechniques": "Szóló raid technikák",
+    "soloTechniquesHint": "Alapból mind ki van kapcsolva. Azokat kapcsold be, amelyeket tényleg végrehajtasz.",
+    "soloTechniqueTypes": {
+      "CATCH_TANK": {
+        "label": "Elkapó tank",
+        "description": "Cserélj be egy tankot, hogy felfogja a főellenfél erős töltött támadását, majd a szerzett energiával vágj vissza töltött támadással."
+      },
+      "TICK_PERFECT_CAST": {
+        "label": "Tickre pontos indítás",
+        "description": "Az utolsó gyors támadás koppintását időzítsd közvetlenül az indítás elé, hogy a töltött támadás elkerülje az energiaelszámolás késését."
+      },
+      "REJOIN": {
+        "label": "Visszatérés",
+        "description": "6,5-7 másodperces visszatérés, amely csak főzeteket használ, hogy gyorsan visszajuss a harcba."
+      },
+      "EXECUTE": {
+        "label": "Befejezés",
+        "description": "Fejezd be a főellenfelet rövid animációjú vagy olcsó töltött támadással."
+      },
+      "COMBO_CHARGE_MOVE": {
+        "label": "Töltött támadás kombó",
+        "description": "Indíts kis töltött támadást, amikor a főellenfél érkező töltött támadásától túlcsordulna az energiád."
+      },
+      "ADVANCED_REJOIN": {
+        "label": "Haladó visszatérés",
+        "description": "5,5 másodperces visszatérés: húzz a csapathoz, és kifelé a gyógyítótáskára koppintva puffereld az animációt."
+      },
+      "CHARGE_MOVE_DELAY": {
+        "label": "Késleltetett támadás",
+        "description": "1 sávos főellenfél ellen tartsd vissza a töltött támadást, így a főellenfél gyors támadásokra kényszerül."
+      },
+      "DOUBLE_BATTLE_PARTY": {
+        "label": "Dupla harci csapat",
+        "description": "Két azonos harci csapat: minden második visszatérés kb. 40%-kal rövidebb."
+      }
+    },
+    "unlock": {
+      "body": "Ezek előfizetéssel járnak; a 3 és 4 fős csapatméret a csomagodtól függ. Enélkül {{price}} érme {{minutes}} percre feloldja a Mega szintet és a szóló technikákat, naponta legfeljebb {{cap}} alkalommal. A fentiek mind ingyenesek.",
+      "bodyNoOffer": "Ezek előfizetéssel járnak; a 3 és 4 fős csapatméret a csomagodtól függ. Enélkül érmékkel egy időre feloldható a Mega szint és a szóló technikák. A fentiek mind ingyenesek.",
+      "subscribe": "Előfizetek",
+      "coins": "{{minutes}} perc · {{price}} érme",
+      "active": "Érmékkel feloldva: {{minutes}} perc van hátra",
+      "getCoins": "Érmék szerzése",
+      "errors": {
+        "notEnoughCoins": "Nincs elég érméd: {{price}} kell, neked {{balance}} van.",
+        "dailyCap": "Mára mind a(z) {{cap}} feloldást elhasználtad. Fizess elő, vagy gyere vissza holnap.",
+        "general": "Nem sikerült feloldani érmékkel. Próbáld újra."
       }
     }
   },
@@ -80,6 +164,9 @@
       "dark": "",
       "system": "Requires app restart"
     },
+    "artStyleWarnings": {
+      "default": ""
+    },
     "discordConnect": "Pokebattler Raid Party Network includes raids that are coordinated using Discord. To join a Discord raid connect your Pokebattler account with a new or existing Discord account.",
     "correctness": "Correct Trainer Name and Friend Code are required for smooth Raid Party coordination",
     "friendCodeHint": "Paste your friend code here. It should be 12 digits, no spaces"
@@ -105,6 +192,31 @@
   },
   "title": "Beállítások",
   "bossCounters": {
-    "myPokemonTab": "Szimulátor"
+    "myPokemonTab": "Szimulátor",
+    "settingsButton": "Opciók",
+    "quick": {
+      "team": "Csapat",
+      "weather": "Időjárás",
+      "friendship": "Barátság",
+      "partyPower": "Csapaterő",
+      "on": "Be",
+      "off": "Ki"
+    },
+    "alsoApplied": "Ez is érvényes: {{list}}.",
+    "change": "Módosít",
+    "summary": {
+      "sortedBy": "rendezés: {{sort}}",
+      "included": "benne: {{list}}",
+      "excluded": "kihagyva: {{list}}",
+      "maxBattleRole": "szerep: {{role}}",
+      "listAnd": "{{head}} és {{last}}",
+      "names": {
+        "shadow": "Árnyék",
+        "mega": "Mega",
+        "legendary": "Legendás"
+      },
+      "partySize": "{{count}} fős csapat",
+      "soloTechniques": "{{count}} szóló technika"
+    }
   }
 }
