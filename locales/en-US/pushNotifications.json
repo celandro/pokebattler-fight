@@ -129,5 +129,18 @@
       "icon_url": "https://static.pokebattler.com/images/pokebattler_raid_party_logo.png"
     },
     "footer": "{{numAttackers}} Players - $t(pushNotifications:defaultBody.line2) - $t(pushNotifications:defaultBody.line3) - $t(pushNotifications:defaultBody.line4)"
+  },
+  "actions": {
+    "start": "Start",
+    "open": "Open",
+    "ready": "I'm ready",
+    "goodHost": "Good host",
+    "badHost": "Bad host",
+    "upvoteAll": "Upvote everyone",
+    "ratePlayers": "Rate players"
+  },
+  "actionFailed": {
+    "title": "That didn't go through",
+    "body": "Tap to open Raid Party #{{raidPartyId}} and try again."
   }
 }

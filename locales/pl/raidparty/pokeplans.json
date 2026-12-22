@@ -1,0 +1,147 @@
+{
+  "nav": {
+    "title": "Pokeplans",
+    "entry": "Otwórz Pokeplans"
+  },
+  "blocks": {
+    "by": "Autor: {{author}}",
+    "due": "Termin: {{date}}",
+    "empty": "Nic tu jeszcze nie ma.",
+    "notShown": "Tej części planu nie można tu wyświetlić.",
+    "stepKind": {
+      "raid": "Rajd",
+      "max": "Walka Max",
+      "event": "Wydarzenie",
+      "task": "Do zrobienia"
+    },
+    "trainerName": "Trener {{name}}",
+    "shiny": "Shiny",
+    "megaLevel": "Poziom Mega {{level}}",
+    "level": "Poziom",
+    "levelValue": "Poziom {{level}}",
+    "cp": "CP",
+    "ivs": "IV",
+    "maxMoves": "Max Atak / Garda / Duch",
+    "levels": "Poziomy",
+    "stardust": "Gwiezdny Pył",
+    "candy": "Cukierki",
+    "xlCandy": "Cukierki XL",
+    "estimatorKey": "Wskaźnik: im niżej, tym lepiej.",
+    "total": "Razem",
+    "budget": "Budżet",
+    "planned": "Zaplanowano",
+    "left": "Zostało",
+    "short": "Brakuje {{amount}}",
+    "overBudget": "Ponad budżet",
+    "bestValue": "Najpierw najbardziej opłacalne",
+    "rowPlanned": "Zaplanowano",
+    "rowFits": "Jeszcze się mieści",
+    "rowOver": "Nie mieści się",
+    "budgetKey": "Najpierw planowany jest największy spadek Wskaźnika na jednostkę Gwiezdnego Pyłu, dopóki starcza budżetu.",
+    "forBoss": "na: {{boss}}",
+    "wins": "Wygrywa",
+    "loses": "Nie wygrywa",
+    "battlesWon": "Wygrane walki",
+    "damageDone": "Obrażenia zadane bossowi",
+    "timeToWin": "Czas do zwycięstwa",
+    "battleTime": "Czas walki",
+    "damageByTrainer": "Obrażenia według trenera",
+    "deaths": "Omdlenia: {{number}}",
+    "generalSuggestion": "Ogólna propozycja",
+    "role": {
+      "attacker": "Atakujący",
+      "tank": "Tank",
+      "healer": "Uzdrowiciel",
+      "defender": "Obrońca",
+      "charger": "Ładujący",
+      "shielder": "Osłaniający"
+    },
+    "noTeam": "Nie wybrano jeszcze drużyny.",
+    "trainers": "Trenerzy",
+    "megaTrainers": "Trenerzy z Mega",
+    "shields": "Tarcze złamane / wymagane",
+    "assumptions": "Założenia",
+    "noneWins": "Żadna z tych grup nie wygrywa.",
+    "smallestWin": "Najmniejsza wygrywająca grupa: {{number}}",
+    "moves": "Ataki"
+  },
+  "screen": {
+    "title": "Pokeplans",
+    "intro": "Plany tworzone na podstawie twojego Pokeboxa i nadchodzących bossów.",
+    "requestLabel": "Co chcesz zaplanować?",
+    "placeholder": "Godzina rajdów z Tornadusem z dwójką znajomych",
+    "build": "Utwórz plan",
+    "types": "Albo zacznij od rodzaju planu",
+    "quota": {
+      "free": "Darmowe plany pozostałe dziś: {{left}}",
+      "freeThenCoins": "Darmowe plany pozostałe dziś: {{left}}. Potem cena jednego planu w monetach: {{price}}.",
+      "coins": "Cena jednego planu w monetach: {{price}}. Masz {{coins}}.",
+      "unknown": "Nie udało się wczytać limitu planów."
+    },
+    "building": {
+      "title": "Tworzenie planu",
+      "body": "To może potrwać do dwóch minut. Możesz korzystać z innych ekranów, ale nie zamykaj aplikacji.",
+      "cancel": "Anuluj"
+    },
+    "ready": {
+      "title": "Twój plan jest gotowy",
+      "open": "Otwórz plan"
+    },
+    "confirm": {
+      "title": "Utworzyć ten plan?",
+      "coins": "Cena tego planu w monetach: {{price}}. Masz {{coins}}.",
+      "lost": "Twój ostatni plan mógł już zostać policzony. To rozpocznie nowy."
+    },
+    "notice": {
+      "quota": "Wykorzystano dzisiejsze darmowe plany.",
+      "quotaUntil": "Wykorzystano darmowe plany. Kolejne będą dostępne: {{time}}.",
+      "coins": "Cena planu w monetach: {{price}}. Masz {{coins}}.",
+      "paidCap": "Utworzono już wszystkie płatne plany dozwolone na dziś. Spróbuj jutro albo wykup subskrypcję, aby mieć darmowe plany codziennie.",
+      "subscription": "Do utworzenia planu potrzebna jest subskrypcja Pokebattler. Zapisane plany nadal możesz otwierać.",
+      "busy": "Twój plan jest jeszcze tworzony. Spróbuj ponownie za minutę.",
+      "rate": "Zbyt wiele żądań. Odczekaj minutę i spróbuj ponownie.",
+      "disabled": "Pokeplans jest teraz niedostępne.",
+      "auth": "Twoja sesja wygasła. Wyloguj się w ustawieniach konta, a potem zaloguj ponownie.",
+      "link": "Połącz konto Google, Apple, Facebook lub Patreon, aby tworzyć plany.",
+      "network": "Brak połączenia. Sprawdź internet i spróbuj ponownie.",
+      "request": "Nie udało się tego zaplanować. Spróbuj opisać to inaczej.",
+      "failed": "Nie udało się utworzyć planu. Nie został policzony.",
+      "lost": "Połączenie zostało przerwane, zanim plan dotarł. Na razie nie został policzony.",
+      "lostCounted": "Połączenie zostało przerwane, zanim plan dotarł. Ten plan został policzony.",
+      "lostUnknown": "Połączenie zostało przerwane, zanim plan dotarł. Nie udało się sprawdzić, czy został policzony.",
+      "cancelled": "Anulowano. Plan zatrzymany po rozpoczęciu może i tak zostać policzony.",
+      "cancelledCounted": "Anulowano, ale ten plan został już policzony.",
+      "unsaved": "Zapisz lub odrzuć niezapisane plany, zanim utworzysz kolejny.",
+      "confirm": "Darmowe plany się skończyły. Cena następnego planu w monetach: {{price}}."
+    },
+    "action": {
+      "store": "Zobacz subskrypcje",
+      "coins": "Zdobądź monety",
+      "retry": "Spróbuj ponownie",
+      "again": "Utwórz ponownie",
+      "account": "Ustawienia konta",
+      "link": "Połącz konto"
+    },
+    "plans": {
+      "title": "Twoje plany",
+      "subtitle": "Zapisane na twoim koncie, także na pokebattler.com",
+      "empty": "Nie masz jeszcze zapisanych planów.",
+      "error": "Nie udało się wczytać planów.",
+      "showAll": "Pokaż wszystkie ({{total}})"
+    },
+    "save": {
+      "saving": "Zapisywanie…",
+      "failed": "Jeszcze nie zapisano na twoim koncie.",
+      "cap": "Na twoim koncie nie zmieści się więcej planów. Usuń jeden na pokebattler.com, a potem zapisz ten ponownie.",
+      "save": "Zapisz",
+      "website": "Otwórz stronę",
+      "discard": "Odrzuć",
+      "discardConfirm": "Odrzucić ten plan? Nie da się go odzyskać."
+    },
+    "view": {
+      "error": "Nie udało się otworzyć tego planu.",
+      "gone": "Ten plan już nie istnieje.",
+      "empty": "Ten plan jest pusty."
+    }
+  }
+}

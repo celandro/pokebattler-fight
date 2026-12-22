@@ -41,6 +41,7 @@
       "goldfish": "CaptGoldfish"
     },
     "artStyleWarnings": {
+      "default": "",
       "goldfish": "Stylizowane grafiki dostępne dla wybranych Pokemonów"
     },
     "disclaimerText": "Masz problem z połączeniem? Wyślij na admin@pokebattler.com oba swoje identyfikatory użytkownika Pokebattler",
@@ -144,7 +145,11 @@
         "description": "Bossowie, którzy potrzebują hostów, raidy, o których chciałeś być powiadamiany, i inne wiadomości z rynku raidów."
       }
     },
-    "pausedOffline": "Wstrzymane, gdy jesteś Offline na stronie Raidów — przełącz tam przełącznik, aby wznowić powiadomienia o raidach."
+    "pausedOffline": "Wstrzymane, gdy jesteś Offline na stronie Raidów — przełącz tam przełącznik, aby wznowić powiadomienia o raidach.",
+    "liveStatus": {
+      "name": "Status raidu na żywo",
+      "description": "Pokazuje postęp Twojej grupy raidowej na ekranie blokady i w Dynamic Island."
+    }
   },
   "betaProgram": {
     "title": "Program beta",
@@ -162,5 +167,113 @@
       "link": "Otwórz zaproszenie"
     },
     "unreachable": "Nie udało się połączyć z serwerami beta, więc ta sesja korzysta z produkcji. Wyłącz przełącznik, aby pozostać na produkcji."
+  },
+  "simulationSettings": {
+    "title": "Ustawienia symulacji",
+    "reset": "Resetuj",
+    "groups": {
+      "battle": "Walka",
+      "team": "Twoja drużyna",
+      "subscriber": "Ustawienia subskrybenta",
+      "subscriberHint": "W ramach subskrypcji lub odblokowane za monety, jak na pokebattler.com"
+    },
+    "weather": "Pogoda",
+    "weatherSetByHost": "Ustawia gospodarz",
+    "friendship": "Przyjaźń",
+    "sortBy": "Sortuj wg",
+    "team": "Drużyna",
+    "includeShadow": "Z Mrocznymi",
+    "includeMegas": "Z Mega",
+    "includeLegendary": "Z Legendami",
+    "adventureEffect": "Efekt Przygody",
+    "megaLevel": "Poziom Mega",
+    "maxBattleNote": "W Walkach Max Twoja rola w Walkach Max zastępuje ustawienia Mega i Mroczne.",
+    "partyPower": "Moc drużyny",
+    "partyPowerHint": "Wzmocnienie ataku ładowanego dla grupy 2 osób",
+    "partySize": "Wielkość grupy",
+    "partySizeHint": "Dla Mocy drużyny, do limitu Twojego planu",
+    "partySizeLockedHint": "2 trenerów. 3 lub 4 wymaga subskrypcji",
+    "partySizeOption": "Trenerzy: {{count}}",
+    "badges": {
+      "subscribers": "Subskrybenci",
+      "subscribeOrCoins": "Subskrypcja lub monety"
+    },
+    "soloTechniques": "Techniki raidów solo",
+    "soloTechniquesHint": "Domyślnie wszystkie wyłączone. Włącz te, których faktycznie użyjesz.",
+    "soloTechniqueTypes": {
+      "CATCH_TANK": {
+        "label": "Tank łapiący",
+        "description": "Wystaw tanka, aby przyjął mocny ładowany atak bossa, a potem odpowiedz atakiem ładowanym dzięki zdobytej energii."
+      },
+      "TICK_PERFECT_CAST": {
+        "label": "Rzut co do ticku",
+        "description": "Zgraj ostatnie dotknięcie szybkiego ataku tuż przed użyciem, aby atak ładowany uniknął opóźnienia naliczania energii."
+      },
+      "REJOIN": {
+        "label": "Powrót",
+        "description": "Powrót w 6,5-7 sekund, który używa tylko mikstur, aby szybko wrócić do walki."
+      },
+      "EXECUTE": {
+        "label": "Dobicie",
+        "description": "Dobij bossa atakiem ładowanym o krótkiej animacji lub niskim koszcie."
+      },
+      "COMBO_CHARGE_MOVE": {
+        "label": "Combo ataków ładowanych",
+        "description": "Użyj małego ataku ładowanego, gdy nadchodzący atak ładowany bossa przepełniłby Twoją energię."
+      },
+      "ADVANCED_REJOIN": {
+        "label": "Zaawansowany powrót",
+        "description": "Powrót w 5,5 sekundy: przesuń do drużyny i zbuforuj animację, dotykając torby leczenia przy wychodzeniu."
+      },
+      "CHARGE_MOVE_DELAY": {
+        "label": "Opóźnianie ataku",
+        "description": "Przeciw bossom z 1 paskiem przytrzymaj atak ładowany, aby boss musiał używać szybkich ataków."
+      },
+      "DOUBLE_BATTLE_PARTY": {
+        "label": "Podwójna drużyna",
+        "description": "Dwie identyczne drużyny: co drugi powrót jest o około 40% krótszy."
+      }
+    },
+    "unlock": {
+      "body": "Są częścią subskrypcji; grupy 3 i 4 zależą od planu. Bez niej za {{price}} monet odblokujesz poziom Mega i techniki raidów solo na {{minutes}} min, maksymalnie {{cap}} razy dziennie. Wszystko powyżej jest darmowe.",
+      "bodyNoOffer": "Są częścią subskrypcji; grupy 3 i 4 zależą od planu. Bez niej monety odblokowują na pewien czas poziom Mega i techniki raidów solo. Wszystko powyżej jest darmowe.",
+      "subscribe": "Subskrybuj",
+      "coins": "{{minutes}} min · {{price}} monet",
+      "active": "Odblokowane za monety: zostało {{minutes}} min",
+      "getCoins": "Zdobądź monety",
+      "errors": {
+        "notEnoughCoins": "Za mało monet: potrzeba {{price}}, a masz {{balance}}.",
+        "dailyCap": "Wykorzystano dzisiejszy limit odblokowań ({{cap}}). Zasubskrybuj lub wróć jutro.",
+        "general": "Nie udało się odblokować za monety. Spróbuj ponownie."
+      }
+    }
+  },
+  "bossCounters": {
+    "myPokemonTab": "Symulator",
+    "settingsButton": "Opcje",
+    "quick": {
+      "team": "Drużyna",
+      "weather": "Pogoda",
+      "friendship": "Przyjaźń",
+      "partyPower": "Moc drużyny",
+      "on": "Wł.",
+      "off": "Wył."
+    },
+    "alsoApplied": "Uwzględniono też: {{list}}.",
+    "change": "Zmień",
+    "summary": {
+      "sortedBy": "sortowanie: {{sort}}",
+      "included": "uwzględnione: {{list}}",
+      "excluded": "pominięte: {{list}}",
+      "maxBattleRole": "rola: {{role}}",
+      "listAnd": "{{head}} i {{last}}",
+      "names": {
+        "shadow": "Mroczne",
+        "mega": "Mega",
+        "legendary": "Legendy"
+      },
+      "partySize": "grupa: {{count}}",
+      "soloTechniques": "techniki solo: {{count}}"
+    }
   }
 }

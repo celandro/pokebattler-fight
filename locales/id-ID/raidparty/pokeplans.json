@@ -1,0 +1,147 @@
+{
+  "nav": {
+    "title": "Pokeplans",
+    "entry": "Buka Pokeplans"
+  },
+  "blocks": {
+    "by": "Oleh {{author}}",
+    "due": "Batas: {{date}}",
+    "empty": "Belum ada apa-apa di sini.",
+    "notShown": "Bagian rencana ini tidak dapat ditampilkan di sini.",
+    "stepKind": {
+      "raid": "Raid",
+      "max": "Max Battle",
+      "event": "Acara",
+      "task": "Tugas"
+    },
+    "trainerName": "Pelatih {{name}}",
+    "shiny": "Shiny",
+    "megaLevel": "Level Mega {{level}}",
+    "level": "Level",
+    "levelValue": "Level {{level}}",
+    "cp": "CP",
+    "ivs": "IV",
+    "maxMoves": "Max Attack / Guard / Spirit",
+    "levels": "Level",
+    "stardust": "Stardust",
+    "candy": "Permen",
+    "xlCandy": "Permen XL",
+    "estimatorKey": "Estimator: makin rendah makin baik.",
+    "total": "Total",
+    "budget": "Anggaran",
+    "planned": "Direncanakan",
+    "left": "Sisa",
+    "short": "Kurang {{amount}}",
+    "overBudget": "Melebihi anggaran",
+    "bestValue": "Nilai terbaik dulu",
+    "rowPlanned": "Direncanakan",
+    "rowFits": "Masih cukup",
+    "rowOver": "Tidak cukup",
+    "budgetKey": "Yang direncanakan lebih dulu: penurunan Estimator terbesar per Stardust, selama anggaran cukup.",
+    "forBoss": "untuk {{boss}}",
+    "wins": "Menang",
+    "loses": "Tidak menang",
+    "battlesWon": "Pertarungan dimenangkan",
+    "damageDone": "Kerusakan pada bos",
+    "timeToWin": "Waktu untuk menang",
+    "battleTime": "Waktu bertarung",
+    "damageByTrainer": "Kerusakan per pelatih",
+    "deaths": "Tumbang: {{number}}",
+    "generalSuggestion": "Saran umum",
+    "role": {
+      "attacker": "Penyerang",
+      "tank": "Tank",
+      "healer": "Penyembuh",
+      "defender": "Bertahan",
+      "charger": "Pengisi",
+      "shielder": "Pelindung"
+    },
+    "noTeam": "Belum ada tim yang dipilih.",
+    "trainers": "Pelatih",
+    "megaTrainers": "Pelatih dengan Mega",
+    "shields": "Perisai pecah / diperlukan",
+    "assumptions": "Asumsi",
+    "noneWins": "Tidak ada ukuran grup ini yang menang.",
+    "smallestWin": "Grup terkecil yang menang: {{number}}",
+    "moves": "Jurus"
+  },
+  "screen": {
+    "title": "Pokeplans",
+    "intro": "Rencana yang dibuat dari Pokebox-mu dan bos yang akan datang.",
+    "requestLabel": "Apa yang ingin kamu rencanakan?",
+    "placeholder": "Jam raid Tornadus dengan dua teman",
+    "build": "Buat rencana",
+    "types": "Atau mulai dari jenis rencana",
+    "quota": {
+      "free": "Sisa rencana gratis hari ini: {{left}}",
+      "freeThenCoins": "Sisa rencana gratis hari ini: {{left}}. Setelah itu, {{price}} koin per rencana.",
+      "coins": "Setiap rencana seharga {{price}} koin. Kamu punya {{coins}}.",
+      "unknown": "Batas rencanamu tidak dapat dimuat."
+    },
+    "building": {
+      "title": "Membuat rencanamu",
+      "body": "Ini bisa memakan waktu hingga dua menit. Kamu bisa membuka layar lain, tetapi biarkan aplikasi tetap terbuka.",
+      "cancel": "Batal"
+    },
+    "ready": {
+      "title": "Rencanamu siap",
+      "open": "Buka rencana"
+    },
+    "confirm": {
+      "title": "Buat rencana ini?",
+      "coins": "Rencana ini seharga {{price}} koin. Kamu punya {{coins}}.",
+      "lost": "Rencana terakhirmu mungkin sudah dihitung. Ini akan memulai yang baru."
+    },
+    "notice": {
+      "quota": "Kamu sudah memakai rencana gratis hari ini.",
+      "quotaUntil": "Kamu sudah memakai rencana gratismu. Rencana baru tersedia {{time}}.",
+      "coins": "Satu rencana seharga {{price}} koin dan kamu punya {{coins}}.",
+      "paidCap": "Kamu sudah membuat semua rencana berbayar yang diizinkan hari ini. Coba lagi besok, atau berlangganan untuk rencana gratis setiap hari.",
+      "subscription": "Membuat rencana memerlukan langganan Pokebattler. Kamu tetap bisa membuka rencana yang tersimpan.",
+      "busy": "Sebuah rencana masih dibuat untukmu. Coba lagi sebentar lagi.",
+      "rate": "Terlalu banyak permintaan. Tunggu satu menit lalu coba lagi.",
+      "disabled": "Pokeplans sedang tidak tersedia.",
+      "auth": "Sesi masukmu sudah berakhir. Keluar di pengaturan akun, lalu masuk lagi.",
+      "link": "Tautkan akun Google, Apple, Facebook, atau Patreon untuk membuat rencana.",
+      "network": "Tidak ada koneksi. Periksa internetmu lalu coba lagi.",
+      "request": "Itu tidak dapat direncanakan. Coba jelaskan dengan cara lain.",
+      "failed": "Rencana tidak dapat dibuat. Rencana itu tidak dihitung.",
+      "lost": "Koneksi terputus sebelum rencanamu tiba. Sejauh ini belum dihitung.",
+      "lostCounted": "Koneksi terputus sebelum rencanamu tiba. Rencana itu sudah dihitung.",
+      "lostUnknown": "Koneksi terputus sebelum rencanamu tiba. Kami tidak dapat memeriksa apakah sudah dihitung.",
+      "cancelled": "Dibatalkan. Rencana yang dihentikan setelah dimulai masih bisa dihitung.",
+      "cancelledCounted": "Dibatalkan, tetapi rencana itu sudah dihitung.",
+      "unsaved": "Simpan atau hapus rencana yang belum tersimpan sebelum membuat yang lain.",
+      "confirm": "Rencana gratismu sudah habis. Rencana berikutnya seharga {{price}} koin."
+    },
+    "action": {
+      "store": "Lihat langganan",
+      "coins": "Dapatkan koin",
+      "retry": "Coba lagi",
+      "again": "Buat lagi",
+      "account": "Pengaturan akun",
+      "link": "Tautkan akun"
+    },
+    "plans": {
+      "title": "Rencanamu",
+      "subtitle": "Tersimpan di akunmu, juga di pokebattler.com",
+      "empty": "Belum ada rencana tersimpan.",
+      "error": "Rencanamu tidak dapat dimuat.",
+      "showAll": "Tampilkan semua ({{total}})"
+    },
+    "save": {
+      "saving": "Menyimpan…",
+      "failed": "Belum tersimpan di akunmu.",
+      "cap": "Akunmu tidak dapat menyimpan rencana lagi. Hapus satu di pokebattler.com, lalu simpan yang ini lagi.",
+      "save": "Simpan",
+      "website": "Buka situs web",
+      "discard": "Hapus",
+      "discardConfirm": "Hapus rencana ini? Rencana ini tidak dapat dipulihkan."
+    },
+    "view": {
+      "error": "Rencana ini tidak dapat dibuka.",
+      "gone": "Rencana ini sudah tidak ada.",
+      "empty": "Rencana ini kosong."
+    }
+  }
+}

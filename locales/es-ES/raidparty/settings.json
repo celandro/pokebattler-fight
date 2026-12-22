@@ -47,6 +47,7 @@
       "goldfish": "CaptGoldfish"
     },
     "artStyleWarnings": {
+      "default": "",
       "goldfish": "Arte estilizado disponible para algunos Pokémon"
     },
     "friendCodeHint": "Pega tu código de amigo aquí. Debe tener 12 dígitos, sin espacios",
@@ -144,7 +145,11 @@
         "description": "Jefes que necesitan anfitriones, incursiones sobre las que pediste aviso y otras novedades del mercado de incursiones."
       }
     },
-    "pausedOffline": "En pausa mientras estés Desconectado en la página de Incursiones: cambia el interruptor allí para reanudar las notificaciones de incursión."
+    "pausedOffline": "En pausa mientras estés Desconectado en la página de Incursiones: cambia el interruptor allí para reanudar las notificaciones de incursión.",
+    "liveStatus": {
+      "name": "Estado de la incursión en directo",
+      "description": "Muestra el progreso de tu grupo de incursión en la pantalla de bloqueo y en la Dynamic Island."
+    }
   },
   "betaProgram": {
     "title": "Programa beta",
@@ -162,5 +167,113 @@
       "link": "Abrir la invitación"
     },
     "unreachable": "No se pudo conectar con los servidores beta, así que esta sesión usa producción. Desactiva el interruptor para seguir en producción."
+  },
+  "simulationSettings": {
+    "title": "Ajustes de simulación",
+    "reset": "Restablecer",
+    "groups": {
+      "battle": "Combate",
+      "team": "Tu equipo",
+      "subscriber": "Ajustes de suscriptor",
+      "subscriberHint": "Incluidos con la suscripción o desbloqueables con monedas, como en pokebattler.com"
+    },
+    "weather": "Clima",
+    "weatherSetByHost": "Fijado por el anfitrión",
+    "friendship": "Amistad",
+    "sortBy": "Ordenar por",
+    "team": "Equipo",
+    "includeShadow": "Incluir Oscuros",
+    "includeMegas": "Incluir Mega",
+    "includeLegendary": "Con Legendarios",
+    "adventureEffect": "Efecto de aventura",
+    "megaLevel": "Meganivel",
+    "maxBattleNote": "En los Combates Max, tu función de Combate Max sustituye a los ajustes de Mega y Oscuros.",
+    "partyPower": "Poder de grupo",
+    "partyPowerHint": "Potencia el ataque cargado en grupos de 2",
+    "partySize": "Tamaño del grupo",
+    "partySizeHint": "Para el Poder de grupo, hasta el límite de tu plan",
+    "partySizeLockedHint": "2 Entrenadores. 3 o 4 requieren suscripción",
+    "partySizeOption": "{{count}} Entrenadores",
+    "badges": {
+      "subscribers": "Suscriptores",
+      "subscribeOrCoins": "Suscripción o monedas"
+    },
+    "soloTechniques": "Técnicas de incursión en solitario",
+    "soloTechniquesHint": "Todas desactivadas por defecto. Activa las que vayas a usar de verdad.",
+    "soloTechniqueTypes": {
+      "CATCH_TANK": {
+        "label": "Tanque de captura",
+        "description": "Mete un tanque para absorber un ataque cargado fuerte del jefe y responde con un ataque cargado gracias a la energía ganada."
+      },
+      "TICK_PERFECT_CAST": {
+        "label": "Lanzamiento al tick",
+        "description": "Ajusta el último toque de ataque rápido justo antes de lanzar para que el ataque cargado evite el retraso al calcular la energía."
+      },
+      "REJOIN": {
+        "label": "Reingreso",
+        "description": "Un reingreso de 6,5-7 segundos que solo usa pociones para volver rápido al combate."
+      },
+      "EXECUTE": {
+        "label": "Remate",
+        "description": "Remata al jefe con un ataque cargado de animación corta o bajo coste."
+      },
+      "COMBO_CHARGE_MOVE": {
+        "label": "Combo de ataque cargado",
+        "description": "Lanza un ataque cargado pequeño cuando el ataque cargado que viene del jefe desbordaría tu energía."
+      },
+      "ADVANCED_REJOIN": {
+        "label": "Reingreso avanzado",
+        "description": "Un reingreso de 5,5 segundos: desliza hasta el grupo y encadena la animación tocando la mochila de curación al salir."
+      },
+      "CHARGE_MOVE_DELAY": {
+        "label": "Retrasar ataque cargado",
+        "description": "Contra jefes de 1 barra, retén tu ataque cargado para obligar al jefe a usar ataques rápidos."
+      },
+      "DOUBLE_BATTLE_PARTY": {
+        "label": "Doble equipo de combate",
+        "description": "Dos equipos de combate idénticos: uno de cada dos reingresos es un 40 % más corto."
+      }
+    },
+    "unlock": {
+      "body": "Se incluyen con la suscripción; los grupos de 3 y 4 dependen de tu plan. Sin ella, {{price}} monedas desbloquean el Meganivel y las técnicas en solitario durante {{minutes}} minutos, hasta {{cap}} veces al día. Todo lo anterior es gratis.",
+      "bodyNoOffer": "Se incluyen con la suscripción; los grupos de 3 y 4 dependen de tu plan. Sin ella, las monedas desbloquean el Meganivel y las técnicas en solitario durante un tiempo. Todo lo anterior es gratis.",
+      "subscribe": "Suscribirse",
+      "coins": "{{minutes}} min · {{price}} monedas",
+      "active": "Desbloqueado con monedas: quedan {{minutes}} min",
+      "getCoins": "Obtener monedas",
+      "errors": {
+        "notEnoughCoins": "No tienes suficientes monedas: necesitas {{price}} y tienes {{balance}}.",
+        "dailyCap": "Has usado los {{cap}} desbloqueos de hoy. Suscríbete o vuelve mañana.",
+        "general": "No se pudo desbloquear con monedas. Inténtalo de nuevo."
+      }
+    }
+  },
+  "bossCounters": {
+    "myPokemonTab": "Simulador",
+    "settingsButton": "Ajustes",
+    "quick": {
+      "team": "Equipo",
+      "weather": "Clima",
+      "friendship": "Amistad",
+      "partyPower": "Poder de grupo",
+      "on": "Sí",
+      "off": "No"
+    },
+    "alsoApplied": "También se aplica: {{list}}.",
+    "change": "Cambiar",
+    "summary": {
+      "sortedBy": "orden: {{sort}}",
+      "included": "incluye {{list}}",
+      "excluded": "excluye {{list}}",
+      "maxBattleRole": "función {{role}}",
+      "listAnd": "{{head}} y {{last}}",
+      "names": {
+        "shadow": "Oscuros",
+        "mega": "Mega",
+        "legendary": "Legendarios"
+      },
+      "partySize": "grupo de {{count}}",
+      "soloTechniques": "{{count}} técnicas en solitario"
+    }
   }
 }

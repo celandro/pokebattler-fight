@@ -31,6 +31,9 @@
       "dark": "",
       "system": "需要重新啟動應用程式"
     },
+    "artStyleWarnings": {
+      "default": ""
+    },
     "disclaimerText": "連線遇到問題？請電郵至 admin@pokebattler.com 並提供你的兩個 Pokebattler 使用者編號",
     "raidCounterSettings": "團體戰剋星設定",
     "pushNotificationSettings": "推播通知設定",
@@ -102,6 +105,118 @@
         "name": "團體戰開始",
         "description": "團體戰現在開始"
       }
+    },
+    "liveStatus": {
+      "name": "團體戰即時狀態",
+      "description": "在鎖定畫面和動態島上顯示團體戰隊伍的進度。"
+    }
+  },
+  "simulationSettings": {
+    "title": "模擬設定",
+    "reset": "重設",
+    "groups": {
+      "battle": "對戰",
+      "team": "你的隊伍",
+      "subscriber": "訂閱者設定",
+      "subscriberHint": "訂閱即包含，也可像在 pokebattler.com 上一樣用硬幣解鎖"
+    },
+    "weather": "天氣",
+    "weatherSetByHost": "由房主設定",
+    "friendship": "好友等級",
+    "sortBy": "排序方式",
+    "team": "隊伍",
+    "includeShadow": "包含暗影",
+    "includeMegas": "包含超級",
+    "includeLegendary": "包含傳說",
+    "adventureEffect": "冒險效果",
+    "megaLevel": "超級等級",
+    "maxBattleNote": "在極巨對戰中，超級和暗影設定由你的極巨對戰角色取代。",
+    "partyPower": "團體能量",
+    "partyPowerHint": "2人小隊時強化特殊招式",
+    "partySize": "小隊人數",
+    "partySizeHint": "用於團體能量，上限依你的方案",
+    "partySizeLockedHint": "2位訓練家。3或4位需訂閱",
+    "partySizeOption": "{{count}}位訓練家",
+    "badges": {
+      "subscribers": "訂閱者",
+      "subscribeOrCoins": "訂閱或硬幣"
+    },
+    "soloTechniques": "單人團體戰技巧",
+    "soloTechniquesHint": "預設全部關閉。只開啟你實際會執行的技巧。",
+    "soloTechniqueTypes": {
+      "CATCH_TANK": {
+        "label": "接招坦克",
+        "description": "換上坦克承受頭目的強力特殊招式，再用獲得的能量施放特殊招式回擊。"
+      },
+      "TICK_PERFECT_CAST": {
+        "label": "精準時機施放",
+        "description": "在施放前一刻點出最後一次一般招式，讓特殊招式避開能量結算延遲。"
+      },
+      "REJOIN": {
+        "label": "重新加入",
+        "description": "只使用傷藥，6.5-7秒內快速重返戰鬥。"
+      },
+      "EXECUTE": {
+        "label": "收尾",
+        "description": "用動畫短或能量消耗低的特殊招式解決頭目。"
+      },
+      "COMBO_CHARGE_MOVE": {
+        "label": "連段特殊招式",
+        "description": "當頭目即將打出的特殊招式會讓你能量溢出時，先放一個低消耗的特殊招式。"
+      },
+      "ADVANCED_REJOIN": {
+        "label": "進階重新加入",
+        "description": "5.5秒重新加入：滑到隊伍畫面，離開時點回復包包預先輸入動畫。"
+      },
+      "CHARGE_MOVE_DELAY": {
+        "label": "延後施放",
+        "description": "對付單格能量頭目時，保留特殊招式，迫使頭目使用一般招式。"
+      },
+      "DOUBLE_BATTLE_PARTY": {
+        "label": "雙對戰小隊",
+        "description": "兩支相同的對戰小隊：每隔一次的重新加入約縮短40%。"
+      }
+    },
+    "unlock": {
+      "body": "訂閱即可使用這些功能；3人和4人小隊依你的方案而定。未訂閱時，{{price}}硬幣可解鎖超級等級和單人技巧{{minutes}}分鐘，每天最多{{cap}}次。以上內容皆免費。",
+      "bodyNoOffer": "訂閱即可使用這些功能；3人和4人小隊依你的方案而定。未訂閱時，可用硬幣暫時解鎖超級等級和單人技巧。以上內容皆免費。",
+      "subscribe": "訂閱",
+      "coins": "{{minutes}}分鐘 · {{price}}硬幣",
+      "active": "已用硬幣解鎖：剩餘{{minutes}}分鐘",
+      "getCoins": "取得硬幣",
+      "errors": {
+        "notEnoughCoins": "硬幣不足：需要{{price}}，你有{{balance}}。",
+        "dailyCap": "今天的{{cap}}次解鎖已用完。請訂閱或明天再來。",
+        "general": "無法用硬幣解鎖，請再試一次。"
+      }
+    }
+  },
+  "bossCounters": {
+    "myPokemonTab": "模擬器",
+    "settingsButton": "設定",
+    "quick": {
+      "team": "隊伍",
+      "weather": "天氣",
+      "friendship": "好友等級",
+      "partyPower": "團體能量",
+      "on": "開",
+      "off": "關"
+    },
+    "alsoApplied": "同時套用：{{list}}。",
+    "change": "變更",
+    "summary": {
+      "sortedBy": "依{{sort}}排序",
+      "included": "包含{{list}}",
+      "excluded": "排除{{list}}",
+      "maxBattleRole": "{{role}}角色",
+      "listAnd": "{{head}}和{{last}}",
+      "names": {
+        "shadow": "暗影",
+        "mega": "超級",
+        "legendary": "傳說"
+      },
+      "partySize": "{{count}}人小隊",
+      "soloTechniques": "{{count}}項單人技巧"
     }
   }
 }

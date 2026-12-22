@@ -1,0 +1,147 @@
+{
+  "nav": {
+    "title": "Pokeplans",
+    "entry": "Apri Pokeplans"
+  },
+  "blocks": {
+    "by": "Di {{author}}",
+    "due": "Entro: {{date}}",
+    "empty": "Qui non c'è ancora nulla.",
+    "notShown": "Questa parte del piano non può essere mostrata qui.",
+    "stepKind": {
+      "raid": "Raid",
+      "max": "Lotta Max",
+      "event": "Evento",
+      "task": "Da fare"
+    },
+    "trainerName": "Allenatore {{name}}",
+    "shiny": "Cromatico",
+    "megaLevel": "Livello Mega {{level}}",
+    "level": "Livello",
+    "levelValue": "Livello {{level}}",
+    "cp": "PL",
+    "ivs": "IV",
+    "maxMoves": "Attacco / Difesa / Spirito Dynamax",
+    "levels": "Livelli",
+    "stardust": "Polvere di Stelle",
+    "candy": "Caramelle",
+    "xlCandy": "Caramelle XL",
+    "estimatorKey": "Stimatore: più basso è, meglio è.",
+    "total": "Totale",
+    "budget": "Budget",
+    "planned": "Pianificato",
+    "left": "Rimanente",
+    "short": "Mancano {{amount}}",
+    "overBudget": "Oltre il budget",
+    "bestValue": "Prima il miglior rapporto",
+    "rowPlanned": "Pianificato",
+    "rowFits": "Ci sta ancora",
+    "rowOver": "Non ci sta",
+    "budgetKey": "Prima si pianifica il maggior calo dello Stimatore per Polvere di Stelle, finché basta il budget.",
+    "forBoss": "per {{boss}}",
+    "wins": "Vince",
+    "loses": "Non vince",
+    "battlesWon": "Lotte vinte",
+    "damageDone": "Danni al boss",
+    "timeToWin": "Tempo per vincere",
+    "battleTime": "Durata della lotta",
+    "damageByTrainer": "Danni per allenatore",
+    "deaths": "KO: {{number}}",
+    "generalSuggestion": "Suggerimento generale",
+    "role": {
+      "attacker": "Attaccante",
+      "tank": "Tank",
+      "healer": "Guaritore",
+      "defender": "Difensore",
+      "charger": "Caricatore",
+      "shielder": "Protettore"
+    },
+    "noTeam": "Nessuna squadra ancora scelta.",
+    "trainers": "Allenatori",
+    "megaTrainers": "Allenatori con Mega",
+    "shields": "Scudi rotti / richiesti",
+    "assumptions": "Ipotesi",
+    "noneWins": "Nessuna di queste dimensioni di gruppo vince.",
+    "smallestWin": "Gruppo vincente più piccolo: {{number}}",
+    "moves": "Mosse"
+  },
+  "screen": {
+    "title": "Pokeplans",
+    "intro": "Piani creati dal tuo Pokebox e dai boss in arrivo.",
+    "requestLabel": "Cosa vuoi pianificare?",
+    "placeholder": "Ora dei raid di Tornadus con due amici",
+    "build": "Crea piano",
+    "types": "Oppure parti da un tipo di piano",
+    "quota": {
+      "free": "Piani gratuiti rimasti oggi: {{left}}",
+      "freeThenCoins": "Piani gratuiti rimasti oggi: {{left}}. Poi {{price}} monete ciascuno.",
+      "coins": "Ogni piano costa {{price}} monete. Ne hai {{coins}}.",
+      "unknown": "Impossibile caricare il tuo limite di piani."
+    },
+    "building": {
+      "title": "Creazione del piano in corso",
+      "body": "Può richiedere fino a due minuti. Puoi usare altre schermate, ma tieni aperta l'app.",
+      "cancel": "Annulla"
+    },
+    "ready": {
+      "title": "Il tuo piano è pronto",
+      "open": "Apri piano"
+    },
+    "confirm": {
+      "title": "Creare questo piano?",
+      "coins": "Questo piano costa {{price}} monete. Ne hai {{coins}}.",
+      "lost": "Il tuo ultimo piano potrebbe essere già stato conteggiato. Questo ne avvia uno nuovo."
+    },
+    "notice": {
+      "quota": "Hai usato i piani gratuiti di oggi.",
+      "quotaUntil": "Hai usato i tuoi piani gratuiti. Altri saranno disponibili {{time}}.",
+      "coins": "Un piano costa {{price}} monete e ne hai {{coins}}.",
+      "paidCap": "Hai creato tutti i piani a pagamento consentiti oggi. Riprova domani o abbonati per avere piani gratuiti ogni giorno.",
+      "subscription": "Per creare un piano serve un abbonamento Pokebattler. Puoi comunque aprire i piani salvati.",
+      "busy": "Un piano è ancora in creazione. Riprova tra un minuto.",
+      "rate": "Troppe richieste. Aspetta un minuto e riprova.",
+      "disabled": "Pokeplans non è disponibile al momento.",
+      "auth": "L'accesso è scaduto. Esci dalle impostazioni dell'account e accedi di nuovo.",
+      "link": "Collega un account Google, Apple, Facebook o Patreon per creare piani.",
+      "network": "Nessuna connessione. Controlla internet e riprova.",
+      "request": "Impossibile pianificarlo. Prova a descriverlo in un altro modo.",
+      "failed": "Impossibile creare il piano. Non è stato conteggiato.",
+      "lost": "La connessione si è interrotta prima dell'arrivo del piano. Per ora non è stato conteggiato.",
+      "lostCounted": "La connessione si è interrotta prima dell'arrivo del piano. Quel piano è stato conteggiato.",
+      "lostUnknown": "La connessione si è interrotta prima dell'arrivo del piano. Non è stato possibile verificare se è stato conteggiato.",
+      "cancelled": "Annullato. Un piano interrotto dopo l'avvio può comunque essere conteggiato.",
+      "cancelledCounted": "Annullato, ma quel piano era già stato conteggiato.",
+      "unsaved": "Salva o elimina i piani non salvati prima di crearne un altro.",
+      "confirm": "Hai finito i piani gratuiti. Il prossimo piano costa {{price}} monete."
+    },
+    "action": {
+      "store": "Vedi abbonamenti",
+      "coins": "Ottieni monete",
+      "retry": "Riprova",
+      "again": "Crea di nuovo",
+      "account": "Impostazioni account",
+      "link": "Collega un account"
+    },
+    "plans": {
+      "title": "I tuoi piani",
+      "subtitle": "Salvati nel tuo account, anche su pokebattler.com",
+      "empty": "Ancora nessun piano salvato.",
+      "error": "Impossibile caricare i tuoi piani.",
+      "showAll": "Mostra tutti ({{total}})"
+    },
+    "save": {
+      "saving": "Salvataggio…",
+      "failed": "Non ancora salvato nel tuo account.",
+      "cap": "Il tuo account non può salvare altri piani. Eliminane uno su pokebattler.com, poi salva di nuovo questo.",
+      "save": "Salva",
+      "website": "Apri il sito",
+      "discard": "Elimina",
+      "discardConfirm": "Eliminare questo piano? Non potrà essere recuperato."
+    },
+    "view": {
+      "error": "Impossibile aprire questo piano.",
+      "gone": "Questo piano non esiste più.",
+      "empty": "Questo piano è vuoto."
+    }
+  }
+}

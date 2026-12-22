@@ -1,0 +1,147 @@
+{
+  "nav": {
+    "title": "Pokeplans",
+    "entry": "Pokeplans'ı aç"
+  },
+  "blocks": {
+    "by": "Hazırlayan: {{author}}",
+    "due": "Son tarih: {{date}}",
+    "empty": "Burada henüz bir şey yok.",
+    "notShown": "Planın bu bölümü burada gösterilemiyor.",
+    "stepKind": {
+      "raid": "Akın",
+      "max": "Max Savaşı",
+      "event": "Etkinlik",
+      "task": "Yapılacak"
+    },
+    "trainerName": "Eğitmen {{name}}",
+    "shiny": "Parlak",
+    "megaLevel": "Mega seviyesi {{level}}",
+    "level": "Seviye",
+    "levelValue": "Seviye {{level}}",
+    "cp": "SG",
+    "ivs": "IV",
+    "maxMoves": "Max Saldırı / Koruma / Ruh",
+    "levels": "Seviyeler",
+    "stardust": "Yıldız Tozu",
+    "candy": "Şeker",
+    "xlCandy": "XL Şeker",
+    "estimatorKey": "Estimator: düşük olan daha iyidir.",
+    "total": "Toplam",
+    "budget": "Bütçe",
+    "planned": "Planlandı",
+    "left": "Kalan",
+    "short": "{{amount}} eksik",
+    "overBudget": "Bütçeyi aşıyor",
+    "bestValue": "Önce en kârlı olan",
+    "rowPlanned": "Planlandı",
+    "rowFits": "Bu da sığar",
+    "rowOver": "Sığmaz",
+    "budgetKey": "Bütçe yettiği sürece önce Yıldız Tozu başına Estimator'ı en çok düşüren planlanır.",
+    "forBoss": "{{boss}} için",
+    "wins": "Kazanır",
+    "loses": "Kazanamaz",
+    "battlesWon": "Kazanılan savaşlar",
+    "damageDone": "Patrona verilen hasar",
+    "timeToWin": "Kazanma süresi",
+    "battleTime": "Savaş süresi",
+    "damageByTrainer": "Eğitmene göre hasar",
+    "deaths": "Bayılan: {{number}}",
+    "generalSuggestion": "Genel öneri",
+    "role": {
+      "attacker": "Saldırgan",
+      "tank": "Tank",
+      "healer": "İyileştirici",
+      "defender": "Savunmacı",
+      "charger": "Doldurucu",
+      "shielder": "Kalkancı"
+    },
+    "noTeam": "Henüz takım seçilmedi.",
+    "trainers": "Eğitmenler",
+    "megaTrainers": "Mega kullanan eğitmenler",
+    "shields": "Kırılan / gereken kalkan",
+    "assumptions": "Varsayımlar",
+    "noneWins": "Bu grup boyutlarının hiçbiri kazanmıyor.",
+    "smallestWin": "Kazanan en küçük grup: {{number}}",
+    "moves": "Hareketler"
+  },
+  "screen": {
+    "title": "Pokeplans",
+    "intro": "Pokebox'ın ve yaklaşan bosslara göre hazırlanan planlar.",
+    "requestLabel": "Ne planlamak istiyorsun?",
+    "placeholder": "İki arkadaşla Tornadus raid saati",
+    "build": "Plan oluştur",
+    "types": "Ya da bir plan türüyle başla",
+    "quota": {
+      "free": "Bugün kalan ücretsiz plan: {{left}}",
+      "freeThenCoins": "Bugün kalan ücretsiz plan: {{left}}. Sonrasında her biri {{price}} jeton.",
+      "coins": "Her plan {{price}} jeton. Sende {{coins}} var.",
+      "unknown": "Plan sınırın yüklenemedi."
+    },
+    "building": {
+      "title": "Planın hazırlanıyor",
+      "body": "Bu iki dakikaya kadar sürebilir. Diğer ekranları kullanabilirsin ama uygulamayı açık tut.",
+      "cancel": "İptal"
+    },
+    "ready": {
+      "title": "Planın hazır",
+      "open": "Planı aç"
+    },
+    "confirm": {
+      "title": "Bu plan oluşturulsun mu?",
+      "coins": "Bu plan {{price}} jeton. Sende {{coins}} var.",
+      "lost": "Son planın zaten sayılmış olabilir. Bu yeni bir plan başlatır."
+    },
+    "notice": {
+      "quota": "Bugünkü ücretsiz planlarını kullandın.",
+      "quotaUntil": "Ücretsiz planlarını kullandın. Yenileri şu zaman gelecek: {{time}}.",
+      "coins": "Bir plan {{price}} jeton, sende {{coins}} var.",
+      "paidCap": "Bugün izin verilen tüm ücretli planları oluşturdun. Yarın tekrar dene ya da her gün ücretsiz plan için abone ol.",
+      "subscription": "Plan oluşturmak için Pokebattler aboneliği gerekir. Kayıtlı planlarını yine açabilirsin.",
+      "busy": "Senin için hâlâ bir plan hazırlanıyor. Bir dakika sonra tekrar dene.",
+      "rate": "Çok fazla istek. Bir dakika bekleyip tekrar dene.",
+      "disabled": "Pokeplans şu anda kullanılamıyor.",
+      "auth": "Oturumunun süresi doldu. Hesap ayarlarından çıkış yapıp tekrar giriş yap.",
+      "link": "Plan oluşturmak için bir Google, Apple, Facebook veya Patreon hesabı bağla.",
+      "network": "Bağlantı yok. İnternetini kontrol edip tekrar dene.",
+      "request": "Bu planlanamadı. Başka şekilde anlatmayı dene.",
+      "failed": "Plan oluşturulamadı. Sayılmadı.",
+      "lost": "Planın gelmeden bağlantı koptu. Şu ana kadar sayılmadı.",
+      "lostCounted": "Planın gelmeden bağlantı koptu. O plan sayıldı.",
+      "lostUnknown": "Planın gelmeden bağlantı koptu. Sayılıp sayılmadığını kontrol edemedik.",
+      "cancelled": "İptal edildi. Başladıktan sonra durdurduğun plan yine de sayılabilir.",
+      "cancelledCounted": "İptal edildi ama o plan zaten sayılmıştı.",
+      "unsaved": "Yeni bir plan oluşturmadan önce kaydedilmemiş planlarını kaydet veya sil.",
+      "confirm": "Ücretsiz planların bitti. Sonraki plan {{price}} jeton."
+    },
+    "action": {
+      "store": "Abonelikleri gör",
+      "coins": "Jeton al",
+      "retry": "Tekrar dene",
+      "again": "Yeniden oluştur",
+      "account": "Hesap ayarları",
+      "link": "Hesap bağla"
+    },
+    "plans": {
+      "title": "Planların",
+      "subtitle": "Hesabına kaydedildi, pokebattler.com'da da var",
+      "empty": "Henüz kayıtlı plan yok.",
+      "error": "Planların yüklenemedi.",
+      "showAll": "Tümünü göster ({{total}})"
+    },
+    "save": {
+      "saving": "Kaydediliyor…",
+      "failed": "Henüz hesabına kaydedilmedi.",
+      "cap": "Hesabında başka plan için yer yok. pokebattler.com'da birini sil, sonra bunu tekrar kaydet.",
+      "save": "Kaydet",
+      "website": "Web sitesini aç",
+      "discard": "Sil",
+      "discardConfirm": "Bu plan silinsin mi? Geri alınamaz."
+    },
+    "view": {
+      "error": "Bu plan açılamadı.",
+      "gone": "Bu plan artık yok.",
+      "empty": "Bu plan boş."
+    }
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "nav": {
+    "title": "Pokeplans",
+    "entry": "Pokeplans megnyitása"
+  },
+  "blocks": {
+    "by": "Készítette: {{author}}",
+    "due": "Határidő: {{date}}",
+    "empty": "Itt még nincs semmi.",
+    "notShown": "A terv ezen része itt nem jeleníthető meg.",
+    "stepKind": {
+      "raid": "Raid",
+      "max": "Max csata",
+      "event": "Esemény",
+      "task": "Teendő"
+    },
+    "trainerName": "Edző: {{name}}",
+    "shiny": "Shiny",
+    "megaLevel": "Mega szint: {{level}}",
+    "level": "Szint",
+    "levelValue": "{{level}}. szint",
+    "cp": "CP",
+    "ivs": "IV",
+    "maxMoves": "Max támadás / védelem / szellem",
+    "levels": "Szintek",
+    "stardust": "Csillagpor",
+    "candy": "Cukorka",
+    "xlCandy": "XL cukorka",
+    "estimatorKey": "Becslő: a kisebb érték a jobb.",
+    "total": "Összesen",
+    "budget": "Keret",
+    "planned": "Tervezett",
+    "left": "Maradt",
+    "short": "{{amount}} hiányzik",
+    "overBudget": "Túllépi a keretet",
+    "bestValue": "Legjobb érték elöl",
+    "rowPlanned": "Tervezett",
+    "rowFits": "Még belefér",
+    "rowOver": "Nem fér bele",
+    "budgetKey": "Először az kerül be, ami egységnyi csillagporért a legtöbbet csökkenti a Becslő értékét, amíg a keret engedi.",
+    "forBoss": "ellenfél: {{boss}}",
+    "wins": "Nyer",
+    "loses": "Nem nyer",
+    "battlesWon": "Megnyert csaták",
+    "damageDone": "A főellenségnek okozott sebzés",
+    "timeToWin": "Idő a győzelemig",
+    "battleTime": "Csataidő",
+    "damageByTrainer": "Sebzés edzőnként",
+    "deaths": "Kiütve: {{number}}",
+    "generalSuggestion": "Általános javaslat",
+    "role": {
+      "attacker": "Támadó",
+      "tank": "Tank",
+      "healer": "Gyógyító",
+      "defender": "Védő",
+      "charger": "Töltő",
+      "shielder": "Pajzsos"
+    },
+    "noTeam": "Még nincs csapat kiválasztva.",
+    "trainers": "Edzők",
+    "megaTrainers": "Megás edzők",
+    "shields": "Pajzsok: áttört / szükséges",
+    "assumptions": "Feltételezések",
+    "noneWins": "Egyik csoportméret sem nyer.",
+    "smallestWin": "Legkisebb győztes csoport: {{number}}",
+    "moves": "Támadások"
+  },
+  "screen": {
+    "title": "Pokeplans",
+    "intro": "Tervek a Pokeboxod és a közelgő bossok alapján.",
+    "requestLabel": "Mit szeretnél megtervezni?",
+    "placeholder": "Tornadus raid óra két baráttal",
+    "build": "Terv készítése",
+    "types": "Vagy indulj egy tervtípusból",
+    "quota": {
+      "free": "Mai hátralévő ingyenes tervek: {{left}}",
+      "freeThenCoins": "Mai hátralévő ingyenes tervek: {{left}}. Utána darabonként {{price}} érme.",
+      "coins": "Minden terv {{price}} érmébe kerül. Neked {{coins}} van.",
+      "unknown": "Nem sikerült betölteni a tervkeretedet."
+    },
+    "building": {
+      "title": "Készül a terved",
+      "body": "Ez akár két percig is tarthat. Más képernyőket is használhatsz, de hagyd nyitva az alkalmazást.",
+      "cancel": "Mégse"
+    },
+    "ready": {
+      "title": "Elkészült a terved",
+      "open": "Terv megnyitása"
+    },
+    "confirm": {
+      "title": "Elkészüljön ez a terv?",
+      "coins": "Ez a terv {{price}} érmébe kerül. Neked {{coins}} van.",
+      "lost": "Lehet, hogy az előző tervedet már beszámítottuk. Ez egy újat indít."
+    },
+    "notice": {
+      "quota": "Felhasználtad a mai ingyenes terveket.",
+      "quotaUntil": "Felhasználtad az ingyenes terveidet. Újak ekkor lesznek: {{time}}.",
+      "coins": "Egy terv {{price}} érmébe kerül, és neked {{coins}} van.",
+      "paidCap": "Elkészítetted a mára engedélyezett összes fizetős tervet. Próbáld újra holnap, vagy fizess elő a napi ingyenes tervekért.",
+      "subscription": "Terv készítéséhez Pokebattler-előfizetés kell. A mentett terveidet továbbra is megnyithatod.",
+      "busy": "Még készül egy terved. Próbáld újra egy perc múlva.",
+      "rate": "Túl sok kérés. Várj egy percet, és próbáld újra.",
+      "disabled": "A Pokeplans most nem érhető el.",
+      "auth": "Lejárt a bejelentkezésed. Jelentkezz ki a fiókbeállításokban, majd lépj be újra.",
+      "link": "Kapcsolj össze egy Google-, Apple-, Facebook- vagy Patreon-fiókot a tervek készítéséhez.",
+      "network": "Nincs kapcsolat. Ellenőrizd az internetet, és próbáld újra.",
+      "request": "Ezt nem sikerült megtervezni. Próbáld másképp leírni.",
+      "failed": "Nem sikerült elkészíteni a tervet. Nem számítottuk be.",
+      "lost": "Megszakadt a kapcsolat, mielőtt a terved megérkezett. Eddig nem számítottuk be.",
+      "lostCounted": "Megszakadt a kapcsolat, mielőtt a terved megérkezett. Ezt a tervet beszámítottuk.",
+      "lostUnknown": "Megszakadt a kapcsolat, mielőtt a terved megérkezett. Nem tudtuk ellenőrizni, hogy beszámítottuk-e.",
+      "cancelled": "Megszakítva. Az elindulás után leállított terv így is beszámíthat.",
+      "cancelledCounted": "Megszakítva, de ezt a tervet már beszámítottuk.",
+      "unsaved": "Mentsd vagy vesd el a mentetlen terveidet, mielőtt újat készítesz.",
+      "confirm": "Elfogytak az ingyenes terveid. A következő terv {{price}} érmébe kerül."
+    },
+    "action": {
+      "store": "Előfizetések megtekintése",
+      "coins": "Érmék szerzése",
+      "retry": "Újra",
+      "again": "Új készítése",
+      "account": "Fiókbeállítások",
+      "link": "Fiók összekapcsolása"
+    },
+    "plans": {
+      "title": "Terveid",
+      "subtitle": "A fiókodba mentve, a pokebattler.com oldalon is",
+      "empty": "Még nincsenek mentett terveid.",
+      "error": "Nem sikerült betölteni a terveidet.",
+      "showAll": "Összes megjelenítése ({{total}})"
+    },
+    "save": {
+      "saving": "Mentés…",
+      "failed": "Még nincs a fiókodba mentve.",
+      "cap": "A fiókod nem tud több tervet tárolni. Törölj egyet a pokebattler.com oldalon, majd mentsd újra ezt.",
+      "save": "Mentés",
+      "website": "Webhely megnyitása",
+      "discard": "Elvetés",
+      "discardConfirm": "Elveted ezt a tervet? Nem lehet visszaállítani."
+    },
+    "view": {
+      "error": "Nem sikerült megnyitni ezt a tervet.",
+      "gone": "Ez a terv már nem létezik.",
+      "empty": "Ez a terv üres."
+    }
+  }
+}

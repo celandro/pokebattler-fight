@@ -47,6 +47,7 @@
       "goldfish": "CaptGoldfish"
     },
     "artStyleWarnings": {
+      "default": "",
       "goldfish": "Arte estilizada disponível para alguns Pokémon"
     },
     "friendCodeHint": "Cole seu código de treinador aqui. Ele deve ter 12 dígitos, sem espaços",
@@ -144,7 +145,11 @@
         "description": "Chefes que precisam de anfitriões, reides sobre as quais você pediu para ser avisado e outras novidades do mercado de reides."
       }
     },
-    "pausedOffline": "Pausado enquanto você está Offline na página de Reides — ative o botão lá para retomar as notificações de reide."
+    "pausedOffline": "Pausado enquanto você está Offline na página de Reides — ative o botão lá para retomar as notificações de reide.",
+    "liveStatus": {
+      "name": "Status da reide ao vivo",
+      "description": "Mostra o progresso do seu grupo de reide na Tela Bloqueada e na Dynamic Island."
+    }
   },
   "betaProgram": {
     "title": "Programa beta",
@@ -162,5 +167,113 @@
       "link": "Abrir o convite"
     },
     "unreachable": "Não foi possível acessar os servidores beta, então esta sessão está usando a produção. Desligue a chave para continuar na produção."
+  },
+  "simulationSettings": {
+    "title": "Ajustes da simulação",
+    "reset": "Redefinir",
+    "groups": {
+      "battle": "Batalha",
+      "team": "Seu time",
+      "subscriber": "Ajustes de assinante",
+      "subscriberHint": "Incluídos na assinatura ou desbloqueados com moedas, como no pokebattler.com"
+    },
+    "weather": "Clima",
+    "weatherSetByHost": "Definido pelo anfitrião",
+    "friendship": "Amizade",
+    "sortBy": "Ordenar por",
+    "team": "Time",
+    "includeShadow": "Com Sombrosos",
+    "includeMegas": "Incluir Mega",
+    "includeLegendary": "Com Lendários",
+    "adventureEffect": "Efeito de Aventura",
+    "megaLevel": "Nível Mega",
+    "maxBattleNote": "Nas Batalhas Max, sua função na Batalha Max substitui os ajustes de Mega e Sombrosos.",
+    "partyPower": "Poder de Grupo",
+    "partyPowerHint": "Reforça o ataque carregado em grupos de 2",
+    "partySize": "Tamanho do grupo",
+    "partySizeHint": "Para o Poder de Grupo, até o limite do seu plano",
+    "partySizeLockedHint": "2 treinadores. 3 ou 4 exigem assinatura",
+    "partySizeOption": "{{count}} treinadores",
+    "badges": {
+      "subscribers": "Assinantes",
+      "subscribeOrCoins": "Assinatura ou moedas"
+    },
+    "soloTechniques": "Técnicas de reide solo",
+    "soloTechniquesHint": "Todas desativadas por padrão. Ative as que você for mesmo executar.",
+    "soloTechniqueTypes": {
+      "CATCH_TANK": {
+        "label": "Tanque de captura",
+        "description": "Coloque um tanque para absorver um ataque carregado forte do chefe e revide com um ataque carregado usando a energia obtida."
+      },
+      "TICK_PERFECT_CAST": {
+        "label": "Lançamento no tick",
+        "description": "Acerte o último toque do ataque ágil logo antes de lançar para o ataque carregado evitar o atraso no cálculo de energia."
+      },
+      "REJOIN": {
+        "label": "Reingresso",
+        "description": "Um reingresso de 6,5-7 segundos que usa só poções para voltar rápido à batalha."
+      },
+      "EXECUTE": {
+        "label": "Finalizar",
+        "description": "Finalize o chefe com um ataque carregado de animação curta ou baixo custo."
+      },
+      "COMBO_CHARGE_MOVE": {
+        "label": "Combo de ataque carregado",
+        "description": "Use um ataque carregado pequeno quando o ataque carregado do chefe fosse estourar sua energia."
+      },
+      "ADVANCED_REJOIN": {
+        "label": "Reingresso avançado",
+        "description": "Um reingresso de 5,5 segundos: deslize até a equipe e encadeie a animação tocando na bolsa de cura ao sair."
+      },
+      "CHARGE_MOVE_DELAY": {
+        "label": "Atrasar ataque carregado",
+        "description": "Contra chefes de 1 barra, segure seu ataque carregado para forçar o chefe a usar ataques ágeis."
+      },
+      "DOUBLE_BATTLE_PARTY": {
+        "label": "Time de Batalha duplo",
+        "description": "Dois Times de Batalha idênticos: um a cada dois reingressos fica cerca de 40% mais curto."
+      }
+    },
+    "unlock": {
+      "body": "Vêm com a assinatura; grupos de 3 e 4 seguem seu plano. Sem ela, {{price}} moedas desbloqueiam o Nível Mega e as técnicas de reide solo por {{minutes}} minutos, até {{cap}} vezes por dia. Tudo acima é grátis.",
+      "bodyNoOffer": "Vêm com a assinatura; grupos de 3 e 4 seguem seu plano. Sem ela, moedas desbloqueiam o Nível Mega e as técnicas de reide solo por um tempo. Tudo acima é grátis.",
+      "subscribe": "Assinar",
+      "coins": "{{minutes}} min · {{price}} moedas",
+      "active": "Desbloqueado com moedas: restam {{minutes}} min",
+      "getCoins": "Obter moedas",
+      "errors": {
+        "notEnoughCoins": "Moedas insuficientes: são necessárias {{price}} e você tem {{balance}}.",
+        "dailyCap": "Você usou os {{cap}} desbloqueios de hoje. Assine ou volte amanhã.",
+        "general": "Não foi possível desbloquear com moedas. Tente novamente."
+      }
+    }
+  },
+  "bossCounters": {
+    "myPokemonTab": "Simulador",
+    "settingsButton": "Ajustes",
+    "quick": {
+      "team": "Time",
+      "weather": "Clima",
+      "friendship": "Amizade",
+      "partyPower": "Poder de Grupo",
+      "on": "Sim",
+      "off": "Não"
+    },
+    "alsoApplied": "Também aplicado: {{list}}.",
+    "change": "Alterar",
+    "summary": {
+      "sortedBy": "ordem: {{sort}}",
+      "included": "com {{list}}",
+      "excluded": "sem {{list}}",
+      "maxBattleRole": "função {{role}}",
+      "listAnd": "{{head}} e {{last}}",
+      "names": {
+        "shadow": "Sombrosos",
+        "mega": "Mega",
+        "legendary": "Lendários"
+      },
+      "partySize": "grupo de {{count}}",
+      "soloTechniques": "{{count}} técnicas solo"
+    }
   }
 }

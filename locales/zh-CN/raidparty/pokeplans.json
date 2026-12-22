@@ -1,0 +1,147 @@
+{
+  "nav": {
+    "title": "Pokeplans",
+    "entry": "打开 Pokeplans"
+  },
+  "blocks": {
+    "by": "作者:{{author}}",
+    "due": "期限:{{date}}",
+    "empty": "这里还没有内容。",
+    "notShown": "计划的这个部分无法在此显示。",
+    "stepKind": {
+      "raid": "团体战",
+      "max": "极巨对战",
+      "event": "活动",
+      "task": "待办"
+    },
+    "trainerName": "训练家 {{name}}",
+    "shiny": "异色",
+    "megaLevel": "超级等级 {{level}}",
+    "level": "等级",
+    "levelValue": "等级 {{level}}",
+    "cp": "CP",
+    "ivs": "个体值",
+    "maxMoves": "极巨攻击 / 防壁 / 气场",
+    "levels": "等级",
+    "stardust": "星星沙子",
+    "candy": "糖果",
+    "xlCandy": "XL糖果",
+    "estimatorKey": "Estimator 越低越好。",
+    "total": "总计",
+    "budget": "预算",
+    "planned": "已规划",
+    "left": "剩余",
+    "short": "不足 {{amount}}",
+    "overBudget": "超出预算",
+    "bestValue": "优先选择最划算",
+    "rowPlanned": "已规划",
+    "rowFits": "还放得下",
+    "rowOver": "放不下",
+    "budgetKey": "在预算内,优先规划每单位星星沙子能让 Estimator 下降最多的强化。",
+    "forBoss": "用于 {{boss}}",
+    "wins": "获胜",
+    "loses": "无法获胜",
+    "battlesWon": "胜率",
+    "damageDone": "对头目造成的伤害",
+    "timeToWin": "获胜时间",
+    "battleTime": "对战时间",
+    "damageByTrainer": "各训练家伤害",
+    "deaths": "濒死:{{number}}",
+    "generalSuggestion": "一般建议",
+    "role": {
+      "attacker": "攻击手",
+      "tank": "坦克",
+      "healer": "治疗者",
+      "defender": "防守者",
+      "charger": "充能者",
+      "shielder": "护盾手"
+    },
+    "noTeam": "尚未选择队伍。",
+    "trainers": "训练家",
+    "megaTrainers": "使用超级进化的训练家",
+    "shields": "击破护盾 / 所需",
+    "assumptions": "假设",
+    "noneWins": "这些人数都无法获胜。",
+    "smallestWin": "可获胜的最少人数:{{number}}",
+    "moves": "招式"
+  },
+  "screen": {
+    "title": "Pokeplans",
+    "intro": "根据你的宝可盒子和即将登场的头目制定的计划。",
+    "requestLabel": "你想计划什么？",
+    "placeholder": "和两位好友一起打龙卷云团体战时刻",
+    "build": "创建计划",
+    "types": "或从计划类型开始",
+    "quota": {
+      "free": "今天剩余的免费计划：{{left}}",
+      "freeThenCoins": "今天剩余的免费计划：{{left}}。之后每个 {{price}} 金币。",
+      "coins": "每个计划需要 {{price}} 金币。你有 {{coins}}。",
+      "unknown": "无法加载你的计划上限。"
+    },
+    "building": {
+      "title": "正在创建你的计划",
+      "body": "最多可能需要两分钟。你可以使用其他界面，但请保持应用打开。",
+      "cancel": "取消"
+    },
+    "ready": {
+      "title": "你的计划已完成",
+      "open": "打开计划"
+    },
+    "confirm": {
+      "title": "要创建这个计划吗？",
+      "coins": "这个计划需要 {{price}} 金币。你有 {{coins}}。",
+      "lost": "你的上一个计划可能已经计入。这会开始创建新的计划。"
+    },
+    "notice": {
+      "quota": "你已用完今天的免费计划。",
+      "quotaUntil": "你已用完免费计划。下次可用时间：{{time}}。",
+      "coins": "一个计划需要 {{price}} 金币，你有 {{coins}}。",
+      "paidCap": "你已创建今天允许的所有付费计划。请明天再试，或订阅以每天获得免费计划。",
+      "subscription": "创建计划需要 Pokebattler 订阅。你仍可打开已保存的计划。",
+      "busy": "仍在为你创建计划。请一分钟后再试。",
+      "rate": "请求过多。请等一分钟后再试。",
+      "disabled": "Pokeplans 目前无法使用。",
+      "auth": "你的登录已过期。请在账号设置中退出，然后重新登录。",
+      "link": "关联 Google、Apple、Facebook 或 Patreon 账号即可创建计划。",
+      "network": "没有连接。请检查网络后再试。",
+      "request": "无法为此制定计划。请换个方式描述。",
+      "failed": "无法创建计划。这次没有计入。",
+      "lost": "计划送达前连接中断。目前尚未计入。",
+      "lostCounted": "计划送达前连接中断。该计划已计入。",
+      "lostUnknown": "计划送达前连接中断。我们无法确认是否已计入。",
+      "cancelled": "已取消。开始后才停止的计划仍可能计入。",
+      "cancelledCounted": "已取消，但该计划已经计入。",
+      "unsaved": "创建新计划前，请先保存或舍弃未保存的计划。",
+      "confirm": "你的免费计划已用完。下一个计划需要 {{price}} 金币。"
+    },
+    "action": {
+      "store": "查看订阅方案",
+      "coins": "获取金币",
+      "retry": "重试",
+      "again": "重新创建",
+      "account": "账号设置",
+      "link": "关联账号"
+    },
+    "plans": {
+      "title": "你的计划",
+      "subtitle": "已保存到你的账号，也可在 pokebattler.com 查看",
+      "empty": "还没有已保存的计划。",
+      "error": "无法加载你的计划。",
+      "showAll": "显示全部（{{total}}）"
+    },
+    "save": {
+      "saving": "正在保存…",
+      "failed": "尚未保存到你的账号。",
+      "cap": "你的账号无法再保存更多计划。请先在 pokebattler.com 删除一个，然后再次保存。",
+      "save": "保存",
+      "website": "打开网站",
+      "discard": "舍弃",
+      "discardConfirm": "要舍弃这个计划吗？舍弃后无法恢复。"
+    },
+    "view": {
+      "error": "无法打开这个计划。",
+      "gone": "这个计划已不存在。",
+      "empty": "这个计划是空的。"
+    }
+  }
+}

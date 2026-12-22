@@ -1,0 +1,147 @@
+{
+  "nav": {
+    "title": "Pokeplans",
+    "entry": "Pokeplans öffnen"
+  },
+  "blocks": {
+    "by": "Von {{author}}",
+    "due": "Fällig: {{date}}",
+    "empty": "Hier gibt es noch nichts.",
+    "notShown": "Dieser Teil des Plans kann hier nicht angezeigt werden.",
+    "stepKind": {
+      "raid": "Raid",
+      "max": "Dyna-Kampf",
+      "event": "Event",
+      "task": "Zu erledigen"
+    },
+    "trainerName": "Trainer {{name}}",
+    "shiny": "Schillernd",
+    "megaLevel": "Mega-Level {{level}}",
+    "level": "Level",
+    "levelValue": "Level {{level}}",
+    "cp": "WP",
+    "ivs": "IV",
+    "maxMoves": "Dyna-Angriff / -Wall / -Kampfgeist",
+    "levels": "Level",
+    "stardust": "Sternenstaub",
+    "candy": "Bonbons",
+    "xlCandy": "XL-Bonbons",
+    "estimatorKey": "Schätzer: Niedriger ist besser.",
+    "total": "Gesamt",
+    "budget": "Budget",
+    "planned": "Geplant",
+    "left": "Übrig",
+    "short": "{{amount}} zu wenig",
+    "overBudget": "Über dem Budget",
+    "bestValue": "Bestes Preis-Leistungs-Verhältnis zuerst",
+    "rowPlanned": "Geplant",
+    "rowFits": "Passt noch",
+    "rowOver": "Passt nicht",
+    "budgetKey": "Zuerst geplant: die größte Senkung des Schätzers pro Sternenstaub, solange das Budget reicht.",
+    "forBoss": "für {{boss}}",
+    "wins": "Gewinnt",
+    "loses": "Gewinnt nicht",
+    "battlesWon": "Gewonnene Kämpfe",
+    "damageDone": "Schaden am Boss",
+    "timeToWin": "Zeit bis zum Sieg",
+    "battleTime": "Kampfzeit",
+    "damageByTrainer": "Schaden pro Trainer",
+    "deaths": "K.o.: {{number}}",
+    "generalSuggestion": "Allgemeiner Vorschlag",
+    "role": {
+      "attacker": "Angreifer",
+      "tank": "Tank",
+      "healer": "Heiler",
+      "defender": "Verteidiger",
+      "charger": "Auflader",
+      "shielder": "Schützer"
+    },
+    "noTeam": "Noch kein Team gewählt.",
+    "trainers": "Trainer",
+    "megaTrainers": "Mega-Trainer",
+    "shields": "Schilde zerstört / nötig",
+    "assumptions": "Annahmen",
+    "noneWins": "Keine dieser Gruppengrößen gewinnt.",
+    "smallestWin": "Kleinste siegreiche Gruppe: {{number}}",
+    "moves": "Attacken"
+  },
+  "screen": {
+    "title": "Pokeplans",
+    "intro": "Pläne aus deiner Pokebox und den kommenden Bossen.",
+    "requestLabel": "Was möchtest du planen?",
+    "placeholder": "Tornadus-Raidstunde mit zwei Freunden",
+    "build": "Plan erstellen",
+    "types": "Oder mit einer Planart starten",
+    "quota": {
+      "free": "Kostenlose Pläne heute übrig: {{left}}",
+      "freeThenCoins": "Kostenlose Pläne heute übrig: {{left}}. Danach je {{price}} Münzen.",
+      "coins": "Jeder Plan kostet {{price}} Münzen. Du hast {{coins}}.",
+      "unknown": "Dein Planlimit konnte nicht geladen werden."
+    },
+    "building": {
+      "title": "Dein Plan wird erstellt",
+      "body": "Das kann bis zu zwei Minuten dauern. Du kannst andere Seiten nutzen, aber lass die App geöffnet.",
+      "cancel": "Abbrechen"
+    },
+    "ready": {
+      "title": "Dein Plan ist fertig",
+      "open": "Plan öffnen"
+    },
+    "confirm": {
+      "title": "Diesen Plan erstellen?",
+      "coins": "Dieser Plan kostet {{price}} Münzen. Du hast {{coins}}.",
+      "lost": "Dein letzter Plan wurde vielleicht schon gezählt. Hiermit startest du einen neuen."
+    },
+    "notice": {
+      "quota": "Du hast die kostenlosen Pläne für heute aufgebraucht.",
+      "quotaUntil": "Du hast deine kostenlosen Pläne aufgebraucht. Neue gibt es {{time}}.",
+      "coins": "Ein Plan kostet {{price}} Münzen und du hast {{coins}}.",
+      "paidCap": "Du hast heute alle erlaubten bezahlten Pläne erstellt. Versuche es morgen wieder oder abonniere für tägliche kostenlose Pläne.",
+      "subscription": "Zum Erstellen eines Plans brauchst du ein Pokebattler-Abo. Gespeicherte Pläne kannst du weiterhin öffnen.",
+      "busy": "Für dich wird noch ein Plan erstellt. Versuche es in einer Minute erneut.",
+      "rate": "Zu viele Anfragen. Warte eine Minute und versuche es erneut.",
+      "disabled": "Pokeplans ist gerade nicht verfügbar.",
+      "auth": "Deine Anmeldung ist abgelaufen. Melde dich in den Kontoeinstellungen ab und dann wieder an.",
+      "link": "Verknüpfe ein Google-, Apple-, Facebook- oder Patreon-Konto, um Pläne zu erstellen.",
+      "network": "Keine Verbindung. Prüfe dein Internet und versuche es erneut.",
+      "request": "Das konnte nicht geplant werden. Beschreibe es anders.",
+      "failed": "Der Plan konnte nicht erstellt werden. Er wurde nicht gezählt.",
+      "lost": "Die Verbindung brach ab, bevor dein Plan ankam. Er wurde bisher nicht gezählt.",
+      "lostCounted": "Die Verbindung brach ab, bevor dein Plan ankam. Der Plan wurde gezählt.",
+      "lostUnknown": "Die Verbindung brach ab, bevor dein Plan ankam. Wir konnten nicht prüfen, ob er gezählt wurde.",
+      "cancelled": "Abgebrochen. Ein Plan, den du nach dem Start stoppst, kann trotzdem gezählt werden.",
+      "cancelledCounted": "Abgebrochen, aber der Plan wurde bereits gezählt.",
+      "unsaved": "Speichere oder verwirf deine ungespeicherten Pläne, bevor du einen weiteren erstellst.",
+      "confirm": "Deine kostenlosen Pläne sind aufgebraucht. Der nächste Plan kostet {{price}} Münzen."
+    },
+    "action": {
+      "store": "Abos ansehen",
+      "coins": "Münzen holen",
+      "retry": "Erneut versuchen",
+      "again": "Neu erstellen",
+      "account": "Kontoeinstellungen",
+      "link": "Konto verknüpfen"
+    },
+    "plans": {
+      "title": "Deine Pläne",
+      "subtitle": "In deinem Konto gespeichert, auch auf pokebattler.com",
+      "empty": "Noch keine gespeicherten Pläne.",
+      "error": "Deine Pläne konnten nicht geladen werden.",
+      "showAll": "Alle anzeigen ({{total}})"
+    },
+    "save": {
+      "saving": "Wird gespeichert…",
+      "failed": "Noch nicht in deinem Konto gespeichert.",
+      "cap": "Dein Konto kann keine weiteren Pläne speichern. Lösche einen auf pokebattler.com und speichere diesen dann erneut.",
+      "save": "Speichern",
+      "website": "Website öffnen",
+      "discard": "Verwerfen",
+      "discardConfirm": "Diesen Plan verwerfen? Er kann nicht wiederhergestellt werden."
+    },
+    "view": {
+      "error": "Dieser Plan konnte nicht geöffnet werden.",
+      "gone": "Diesen Plan gibt es nicht mehr.",
+      "empty": "Dieser Plan ist leer."
+    }
+  }
+}

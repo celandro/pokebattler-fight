@@ -1,0 +1,147 @@
+{
+  "nav": {
+    "title": "Pokeplans",
+    "entry": "Abrir Pokeplans"
+  },
+  "blocks": {
+    "by": "Por {{author}}",
+    "due": "Antes del {{date}}",
+    "empty": "Aún no hay nada aquí.",
+    "notShown": "Esta parte del plan no se puede mostrar aquí.",
+    "stepKind": {
+      "raid": "Incursión",
+      "max": "Combate Max",
+      "event": "Evento",
+      "task": "Por hacer"
+    },
+    "trainerName": "Entrenador {{name}}",
+    "shiny": "Variocolor",
+    "megaLevel": "Nivel Mega {{level}}",
+    "level": "Nivel",
+    "levelValue": "Nivel {{level}}",
+    "cp": "PC",
+    "ivs": "IV",
+    "maxMoves": "Ataque / Barrera / Espíritu Max",
+    "levels": "Niveles",
+    "stardust": "Polvos Estelares",
+    "candy": "Caramelos",
+    "xlCandy": "Caramelos XL",
+    "estimatorKey": "Estimador: cuanto más bajo, mejor.",
+    "total": "Total",
+    "budget": "Presupuesto",
+    "planned": "Planificado",
+    "left": "Restante",
+    "short": "Faltan {{amount}}",
+    "overBudget": "Supera el presupuesto",
+    "bestValue": "Mejor valor primero",
+    "rowPlanned": "Planificado",
+    "rowFits": "También cabe",
+    "rowOver": "No cabe",
+    "budgetKey": "Primero se planifica la mayor bajada del Estimador por Polvos Estelares, mientras alcance el presupuesto.",
+    "forBoss": "para {{boss}}",
+    "wins": "Gana",
+    "loses": "No gana",
+    "battlesWon": "Combates ganados",
+    "damageDone": "Daño al jefe",
+    "timeToWin": "Tiempo para ganar",
+    "battleTime": "Tiempo de combate",
+    "damageByTrainer": "Daño por entrenador",
+    "deaths": "Debilitados: {{number}}",
+    "generalSuggestion": "Sugerencia general",
+    "role": {
+      "attacker": "Atacante",
+      "tank": "Tanque",
+      "healer": "Sanador",
+      "defender": "Defensor",
+      "charger": "Cargador",
+      "shielder": "Protector"
+    },
+    "noTeam": "Aún no hay equipo elegido.",
+    "trainers": "Entrenadores",
+    "megaTrainers": "Entrenadores con Mega",
+    "shields": "Escudos rotos / necesarios",
+    "assumptions": "Supuestos",
+    "noneWins": "Ninguno de estos tamaños de grupo gana.",
+    "smallestWin": "Grupo ganador más pequeño: {{number}}",
+    "moves": "Ataques"
+  },
+  "screen": {
+    "title": "Pokeplans",
+    "intro": "Planes creados a partir de tu Pokebox y de los próximos jefes.",
+    "requestLabel": "¿Qué quieres planear?",
+    "placeholder": "Hora de incursiones de Tornadus con dos amigos",
+    "build": "Crear plan",
+    "types": "O empieza por un tipo de plan",
+    "quota": {
+      "free": "Planes gratis restantes hoy: {{left}}",
+      "freeThenCoins": "Planes gratis restantes hoy: {{left}}. Después, {{price}} monedas cada uno.",
+      "coins": "Cada plan cuesta {{price}} monedas. Tienes {{coins}}.",
+      "unknown": "No se pudo cargar tu límite de planes."
+    },
+    "building": {
+      "title": "Creando tu plan",
+      "body": "Puede tardar hasta dos minutos. Puedes usar otras pantallas, pero deja la app abierta.",
+      "cancel": "Cancelar"
+    },
+    "ready": {
+      "title": "Tu plan está listo",
+      "open": "Abrir plan"
+    },
+    "confirm": {
+      "title": "¿Crear este plan?",
+      "coins": "Este plan cuesta {{price}} monedas. Tienes {{coins}}.",
+      "lost": "Es posible que tu último plan ya se haya contado. Esto inicia uno nuevo."
+    },
+    "notice": {
+      "quota": "Has usado los planes gratis de hoy.",
+      "quotaUntil": "Has usado tus planes gratis. Habrá más {{time}}.",
+      "coins": "Un plan cuesta {{price}} monedas y tienes {{coins}}.",
+      "paidCap": "Has creado todos los planes de pago permitidos hoy. Vuelve mañana o suscríbete para tener planes gratis cada día.",
+      "subscription": "Para crear un plan necesitas una suscripción a Pokebattler. Puedes seguir abriendo los planes guardados.",
+      "busy": "Todavía se está creando un plan para ti. Inténtalo de nuevo en un minuto.",
+      "rate": "Demasiadas solicitudes. Espera un minuto e inténtalo de nuevo.",
+      "disabled": "Pokeplans no está disponible ahora mismo.",
+      "auth": "Tu sesión ha caducado. Cierra sesión en los ajustes de la cuenta y vuelve a iniciarla.",
+      "link": "Vincula una cuenta de Google, Apple, Facebook o Patreon para crear planes.",
+      "network": "Sin conexión. Comprueba tu internet e inténtalo de nuevo.",
+      "request": "No se pudo planear eso. Prueba a describirlo de otra forma.",
+      "failed": "No se pudo crear el plan. No se ha contado.",
+      "lost": "Se perdió la conexión antes de recibir tu plan. Por ahora no se ha contado.",
+      "lostCounted": "Se perdió la conexión antes de recibir tu plan. Ese plan se ha contado.",
+      "lostUnknown": "Se perdió la conexión antes de recibir tu plan. No pudimos comprobar si se ha contado.",
+      "cancelled": "Cancelado. Un plan que detienes después de empezar puede contarse igualmente.",
+      "cancelledCounted": "Cancelado, pero ese plan ya se había contado.",
+      "unsaved": "Guarda o descarta tus planes sin guardar antes de crear otro.",
+      "confirm": "Has agotado tus planes gratis. El siguiente plan cuesta {{price}} monedas."
+    },
+    "action": {
+      "store": "Ver suscripciones",
+      "coins": "Conseguir monedas",
+      "retry": "Reintentar",
+      "again": "Crear de nuevo",
+      "account": "Ajustes de la cuenta",
+      "link": "Vincular una cuenta"
+    },
+    "plans": {
+      "title": "Tus planes",
+      "subtitle": "Guardados en tu cuenta, también en pokebattler.com",
+      "empty": "Aún no hay planes guardados.",
+      "error": "No se pudieron cargar tus planes.",
+      "showAll": "Ver todos ({{total}})"
+    },
+    "save": {
+      "saving": "Guardando…",
+      "failed": "Aún no se ha guardado en tu cuenta.",
+      "cap": "Tu cuenta no admite más planes guardados. Borra uno en pokebattler.com y vuelve a guardar este.",
+      "save": "Guardar",
+      "website": "Abrir sitio web",
+      "discard": "Descartar",
+      "discardConfirm": "¿Descartar este plan? No se podrá recuperar."
+    },
+    "view": {
+      "error": "No se pudo abrir este plan.",
+      "gone": "Este plan ya no existe.",
+      "empty": "Este plan está vacío."
+    }
+  }
+}

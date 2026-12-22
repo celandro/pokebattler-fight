@@ -1,0 +1,147 @@
+{
+  "nav": {
+    "title": "Pokeplans",
+    "entry": "Pokeplansを開く"
+  },
+  "blocks": {
+    "by": "作成: {{author}}",
+    "due": "期限: {{date}}",
+    "empty": "まだ何もありません。",
+    "notShown": "プランのこの部分はここでは表示できません。",
+    "stepKind": {
+      "raid": "レイド",
+      "max": "マックスバトル",
+      "event": "イベント",
+      "task": "やること"
+    },
+    "trainerName": "トレーナー {{name}}",
+    "shiny": "色違い",
+    "megaLevel": "メガレベル {{level}}",
+    "level": "レベル",
+    "levelValue": "レベル {{level}}",
+    "cp": "CP",
+    "ivs": "個体値",
+    "maxMoves": "ダイアタック / ダイウォール / ダイスピリット",
+    "levels": "レベル",
+    "stardust": "ほしのすな",
+    "candy": "アメ",
+    "xlCandy": "アメXL",
+    "estimatorKey": "Estimatorは低いほど良い値です。",
+    "total": "合計",
+    "budget": "予算",
+    "planned": "予定",
+    "left": "残り",
+    "short": "{{amount}} 不足",
+    "overBudget": "予算オーバー",
+    "bestValue": "コスパ順に選ぶ",
+    "rowPlanned": "予定",
+    "rowFits": "まだ入る",
+    "rowOver": "入らない",
+    "budgetKey": "予算内で、ほしのすなあたりのEstimatorの下がり幅が大きいものから選びます。",
+    "forBoss": "{{boss}} 用",
+    "wins": "勝利",
+    "loses": "勝てない",
+    "battlesWon": "勝率",
+    "damageDone": "ボスへのダメージ",
+    "timeToWin": "勝利までの時間",
+    "battleTime": "バトル時間",
+    "damageByTrainer": "トレーナー別ダメージ",
+    "deaths": "ひんし: {{number}}",
+    "generalSuggestion": "一般的なおすすめ",
+    "role": {
+      "attacker": "アタッカー",
+      "tank": "タンク",
+      "healer": "ヒーラー",
+      "defender": "ディフェンダー",
+      "charger": "チャージャー",
+      "shielder": "シールダー"
+    },
+    "noTeam": "まだチームが選ばれていません。",
+    "trainers": "トレーナー数",
+    "megaTrainers": "メガ使用トレーナー",
+    "shields": "シールド破壊 / 必要",
+    "assumptions": "前提条件",
+    "noneWins": "この人数ではどれも勝てません。",
+    "smallestWin": "勝てる最少人数: {{number}}",
+    "moves": "わざ"
+  },
+  "screen": {
+    "title": "Pokeplans",
+    "intro": "あなたのポケボックスと今後のボスをもとに作るプランです。",
+    "requestLabel": "何を計画しますか？",
+    "placeholder": "友達2人とトルネロスのレイドアワー",
+    "build": "プランを作成",
+    "types": "またはプランの種類から始める",
+    "quota": {
+      "free": "今日の無料プラン残り：{{left}}",
+      "freeThenCoins": "今日の無料プラン残り：{{left}}。その後は1件{{price}}コインです。",
+      "coins": "プランは1件{{price}}コインです。所持コイン：{{coins}}。",
+      "unknown": "プランの上限を読み込めませんでした。"
+    },
+    "building": {
+      "title": "プランを作成しています",
+      "body": "最大2分ほどかかります。他の画面は使えますが、アプリは開いたままにしてください。",
+      "cancel": "キャンセル"
+    },
+    "ready": {
+      "title": "プランができました",
+      "open": "プランを開く"
+    },
+    "confirm": {
+      "title": "このプランを作成しますか？",
+      "coins": "このプランは{{price}}コインです。所持コイン：{{coins}}。",
+      "lost": "前回のプランはすでにカウントされている可能性があります。新しいプランの作成を始めます。"
+    },
+    "notice": {
+      "quota": "今日の無料プランを使い切りました。",
+      "quotaUntil": "無料プランを使い切りました。次に使えるのは{{time}}です。",
+      "coins": "プランには{{price}}コイン必要です。所持コイン：{{coins}}。",
+      "paidCap": "今日作成できる有料プランの上限に達しました。明日もう一度試すか、サブスクリプションに登録すると毎日無料プランを使えます。",
+      "subscription": "プランの作成にはPokebattlerのサブスクリプションが必要です。保存済みのプランは引き続き開けます。",
+      "busy": "まだプランを作成中です。1分後にもう一度お試しください。",
+      "rate": "リクエストが多すぎます。1分待ってからもう一度お試しください。",
+      "disabled": "Pokeplansは現在ご利用いただけません。",
+      "auth": "ログインの有効期限が切れました。アカウント設定でログアウトし、もう一度ログインしてください。",
+      "link": "プランを作成するには、Google、Apple、Facebook、Patreonのいずれかのアカウントを連携してください。",
+      "network": "接続できません。インターネットを確認して、もう一度お試しください。",
+      "request": "その内容では計画できませんでした。別の言い方でお試しください。",
+      "failed": "プランを作成できませんでした。カウントはされていません。",
+      "lost": "プランが届く前に接続が切れました。今のところカウントされていません。",
+      "lostCounted": "プランが届く前に接続が切れました。このプランはカウントされました。",
+      "lostUnknown": "プランが届く前に接続が切れました。カウントされたかどうか確認できませんでした。",
+      "cancelled": "キャンセルしました。開始後に止めたプランもカウントされることがあります。",
+      "cancelledCounted": "キャンセルしましたが、このプランはすでにカウントされています。",
+      "unsaved": "新しいプランを作成する前に、未保存のプランを保存または破棄してください。",
+      "confirm": "無料プランを使い切りました。次のプランは{{price}}コインです。"
+    },
+    "action": {
+      "store": "サブスクリプションを見る",
+      "coins": "コインを入手",
+      "retry": "もう一度試す",
+      "again": "もう一度作成",
+      "account": "アカウント設定",
+      "link": "アカウントを連携"
+    },
+    "plans": {
+      "title": "あなたのプラン",
+      "subtitle": "アカウントに保存され、pokebattler.comでも見られます",
+      "empty": "保存済みのプランはまだありません。",
+      "error": "プランを読み込めませんでした。",
+      "showAll": "すべて表示（{{total}}）"
+    },
+    "save": {
+      "saving": "保存中…",
+      "failed": "まだアカウントに保存されていません。",
+      "cap": "これ以上プランを保存できません。pokebattler.comで1件削除してから、もう一度保存してください。",
+      "save": "保存",
+      "website": "ウェブサイトを開く",
+      "discard": "破棄",
+      "discardConfirm": "このプランを破棄しますか？元に戻せません。"
+    },
+    "view": {
+      "error": "このプランを開けませんでした。",
+      "gone": "このプランはもうありません。",
+      "empty": "このプランは空です。"
+    }
+  }
+}

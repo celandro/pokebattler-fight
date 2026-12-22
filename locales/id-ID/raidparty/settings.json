@@ -31,6 +31,9 @@
       "dark": "",
       "system": "Requires app restart"
     },
+    "artStyleWarnings": {
+      "default": ""
+    },
     "disclaimerText": "Having issues linking? Email admin@pokebattler.com both of your Pokebattler user ids",
     "raidCounterSettings": "Raid Counter Settings",
     "pushNotificationSettings": "Push Notification Settings",
@@ -102,6 +105,118 @@
         "name": "Raid Starting",
         "description": "Raid starting now"
       }
+    },
+    "liveStatus": {
+      "name": "Status Raid langsung",
+      "description": "Menampilkan progres party Raid-mu di Layar Kunci dan di Dynamic Island."
+    }
+  },
+  "simulationSettings": {
+    "title": "Pengaturan simulasi",
+    "reset": "Atur ulang",
+    "groups": {
+      "battle": "Pertarungan",
+      "team": "Timmu",
+      "subscriber": "Pengaturan pelanggan",
+      "subscriberHint": "Termasuk dalam langganan, atau dibuka dengan koin, seperti di pokebattler.com"
+    },
+    "weather": "Cuaca",
+    "weatherSetByHost": "Diatur oleh host",
+    "friendship": "Pertemanan",
+    "sortBy": "Urutkan",
+    "team": "Tim",
+    "includeShadow": "Ikut Shadow",
+    "includeMegas": "Ikut Mega",
+    "includeLegendary": "Ikut Legendary",
+    "adventureEffect": "Efek Petualangan",
+    "megaLevel": "Level Mega",
+    "maxBattleNote": "Di Max Battle, pengaturan Mega dan Shadow digantikan oleh peran Max Battle-mu.",
+    "partyPower": "Party Power",
+    "partyPowerHint": "Penguat serangan charged untuk party berisi 2",
+    "partySize": "Ukuran party",
+    "partySizeHint": "Untuk Party Power, sampai batas paketmu",
+    "partySizeLockedHint": "2 Trainer. 3 atau 4 perlu langganan",
+    "partySizeOption": "{{count}} Trainer",
+    "badges": {
+      "subscribers": "Pelanggan",
+      "subscribeOrCoins": "Langganan atau koin"
+    },
+    "soloTechniques": "Teknik Raid solo",
+    "soloTechniquesHint": "Semua nonaktif secara default. Aktifkan yang benar-benar akan kamu lakukan.",
+    "soloTechniqueTypes": {
+      "CATCH_TANK": {
+        "label": "Tank penangkap",
+        "description": "Masukkan tank untuk menahan serangan charged besar dari bos, lalu balas dengan serangan charged memakai energi yang didapat."
+      },
+      "TICK_PERFECT_CAST": {
+        "label": "Lepas tepat tick",
+        "description": "Atur ketukan serangan cepat terakhir tepat sebelum melepas agar serangan charged terhindar dari jeda perhitungan energi."
+      },
+      "REJOIN": {
+        "label": "Gabung lagi",
+        "description": "Gabung lagi dalam 6,5-7 detik hanya dengan potion untuk cepat kembali bertarung."
+      },
+      "EXECUTE": {
+        "label": "Penghabisan",
+        "description": "Habisi bos dengan serangan charged beranimasi pendek atau berbiaya rendah."
+      },
+      "COMBO_CHARGE_MOVE": {
+        "label": "Combo serangan charged",
+        "description": "Lepaskan serangan charged kecil saat serangan charged bos yang datang akan membuat energimu meluap."
+      },
+      "ADVANCED_REJOIN": {
+        "label": "Gabung lagi lanjutan",
+        "description": "Gabung lagi 5,5 detik: geser ke party dan buffer animasinya dengan mengetuk tas pemulihan saat keluar."
+      },
+      "CHARGE_MOVE_DELAY": {
+        "label": "Tunda serangan charged",
+        "description": "Melawan bos 1 bar, tahan serangan charged agar bos terpaksa memakai serangan cepat."
+      },
+      "DOUBLE_BATTLE_PARTY": {
+        "label": "Battle party ganda",
+        "description": "Dua battle party identik: setiap gabung lagi selang-seling sekitar 40% lebih singkat."
+      }
+    },
+    "unlock": {
+      "body": "Fitur ini termasuk dalam langganan; party 3 dan 4 mengikuti paketmu. Tanpa langganan, {{price}} koin membuka level Mega dan teknik Raid solo selama {{minutes}} menit, hingga {{cap}} kali sehari. Semua di atas gratis.",
+      "bodyNoOffer": "Fitur ini termasuk dalam langganan; party 3 dan 4 mengikuti paketmu. Tanpa langganan, koin membuka level Mega dan teknik Raid solo untuk sementara. Semua di atas gratis.",
+      "subscribe": "Langganan",
+      "coins": "{{minutes}} mnt · {{price}} koin",
+      "active": "Dibuka dengan koin: sisa {{minutes}} mnt",
+      "getCoins": "Dapatkan koin",
+      "errors": {
+        "notEnoughCoins": "Koin tidak cukup: perlu {{price}} dan kamu punya {{balance}}.",
+        "dailyCap": "Kamu sudah memakai semua {{cap}} pembukaan hari ini. Berlangganan, atau kembali besok.",
+        "general": "Gagal membuka dengan koin. Silakan coba lagi."
+      }
+    }
+  },
+  "bossCounters": {
+    "myPokemonTab": "Simulator",
+    "settingsButton": "Opsi",
+    "quick": {
+      "team": "Tim",
+      "weather": "Cuaca",
+      "friendship": "Pertemanan",
+      "partyPower": "Party Power",
+      "on": "Aktif",
+      "off": "Mati"
+    },
+    "alsoApplied": "Juga diterapkan: {{list}}.",
+    "change": "Ubah",
+    "summary": {
+      "sortedBy": "urut: {{sort}}",
+      "included": "dengan {{list}}",
+      "excluded": "tanpa {{list}}",
+      "maxBattleRole": "peran {{role}}",
+      "listAnd": "{{head}} dan {{last}}",
+      "names": {
+        "shadow": "Shadow",
+        "mega": "Mega",
+        "legendary": "Legendary"
+      },
+      "partySize": "party {{count}} orang",
+      "soloTechniques": "{{count}} teknik solo"
     }
   }
 }

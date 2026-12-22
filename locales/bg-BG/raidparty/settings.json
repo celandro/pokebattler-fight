@@ -31,6 +31,9 @@
       "dark": "",
       "system": "Requires app restart"
     },
+    "artStyleWarnings": {
+      "default": ""
+    },
     "disclaimerText": "Having issues linking? Email admin@pokebattler.com both of your Pokebattler user ids",
     "raidCounterSettings": "Raid Counter Settings",
     "pushNotificationSettings": "Push Notification Settings",
@@ -102,6 +105,118 @@
         "name": "Raid Starting",
         "description": "Raid starting now"
       }
+    },
+    "liveStatus": {
+      "name": "Рейдът на живо",
+      "description": "Показва напредъка на вашата рейд група на заключения екран и в Dynamic Island."
+    }
+  },
+  "simulationSettings": {
+    "title": "Настройки на симулацията",
+    "reset": "Нулиране",
+    "groups": {
+      "battle": "Битка",
+      "team": "Вашият отбор",
+      "subscriber": "Настройки за абонати",
+      "subscriberHint": "Включени в абонамента или отключвани с монети, както в pokebattler.com"
+    },
+    "weather": "Време",
+    "weatherSetByHost": "Зададено от домакина",
+    "friendship": "Приятелство",
+    "sortBy": "Сортиране",
+    "team": "Отбор",
+    "includeShadow": "Със Shadow",
+    "includeMegas": "С Мега",
+    "includeLegendary": "С легендарни",
+    "adventureEffect": "Приключенски ефект",
+    "megaLevel": "Мега ниво",
+    "maxBattleNote": "В Макс битките ролята ви в Макс битка заменя настройките за Мега и Shadow.",
+    "partyPower": "Сила на групата",
+    "partyPowerHint": "Подсилва заредената атака при група от 2",
+    "partySize": "Размер на групата",
+    "partySizeHint": "За „Сила на групата“, до лимита на плана ви",
+    "partySizeLockedHint": "2 треньори. За 3 или 4 е нужен абонамент",
+    "partySizeOption": "{{count}} треньори",
+    "badges": {
+      "subscribers": "Абонати",
+      "subscribeOrCoins": "Абонамент или монети"
+    },
+    "soloTechniques": "Техники за соло рейд",
+    "soloTechniquesHint": "По подразбиране всички са изключени. Включете тези, които наистина ще изпълнявате.",
+    "soloTechniqueTypes": {
+      "CATCH_TANK": {
+        "label": "Танк за поемане",
+        "description": "Сменете с танк, за да поеме силна заредена атака на боса, после отвърнете със заредена атака с натрупаната енергия."
+      },
+      "TICK_PERFECT_CAST": {
+        "label": "Пускане до тик",
+        "description": "Уцелете последното докосване за бърза атака точно преди пускането, за да избегне заредената атака забавянето при отчитане на енергията."
+      },
+      "REJOIN": {
+        "label": "Връщане",
+        "description": "Връщане за 6,5-7 секунди само с отвари, за да се включите бързо отново в битката."
+      },
+      "EXECUTE": {
+        "label": "Довършване",
+        "description": "Довършете боса със заредена атака с кратка анимация или ниска цена."
+      },
+      "COMBO_CHARGE_MOVE": {
+        "label": "Комбо заредени атаки",
+        "description": "Пуснете малка заредена атака, когато идващата заредена атака на боса би препълнила енергията ви."
+      },
+      "ADVANCED_REJOIN": {
+        "label": "Напреднало връщане",
+        "description": "Връщане за 5,5 секунди: плъзнете към отбора и буферирайте анимацията с докосване на лечебната чанта на излизане."
+      },
+      "CHARGE_MOVE_DELAY": {
+        "label": "Отлагане на атака",
+        "description": "Срещу босове с 1 лента задръжте заредената атака, за да принудите боса да ползва бързи атаки."
+      },
+      "DOUBLE_BATTLE_PARTY": {
+        "label": "Двоен боен отбор",
+        "description": "Два еднакви бойни отбора: всяко второ връщане е с около 40% по-кратко."
+      }
+    },
+    "unlock": {
+      "body": "Идват с абонамента; групите от 3 и 4 зависят от плана ви. Без него {{price}} монети отключват Мега ниво и соло техниките за {{minutes}} минути, до {{cap}} пъти на ден. Всичко по-горе е безплатно.",
+      "bodyNoOffer": "Идват с абонамента; групите от 3 и 4 зависят от плана ви. Без него монетите отключват Мега ниво и соло техниките за известно време. Всичко по-горе е безплатно.",
+      "subscribe": "Абонирай се",
+      "coins": "{{minutes}} мин · {{price}} монети",
+      "active": "Отключено с монети: остават {{minutes}} мин",
+      "getCoins": "Вземи монети",
+      "errors": {
+        "notEnoughCoins": "Нямате достатъчно монети: нужни са {{price}}, а имате {{balance}}.",
+        "dailyCap": "Използвахте всички отключвания за днес ({{cap}}). Абонирайте се или елате утре.",
+        "general": "Неуспешно отключване с монети. Опитайте отново."
+      }
+    }
+  },
+  "bossCounters": {
+    "myPokemonTab": "Симулатор",
+    "settingsButton": "Опции",
+    "quick": {
+      "team": "Отбор",
+      "weather": "Време",
+      "friendship": "Приятелство",
+      "partyPower": "Сила на групата",
+      "on": "Вкл.",
+      "off": "Изкл."
+    },
+    "alsoApplied": "Приложени също: {{list}}.",
+    "change": "Смяна",
+    "summary": {
+      "sortedBy": "сортирани по {{sort}}",
+      "included": "с {{list}}",
+      "excluded": "без {{list}}",
+      "maxBattleRole": "роля: {{role}}",
+      "listAnd": "{{head}} и {{last}}",
+      "names": {
+        "shadow": "Shadow",
+        "mega": "Мега",
+        "legendary": "легендарни"
+      },
+      "partySize": "група от {{count}}",
+      "soloTechniques": "соло техники: {{count}}"
     }
   }
 }

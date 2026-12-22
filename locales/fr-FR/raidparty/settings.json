@@ -31,6 +31,9 @@
       "dark": "",
       "system": "Requires app restart"
     },
+    "artStyleWarnings": {
+      "default": ""
+    },
     "disclaimerText": "Having issues linking? Email admin@pokebattler.com both of your Pokebattler user ids",
     "raidCounterSettings": "Raid Counter Settings",
     "pushNotificationSettings": "Push Notification Settings",
@@ -102,6 +105,118 @@
         "name": "Raid Starting",
         "description": "Raid starting now"
       }
+    },
+    "liveStatus": {
+      "name": "Statut du raid en direct",
+      "description": "Affiche la progression de votre groupe de raid sur l'écran verrouillé et dans la Dynamic Island."
+    }
+  },
+  "simulationSettings": {
+    "title": "Réglages de simulation",
+    "reset": "Réinitialiser",
+    "groups": {
+      "battle": "Combat",
+      "team": "Votre équipe",
+      "subscriber": "Réglages abonnés",
+      "subscriberHint": "Inclus avec l'abonnement ou débloqués avec des pièces, comme sur pokebattler.com"
+    },
+    "weather": "Météo",
+    "weatherSetByHost": "Défini par l'hôte",
+    "friendship": "Amitié",
+    "sortBy": "Trier par",
+    "team": "Équipe",
+    "includeShadow": "Avec Obscurs",
+    "includeMegas": "Avec Méga",
+    "includeLegendary": "Avec Légendaires",
+    "adventureEffect": "Effet d'Aventure",
+    "megaLevel": "Niveau Méga",
+    "maxBattleNote": "En Combat Max, votre rôle en Combat Max remplace les réglages Méga et Obscur.",
+    "partyPower": "Puissance de groupe",
+    "partyPowerHint": "Boost de l'Attaque Chargée pour un groupe de 2",
+    "partySize": "Taille du groupe",
+    "partySizeHint": "Pour la Puissance de groupe, selon la limite de votre offre",
+    "partySizeLockedHint": "2 Dresseurs. 3 ou 4 nécessitent un abonnement",
+    "partySizeOption": "{{count}} Dresseurs",
+    "badges": {
+      "subscribers": "Abonnés",
+      "subscribeOrCoins": "Abonnement ou pièces"
+    },
+    "soloTechniques": "Techniques de raid en solo",
+    "soloTechniquesHint": "Toutes désactivées par défaut. Activez celles que vous allez vraiment exécuter.",
+    "soloTechniqueTypes": {
+      "CATCH_TANK": {
+        "label": "Tank de capture",
+        "description": "Envoyez un tank pour encaisser une grosse Attaque Chargée du boss, puis ripostez avec une Attaque Chargée grâce à l'énergie gagnée."
+      },
+      "TICK_PERFECT_CAST": {
+        "label": "Lancer au tick près",
+        "description": "Placez le dernier appui d'Attaque Immédiate juste avant de lancer pour que l'Attaque Chargée évite le délai de calcul de l'énergie."
+      },
+      "REJOIN": {
+        "label": "Retour",
+        "description": "Un retour en 6,5-7 secondes qui n'utilise que des potions pour revenir vite au combat."
+      },
+      "EXECUTE": {
+        "label": "Coup final",
+        "description": "Achevez le boss avec une Attaque Chargée à animation courte ou peu coûteuse."
+      },
+      "COMBO_CHARGE_MOVE": {
+        "label": "Combo d'Attaque Chargée",
+        "description": "Lancez une petite Attaque Chargée quand celle du boss qui arrive ferait déborder votre énergie."
+      },
+      "ADVANCED_REJOIN": {
+        "label": "Retour avancé",
+        "description": "Un retour en 5,5 secondes : glissez vers l'équipe et enchaînez l'animation en touchant le sac de soins en sortant."
+      },
+      "CHARGE_MOVE_DELAY": {
+        "label": "Retarder l'attaque",
+        "description": "Face aux boss à 1 barre, retenez votre Attaque Chargée pour forcer le boss à utiliser des Attaques Immédiates."
+      },
+      "DOUBLE_BATTLE_PARTY": {
+        "label": "Double équipe de combat",
+        "description": "Deux équipes de combat identiques : un retour sur deux est environ 40 % plus court."
+      }
+    },
+    "unlock": {
+      "body": "Inclus avec l'abonnement ; les groupes de 3 et 4 dépendent de votre offre. Sans abonnement, {{price}} pièces débloquent le Niveau Méga et les techniques solo pendant {{minutes}} minutes, jusqu'à {{cap}} fois par jour. Tout ce qui précède est gratuit.",
+      "bodyNoOffer": "Inclus avec l'abonnement ; les groupes de 3 et 4 dépendent de votre offre. Sans abonnement, des pièces débloquent le Niveau Méga et les techniques solo pendant un moment. Tout ce qui précède est gratuit.",
+      "subscribe": "S'abonner",
+      "coins": "{{minutes}} min · {{price}} pièces",
+      "active": "Débloqué avec des pièces : {{minutes}} min restantes",
+      "getCoins": "Obtenir des pièces",
+      "errors": {
+        "notEnoughCoins": "Pas assez de pièces : il en faut {{price}} et vous en avez {{balance}}.",
+        "dailyCap": "Vous avez utilisé vos {{cap}} déblocages du jour. Abonnez-vous ou revenez demain.",
+        "general": "Impossible de débloquer avec des pièces. Veuillez réessayer."
+      }
+    }
+  },
+  "bossCounters": {
+    "myPokemonTab": "Simulateur",
+    "settingsButton": "Réglages",
+    "quick": {
+      "team": "Équipe",
+      "weather": "Météo",
+      "friendship": "Amitié",
+      "partyPower": "Puissance de groupe",
+      "on": "Oui",
+      "off": "Non"
+    },
+    "alsoApplied": "Également appliqué : {{list}}.",
+    "change": "Modifier",
+    "summary": {
+      "sortedBy": "tri : {{sort}}",
+      "included": "avec {{list}}",
+      "excluded": "sans {{list}}",
+      "maxBattleRole": "rôle {{role}}",
+      "listAnd": "{{head}} et {{last}}",
+      "names": {
+        "shadow": "Obscurs",
+        "mega": "Méga",
+        "legendary": "Légendaires"
+      },
+      "partySize": "groupe de {{count}}",
+      "soloTechniques": "{{count}} techniques solo"
     }
   }
 }
