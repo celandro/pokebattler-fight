@@ -1,115 +1,132 @@
 {
-  "title": "Settings",
+  "title": "সেটিংস",
   "form": {
-    "playerName": "Trainer Name",
-    "playerLevel": "Level",
-    "playerFaction": "Faction",
+    "playerName": "ট্রেনারের নাম",
+    "playerLevel": "লেভেল",
+    "playerFaction": "দল",
     "autoRaidParty": "Auto Raid Party",
-    "discordUsername": "Discord Username",
-    "language": "Language",
-    "title": "Global Raid Setup",
-    "subtitle": "Required player information",
-    "basics": "Basics",
-    "includeShadow": "Shadow",
-    "includeLegendary": "Legendary",
-    "includeMegas": "Megas",
-    "weather": "Weather",
-    "sort": "Sort",
+    "discordUsername": "Discord ব্যবহারকারী নাম",
+    "language": "ভাষা",
+    "title": "গ্লোবাল রেইড সেটআপ",
+    "subtitle": "খেলোয়াড়ের প্রয়োজনীয় তথ্য",
+    "basics": "মূল তথ্য",
+    "includeShadow": "শ্যাডো",
+    "includeLegendary": "লেজেন্ডারি",
+    "includeMegas": "মেগা",
+    "weather": "আবহাওয়া",
+    "sort": "সাজান",
     "karma": "Karma",
-    "coins": "Coins",
-    "numRemoteInvites": "Remote Invites",
-    "randomAssistants": "Additional Players",
-    "friendLevel": "Friendship",
-    "theme": "Theme",
+    "coins": "কয়েন",
+    "numRemoteInvites": "রিমোট ইনভাইট",
+    "randomAssistants": "অতিরিক্ত খেলোয়াড়",
+    "friendLevel": "বন্ধুত্ব",
+    "theme": "থিম",
     "themeOptions": {
-      "system": "System Default",
-      "light": "Light",
-      "dark": "Dark"
+      "system": "সিস্টেম ডিফল্ট",
+      "light": "লাইট",
+      "dark": "ডার্ক"
     },
     "themeWarnings": {
       "light": "",
       "dark": "",
-      "system": "Requires app restart"
+      "system": "অ্যাপ রিস্টার্ট দরকার"
     },
     "artStyleWarnings": {
-      "default": ""
+      "default": "",
+      "goldfish": "কিছু পোকেমনের জন্য স্টাইলাইজড আর্ট আছে"
     },
-    "disclaimerText": "Having issues linking? Email admin@pokebattler.com both of your Pokebattler user ids",
-    "raidCounterSettings": "Raid Counter Settings",
-    "pushNotificationSettings": "Push Notification Settings",
-    "friendCode": "Friend Code",
-    "discordConnect": "Pokebattler Raid Party Network includes raids that are coordinated using Discord. To join a Discord raid connect your Pokebattler account with a new or existing Discord account.",
-    "correctness": "Correct Trainer Name and Friend Code are required for smooth Raid Party coordination",
-    "friendCodeHint": "Paste your friend code here. It should be 12 digits, no spaces"
+    "disclaimerText": "লিঙ্ক করতে সমস্যা? আপনার দুটি Pokebattler ব্যবহারকারী id-ই admin@pokebattler.com-এ ইমেল করুন",
+    "raidCounterSettings": "রেইড কাউন্টার সেটিংস",
+    "pushNotificationSettings": "পুশ নোটিফিকেশন সেটিংস",
+    "friendCode": "ফ্রেন্ড কোড",
+    "discordConnect": "Pokebattler রেইড পার্টি নেটওয়ার্কে Discord দিয়ে সমন্বয় করা রেইডও আছে। Discord রেইডে যোগ দিতে আপনার Pokebattler অ্যাকাউন্টের সঙ্গে নতুন বা বিদ্যমান Discord অ্যাকাউন্ট যুক্ত করুন।",
+    "correctness": "রেইড পার্টি সমন্বয় মসৃণ রাখতে ট্রেনারের নাম ও ফ্রেন্ড কোড সঠিক হওয়া দরকার",
+    "friendCodeHint": "আপনার ফ্রেন্ড কোড এখানে পেস্ট করুন। এটি ১২ সংখ্যার হবে, কোনো ফাঁক ছাড়া",
+    "maxBattleRole": "ম্যাক্স ব্যাটল ভূমিকা",
+    "megaPokemon": "আপনার মেগা",
+    "megaAuto": "অটো (সেরা র‍্যাঙ্ক)",
+    "megaLevel": "মেগা লেভেল",
+    "artStyle": "পোকেমন আর্ট",
+    "artStyleOptions": {
+      "default": "ক্লাসিক",
+      "goldfish": "CaptGoldfish"
+    },
+    "hostNeedsFriendCode": "হোস্ট করতে আপনার ট্রেনারের নাম ও ফ্রেন্ড কোড লাগে: যোগ দেওয়া প্রত্যেকে আপনাকে ফ্রেন্ড ইনভাইট পাঠান।",
+    "backToHosting": "হোস্টিংয়ে ফিরুন"
   },
   "autoRaidPartyOptions": {
     "BATTLE_PARTY_POKEBOX": "Pokebox",
-    "BATTLE_PARTY_LEVEL_20": "Level 20",
-    "BATTLE_PARTY_LEVEL_25": "Level 25",
-    "BATTLE_PARTY_LEVEL_30": "Level 30",
-    "BATTLE_PARTY_LEVEL_35": "Level 35",
-    "BATTLE_PARTY_LEVEL_40": "Level 40",
-    "BATTLE_PARTY_LEVEL_45": "Level 45",
-    "BATTLE_PARTY_LEVEL_50": "Level 50"
+    "BATTLE_PARTY_LEVEL_20": "লেভেল ২০",
+    "BATTLE_PARTY_LEVEL_25": "লেভেল ২৫",
+    "BATTLE_PARTY_LEVEL_30": "লেভেল ৩০",
+    "BATTLE_PARTY_LEVEL_35": "লেভেল ৩৫",
+    "BATTLE_PARTY_LEVEL_40": "লেভেল ৪০",
+    "BATTLE_PARTY_LEVEL_45": "লেভেল ৪৫",
+    "BATTLE_PARTY_LEVEL_50": "লেভেল ৫০"
   },
   "updateSetting": {
-    "success": "User settings updated correctly",
+    "success": "ব্যবহারকারী সেটিংস ঠিকভাবে আপডেট হয়েছে",
     "errors": {
-      "updateSettingGeneral": "There was an error updating your settings",
-      "friendCodeLength": "Friend code must be exactly 12 numbers long",
-      "themeSaveFailed": "Failed to save theme preference"
+      "updateSettingGeneral": "আপনার সেটিংস আপডেট করতে ত্রুটি হয়েছে",
+      "friendCodeLength": "ফ্রেন্ড কোড ঠিক ১২টি সংখ্যার হতে হবে",
+      "themeSaveFailed": "থিম পছন্দ সংরক্ষণ করা যায়নি"
     },
-    "autoBattleParty": "Switching counters to your Pokebox"
+    "autoBattleParty": "কাউন্টার আপনার Pokebox-এ বদলানো হচ্ছে"
   },
   "notifications": {
     "groups": {
       "raidParty": {
-        "name": "Raid party",
-        "description": "Informs you of raids you are interested in"
+        "name": "রেইড পার্টি",
+        "description": "আপনার আগ্রহের রেইড সম্পর্কে জানায়"
       }
     },
     "channels": {
       "createParty": {
-        "name": "Create raid party",
-        "description": "Raid party creation by your friends."
+        "name": "রেইড পার্টি তৈরি",
+        "description": "আপনার বন্ধুদের রেইড পার্টি তৈরি।"
       },
       "updateParty": {
-        "name": "Update raid party",
-        "description": "Setting changes for your Raid Parties."
+        "name": "রেইড পার্টি আপডেট",
+        "description": "আপনার রেইড পার্টির সেটিং পরিবর্তন।"
       },
       "deleteParty": {
-        "name": "Cancel raid party",
-        "description": "Raid party cancelled."
+        "name": "রেইড পার্টি বাতিল",
+        "description": "রেইড পার্টি বাতিল হয়েছে।"
       },
       "addUser": {
-        "name": "User joined party",
-        "description": "User joined  your raid party."
+        "name": "ব্যবহারকারী পার্টিতে যোগ দিয়েছেন",
+        "description": "একজন ব্যবহারকারী আপনার রেইড পার্টিতে যোগ দিয়েছেন।"
       },
       "removeUser": {
-        "name": "User left party",
-        "description": "User left your raid party."
+        "name": "ব্যবহারকারী পার্টি ছেড়েছেন",
+        "description": "একজন ব্যবহারকারী আপনার রেইড পার্টি ছেড়েছেন।"
       },
       "updateUser": {
-        "name": "User updated party",
-        "description": "User in your party updated their settings."
+        "name": "ব্যবহারকারী পার্টি আপডেট করেছেন",
+        "description": "আপনার পার্টির একজন ব্যবহারকারী তাঁর সেটিংস আপডেট করেছেন।"
       },
       "kickedUser": {
-        "name": "Kicked User",
-        "description": "User was kicked from party."
+        "name": "বের করা ব্যবহারকারী",
+        "description": "ব্যবহারকারীকে পার্টি থেকে বের করা হয়েছে।"
       },
       "raidInvitingNow": {
-        "name": "Raid Inviting",
-        "description": "Raid invites going out now"
+        "name": "রেইড আমন্ত্রণ",
+        "description": "এখন রেইড আমন্ত্রণ যাচ্ছে"
       },
       "raidStartingNow": {
-        "name": "Raid Starting",
-        "description": "Raid starting now"
+        "name": "রেইড শুরু",
+        "description": "রেইড এখন শুরু হচ্ছে"
+      },
+      "raidMarket": {
+        "name": "রেইডের চাহিদা ও জোগান",
+        "description": "যেসব বসের হোস্ট দরকার, আপনি যেসব রেইডের খবর চেয়েছিলেন এবং রেইড বাজারের অন্যান্য আপডেট।"
       }
     },
     "liveStatus": {
       "name": "লাইভ রেইডের অবস্থা",
       "description": "লক স্ক্রিন ও Dynamic Island-এ আপনার রেইড পার্টির অগ্রগতি দেখায়।"
-    }
+    },
+    "pausedOffline": "রেইড পেজে আপনি অফলাইন থাকায় বন্ধ আছে — রেইড নোটিফিকেশন আবার চালু করতে সেখানে টগলটি বদলান।"
   },
   "simulationSettings": {
     "title": "সিমুলেশন সেটিংস",
@@ -218,5 +235,45 @@
       "partySize": "{{count}} জনের পার্টি",
       "soloTechniques": "{{count}}টি একক কৌশল"
     }
+  },
+  "megaLevelOptions": {
+    "1": "লেভেল ১",
+    "2": "লেভেল ২",
+    "3": "লেভেল ৩",
+    "4": "লেভেল ৪"
+  },
+  "maxBattleRoleOptions": {
+    "ANY": "যেকোনো",
+    "DPS": "আক্রমণকারী (DPS)",
+    "TANK": "শিল্ডার",
+    "HEALER": "হিলার"
+  },
+  "adventureEffects": {
+    "title": "অ্যাডভেঞ্চার ইফেক্ট",
+    "BEHEMOTH_BLADE": {
+      "label": "Behemoth Blade (Crowned Zacian)",
+      "description": "রেইডে +১০% ক্ষতি, ম্যাক্স ব্যাটলে +৫%"
+    },
+    "BEHEMOTH_BASH": {
+      "label": "Behemoth Bash (Crowned Zamazenta)",
+      "description": "রেইডে +১০% ডিফেন্স, ম্যাক্স ব্যাটলে +৫%"
+    }
+  },
+  "betaProgram": {
+    "title": "বিটা প্রোগ্রাম",
+    "useBetaServers": "বিটা সার্ভার ব্যবহার করুন",
+    "hosts": "এখন {{api}} ও {{auth}} ব্যবহার হচ্ছে",
+    "warning": "বিটা সার্ভারে নতুন ফিচার আগে আসে, তবে তা ধীর, ভুল বা অফলাইন হতে পারে। কিছু ভাঙা মনে হলে প্রোডাকশনে ফিরে যান।",
+    "restartRequired": "এই পরিবর্তন প্রয়োগ করতে অ্যাপ রিস্টার্ট করুন।",
+    "join": {
+      "title": "অ্যাপ বিটাতে যোগ দিন",
+      "description": "বিটা অ্যাপ বিল্ড স্টোর রিলিজের কয়েক দিন বা সপ্তাহ আগে আসে। এটি ওপরের সার্ভার সুইচ থেকে আলাদা।",
+      "ios": "iPhone / iPad — TestFlight",
+      "iosInstructions": "App Store থেকে Apple-এর বিনামূল্যের TestFlight অ্যাপ ইনস্টল করুন, তারপর নিচের আমন্ত্রণ খুলে Accept, তারপর Install-এ ট্যাপ করুন। নতুন বিটা বিল্ড তৈরি হলে TestFlight আপনাকে জানাবে।",
+      "android": "Android — Google Play",
+      "androidInstructions": "Pokebattler-এ যে অ্যাকাউন্ট ব্যবহার করেন সেটি দিয়ে Google Play-তে সাইন ইন থাকা অবস্থায় নিচের আমন্ত্রণ খুলুন, Become a tester-এ ট্যাপ করুন, তারপর Play Store থেকে Pokebattler আপডেট করুন। এরপর Play আপনাকে স্বয়ংক্রিয়ভাবে বিটা বিল্ডে রাখবে।",
+      "link": "আমন্ত্রণ খুলুন"
+    },
+    "unreachable": "বিটা সার্ভারে পৌঁছানো যায়নি, তাই এই সেশন প্রোডাকশন ব্যবহার করছে। প্রোডাকশনে থাকতে সুইচটি বন্ধ করুন।"
   }
 }

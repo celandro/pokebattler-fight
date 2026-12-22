@@ -1,154 +1,307 @@
 {
-  "title": "Gym Battle Simulator",
+  "title": "ตัวจำลองการต่อสู้ในยิม",
   "meta": {
-    "description": "Pokebattler Gym Simulator gives the World's #1 most accurate results for gym battles including weather bonuses and second by second analysis.",
+    "description": "ตัวจำลองยิมของ Pokebattler ให้ผลการต่อสู้ในยิมที่แม่นยำเป็นอันดับ 1 ของโลก รวมโบนัสสภาพอากาศและการวิเคราะห์แบบวินาทีต่อวินาที",
     "image": "https://static.pokebattler.com/images/og_gym_simulator.jpg"
   },
-  "raidBattlePartyTitle": "Raid Battle Party Simulator",
+  "raidBattlePartyTitle": "ตัวจำลองทีมต่อสู้เรด",
   "raid": {
-    "title": "Raid Simulator",
+    "title": "ตัวจำลองเรด",
     "meta": {
-      "description": "Pokebattler Raid Simulator is the World's #1 most accurate. Get results for up to 20 battle parties, friends bonuses and weather bonuses.",
+      "description": "ตัวจำลองเรดของ Pokebattler แม่นยำเป็นอันดับ 1 ของโลก ดูผลได้สูงสุด 20 ทีมต่อสู้ พร้อมโบนัสเพื่อนและโบนัสสภาพอากาศ",
       "image": "https://static.pokebattler.com/images/og_raid_simulator.jpg"
     }
   },
   "pvp": {
-    "title": "PvP Simulator",
+    "title": "ตัวจำลอง PvP",
     "meta": {
-      "description": "Pokebattler PvP Simulator lets you battle your friends Pokemon to see how comes out on top with the World's #1 Most accurate simulator.",
+      "description": "ตัวจำลอง PvP ของ Pokebattler ให้คุณสู้กับโปเกมอนของเพื่อนเพื่อดูว่าใครจะชนะ ด้วยตัวจำลองที่แม่นยำเป็นอันดับ 1 ของโลก",
       "image": "https://static.pokebattler.com/images/og_pvp_simulator.jpg"
     }
   },
-  "recommended": "Recommended",
-  "startButton": "Battle",
-  "attacker": "Attacker",
-  "attackerPlaceHolder": "Choose $t(attacker)",
-  "defender": "Defender",
-  "defenderPlaceHolder": "Choose $t(defender)",
+  "recommended": "แนะนำ",
+  "startButton": "ต่อสู้",
+  "attacker": "ฝ่ายโจมตี",
+  "attackerPlaceHolder": "เลือก$t(attacker)",
+  "defender": "ฝ่ายป้องกัน",
+  "defenderPlaceHolder": "เลือก$t(defender)",
   "pokemonListTypes": {
-    "pokebox": "My Pokebox",
-    "all": "All Pokemon"
+    "pokebox": "Pokebox ของฉัน",
+    "all": "โปเกมอนทั้งหมด"
   },
   "relatedBattles": {
-    "title": "Related Battles",
-    "description": "Choose the parameter you wish to change below and click the link to rerun the current simulation with the new parameter. Results are changed immediately.",
-    "modify": "Modify",
-    "switch": "Switch to modify {{type}}",
-    "parameterTitle": "Change Parameter"
+    "title": "การต่อสู้ที่เกี่ยวข้อง",
+    "description": "เลือกค่าที่ต้องการเปลี่ยนด้านล่าง แล้วคลิกลิงก์เพื่อรันการจำลองปัจจุบันใหม่ด้วยค่าใหม่ ผลลัพธ์จะเปลี่ยนทันที",
+    "modify": "แก้ไข",
+    "switch": "สลับไปแก้ไข {{type}}",
+    "parameterTitle": "เปลี่ยนค่า"
   },
   "results": {
     "title": {
-      "base": "Battle Result: You",
-      "win": "$t(results.title.base) win!",
-      "lose": "$t(results.title.base) lose!"
+      "base": "ผลการต่อสู้: คุณ",
+      "win": "$t(results.title.base)ชนะ!",
+      "lose": "$t(results.title.base)แพ้!"
     },
-    "about": "About this Battle",
-    "description": "A level {{attacker.level}} {{attacker.name}} with {{attacker.cp}} CP {{result}} a level {{defender.level}} {{defender.name}} with {{defender.cp}} CP in this battle simulation. The attacking {{attacker.name}} was using {{attacker.quickMove}} as its quick and {{attacker.specialMove}} as its special move. The defending {{defender.name}} was using {{defender.quickMove}} as its quick and {{defender.specialMove}} as its special move. The combat simulation was run with the {{strategies.attack}} attack strategy using {{strategies.dodge}} based on the {{strategies.defense}} simulation type with {{weatherCondition}} weather. $t(common:simulation, {'count': {{numSims}}}) performed to generate this battle result.",
+    "about": "เกี่ยวกับการต่อสู้นี้",
+    "description": "{{attacker.name}} เลเวล {{attacker.level}} ที่มี {{attacker.cp}} CP {{result}} {{defender.name}} เลเวล {{defender.level}} ที่มี {{defender.cp}} CP ในการจำลองการต่อสู้นี้ {{attacker.name}} ฝ่ายโจมตีใช้ {{attacker.quickMove}} เป็นท่าโจมตีปกติ และ {{attacker.specialMove}} เป็นท่าชาร์จ {{defender.name}} ฝ่ายป้องกันใช้ {{defender.quickMove}} เป็นท่าโจมตีปกติ และ {{defender.specialMove}} เป็นท่าชาร์จ การจำลองใช้รูปแบบการโจมตี {{strategies.attack}} การหลบ {{strategies.dodge}} ตามประเภทการจำลอง {{strategies.defense}} ในสภาพอากาศ {{weatherCondition}} $t(common:simulation, {'count': {{numSims}}}) ทำขึ้นเพื่อสร้างผลการต่อสู้นี้",
     "gym": {
-      "title": "{{attacker.name}} vs. {{defender.name}} Battle Simulation",
+      "title": "การจำลองการต่อสู้ {{attacker.name}} ปะทะ {{defender.name}}",
       "meta": {
-        "description": "Gym battle results for {{attacker.name}} with {{attacker.quickMove}} and {{attacker.specialMove}} vs. {{defender.name}} with {{defender.quickMove}} and {{defender.specialMove}}",
+        "description": "ผลการต่อสู้ในยิมของ {{attacker.name}} ที่ใช้ {{attacker.quickMove}} และ {{attacker.specialMove}} ปะทะ {{defender.name}} ที่ใช้ {{defender.quickMove}} และ {{defender.specialMove}}",
         "image": "https://static.pokebattler.com/gym/{{attacker.id}}/{{defender.id}}.png"
       }
     },
     "explore": {
-      "title": "Explore this result",
-      "subtitle": "Click to load your breakdown",
-      "select": "Chart Type",
+      "title": "สำรวจผลนี้",
+      "subtitle": "คลิกเพื่อโหลดรายละเอียดแยกส่วน",
+      "select": "ประเภทกราฟ",
       "columns": {
         "attackerId": "Id",
-        "attackerGroup": "Group",
-        "attackerOrder": "Order",
-        "battlePartyUserId": "User",
-        "battlePartyTrainer": "Trainer",
-        "combatTime": "Combat Time",
-        "currentTime": "Current Time",
-        "damageDealt": "Damage Out",
-        "damageReceived": "Damage In",
-        "energy": "Energy",
-        "move": "Move",
-        "moveType": "Move Type",
-        "attacker": "Attacker",
-        "defender": "Defender",
-        "actor": "Actor"
+        "attackerGroup": "กลุ่ม",
+        "attackerOrder": "ลำดับ",
+        "battlePartyUserId": "ผู้ใช้",
+        "battlePartyTrainer": "เทรนเนอร์",
+        "combatTime": "เวลาต่อสู้",
+        "currentTime": "เวลาปัจจุบัน",
+        "damageDealt": "ดาเมจที่ทำ",
+        "damageReceived": "ดาเมจที่รับ",
+        "energy": "พลังงาน",
+        "move": "ท่า",
+        "moveType": "ประเภทท่า",
+        "attacker": "ฝ่ายโจมตี",
+        "defender": "ฝ่ายป้องกัน",
+        "actor": "ผู้กระทำ"
       },
       "pivotTypes": {
         "damageByTrainer": {
-          "title": "Damage by Trainer",
-          "description": "Damage output by each trainer is shown here."
+          "title": "ดาเมจแยกตามเทรนเนอร์",
+          "description": "แสดงดาเมจที่เทรนเนอร์แต่ละคนทำได้ที่นี่"
         },
         "damageByPokemon": {
-          "title": "Damage by Pokemon",
-          "description": "Damage output for each of your Pokemon is shown here."
+          "title": "ดาเมจแยกตามโปเกมอน",
+          "description": "แสดงดาเมจที่โปเกมอนแต่ละตัวของคุณทำได้ที่นี่"
         },
         "dpsByPokemon": {
-          "title": "DPS by Pokemon",
-          "description": "DPS for each of your Pokemon is shown here."
+          "title": "DPS แยกตามโปเกมอน",
+          "description": "แสดง DPS ของโปเกมอนแต่ละตัวของคุณที่นี่"
         },
         "damageByGroup": {
-          "title": "Damage by Group",
-          "description": "Damage output for each Group by Pokemon is shown."
+          "title": "ดาเมจแยกตามกลุ่ม",
+          "description": "แสดงดาเมจของแต่ละกลุ่มแยกตามโปเกมอน"
         },
         "custom": {
-          "title": "Custom Analysis",
-          "description": "You can perform advanced analysis here! This works best on desktop or in landscape mode."
+          "title": "วิเคราะห์แบบกำหนดเอง",
+          "description": "คุณวิเคราะห์ขั้นสูงได้ที่นี่! ใช้งานได้ดีที่สุดบนเดสก์ท็อปหรือในโหมดแนวนอน"
         }
       }
     },
     "battleParty": {
-      "title": "{{attacker.name}} vs. {{defender.name}} Raid Simulation",
+      "title": "การจำลองเรด {{attacker.name}} ปะทะ {{defender.name}}",
       "meta": {
-        "description": "Raid simulator results for {{attacker.name}} vs. {{defender.name}} with {{defender.quickMove}} and {{defender.specialMove}}",
+        "description": "ผลตัวจำลองเรดของ {{attacker.name}} ปะทะ {{defender.name}} ที่ใช้ {{defender.quickMove}} และ {{defender.specialMove}}",
         "image": "https://static.pokebattler.com/images/og_raid_simulator.jpg"
       },
-      "description": "User {{attacker.userId}} with battle party {{attacker.battlePartyId}} {{result}} a {{defender.tier}} {{defender.name}} with {{defender.cp}} CP in this battle simulation.  The combat simulation was run with the {{strategies.attack}} attack strategy using {{strategies.dodge}} based on the {{strategies.defense}} simulation type with {{weatherCondition}} weather. $t(common:simulation, {'count': {{numSims}}}) performed to generate this battle result."
+      "description": "ผู้ใช้ {{attacker.userId}} กับทีมต่อสู้ {{attacker.battlePartyId}} {{result}} {{defender.name}} {{defender.tier}} ที่มี {{defender.cp}} CP ในการจำลองการต่อสู้นี้  การจำลองใช้รูปแบบการโจมตี {{strategies.attack}} การหลบ {{strategies.dodge}} ตามประเภทการจำลอง {{strategies.defense}} ในสภาพอากาศ {{weatherCondition}} $t(common:simulation, {'count': {{numSims}}}) ทำขึ้นเพื่อสร้างผลการต่อสู้นี้"
     },
     "pvp": {
-      "title": "{{attacker.name}} vs. {{defender.name}} PvP Simulation",
+      "title": "การจำลอง PvP {{attacker.name}} ปะทะ {{defender.name}}",
       "meta": {
-        "description": "PvP simulator results for {{attacker.name}} vs. {{defender.name}}",
+        "description": "ผลตัวจำลอง PvP ของ {{attacker.name}} ปะทะ {{defender.name}}",
         "image": "https://static.pokebattler.com/images/og_pvp_simulator.jpg"
       },
-      "description": "User {{attacker.userId}} with battle party {{attacker.battlePartyId}} {{result}} user {{defender.userId}} with battle party {{defender.battlePartyId}} in this battle simulation.  The combat simulation was run with the {{strategies.attack}} attack strategy using {{strategies.dodge}} versus the {{strategies.defense}} attack strategy using {{strategies.defenseDodge}} with {{weatherCondition}} weather. $t(common:simulation, {'count': {{numSims}}}) performed to generate this battle result.",
-      "descriptionShields": "User {{attacker.userId}} with battle party {{attacker.battlePartyId}} {{result}} user {{defender.userId}} with battle party {{defender.battlePartyId}} in this battle simulation.  The combat simulation was run with the {{strategies.attack}} attack strategy using {{strategies.shield}} versus the {{strategies.defense}} attack strategy using {{strategies.defenseShield}}. $t(common:simulation, {'count': {{numSims}}}) performed to generate this battle result."
+      "description": "ผู้ใช้ {{attacker.userId}} กับทีมต่อสู้ {{attacker.battlePartyId}} {{result}} ผู้ใช้ {{defender.userId}} กับทีมต่อสู้ {{defender.battlePartyId}} ในการจำลองการต่อสู้นี้  การจำลองใช้รูปแบบการโจมตี {{strategies.attack}} พร้อมการหลบ {{strategies.dodge}} ปะทะรูปแบบการโจมตี {{strategies.defense}} พร้อมการหลบ {{strategies.defenseDodge}} ในสภาพอากาศ {{weatherCondition}} $t(common:simulation, {'count': {{numSims}}}) ทำขึ้นเพื่อสร้างผลการต่อสู้นี้",
+      "descriptionShields": "ผู้ใช้ {{attacker.userId}} กับทีมต่อสู้ {{attacker.battlePartyId}} {{result}} ผู้ใช้ {{defender.userId}} กับทีมต่อสู้ {{defender.battlePartyId}} ในการจำลองการต่อสู้นี้  การจำลองใช้รูปแบบการโจมตี {{strategies.attack}} พร้อมการใช้โล่ {{strategies.shield}} ปะทะรูปแบบการโจมตี {{strategies.defense}} พร้อมการใช้โล่ {{strategies.defenseShield}} $t(common:simulation, {'count': {{numSims}}}) ทำขึ้นเพื่อสร้างผลการต่อสู้นี้"
     },
     "help": {
-      "text": "You can find out more about the way that these simulations are calculated by looking at the {{helpLink}}. References to the Pokemon Go combat research can be found in the {{aboutLink}}.",
+      "text": "ดูวิธีคำนวณการจำลองเหล่านี้เพิ่มเติมได้ที่ {{helpLink}} ส่วนข้อมูลอ้างอิงงานวิจัยการต่อสู้ของ Pokemon Go อยู่ใน {{aboutLink}}",
       "links": {
-        "repo": "project site"
+        "repo": "เว็บไซต์โปรเจกต์"
       }
     },
     "result": {
-      "win": "defeats",
-      "lose": "is defeated by"
+      "win": "เอาชนะ",
+      "lose": "พ่ายแพ้ต่อ"
     },
     "assistants": {
-      "title": "Extra Trainers Feature",
-      "both": "The results below include {{numExplicit}} additional trainers and {{numRandom}} random level additional battle parties level 30-40.  This is intended to simulate a realistic raid combat outcome with multiple trainers. The win% above shows the chance to win before your battle party faints if you have these additional people helping you. Often rejoining in this scenario will allow you to win. The power, time to win, potions and overall rating are all based on what your own battle party of 6 can do and does not include the other battle parties. This page will eventually show much more information - only the combat log is complete at this time. There is also be a better interface for selecting how many trainers and additional battle parties helping you on the ",
-      "explicit": "The results below include {{numExplicit}} additional trainers.  This is intended to simulate a realistic actual combat scenario.  The win% above shows the chance to win before your battle party faints if you have these additional people helping you. Often rejoining in this scenario will make you win. The power, time to win, potions and overall rating are all based on what your entire battle party of 6 can do. This page will eventually show much more information only the combat log is complete at this time. There is also be a better UI for selecting how many and which battle parties are helping you on the",
-      "random": "The results below include {{numRandom}} random additional battle parties between levels 30-40. This is intended to simulate a realistic raid combat outcome with multiple trainers. The win% above shows the chance to win before your battle party faints if you have these additional people helping you. Often rejoining in this scenario will allow you to win. The power, time to win, potions and overall rating are all based on what your own battle party of 6 can do and does not include the other battle parties. This page will eventually show much more information - only the combat log is complete at this time. ",
-      "link": "raid simulation page.",
-      "name": "Assistant"
+      "title": "ฟีเจอร์เทรนเนอร์เพิ่มเติม",
+      "both": "ผลด้านล่างรวมเทรนเนอร์เพิ่มเติม {{numExplicit}} คน และทีมต่อสู้สุ่มเพิ่มเติม {{numRandom}} ทีม เลเวล 30-40  เพื่อจำลองผลการตีเรดที่สมจริงโดยมีเทรนเนอร์หลายคน % ชนะด้านบนคือโอกาสชนะก่อนที่ทีมต่อสู้ของคุณจะหมดสภาพ ถ้ามีคนเหล่านี้ช่วยคุณ หลายครั้งการกลับเข้าสู้ในสถานการณ์นี้จะทำให้คุณชนะได้ ค่าพลัง เวลาที่ใช้ชนะ โพชั่น และคะแนนรวม คิดจากสิ่งที่ทีม 6 ตัวของคุณเองทำได้ทั้งหมด ไม่รวมทีมอื่น ในอนาคตหน้านี้จะแสดงข้อมูลมากขึ้นอีกมาก ตอนนี้มีเพียงบันทึกการต่อสู้ที่ครบถ้วน และจะมีหน้าจอที่ดีกว่าสำหรับเลือกจำนวนเทรนเนอร์และทีมที่ช่วยคุณใน ",
+      "explicit": "ผลด้านล่างรวมเทรนเนอร์เพิ่มเติม {{numExplicit}} คน  เพื่อจำลองสถานการณ์การต่อสู้จริงที่สมจริง  % ชนะด้านบนคือโอกาสชนะก่อนที่ทีมต่อสู้ของคุณจะหมดสภาพ ถ้ามีคนเหล่านี้ช่วยคุณ หลายครั้งการกลับเข้าสู้ในสถานการณ์นี้จะทำให้คุณชนะ ค่าพลัง เวลาที่ใช้ชนะ โพชั่น และคะแนนรวม คิดจากสิ่งที่ทีม 6 ตัวทั้งทีมของคุณทำได้ ในอนาคตหน้านี้จะแสดงข้อมูลมากขึ้นอีกมาก ตอนนี้มีเพียงบันทึกการต่อสู้ที่ครบถ้วน และจะมีหน้าจอที่ดีกว่าสำหรับเลือกจำนวนและทีมต่อสู้ที่ช่วยคุณใน",
+      "random": "ผลด้านล่างรวมทีมต่อสู้สุ่มเพิ่มเติม {{numRandom}} ทีม เลเวลระหว่าง 30-40 เพื่อจำลองผลการตีเรดที่สมจริงโดยมีเทรนเนอร์หลายคน % ชนะด้านบนคือโอกาสชนะก่อนที่ทีมต่อสู้ของคุณจะหมดสภาพ ถ้ามีคนเหล่านี้ช่วยคุณ หลายครั้งการกลับเข้าสู้ในสถานการณ์นี้จะทำให้คุณชนะได้ ค่าพลัง เวลาที่ใช้ชนะ โพชั่น และคะแนนรวม คิดจากสิ่งที่ทีม 6 ตัวของคุณเองทำได้ทั้งหมด ไม่รวมทีมอื่น ในอนาคตหน้านี้จะแสดงข้อมูลมากขึ้นอีกมาก ตอนนี้มีเพียงบันทึกการต่อสู้ที่ครบถ้วน ",
+      "link": "หน้าจำลองเรด",
+      "name": "ผู้ช่วย"
     },
-    "logTitle": "Combat Log"
+    "logTitle": "บันทึกการต่อสู้"
   },
-  "runAgain": "Run this random simulation again",
-  "runSolo": "Run as solo attempt",
-  "addBattleParty": "Save this battle party",
+  "runAgain": "รันการจำลองแบบสุ่มนี้อีกครั้ง",
+  "runSolo": "รันแบบลองตีคนเดียว",
+  "addBattleParty": "บันทึกทีมต่อสู้นี้",
   "maxSim": {
     "meta": {
-      "image": "https://static.pokebattler.com/images/og_raid_counters.jpg"
+      "image": "https://static.pokebattler.com/images/og_raid_counters.jpg",
+      "description": "จำลองแม็กซ์แบทเทิลใน Pokemon Go ด้วยทีมต่อสู้ของคุณเอง ค่าสถานะบอสที่กำหนดเอง ตัวฟื้นฟู และตัวกางโล่"
     },
     "slotRole": {
-      "none": "-"
-    }
+      "none": "-",
+      "title": "บทบาท"
+    },
+    "title": "ตัวจำลองแม็กซ์แบทเทิล",
+    "description": "จำลองแม็กซ์แบทเทิลเต็มรูปแบบ เลือกบอสไดแม็กซ์หรือเคียวไดแม็กซ์ (หรือกำหนดค่าสถานะบอสเองทั้งหมด) เลือกทีมต่อสู้ของคุณ แล้วดูบันทึกการต่อสู้ทั้งหมด รวมการฟื้นฟูและโล่ในแม็กซ์เฟส แชร์ URL หน้าผลลัพธ์เพื่อแชร์การจำลองเดียวกันนี้ได้",
+    "boss": {
+      "title": "บอสแม็กซ์",
+      "custom": "กำหนดค่าสถานะบอสเอง",
+      "customHp": "HP บอสกำหนดเอง",
+      "customCpm": "CPM บอสกำหนดเอง",
+      "customAtkMult": "ตัวคูณการโจมตีกำหนดเอง",
+      "customEnergyGainMult": "ตัวคูณการได้พลังงานกำหนดเอง"
+    },
+    "players": "ผู้เล่น",
+    "healers": "ผู้ช่วยฟื้นฟู",
+    "shielders": "ผู้ช่วยกางโล่",
+    "maxStrategy": {
+      "title": "กลยุทธ์ท่าแม็กซ์",
+      "POWER_ONLY": "แม็กซ์แอทแทคอย่างเดียว",
+      "HEAL_ONLY": "แม็กซ์สปิริตอย่างเดียว",
+      "SHIELD_ONLY": "แม็กซ์การ์ดอย่างเดียว",
+      "MAX_POWER_NONE": "ไม่ใช้ท่าแม็กซ์"
+    },
+    "picker": {
+      "role": "บทบาทของช่องนี้",
+      "sortedBy": "เรียง{{role}}ที่ดีที่สุดสำหรับบอสนี้ก่อน แล้วเรียงตาม CP",
+      "sortedByCp": "เรียงตาม CP (ไม่มีอันดับ)",
+      "loadingRanking": "กำลังโหลดอันดับ... (ระหว่างนี้เรียงตาม CP)",
+      "notDynamax": "ไดแม็กซ์ไม่ได้ - ใช้ในแม็กซ์แบทเทิลไม่ได้",
+      "unavailable": "ใช้ไม่ได้"
+    },
+    "party": {
+      "title": "ทีมต่อสู้ของคุณ"
+    },
+    "results": {
+      "description": "การจำลองแม็กซ์แบทเทิลกับ {{defender.name}} นี้คำนวณจากการจำลองการต่อสู้เต็มรูปแบบ {{numSims}} ครั้งโดยตัวจำลองของ Pokebattler รวมท่าโจมตี ฟื้นฟู และโล่ในแม็กซ์เฟส"
+    },
+    "edit": "แก้ไขการจำลอง",
+    "error": "จำลองไม่สำเร็จ โปรดตรวจสอบข้อมูลที่กรอกแล้วลองอีกครั้ง"
   },
   "soloAttempts": {
     "attempts": {
-      "unknownSpare": "-"
+      "unknownSpare": "-",
+      "seed": "ซีด",
+      "result": "ผล",
+      "margin": "ส่วนต่าง",
+      "deaths": "หมดสภาพ",
+      "win": "ชนะ",
+      "loss": "แพ้",
+      "spare": "เหลือ {{seconds}} วิ",
+      "hpLeft": "HP เหลือ {{percent}}",
+      "showing": "แสดง {{shown}} ครั้งแรกจากทั้งหมด {{total}} ครั้ง"
+    },
+    "title": "การลองตีคนเดียว",
+    "description": "การต่อสู้เดียวกันที่รันหลายครั้ง การลองแต่ละครั้งคือเรดแยกกัน กราฟแสดงว่าแต่ละครั้งเข้าใกล้แค่ไหน และเปิดครั้งไหนก็ได้เป็นบันทึกการต่อสู้เต็ม",
+    "attemptsLabel": "จำนวนครั้งที่ลอง",
+    "loading": "กำลังรันการลอง...",
+    "failed": "ตอนนี้รันการลองไม่ได้ ลองเปลี่ยนจำนวนครั้งหรือลองอีกครั้ง",
+    "clickHint": "คลิกแท่งหรือแถวเพื่อเปิดการลองครั้งนั้นเป็นการต่อสู้เดียวพร้อมบันทึกการต่อสู้ทั้งหมด",
+    "notSolo": "การลองตีคนเดียวจะแสดงสำหรับเรดคนเดียวเท่านั้น คือเทรนเนอร์คนเดียวไม่มีผู้เล่นอื่นช่วย การต่อสู้นี้มีเทรนเนอร์คนอื่นด้วย",
+    "runSolo": "รันการต่อสู้นี้แบบคนเดียว",
+    "headline": {
+      "winRatio": "โอกาสชนะในการลองหนึ่งครั้ง",
+      "withinFive": "โอกาสชนะภายใน 5 ครั้ง",
+      "winsLosses": "ชนะ / แพ้",
+      "attempts": "จำนวนครั้งที่จำลอง"
+    },
+    "chart": {
+      "axis": "แพ้: HP บอสที่เหลือเมื่อหมดเวลา ชนะ: จำนวนวินาทีที่เหลือ",
+      "axisNoSpare": "แพ้: HP บอสที่เหลือเมื่อหมดเวลา การชนะแสดงเป็นแท่งเดียว - ผลนี้ไม่ได้รายงานเวลาของเรด",
+      "lossBin": "HP เหลือ {{from}}-{{to}}%",
+      "winBin": "เหลือเวลา {{from}}-{{to}} วิ",
+      "winsAll": "ชนะ",
+      "tooltip": "ลอง {{attempts}} ครั้ง - ซีด {{seeds}}",
+      "moreSeeds": "{{seeds}} และอีก {{extra}}",
+      "empty": "ยังไม่มีการลอง"
+    },
+    "slots": {
+      "slot": "ช่อง",
+      "pokemon": "โปเกมอน",
+      "damage": "ดาเมจรวม",
+      "alive": "วินาทีที่รอด",
+      "chargeMoves": "ท่าชาร์จ",
+      "deaths": "หมดสภาพ"
     }
   },
   "soloTechniques": {
-    "summaryOn": "{{count}} on"
+    "summaryOn": "{{count}} on",
+    "title": "เทคนิคเรดคนเดียวขั้นสูง",
+    "description": "เทคนิคที่ต้องทำเองจากอภิธานศัพท์ของ Solo Raid Archive ติ๊กเฉพาะเทคนิคที่คุณจะใช้จริง แล้วการต่อสู้จะจำลองใหม่พร้อมเทคนิคเหล่านั้น ลิงก์จะเก็บตัวเลือกของคุณไว้ จึงแชร์ได้ ค่าเริ่มต้นคือปิดทั้งหมด",
+    "subscribersOnly": "เทคนิคเรดคนเดียวเป็นฟีเจอร์สำหรับสมาชิก สมัครสมาชิกเพื่อเปิดใช้",
+    "archiveLink": "คลังเรดคนเดียว",
+    "archiveDescription": "อธิบายทุกเทคนิค พร้อมคลิปตัวอย่าง",
+    "learnMore": "ดูเพิ่มเติม",
+    "clearAll": "ปิดทั้งหมด",
+    "summaryOff": "ปิดทั้งหมด: การจำลองมาตรฐาน",
+    "notSimulated": {
+      "title": "มีในคลังด้วย แต่ยังจำลองไม่ได้",
+      "description": "ตัวจำลองยังไม่รองรับเทคนิคเหล่านี้ จึงเปิดใช้ไม่ได้"
+    },
+    "types": {
+      "CATCH_TANK": {
+        "label": "แทงก์รับท่า",
+        "description": "สลับแทงก์เข้ามารับท่าชาร์จแรงของบอส แล้วสวนกลับด้วยท่าชาร์จจากพลังงานที่ได้"
+      },
+      "CLEAN_EXIT": {
+        "label": "ออกแบบเนียน",
+        "description": "ออกแล้วกลับเข้าล็อบบี้ระหว่างแอนิเมชันท่าชาร์จของบอส โดยไม่เสียพลังงานหรือเวลา"
+      },
+      "HOT_SWAP": {
+        "label": "สลับด่วน",
+        "description": "สลับไปตัวโจมตีถัดไปทันทีที่ตัวปัจจุบันไม่มีทางถึงท่าชาร์จอีกครั้ง"
+      },
+      "HOTSWAP_CHAIN": {
+        "label": "สลับด่วนต่อเนื่อง",
+        "description": "รับท่าด้วยตัวโจมตีตัวหนึ่งแล้วต่อไปตัวถัดไปทันที เมื่อบอสใช้ท่าชาร์จติดๆ กัน"
+      },
+      "CHARGE_MOVE_BUFFER": {
+        "label": "บัฟเฟอร์ท่าชาร์จ",
+        "description": "บัฟเฟอร์ท่าชาร์จขณะสลับ เพื่อให้ตัวโจมตีที่เข้ามาปล่อยทันที"
+      },
+      "TRAILING_CATCH_TANK": {
+        "label": "แทงก์รับท่าตามหลัง",
+        "description": "โปเกมอนตัวที่ 6 ที่ใช้ท่าใช้พลังงานน้อย เก็บไว้รับท่าชาร์จที่ตามมาก่อนกลับเข้าสู้"
+      },
+      "DOUBLE_CATCH_TANK": {
+        "label": "แทงก์รับท่าสองครั้ง",
+        "description": "แทงก์ตัวเดียวรับท่าชาร์จสองครั้งจากการสลับคนละรอบ แล้วปล่อยท่าชาร์จหนักหนึ่งครั้ง"
+      },
+      "SUBSTITUTE": {
+        "label": "ตัวสำรอง",
+        "description": "ตั้งแต่รอบที่ 2 ตัวโจมตีหลักอยู่ช่องที่ 2 คุณจะไม่กลับเข้าสู้ไปเจอท่าชาร์จที่ปิดชีพ"
+      },
+      "TICK_PERFECT_CAST": {
+        "label": "ปล่อยตรงจังหวะติ๊ก",
+        "description": "กะจังหวะแตะท่าโจมตีปกติครั้งสุดท้ายก่อนปล่อย เพื่อให้ท่าชาร์จเลี่ยงความหน่วงในการคิดพลังงาน"
+      },
+      "REJOIN": {
+        "label": "กลับเข้าสู้",
+        "description": "กลับเข้าสู้ใน 6.5-7 วินาที โดยใช้แค่โพชั่นเพื่อกลับมาอย่างรวดเร็ว"
+      },
+      "EXECUTE": {
+        "label": "ปิดฉาก",
+        "description": "จัดการบอสด้วยท่าชาร์จที่แอนิเมชันสั้นหรือใช้พลังงานน้อย"
+      },
+      "COMBO_CHARGE_MOVE": {
+        "label": "คอมโบท่าชาร์จ",
+        "description": "ปล่อยท่าชาร์จเล็กเมื่อท่าชาร์จของบอสที่กำลังมาจะทำให้พลังงานคุณล้น"
+      },
+      "ADVANCED_REJOIN": {
+        "label": "กลับเข้าสู้ขั้นสูง",
+        "description": "กลับเข้าสู้ใน 5.5 วินาที: ปัดไปที่ปาร์ตี้และบัฟเฟอร์แอนิเมชันด้วยการแตะกระเป๋ารักษาขณะออก"
+      },
+      "CHARGE_MOVE_DELAY": {
+        "label": "หน่วงท่าชาร์จ",
+        "description": "เมื่อสู้บอสหลอด 1 ช่อง ให้เก็บท่าชาร์จไว้เพื่อบังคับให้บอสใช้ท่าปกติแทน"
+      },
+      "DOUBLE_BATTLE_PARTY": {
+        "label": "ทีมต่อสู้คู่",
+        "description": "ทีมต่อสู้เหมือนกันสองทีม: การกลับเข้าสู้ทุกครั้งเว้นครั้งจะสั้นลงประมาณ 40%"
+      }
+    }
   }
 }

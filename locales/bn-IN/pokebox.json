@@ -1,136 +1,136 @@
 {
   "title": "Pokebox",
   "meta": {
-    "description": "Store your Pokemon Go Pokemon for custom raid results and more!"
+    "description": "কাস্টম রেইড ফলাফল ও আরও অনেক কিছুর জন্য আপনার পোকেমন গো পোকেমন সংরক্ষণ করুন!"
   },
-  "blurb": "Add your Pokemon for custom results!  You can add your Pokemon one at a time using the blue circle to the right. You also have the option of using the bulk import functionality to add Pokemon from other apps. There is a sort button in the top right to help you find your Pokemon",
+  "blurb": "কাস্টম ফলাফলের জন্য আপনার পোকেমন যোগ করুন!  ডানদিকের নীল বৃত্ত দিয়ে একটি একটি করে পোকেমন যোগ করতে পারেন। অন্য অ্যাপ থেকে পোকেমন যোগ করতে বাল্ক ইমপোর্ট সুবিধাও ব্যবহার করতে পারেন। পোকেমন খুঁজে পেতে ওপরে ডানদিকে একটি সাজানোর বোতাম আছে",
   "pokemonList": {
-    "title": "Your Custom Pokebox",
+    "title": "আপনার কাস্টম Pokebox",
     "meta": {
-      "description": "Store your Pokemon Go Pokemon for custom raid results and more!"
+      "description": "কাস্টম রেইড ফলাফল ও আরও অনেক কিছুর জন্য আপনার পোকেমন গো পোকেমন সংরক্ষণ করুন!"
     },
-    "zero": "Add your Pokemon by clicking the box to the left.",
-    "zeroDescription": "If you already added Pokemon in the past, you may have logged in with a different account. Your accounts will automatically be linked if they use the same email address.",
-    "zeroHelp": "If they do not have the same email address, {{link}} with the userIds of the accounts you need to link",
-    "email": "email Pokebattler",
-    "showMore": "Show More",
+    "zero": "বাঁদিকের বাক্সে ক্লিক করে আপনার পোকেমন যোগ করুন।",
+    "zeroDescription": "আগে যদি পোকেমন যোগ করে থাকেন, হয়তো অন্য অ্যাকাউন্টে লগ ইন করেছেন। একই ইমেল ঠিকানা ব্যবহার করলে আপনার অ্যাকাউন্টগুলো স্বয়ংক্রিয়ভাবে যুক্ত হবে।",
+    "zeroHelp": "ইমেল ঠিকানা একই না হলে, যে অ্যাকাউন্টগুলো যুক্ত করতে চান তাদের userId সহ {{link}}",
+    "email": "Pokebattler-কে ইমেল করুন",
+    "showMore": "আরও দেখুন",
     "filter": {
-      "label": "Filter pokemon",
-      "hint": "Enter comma separated Pokemon or Types"
+      "label": "পোকেমন ফিল্টার করুন",
+      "hint": "কমা দিয়ে আলাদা করে পোকেমন বা ধরন লিখুন"
     }
   },
   "add": {
     "title": "Pokebox",
     "meta": {
-      "description": "Add a Pokemon to your Pokebox"
+      "description": "আপনার Pokebox-এ একটি পোকেমন যোগ করুন"
     },
-    "description": "Add Pokemon",
-    "pokemon": "Choose Pokemon",
-    "pokemonSelect": "Choose Pokemon"
+    "description": "পোকেমন যোগ করুন",
+    "pokemon": "পোকেমন বেছে নিন",
+    "pokemonSelect": "পোকেমন বেছে নিন"
   },
   "deleteAll": {
-    "button": "Delete All",
-    "title": "Delete All",
+    "button": "সব মুছুন",
+    "title": "সব মুছুন",
     "meta": {
-      "description": "Remove a Pokemon from your Pokebox."
+      "description": "আপনার Pokebox থেকে একটি পোকেমন সরান।"
     },
-    "confirmation": "This will delete all Pokemon in your Pokebox, are you sure?",
-    "irreversible": "This cannot be undone!"
+    "confirmation": "এতে আপনার Pokebox-এর সব পোকেমন মুছে যাবে, আপনি কি নিশ্চিত?",
+    "irreversible": "এটি আর ফেরানো যাবে না!"
   },
   "export": {
-    "button": "Bulk Export"
+    "button": "বাল্ক এক্সপোর্ট"
   },
   "import": {
-    "button": "Bulk Import",
-    "title": "Pokebox Import",
+    "button": "বাল্ক ইমপোর্ট",
+    "title": "Pokebox ইমপোর্ট",
     "meta": {
-      "description": "Add Pokemon to your Pokebox from 3rd party programs."
+      "description": "তৃতীয় পক্ষের প্রোগ্রাম থেকে আপনার Pokebox-এ পোকেমন যোগ করুন।"
     },
-    "description": "Import Pokemon",
-    "parse": "Begin Import",
-    "hintText": "Many formats are supported. Make sure to include a header row.",
-    "floatingLabel": "Copy and paste your Pokemon here",
-    "reverseSort": "Reverse Sort",
+    "description": "পোকেমন ইমপোর্ট করুন",
+    "parse": "ইমপোর্ট শুরু করুন",
+    "hintText": "অনেক ফরম্যাট সমর্থিত। একটি হেডার সারি অবশ্যই রাখুন।",
+    "floatingLabel": "আপনার পোকেমন এখানে কপি-পেস্ট করুন",
+    "reverseSort": "উল্টো ক্রমে সাজান",
     "table": {
-      "header": "Select the Pokemon you wish to import below",
-      "selectAll": "Select All"
+      "header": "নিচে যে পোকেমন ইমপোর্ট করতে চান সেগুলো বাছুন",
+      "selectAll": "সব বাছুন"
     },
     "urlUpload": {
-      "title": "Upload from URL",
-      "description": "Import Pokemon from a URL such as Dropbox",
+      "title": "URL থেকে আপলোড",
+      "description": "Dropbox-এর মতো কোনো URL থেকে পোকেমন ইমপোর্ট করুন",
       "hintText": "https://www.dropbox.com/s/###############/scan_data.json?dl=0"
     },
     "fileUpload": {
-      "title": "Upload from File",
-      "description": "Import Pokemon from a file download such as csv"
+      "title": "ফাইল থেকে আপলোড",
+      "description": "csv-এর মতো ডাউনলোড করা ফাইল থেকে পোকেমন ইমপোর্ট করুন"
     },
     "advanced": {
-      "title": "Advanced Settings",
-      "description": "Custom support for 3rd party apps"
+      "title": "উন্নত সেটিংস",
+      "description": "তৃতীয় পক্ষের অ্যাপের জন্য কাস্টম সমর্থন"
     },
     "pasteUpload": {
-      "title": "Upload from Copy/Paste",
+      "title": "কপি/পেস্ট থেকে আপলোড",
       "hintText": "$t(pokebox:import.hintText)",
       "description": "$t(pokebox:import.floatingLabel)"
     }
   },
   "pokeGenieImport": {
-    "button": "Poke Genie Import",
-    "title": "Poke Genie Dropbox Import",
+    "button": "Poke Genie ইমপোর্ট",
+    "title": "Poke Genie Dropbox ইমপোর্ট",
     "meta": {
-      "description": "Add Pokemon to your Pokebox from a Poke Genie Dropbox backup."
+      "description": "Poke Genie Dropbox ব্যাকআপ থেকে আপনার Pokebox-এ পোকেমন যোগ করুন।"
     },
-    "description": "Import Pokemon from Poke Genie Dropbox backup",
+    "description": "Poke Genie Dropbox ব্যাকআপ থেকে পোকেমন ইমপোর্ট করুন",
     "hintText": "https://www.dropbox.com/s/###############/scan_data.json?dl=0",
-    "floatingLabel": "Paste dropbox shared link to scan_data.json",
-    "shinyStartLabel": "Shiny Pokemon Star (Poke Genie)",
+    "floatingLabel": "scan_data.json-এর dropbox শেয়ার করা লিঙ্ক পেস্ট করুন",
+    "shinyStartLabel": "শাইনি পোকেমন তারকা (Poke Genie)",
     "stars": {
-      "none": "No star for shiny Pokemon",
-      "yellow": "Yellow",
-      "blue": "Blue",
-      "green": "Green",
-      "orange": "Orange",
-      "purple": "Purple"
+      "none": "শাইনি পোকেমনের জন্য কোনো তারকা নেই",
+      "yellow": "হলুদ",
+      "blue": "নীল",
+      "green": "সবুজ",
+      "orange": "কমলা",
+      "purple": "বেগুনি"
     }
   },
   "update": {
     "title": "Pokebox",
     "meta": {
-      "description": "Update your Pokemon in your Pokebox"
+      "description": "আপনার Pokebox-এর পোকেমন আপডেট করুন"
     },
-    "description": "Modify {{name}}"
+    "description": "{{name}} পরিবর্তন করুন"
   },
-  "loading": "Loading your Pokemon",
-  "backPokebox": "Back to Pokebox",
-  "powerUp": "Power Up",
-  "powerDown": "Power Down",
+  "loading": "আপনার পোকেমন লোড হচ্ছে",
+  "backPokebox": "Pokebox-এ ফিরুন",
+  "powerUp": "পাওয়ার আপ",
+  "powerDown": "পাওয়ার ডাউন",
   "full": {
-    "title": "Pokebox Full",
-    "subtitle": "Out of Space",
-    "explanation": "You have reached the maximum number of Pokemon for your Pokebox at your current membership level. This puts you in the top 5% of Pokebattler accounts and top 0.1% of Pokebattler users! Pokebattler depends on the support of heavy users like yourself to serve high quality simulations to everyone. You can increase your Pokemon storage by subscribing to a higher level plan."
+    "title": "Pokebox পূর্ণ",
+    "subtitle": "জায়গা শেষ",
+    "explanation": "আপনার বর্তমান সদস্যপদ স্তরে Pokebox-এ রাখা যায় এমন সর্বোচ্চ সংখ্যক পোকেমনে পৌঁছে গেছেন। এতে আপনি Pokebattler অ্যাকাউন্টের শীর্ষ ৫% এবং Pokebattler ব্যবহারকারীদের শীর্ষ ০.১%-এ আছেন! সবাইকে উচ্চমানের সিমুলেশন দিতে Pokebattler আপনার মতো বেশি ব্যবহারকারীদের সমর্থনের ওপর নির্ভর করে। উচ্চতর প্ল্যানে সাবস্ক্রাইব করে পোকেমন রাখার জায়গা বাড়াতে পারেন।"
   },
   "upgrade": {
     "title": "$t(common:upgrade)",
-    "subtitle": "This feature requires a higher subscription level",
-    "explanation": "Pokebattler is kept alive by just 0.1% of site visitors like yourself. Upgrade your account to keep Pokebattler going and to get more out of Pokebattler! Exclusive features, enhanced analysis, a larger Pokebox and more await!"
+    "subtitle": "এই ফিচারের জন্য উচ্চতর সাবস্ক্রিপশন স্তর দরকার",
+    "explanation": "আপনার মতো মাত্র ০.১% সাইট দর্শকই Pokebattler-কে বাঁচিয়ে রাখেন। Pokebattler চালু রাখতে এবং এর থেকে আরও বেশি পেতে অ্যাকাউন্ট আপগ্রেড করুন! এক্সক্লুসিভ ফিচার, উন্নত বিশ্লেষণ, বড় Pokebox ও আরও অনেক কিছু অপেক্ষা করছে!"
   },
-  "explanation": "Pokebattler Pokebox is an exciting new feature that lets you customize your Pokebattler experience based on the Pokemon you actually own! The Pokemon you add to your Pokebox can be used throughout the site. Be on the lookout for the box icon. A green icon means you are using the Pokebox, a black icon means you are not.",
+  "explanation": "Pokebattler Pokebox একটি দারুণ নতুন ফিচার, যা আপনার কাছে সত্যিই থাকা পোকেমনের ভিত্তিতে Pokebattler অভিজ্ঞতা নিজের মতো সাজাতে দেয়! Pokebox-এ যোগ করা পোকেমন পুরো সাইটে ব্যবহার করা যায়। বাক্স আইকনটি খেয়াল করুন। সবুজ আইকন মানে Pokebox ব্যবহার করছেন, কালো আইকন মানে করছেন না।",
   "delete": {
-    "title": "Delete",
+    "title": "মুছুন",
     "meta": {
-      "description": "Delete a Pokemon from your Pokebox"
+      "description": "আপনার Pokebox থেকে একটি পোকেমন মুছুন"
     },
-    "blurb": "You can quickly delete multiple pokemon at a time here. You can quickly clear out more space in your pokebox. Just select each pokemon you want to delete. When you are done, scroll to the bottom to find the Delete button.",
-    "button": "Bulk Delete",
+    "blurb": "এখানে একসঙ্গে অনেক পোকেমন দ্রুত মুছতে পারবেন, আর Pokebox-এ তাড়াতাড়ি জায়গা খালি করতে পারবেন। যে পোকেমনগুলো মুছতে চান সেগুলো বাছুন। হয়ে গেলে নিচে স্ক্রল করে ডিলিট বোতাম পাবেন।",
+    "button": "বাল্ক ডিলিট",
     "bulk": {
-      "title": "Delete",
+      "title": "মুছুন",
       "meta": {
-        "description": "Bulk Delete Pokemon from your Pokebox."
+        "description": "আপনার Pokebox থেকে একসঙ্গে অনেক পোকেমন মুছুন।"
       },
-      "toolbarTitle": "Bulk Delete",
-      "confirmation": "This will delete {{num}} Pokemon from your Pokebox, are you sure?"
+      "toolbarTitle": "বাল্ক ডিলিট",
+      "confirmation": "এতে আপনার Pokebox থেকে {{num}}টি পোকেমন মুছে যাবে, আপনি কি নিশ্চিত?"
     },
-    "confirmation": "Are you sure you want to delete?",
-    "irreversible": "This cannot be undone!"
+    "confirmation": "আপনি কি নিশ্চিত যে মুছতে চান?",
+    "irreversible": "এটি আর ফেরানো যাবে না!"
   }
 }

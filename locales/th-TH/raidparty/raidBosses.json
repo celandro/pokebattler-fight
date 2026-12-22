@@ -1,67 +1,68 @@
 {
-  "title": "Raid Bosses",
-  "selectWeather": "Pick weather",
-  "countersTitle": "Your Counters",
-  "createParty": "Host Party",
-  "loadParty": "View Raid Party #{{id}}",
+  "title": "บอสเรด",
+  "selectWeather": "เลือกสภาพอากาศ",
+  "countersTitle": "ตัวแก้ทางของคุณ",
+  "createParty": "เป็นโฮสต์",
+  "loadParty": "ดูปาร์ตี้เรด #{{id}}",
   "raidParties": "$t(raidParties:title)",
-  "joinParty": "Join Party",
-  "joinPrivate": "Join Private Party",
-  "leaveParty": "Leave Party",
-  "finishParty": "Finish Raid",
-  "copyTrainers": "Copy Trainers",
-  "confirmFriend": "Confirm Friend",
-  "viewParty": "View Party",
-  "remote": "Remote",
-  "ready": "Local",
-  "remoteReady": "Remote ✅",
-  "needsFriend": "Friend Invite Sent",
-  "customBoss": "Customize",
-  "actionButtonsDescription": "Simulate your raid party group",
+  "joinParty": "เข้าร่วมปาร์ตี้",
+  "joinPrivate": "เข้าร่วมปาร์ตี้ส่วนตัว",
+  "leaveParty": "ออกจากปาร์ตี้",
+  "finishParty": "จบเรด",
+  "copyTrainers": "คัดลอกชื่อ",
+  "confirmFriend": "ยืนยันเพื่อน",
+  "viewParty": "ดูปาร์ตี้",
+  "remote": "ระยะไกล",
+  "ready": "ในพื้นที่",
+  "remoteReady": "ระยะไกล ✅",
+  "needsFriend": "ส่งคำขอเพื่อนแล้ว",
+  "customBoss": "ปรับแต่ง",
+  "actionButtonsDescription": "จำลองกลุ่มปาร์ตี้เรดของคุณ",
   "quickSettings": {
-    "title": "Quick Settings"
+    "title": "ตั้งค่าด่วน"
   },
   "summary": {
-    "title": "{{defender}} Raid Simulation",
-    "tab": "Summary",
+    "title": "การจำลองเรด {{defender}}",
+    "tab": "สรุป",
     "tabIcon": "poll",
-    "description": "These are your top 6 counters to defeat a {{tier}} {{defender}} raid boss. Click Create RaidParty or Join Raid Party to get help vs. this boss!",
-    "rejoin": "Rejoined in {{rejoinSeconds}}s",
+    "description": "นี่คือตัวแก้ทาง 6 อันดับแรกของคุณสำหรับเอาชนะบอสเรด {{defender}} {{tier}} กดสร้าง RaidParty หรือเข้าร่วมปาร์ตี้เรดเพื่อหาคนช่วยสู้บอสนี้!",
+    "rejoin": "กลับเข้าสู้ใน {{rejoinSeconds}} วิ",
     "settings": {
-      "suggestPokebox": "Once you get a hang of things, you should tweak your settings to use your Pokebox which you can quickly fill on the alternative tab",
-      "BATTLE_PARTY_LEVEL_20": "Using best level 20 counters. This is a great default setting to get started.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_25": "Using best level 25 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_30": "Using best level 30 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_35": "Using best level 35 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_40": "Using best level 40 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_45": "Using best level 45 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_50": "Using best level 50 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_POKEBOX": "Using your best counters. Don't see what you have here? Add Pokemon in your Pokebox which you can quickly fill on the counters tab"
+      "suggestPokebox": "เมื่อเริ่มคล่องแล้ว ควรปรับการตั้งค่าให้ใช้ Pokebox ของคุณ ซึ่งเติมได้อย่างรวดเร็วในแท็บตัวเลือกอื่น",
+      "BATTLE_PARTY_LEVEL_20": "ใช้ตัวแก้ทางเลเวล 20 ที่ดีที่สุด เป็นค่าเริ่มต้นที่ดีสำหรับมือใหม่  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_25": "ใช้ตัวแก้ทางเลเวล 25 ที่ดีที่สุด  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_30": "ใช้ตัวแก้ทางเลเวล 30 ที่ดีที่สุด  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_35": "ใช้ตัวแก้ทางเลเวล 35 ที่ดีที่สุด  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_40": "ใช้ตัวแก้ทางเลเวล 40 ที่ดีที่สุด  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_45": "ใช้ตัวแก้ทางเลเวล 45 ที่ดีที่สุด  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_50": "ใช้ตัวแก้ทางเลเวล 50 ที่ดีที่สุด  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_POKEBOX": "ใช้ตัวแก้ทางที่ดีที่สุดของคุณ ไม่เห็นตัวที่คุณมีในนี้? เพิ่มโปเกมอนใน Pokebox ซึ่งเติมได้อย่างรวดเร็วในแท็บตัวแก้ทาง"
     },
-    "emptyPokebox": "Custom results will be here after you add Pokemon to your Pokebox. Try adding pokemon that you have on the 3rd tab."
+    "emptyPokebox": "ผลลัพธ์กำหนดเองจะแสดงที่นี่หลังจากเพิ่มโปเกมอนใน Pokebox ลองเพิ่มโปเกมอนที่คุณมีในแท็บที่ 3"
   },
   "counters": {
     "settings": {
       "suggestPokebox": "Pokebox ให้คำแนะนำเรดแบบกำหนดเอง"
     },
-    "title": "{{defender}} Counters",
-    "tab": "Counters",
-    "description": "These are your top 6 counters to defeat a {{tier}} {{defender}} raid boss. Add alternative Pokemon to your party below!"
+    "title": "ตัวแก้ทาง {{defender}}",
+    "tab": "ตัวแก้ทาง",
+    "description": "นี่คือตัวแก้ทาง 6 อันดับแรกของคุณสำหรับเอาชนะบอสเรด {{defender}} {{tier}} เพิ่มโปเกมอนตัวอื่นในปาร์ตี้ด้านล่างได้!"
   },
   "combatants": {
-    "title": "{{defender}} Raid Party",
-    "tab": "Party",
-    "description": "Pokebattler performed 200 simulations of the raid battle for each possible counter to choose which Pokemon to use. The top 6 were then run in 200 simulations as a party. The following is the combatant details from a typical result."
+    "title": "ปาร์ตี้เรด {{defender}}",
+    "tab": "ปาร์ตี้",
+    "description": "Pokebattler จำลองการต่อสู้เรด 200 ครั้งสำหรับตัวแก้ทางที่เป็นไปได้แต่ละตัวเพื่อเลือกว่าจะใช้โปเกมอนตัวไหน จากนั้นนำ 6 อันดับแรกมาจำลองเป็นปาร์ตี้อีก 200 ครั้ง ต่อไปนี้คือรายละเอียดของผู้ต่อสู้จากผลทั่วไปหนึ่งครั้ง"
   },
   "joinPartyDialog": {
-    "title": "Join Party",
-    "description": "Enter your friend's party id to see your raid party results",
-    "partyIdPlaceholder": "Pokebattler Raid Party #",
-    "join": "Join",
-    "cancel": "Cancel",
-    "fetch": "Fetch",
+    "title": "เข้าร่วมปาร์ตี้",
+    "description": "กรอกรหัสปาร์ตี้ของเพื่อนเพื่อดูผลปาร์ตี้เรดของคุณ",
+    "partyIdPlaceholder": "ปาร์ตี้เรด Pokebattler #",
+    "join": "เข้าร่วม",
+    "cancel": "ยกเลิก",
+    "fetch": "ดึงข้อมูล",
     "errors": {
-      "pokemonMismatch": "Raid Party {{id}} is for {{raidPartyPokemon}} not {{pokemon}}."
+      "pokemonMismatch": "ปาร์ตี้เรด {{id}} เป็นของ {{raidPartyPokemon}} ไม่ใช่ {{pokemon}}",
+      "notFound": "ไม่พบปาร์ตี้เรด #{{id}} ตรวจสอบรหัสปาร์ตี้แล้วลองอีกครั้ง"
     }
   },
   "multiParty": {
@@ -70,39 +71,89 @@
   "raidPartyCard": {
     "title": "{{defender}}",
     "id": "$t(raidBosses:joinParty) #{{id}}",
-    "summary": "{{numReadyPlayers}} out of {{players}} players are ready. {{ownerName}}'s party was created at {{createdAt}}",
-    "emptyPokebox": "Empty Pokebox, Using Defaults",
-    "egg": "Egg"
+    "summary": "ผู้เล่นพร้อมแล้ว {{numReadyPlayers}} จาก {{players}} คน ปาร์ตี้ของ {{ownerName}} สร้างเมื่อ {{createdAt}}",
+    "emptyPokebox": "Pokebox ว่าง ใช้ค่าเริ่มต้น",
+    "egg": "ไข่",
+    "maxComposition": {
+      "DPS": "โจมตี {{num}}",
+      "TANK": "โล่ {{num}}",
+      "HEALER": "ฟื้นฟู {{num}}"
+    }
   },
   "raidPartyPlayer": {
     "title": "{{name}}",
     "id": "#{{id}}",
-    "addFriendCode": "Add Friend Code",
-    "userLevel": "Level {{level}}"
+    "addFriendCode": "เพิ่มรหัสเพื่อน",
+    "userLevel": "เลเวล {{level}}"
   },
   "errors": {
-    "failed": "Failed to get raid bosses!",
-    "party": "Failed to find optimal party",
-    "rankings": "Failed to retrieve attacker rankings"
+    "failed": "ดึงข้อมูลบอสเรดไม่สำเร็จ!",
+    "party": "หาปาร์ตี้ที่ดีที่สุดไม่สำเร็จ",
+    "rankings": "ดึงอันดับตัวโจมตีไม่สำเร็จ"
   },
   "chips": {
     "estimator": "Players Needed",
-    "power": "Group Damage",
-    "deaths": "Pokemon Faints",
-    "tdo": "Damage Dealt",
-    "win": "Chance To Win",
-    "time": "Combat Time"
+    "power": "ดาเมจกลุ่ม",
+    "deaths": "โปเกมอนหมดสภาพ",
+    "tdo": "ดาเมจที่ทำ",
+    "win": "โอกาสชนะ",
+    "time": "เวลาต่อสู้"
   },
   "breakingNews": {
-    "from": "From",
-    "until": "Until",
-    "localTime": "Local Time"
+    "from": "จาก",
+    "until": "ถึง",
+    "localTime": "เวลาท้องถิ่น"
   },
-  "autocomplete": "Choose Custom Raid Boss",
+  "autocomplete": "เลือกบอสเรดกำหนดเอง",
   "advice": {
     "colImprove": "Δ",
     "colLevel": "Lv",
     "colXl": "XL",
-    "vs": "vs."
+    "vs": "vs.",
+    "analyzeCta": "วิเคราะห์เรดปัจจุบัน",
+    "analyzeHint": "ตรวจ Pokébox ของคุณกับเรดปัจจุบันทั้ง {{count}} รายการ",
+    "analyzing": "กำลังวิเคราะห์ Pokébox ของคุณ…",
+    "apply": "ใช้",
+    "biggestTop6": "โปเกมอน 6 อันดับแรกที่พัฒนาขึ้นมากที่สุด: Estimator {{pct}}%",
+    "budgetHint": "คำแนะนำจะคำนวณใหม่ตามงบนี้",
+    "budgetTitle": "ทรัพยากรที่มีสำหรับเพิ่มพลัง",
+    "candy": "ลูกอม",
+    "colCandy": "ลูกอม",
+    "colDust": "ดัสต์",
+    "colEstimator": "Est",
+    "colNow": "ตอนนี้",
+    "current": "ปัจจุบัน",
+    "detailError": "โหลดคำแนะนำการเพิ่มพลังของโปเกมอนตัวนี้ไม่ได้",
+    "detailFootnote2": "แตะแถวเพื่อเลือกเลเวลเป้าหมาย แล้วกดใช้ Δ = การเปลี่ยนแปลง Estimator เทียบกับปัจจุบัน ค่าใช้จ่ายเป็นยอดสะสม",
+    "detailNone": "ไม่มีขั้นเพิ่มพลังให้",
+    "detailTitle": "คำแนะนำการเพิ่มพลัง",
+    "excludeFuture": "ไม่รวมเรดในอนาคต",
+    "filterHint": "ใช้กับแท็บเรดปัจจุบันและโปเกมอนของฉัน",
+    "filterTitle": "กรองเรด",
+    "ifMaxed": "ถ้าเพิ่มพลัง",
+    "ifPoweredUp": "ถ้าเพิ่มพลัง",
+    "noBox": "เพิ่มโปเกมอนใน Pokébox ของคุณเพื่อรับคำแนะนำเฉพาะคุณ",
+    "noRaids": "ตอนนี้ไม่มีเรดปัจจุบันให้แนะนำ",
+    "none": "ไม่มีตัวแก้ทางที่ใช้ได้ใน Pokébox ของคุณสำหรับบอสนี้",
+    "perMonHint": "โปเกมอนของคุณเรียงตามจำนวนเรดปัจจุบันที่เป็นตัวแก้ทางอันดับต้น แตะเพื่อดูอันดับและการเพิ่มพลัง",
+    "processing": "กำลังประมวลผลการพัฒนาจากการเพิ่มพลัง {{done}}/{{total}}…",
+    "progress": "กำลังวิเคราะห์ {{done}} จาก {{total}} เรด…",
+    "progressImprove": "กำลังคำนวณการพัฒนาจากการเพิ่มพลัง {{done}}/{{total}}…",
+    "rankN": "อันดับ #{{n}}",
+    "stardust": "สตาร์ดัสต์",
+    "tabPerBoss": "เรดปัจจุบัน",
+    "tabPerMon": "โปเกมอนของฉัน",
+    "tabPickBoss": "วิเคราะห์",
+    "title": "คำแนะนำเรด",
+    "topFor": "ตัวแก้ทางอันดับต้นของ {{n}} จาก {{total}} เรด",
+    "xlCandy": "ลูกอม XL"
+  },
+  "roleBadge": {
+    "ATTACK": "ตัวโจมตี",
+    "DPS": "ตัวโจมตี",
+    "TANK": "ตัวกางโล่",
+    "SHIELD": "ตัวกางโล่",
+    "HEAL": "ตัวฟื้นฟู",
+    "HEALER": "ตัวฟื้นฟู"
   }
 }

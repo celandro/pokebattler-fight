@@ -3163,185 +3163,209 @@
     "CHILLING_WATER_PLUS_4": "$t(constants:moves.CHILLING_WATER_PLUS) 4"
   },
   "types": {
-    "POKEMON_TYPE_ALL": "All",
-    "POKEMON_TYPE_NONE": "Unknown",
-    "POKEMON_TYPE_NORMAL": "Normal",
-    "POKEMON_TYPE_FIGHTING": "Fighting",
-    "POKEMON_TYPE_FLYING": "Flying",
-    "POKEMON_TYPE_POISON": "Poison",
-    "POKEMON_TYPE_GROUND": "Ground",
-    "POKEMON_TYPE_ROCK": "Rock",
-    "POKEMON_TYPE_BUG": "Bug",
-    "POKEMON_TYPE_GHOST": "Ghost",
-    "POKEMON_TYPE_STEEL": "Steel",
-    "POKEMON_TYPE_FIRE": "Fire",
-    "POKEMON_TYPE_WATER": "Water",
-    "POKEMON_TYPE_GRASS": "Grass",
-    "POKEMON_TYPE_ELECTRIC": "Electric",
-    "POKEMON_TYPE_PSYCHIC": "Psychic",
-    "POKEMON_TYPE_ICE": "Ice",
-    "POKEMON_TYPE_DRAGON": "Dragon",
-    "POKEMON_TYPE_DARK": "Dark",
-    "POKEMON_TYPE_FAIRY": "Fairy"
+    "POKEMON_TYPE_ALL": "ทั้งหมด",
+    "POKEMON_TYPE_NONE": "ไม่ทราบ",
+    "POKEMON_TYPE_NORMAL": "ปกติ",
+    "POKEMON_TYPE_FIGHTING": "ต่อสู้",
+    "POKEMON_TYPE_FLYING": "บิน",
+    "POKEMON_TYPE_POISON": "พิษ",
+    "POKEMON_TYPE_GROUND": "ดิน",
+    "POKEMON_TYPE_ROCK": "หิน",
+    "POKEMON_TYPE_BUG": "แมลง",
+    "POKEMON_TYPE_GHOST": "ผี",
+    "POKEMON_TYPE_STEEL": "เหล็ก",
+    "POKEMON_TYPE_FIRE": "ไฟ",
+    "POKEMON_TYPE_WATER": "น้ำ",
+    "POKEMON_TYPE_GRASS": "หญ้า",
+    "POKEMON_TYPE_ELECTRIC": "ไฟฟ้า",
+    "POKEMON_TYPE_PSYCHIC": "พลังจิต",
+    "POKEMON_TYPE_ICE": "น้ำแข็ง",
+    "POKEMON_TYPE_DRAGON": "มังกร",
+    "POKEMON_TYPE_DARK": "ความมืด",
+    "POKEMON_TYPE_FAIRY": "แฟรี่"
   },
   "strategies": {
     "attack": {
       "CINEMATIC_ATTACK_WHEN_POSSIBLE": {
-        "label": "No Dodging",
-        "description": "Use your fast attacks as quick as possible until you can unleash your charge attack"
+        "label": "ไม่หลบ",
+        "description": "ใช้ท่าโจมตีปกติให้เร็วที่สุดจนกว่าจะปล่อยท่าชาร์จได้"
       },
       "QUICK_ATTACK_ONLY": {
-        "label": "Only Fast Moves",
-        "description": "Use your fast moves as quick as possible!"
+        "label": "ท่าปกติอย่างเดียว",
+        "description": "ใช้ท่าโจมตีปกติให้เร็วที่สุด!"
       },
       "DODGE_SPECIALS2": {
-        "label": "Dodge Specials",
-        "description": "Use fast attacks until you can dodge their special, then use your charge attack."
+        "label": "หลบท่าชาร์จ",
+        "description": "ใช้ท่าโจมตีปกติจนกว่าจะหลบท่าชาร์จของคู่ต่อสู้ได้ แล้วจึงใช้ท่าชาร์จของคุณ"
       },
       "DODGE_SPECIALS": {
-        "label": "Dodge Specials PRO",
-        "description": "Use fast and charge moves as soon as you can, but dodge their charge attack!"
+        "label": "หลบท่าชาร์จ PRO",
+        "description": "ใช้ท่าปกติและท่าชาร์จให้เร็วที่สุด แต่หลบท่าชาร์จของคู่ต่อสู้!"
       },
       "DODGE_ALL2": {
-        "label": "Dodge All",
-        "description": "Use fast attacks and dodge their moves until you can dodge their charge attack, then use your charge attack!"
+        "label": "หลบทุกท่า",
+        "description": "ใช้ท่าโจมตีปกติและหลบท่าของคู่ต่อสู้จนกว่าจะหลบท่าชาร์จของเขาได้ แล้วใช้ท่าชาร์จของคุณ!"
       },
       "DODGE_ALL": {
-        "label": "Dodge All PRO",
-        "description": "Use fast attacks and charge attacks in between dodging all their moves!"
+        "label": "หลบทุกท่า PRO",
+        "description": "ใช้ท่าปกติและท่าชาร์จในจังหวะระหว่างหลบทุกท่าของคู่ต่อสู้!"
       },
       "DODGE_WEAVE_CAUTIOUS": {
-        "label": "Dodge All Weave",
-        "description": "This uses an attack pattern strategy that assumes that the worst case 1.5s delay between attacks could happen every time. This strategy should be reproducible by a human."
+        "label": "หลบทุกท่าแบบสอดแทรก",
+        "description": "ใช้รูปแบบการโจมตีที่สมมติว่าความหน่วง 1.5 วิระหว่างการโจมตีซึ่งเป็นกรณีแย่ที่สุดอาจเกิดขึ้นทุกครั้ง กลยุทธ์นี้คนเล่นทำตามได้"
       },
       "PVP": {
         "label": "PvP",
         "description": "This strategy uses pvp mechanices."
       },
       "undefined": {
-        "label": "Unknown",
-        "description": "This should not occur. Please let us know this happened!"
+        "label": "ไม่ทราบ",
+        "description": "เรื่องนี้ไม่ควรเกิดขึ้น โปรดแจ้งให้เราทราบ!"
+      },
+      "PVP_POKE": {
+        "label": "PvPoke AI",
+        "description": "AI ต่อสู้ของ PvPoke: ล่อโล่และเลือกท่าให้ดีที่สุด ขับเคลื่อนด้วยการจำลองแบบ Monte Carlo ของ Pokébattler"
+      },
+      "BAIT_NONE": {
+        "label": "PvPoke AI - ไม่ล่อโล่",
+        "description": "AI ต่อสู้ของ PvPoke ที่ไม่ล่อโล่เลย: ใช้ท่าชาร์จที่แรงที่สุดเสมอ"
+      },
+      "BAIT_17": {
+        "label": "PvPoke AI - ล่อโล่ 17%",
+        "description": "AI ต่อสู้ของ PvPoke ที่ล่อโล่ใน 17% ของการจำลอง"
+      },
+      "BAIT_33": {
+        "label": "PvPoke AI - ล่อโล่ 33%",
+        "description": "AI ต่อสู้ของ PvPoke ที่ล่อโล่ใน 33% ของการจำลอง"
+      },
+      "BAIT_50": {
+        "label": "PvPoke AI - ล่อโล่ 50%",
+        "description": "AI ต่อสู้ของ PvPoke ที่ล่อโล่ใน 50% ของการจำลอง"
+      },
+      "LEGACY_RAID_STRATEGY": {
+        "label": "ดีที่สุด",
+        "description": "กลยุทธ์นี้หลีกเลี่ยงบั๊กอย่างหนึ่ง ดู https://www.reddit.com/r/TheSilphRoad/comments/1rrf4ef/_/"
       }
     },
     "dodge": {
-      "label": "Dodge Strategy",
+      "label": "รูปแบบการหลบ",
       "DODGE_100": {
-        "label": "Perfect Dodging",
-        "description": "Tries to dodge 100% of the time. This dodge strategy will almost never miss a dodge. You may still get hit in certain unavoidable situations such as when using a special move"
+        "label": "หลบสมบูรณ์แบบ",
+        "description": "พยายามหลบ 100% ของเวลา รูปแบบนี้แทบไม่เคยหลบพลาด แต่คุณอาจยังโดนในบางสถานการณ์ที่เลี่ยงไม่ได้ เช่น ขณะใช้ท่าชาร์จ"
       },
       "DODGE_REACTION_TIME": {
-        "label": "Realistic Dodging",
-        "description": "Attempts to simulate a realistic human dodger. Dodges vary from 50% success rate for a fast 1 second move to 90% success rate for a slow 3.5s move. In addition, if the attacker is using either super effective or not effective attacks, there is an additional 25% penalty to dodging, dropping the success rate to 37.5% to 67.5%. Finally a small bonus for faster attacker moves is added based on how much faster the move is than the dodge flash."
+        "label": "หลบสมจริง",
+        "description": "พยายามจำลองการหลบแบบคนจริง อัตราหลบสำเร็จตั้งแต่ 50% สำหรับท่าเร็ว 1 วินาที ไปจนถึง 90% สำหรับท่าช้า 3.5 วิ นอกจากนี้ถ้าฝ่ายโจมตีใช้ท่าที่ได้ผลดีมากหรือไม่ค่อยได้ผล จะหักการหลบอีก 25% ทำให้อัตราสำเร็จลดเหลือ 37.5% ถึง 67.5% สุดท้ายมีโบนัสเล็กน้อยสำหรับท่าของผู้โจมตีที่เร็วกว่า ตามว่าท่านั้นเร็วกว่าแฟลชเตือนหลบเท่าไร"
       },
       "DODGE_REACTION_TIME2": {
-        "label": "Realistic Dodging Pro",
-        "description": "Attempts to simulate a realistic experienced human dodger. Dodges vary from 70% success rate for a fast 1 second move to 90% success rate for a slow 3.5s move. In addition, if the attacker is using either super effective or not effective attacks, there is an additional 10% penalty to dodging, dropping the success rate to 63.0% to 81.0%. Finally a small bonus for faster attack moves is added based on how much faster the move is than the dodge flash."
+        "label": "หลบสมจริง Pro",
+        "description": "พยายามจำลองการหลบแบบคนที่มีประสบการณ์ อัตราหลบสำเร็จตั้งแต่ 70% สำหรับท่าเร็ว 1 วินาที ไปจนถึง 90% สำหรับท่าช้า 3.5 วิ นอกจากนี้ถ้าฝ่ายโจมตีใช้ท่าที่ได้ผลดีมากหรือไม่ค่อยได้ผล จะหักการหลบอีก 10% ทำให้อัตราสำเร็จลดเหลือ 63.0% ถึง 81.0% สุดท้ายมีโบนัสเล็กน้อยสำหรับท่าโจมตีที่เร็วกว่า ตามว่าท่านั้นเร็วกว่าแฟลชเตือนหลบเท่าไร"
       },
       "DODGE_25": {
-        "label": "25% Dodging",
-        "description": "Chooses to dodge 25% of the time"
+        "label": "หลบ 25%",
+        "description": "เลือกหลบ 25% ของเวลา"
       },
       "DODGE_50": {
-        "label": "50% Dodging",
-        "description": "Chooses to dodge 50% of the time"
+        "label": "หลบ 50%",
+        "description": "เลือกหลบ 50% ของเวลา"
       },
       "DODGE_75": {
-        "label": "75% Dodging",
-        "description": "Chooses to dodge 75% of the time"
+        "label": "หลบ 75%",
+        "description": "เลือกหลบ 75% ของเวลา"
       },
       "DODGE_90": {
-        "label": "90% Dodging",
-        "description": "Chooses to dodge 90% of the time"
+        "label": "หลบ 90%",
+        "description": "เลือกหลบ 90% ของเวลา"
       }
     },
     "meta": {
-      "label": "Move Meta",
+      "label": "เมต้าท่า",
       "DUAL_MOVE": {
-        "label": "All Dual Charge Moves",
-        "description": "All Pokemon use the best charge move combinations. Up to 30 movesets are returned."
+        "label": "ท่าชาร์จคู่ทั้งหมด",
+        "description": "โปเกมอนทุกตัวใช้ชุดท่าชาร์จที่ดีที่สุด แสดงชุดท่าสูงสุด 30 ชุด"
       },
       "SINGLE_MOVE": {
-        "label": "All Single Charge Moves",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 12 movesets are returned."
+        "label": "ท่าชาร์จเดี่ยวทั้งหมด",
+        "description": "โปเกมอนทุกตัวใช้ท่าชาร์จที่ดีที่สุดโดยไม่เรียนท่าที่สอง แสดงชุดท่าสูงสุด 12 ชุด"
       },
       "DUAL_MOVE_6": {
-        "label": "Dual Charge Moves - Top 6",
-        "description": "All Pokemon use the best charge move combinations. Up to 6 movesets are considered"
+        "label": "ท่าชาร์จคู่ - 6 อันดับแรก",
+        "description": "โปเกมอนทุกตัวใช้ชุดท่าชาร์จที่ดีที่สุด พิจารณาชุดท่าสูงสุด 6 ชุด"
       },
       "SINGLE_MOVE_6": {
-        "label": "Single Charge Move - Top 6 ",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 6 movesets are considered"
+        "label": "ท่าชาร์จเดี่ยว - 6 อันดับแรก ",
+        "description": "โปเกมอนทุกตัวใช้ท่าชาร์จที่ดีที่สุดโดยไม่เรียนท่าที่สอง พิจารณาชุดท่าสูงสุด 6 ชุด"
       },
       "DUAL_MOVE_3": {
-        "label": "Dual Charge Moves - Top 3",
-        "description": "All Pokemon use the best charge move combinations. Up to 3 movesets are considered"
+        "label": "ท่าชาร์จคู่ - 3 อันดับแรก",
+        "description": "โปเกมอนทุกตัวใช้ชุดท่าชาร์จที่ดีที่สุด พิจารณาชุดท่าสูงสุด 3 ชุด"
       },
       "SINGLE_MOVE_3": {
-        "label": "Single Charge Move - Top 3 ",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 3 movesets are considered"
+        "label": "ท่าชาร์จเดี่ยว - 3 อันดับแรก ",
+        "description": "โปเกมอนทุกตัวใช้ท่าชาร์จที่ดีที่สุดโดยไม่เรียนท่าที่สอง พิจารณาชุดท่าสูงสุด 3 ชุด"
       },
       "DUAL_MOVE_1": {
-        "label": "Top Dual Charge Moves",
-        "description": "All Pokemon use the best charge move combinations. Only the best moveset is considered"
+        "label": "ท่าชาร์จคู่ดีที่สุด",
+        "description": "โปเกมอนทุกตัวใช้ชุดท่าชาร์จที่ดีที่สุด พิจารณาเฉพาะชุดท่าที่ดีที่สุด"
       },
       "SINGLE_MOVE_1": {
-        "label": "Best Single Charge Move",
-        "description": "All Pokemon use the best charge moves without learning a second move. Only the best moveset is considered"
+        "label": "ท่าชาร์จเดี่ยวดีที่สุด",
+        "description": "โปเกมอนทุกตัวใช้ท่าชาร์จที่ดีที่สุดโดยไม่เรียนท่าที่สอง พิจารณาเฉพาะชุดท่าที่ดีที่สุด"
       },
       "CURRENT_DUAL_MOVE": {
-        "label": "Current Dual Charge Moves",
-        "description": "All Pokemon use the best charge move combinations. Up to 30 currently available movesets are returned."
+        "label": "ท่าชาร์จคู่ปัจจุบัน",
+        "description": "โปเกมอนทุกตัวใช้ชุดท่าชาร์จที่ดีที่สุด แสดงชุดท่าที่มีในปัจจุบันสูงสุด 30 ชุด"
       },
       "CURRENT_SINGLE_MOVE": {
-        "label": "Current Single Charge Moves",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 12 currently available movesets are returned."
+        "label": "ท่าชาร์จเดี่ยวปัจจุบัน",
+        "description": "โปเกมอนทุกตัวใช้ท่าชาร์จที่ดีที่สุดโดยไม่เรียนท่าที่สอง แสดงชุดท่าที่มีในปัจจุบันสูงสุด 12 ชุด"
       },
       "CURRENT_DUAL_MOVE_6": {
-        "label": "Dual Charge Moves - Current 6",
-        "description": "All Pokemon use the best charge move combinations. Up to 6currently available  movesets are considered"
+        "label": "ท่าชาร์จคู่ - ปัจจุบัน 6",
+        "description": "โปเกมอนทุกตัวใช้ชุดท่าชาร์จที่ดีที่สุด พิจารณาชุดท่าที่มีในปัจจุบันสูงสุด 6 ชุด"
       },
       "CURRENT_SINGLE_MOVE_6": {
-        "label": "Single Charge Move - Current 6 ",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 6 currently available movesets are considered"
+        "label": "ท่าชาร์จเดี่ยว - ปัจจุบัน 6 ",
+        "description": "โปเกมอนทุกตัวใช้ท่าชาร์จที่ดีที่สุดโดยไม่เรียนท่าที่สอง พิจารณาชุดท่าที่มีในปัจจุบันสูงสุด 6 ชุด"
       },
       "CURRENT_DUAL_MOVE_3": {
-        "label": "Dual Charge Moves - Current 3",
-        "description": "All Pokemon use the best charge move combinations. Up to 3 currently available movesets are considered"
+        "label": "ท่าชาร์จคู่ - ปัจจุบัน 3",
+        "description": "โปเกมอนทุกตัวใช้ชุดท่าชาร์จที่ดีที่สุด พิจารณาชุดท่าที่มีในปัจจุบันสูงสุด 3 ชุด"
       },
       "CURRENT_SINGLE_MOVE_3": {
-        "label": "Single Charge Move - Current 3 ",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 3 currently available movesets are considered"
+        "label": "ท่าชาร์จเดี่ยว - ปัจจุบัน 3 ",
+        "description": "โปเกมอนทุกตัวใช้ท่าชาร์จที่ดีที่สุดโดยไม่เรียนท่าที่สอง พิจารณาชุดท่าที่มีในปัจจุบันสูงสุด 3 ชุด"
       },
       "CURRENT_DUAL_MOVE_1": {
-        "label": "Top Current Dual Charge Moves",
-        "description": "All Pokemon use the best charge move combinations. Only the best moveset currently available is considered"
+        "label": "ท่าชาร์จคู่ดีที่สุดปัจจุบัน",
+        "description": "โปเกมอนทุกตัวใช้ชุดท่าชาร์จที่ดีที่สุด พิจารณาเฉพาะชุดท่าที่ดีที่สุดที่มีในปัจจุบัน"
       },
       "CURRENT_SINGLE_MOVE_1": {
-        "label": "Top Current Single Charge Move",
-        "description": "All Pokemon use the best charge moves without learning a second move. Only the best moveset currently available is considered"
+        "label": "ท่าชาร์จเดี่ยวดีที่สุดปัจจุบัน",
+        "description": "โปเกมอนทุกตัวใช้ท่าชาร์จที่ดีที่สุดโดยไม่เรียนท่าที่สอง พิจารณาเฉพาะชุดท่าที่ดีที่สุดที่มีในปัจจุบัน"
       }
     },
     "shield": {
-      "label": "Shield Strategy",
+      "label": "การใช้โล่",
       "SHIELD_RANDOM": {
-        "label": "Randomly Shield",
-        "description": "Shields once 33% of the time and twice 17% of the time"
+        "label": "กางโล่แบบสุ่ม",
+        "description": "กางโล่หนึ่งครั้ง 33% ของเวลา และสองครั้ง 17% ของเวลา"
       },
       "SHIELD_0": {
-        "label": "Never Shield",
-        "description": "Never tries to shield"
+        "label": "ไม่กางโล่",
+        "description": "ไม่พยายามกางโล่เลย"
       },
       "SHIELD_1": {
-        "label": "Shield Once",
-        "description": "Shields the first special move it can"
+        "label": "กางโล่หนึ่งครั้ง",
+        "description": "กางโล่กันท่าชาร์จแรกที่กันได้"
       },
       "SHIELD_2": {
-        "label": "Shield Twice",
-        "description": "Shields the first two special moves it can"
+        "label": "กางโล่สองครั้ง",
+        "description": "กางโล่กันท่าชาร์จสองท่าแรกที่กันได้"
       }
     },
     "defenderShield": {
-      "label": "Defender Shield Strategy",
+      "label": "การใช้โล่ของฝ่ายป้องกัน",
       "SHIELD_RANDOM": {
         "label": "$t(strategies.shield.SHIELD_RANDOM.label)",
         "description": "$t(strategies.shield.SHIELD_RANDOM.description)"
@@ -3361,402 +3385,412 @@
     },
     "defense": {
       "DEFENSE": {
-        "label": "Expected Defender",
-        "description": "Statistically valid expected result. Attacks come every 2 seconds and special attacks are always 1 attack late."
+        "label": "ฝ่ายป้องกันตามค่าคาดหมาย",
+        "description": "ผลคาดหมายที่ถูกต้องตามสถิติ การโจมตีมาทุก 2 วินาที และท่าชาร์จช้าไป 1 การโจมตีเสมอ"
       },
       "DEFENSE_LUCKY": {
-        "label": "Lucky Defender",
-        "description": "About as bad as it can get. Attacks come every 1.95s and special attacks are as early as possible"
+        "label": "ฝ่ายป้องกันโชคดี",
+        "description": "แย่ที่สุดเท่าที่จะเป็นได้ การโจมตีมาทุก 1.95 วิ และท่าชาร์จออกเร็วที่สุดเท่าที่เป็นได้"
       },
       "DEFENSE_RANDOM": {
-        "label": "Random",
-        "description": "Full random simulation! Attacks come between 1.5 and 2.5s apart. Special attacks are used 50% of the time if the defender has enough energy"
+        "label": "สุ่ม",
+        "description": "จำลองแบบสุ่มเต็มรูปแบบ! การโจมตีห่างกัน 1.5 ถึง 2.5 วิ ท่าชาร์จถูกใช้ 50% ของเวลาถ้าฝ่ายป้องกันมีพลังงานพอ"
       },
       "DEFENSE_RANDOM_MC_FAST": {
-        "label": "Monte Carlo - Bronze",
-        "description": "A more accurate result. 10 random simulations are run and averaged together to make one overall result. The median result based on overall rating is used for combat logs as an example. Most useful in combination with non-perfect dodge strategies."
+        "label": "Monte Carlo - บรอนซ์",
+        "description": "ผลที่แม่นยำขึ้น รันการจำลองแบบสุ่ม 10 ครั้งแล้วเฉลี่ยเป็นผลรวมหนึ่งเดียว ใช้ผลมัธยฐานตามคะแนนรวมเป็นตัวอย่างในบันทึกการต่อสู้ มีประโยชน์ที่สุดเมื่อใช้กับรูปแบบการหลบที่ไม่สมบูรณ์แบบ"
       },
       "DEFENSE_RANDOM_MC_MID": {
-        "label": "Monte Carlo - Silver",
-        "description": "A highly accurate result. 50 random simulations are run and averaged together to make one overall result. The median result based on overall rating is used for combat logs as an example. Most useful in combination with non-perfect dodge strategies."
+        "label": "Monte Carlo - ซิลเวอร์",
+        "description": "ผลที่แม่นยำสูง รันการจำลองแบบสุ่ม 50 ครั้งแล้วเฉลี่ยเป็นผลรวมหนึ่งเดียว ใช้ผลมัธยฐานตามคะแนนรวมเป็นตัวอย่างในบันทึกการต่อสู้ มีประโยชน์ที่สุดเมื่อใช้กับรูปแบบการหลบที่ไม่สมบูรณ์แบบ"
       },
       "DEFENSE_RANDOM_MC": {
-        "label": "Monte Carlo - Gold",
-        "description": "The most accurate result. 200 random simulations are run and averaged together to make one overall result. The median result based on overall rating is used for combat logs as an example. Most useful in combination with non-perfect dodge strategies."
+        "label": "Monte Carlo - โกลด์",
+        "description": "ผลที่แม่นยำที่สุด รันการจำลองแบบสุ่ม 200 ครั้งแล้วเฉลี่ยเป็นผลรวมหนึ่งเดียว ใช้ผลมัธยฐานตามคะแนนรวมเป็นตัวอย่างในบันทึกการต่อสู้ มีประโยชน์ที่สุดเมื่อใช้กับรูปแบบการหลบที่ไม่สมบูรณ์แบบ"
       },
       "DEFENSE_RANDOM_MC_EX": {
-        "label": "Monte Carlo - Platinum",
-        "description": "A special benefit for Fanatics and Champions. An excessively accurate result. 500 random simulations are run and combined together to make one overall result based on your aggregation choice. Most useful when looking at percentiles"
+        "label": "Monte Carlo - แพลทินัม",
+        "description": "สิทธิพิเศษสำหรับ Fanatics และ Champions ผลที่แม่นยำเกินพอ รันการจำลองแบบสุ่ม 500 ครั้งแล้วรวมเป็นผลเดียวตามวิธีรวมที่คุณเลือก มีประโยชน์ที่สุดเมื่อดูเปอร์เซ็นไทล์"
       },
       "DEFENSE_PATTERN": {
-        "label": "Defense Pattern - RNG",
-        "description": "An extremely predictable random number generator is used for this single simulation. This is used internally by Pokebattler for optimizing Monte Carlo simulations with random dodging"
+        "label": "รูปแบบฝ่ายป้องกัน - RNG",
+        "description": "การจำลองครั้งเดียวนี้ใช้ตัวสร้างเลขสุ่มที่คาดเดาได้อย่างมาก Pokebattler ใช้ภายในเพื่อปรับการจำลอง Monte Carlo ที่มีการหลบแบบสุ่มให้ดีขึ้น"
       },
       "DEFENSE_PATTERN2": {
-        "label": "Defense Pattern",
-        "description": "A pattern of delays and attacks is used for this single simulation. This is used internally by Pokebattler for optimizing Monte-Carlo simulations without dodging"
+        "label": "รูปแบบฝ่ายป้องกัน",
+        "description": "การจำลองครั้งเดียวนี้ใช้รูปแบบความหน่วงและการโจมตีตายตัว Pokebattler ใช้ภายในเพื่อปรับการจำลอง Monte Carlo ที่ไม่มีการหลบให้ดีขึ้น"
       }
     },
     "max": {
       "shield": {
-        "label": "Max Shield Level",
+        "label": "เลเวลแม็กซ์การ์ด",
         "MAX_SHIELD0": {
-          "label": "No Shield"
+          "label": "ไม่มีโล่"
         },
         "MAX_SHIELD1": {
-          "label": "Level 1"
+          "label": "เลเวล 1"
         },
         "MAX_SHIELD2": {
-          "label": "Level 2"
+          "label": "เลเวล 2"
         },
         "MAX_SHIELD3": {
-          "label": "Max!"
+          "label": "สูงสุด!"
         }
       },
       "heal": {
-        "label": "Max Heal Level",
+        "label": "เลเวลแม็กซ์สปิริต",
         "MAX_HEAL0": {
-          "label": "No Heal"
+          "label": "ไม่ฟื้นฟู"
         },
         "MAX_HEAL1": {
-          "label": "Level 1"
+          "label": "เลเวล 1"
         },
         "MAX_HEAL2": {
-          "label": "Level 2"
+          "label": "เลเวล 2"
         },
         "MAX_HEAL3": {
-          "label": "Max!"
+          "label": "สูงสุด!"
         }
       },
       "power": {
-        "label": "Max Power Level",
+        "label": "เลเวลแม็กซ์แอทแทค",
         "MAX_POWER1": {
-          "label": "Level 1"
+          "label": "เลเวล 1"
         },
         "MAX_POWER2": {
-          "label": "Level 2"
+          "label": "เลเวล 2"
         },
         "MAX_POWER3": {
-          "label": "Max!"
+          "label": "สูงสุด!"
         }
       }
     }
   },
   "generations": {
-    "label": "Generations",
+    "label": "เจเนอเรชัน",
     "GEN_1": {
-      "label": "Gen 1"
+      "label": "เจน 1"
     },
     "GEN_2": {
-      "label": "Gen 2"
+      "label": "เจน 2"
     },
     "GEN_3": {
-      "label": "Gen 3"
+      "label": "เจน 3"
     },
     "GEN_4": {
-      "label": "Gen 4"
+      "label": "เจน 4"
     },
     "GEN_5": {
-      "label": "Gen 5"
+      "label": "เจน 5"
     },
     "GEN_6": {
-      "label": "Gen 6"
+      "label": "เจน 6"
     },
     "GEN_7": {
-      "label": "Gen 7"
+      "label": "เจน 7"
     },
     "GEN_8": {
-      "label": "Gen 8"
+      "label": "เจน 8"
     }
   },
   "sorts": {
-    "label": "Sort Order",
+    "label": "ลำดับการเรียง",
     "OVERALL": {
       "label": "$t(common:properties.overall)",
-      "description": "A weighted strength score"
+      "description": "คะแนนความแข็งแกร่งแบบถ่วงน้ำหนัก"
     },
     "POWER": {
       "label": "$t(common:properties.power)",
-      "description": "The percent of opponents health removed within the time limit"
+      "description": "เปอร์เซ็นต์ HP ของคู่ต่อสู้ที่ลดได้ภายในเวลาที่กำหนด"
     },
     "WIN": {
       "label": "$t(common:properties.win)",
-      "description": "Chance of victory"
+      "description": "โอกาสชนะ"
     },
     "TIME": {
       "label": "$t(common:properties.time)",
-      "description": "Time to win assuming infinite number of Pokemon"
+      "description": "เวลาที่ใช้ชนะ สมมติว่ามีโปเกมอนไม่จำกัด"
     },
     "POTIONS": {
       "label": "$t(common:properties.potions)",
-      "description": "1 point for each potion and 5 points for each revive"
+      "description": "โพชั่นละ 1 คะแนน และก้อนชุบชีวิตละ 5 คะแนน"
     },
     "TDO": {
       "label": "$t(common:properties.tdo)",
-      "description": "Damage done per Pokemon"
+      "description": "ดาเมจที่ทำได้ต่อโปเกมอนหนึ่งตัว"
     },
     "ESTIMATOR": {
       "label": "$t(common:properties.estimator)",
-      "description": "Approximate number of players required to win"
+      "description": "จำนวนผู้เล่นโดยประมาณที่ต้องใช้เพื่อชนะ"
     },
     "WEATHER": {
-      "label": "Weather",
-      "description": "Best in weather"
+      "label": "สภาพอากาศ",
+      "description": "ดีที่สุดตามสภาพอากาศ"
     },
     "DODGE_SPECIALS": {
-      "label": "Dodge Specials",
-      "description": "Best when dodging"
+      "label": "หลบท่าชาร์จ",
+      "description": "ดีที่สุดเมื่อหลบ"
     },
     "40+W+F": {
-      "label": "40 + Boosts",
-      "description": "Level 40, Weather, Best Friends"
+      "label": "40 + บูสต์",
+      "description": "เลเวล 40 สภาพอากาศ เพื่อนรัก"
     }
   },
   "levels": {
-    "20": "Level 20",
-    "25": "Level 25",
-    "30": "Level 30",
-    "35": "Level 35",
-    "40": "Level 40",
-    "40+W+F": "40 + Boosts"
+    "20": "เลเวล 20",
+    "25": "เลเวล 25",
+    "30": "เลเวล 30",
+    "35": "เลเวล 35",
+    "40": "เลเวล 40",
+    "40+W+F": "40 + บูสต์"
   },
   "weatherConditions": {
     "NO_WEATHER": {
-      "label": "Extreme",
-      "description": "No bonus to any Pokemon"
+      "label": "สุดขั้ว",
+      "description": "ไม่มีโบนัสให้โปเกมอนตัวใด"
     },
     "CLEAR": {
-      "label": "Sunny/Clear",
-      "description": "20% bonus to Grass, Ground and Fire attacks"
+      "label": "แดดจัด/ฟ้าแจ่มใส",
+      "description": "โบนัส 20% ให้ท่าประเภทหญ้า ดิน และไฟ"
     },
     "RAINY": {
-      "label": "Rainy",
-      "description": "20% bonus to Water, Electric and Bug attacks"
+      "label": "ฝนตก",
+      "description": "โบนัส 20% ให้ท่าประเภทน้ำ ไฟฟ้า และแมลง"
     },
     "PARTLY_CLOUDY": {
-      "label": "Partly Cloudy",
-      "description": "20% bonus to Normal and Rock attacks"
+      "label": "มีเมฆบางส่วน",
+      "description": "โบนัส 20% ให้ท่าประเภทปกติและหิน"
     },
     "OVERCAST": {
-      "label": "Cloudy",
-      "description": "20% bonus to Fairy, Fighting and Poison attacks"
+      "label": "เมฆมาก",
+      "description": "โบนัส 20% ให้ท่าประเภทแฟรี่ ต่อสู้ และพิษ"
     },
     "WINDY": {
-      "label": "Windy",
-      "description": "20% bonus to Dragon, Flying and Psychic attacks"
+      "label": "ลมแรง",
+      "description": "โบนัส 20% ให้ท่าประเภทมังกร บิน และพลังจิต"
     },
     "SNOW": {
-      "label": "Snow",
-      "description": "20% bonus to Ice and Steel attacks"
+      "label": "หิมะตก",
+      "description": "โบนัส 20% ให้ท่าประเภทน้ำแข็งและเหล็ก"
     },
     "FOG": {
-      "label": "Fog",
-      "description": "20% bonus to Dark and Ghost attacks"
+      "label": "หมอกลง",
+      "description": "โบนัส 20% ให้ท่าประเภทความมืดและผี"
     }
   },
   "aggregations": {
     "AVERAGE": {
-      "label": "Average",
-      "description": "Average the results of the Monte Carlo simulations together. Note: The combat log and detailed damage reports are based on the median"
+      "label": "ค่าเฉลี่ย",
+      "description": "เฉลี่ยผลการจำลอง Monte Carlo เข้าด้วยกัน หมายเหตุ: บันทึกการต่อสู้และรายงานดาเมจโดยละเอียดอิงจากค่ามัธยฐาน"
     },
     "MEDIAN": {
-      "label": "Expected - 50%",
-      "description": "Order the results of the Monte Carlo simulations together by Overall Rating and return the 50th percentile."
+      "label": "ตามคาด - 50%",
+      "description": "เรียงผลการจำลอง Monte Carlo ตามคะแนนรวม แล้วคืนผลที่เปอร์เซ็นไทล์ที่ 50"
     },
     "PERCENTILE_99": {
-      "label": "Extremely lucky - 99%",
-      "description": "Order the results of the Monte Carlo simulations together by Overall Rating and return the 99th percentile."
+      "label": "โชคดีสุดๆ - 99%",
+      "description": "เรียงผลการจำลอง Monte Carlo ตามคะแนนรวม แล้วคืนผลที่เปอร์เซ็นไทล์ที่ 99"
     },
     "PERCENTILE_95": {
-      "label": "Very lucky - 95%",
-      "description": "Order the results of the Monte Carlo simulations together by Overall Rating and return the 95th percentile."
+      "label": "โชคดีมาก - 95%",
+      "description": "เรียงผลการจำลอง Monte Carlo ตามคะแนนรวม แล้วคืนผลที่เปอร์เซ็นไทล์ที่ 95"
     },
     "PERCENTILE_75": {
-      "label": "Lucky - 75%",
-      "description": "Order the results of the Monte Carlo simulations together by Overall Rating and return the 75th percentile."
+      "label": "โชคดี - 75%",
+      "description": "เรียงผลการจำลอง Monte Carlo ตามคะแนนรวม แล้วคืนผลที่เปอร์เซ็นไทล์ที่ 75"
     },
     "PERCENTILE_25": {
-      "label": "Unlucky - 25%",
-      "description": "Order the results of the Monte Carlo simulations together by Overall Rating and return the 25th percentile."
+      "label": "โชคร้าย - 25%",
+      "description": "เรียงผลการจำลอง Monte Carlo ตามคะแนนรวม แล้วคืนผลที่เปอร์เซ็นไทล์ที่ 25"
     },
     "PERCENTILE_5": {
-      "label": "Very Unlucky - 5%",
-      "description": "Order the results of the Monte Carlo simulations together by Overall Rating and return the 5th percentile."
+      "label": "โชคร้ายมาก - 5%",
+      "description": "เรียงผลการจำลอง Monte Carlo ตามคะแนนรวม แล้วคืนผลที่เปอร์เซ็นไทล์ที่ 5"
     },
     "PERCENTILE_1": {
-      "label": "Extremely unlucky - 1%",
-      "description": "Order the results of the Monte Carlo simulations together by Overall Rating and return the 1st percentile."
+      "label": "โชคร้ายสุดๆ - 1%",
+      "description": "เรียงผลการจำลอง Monte Carlo ตามคะแนนรวม แล้วคืนผลที่เปอร์เซ็นไทล์ที่ 1"
     }
   },
   "friendLevels": {
     "FRIENDSHIP_LEVEL_UNSET": {
-      "label": "Not Friends",
-      "description": "If you are not friends with anyone else in the raid, you get no bonus to attack."
+      "label": "ไม่ได้เป็นเพื่อน",
+      "description": "ถ้าคุณไม่ได้เป็นเพื่อนกับใครในเรดเลย จะไม่ได้โบนัสพลังโจมตี"
     },
     "FRIENDSHIP_LEVEL_0": {
-      "label": "New Friends",
-      "description": "If you are new friends with anyone else in the raid, you get no bonus to attack. You can only trade regular Pokemon both players already own."
+      "label": "เพื่อนใหม่",
+      "description": "ถ้าคุณเป็นเพื่อนใหม่กับใครในเรด จะไม่ได้โบนัสพลังโจมตี แลกได้เฉพาะโปเกมอนทั่วไปที่ผู้เล่นทั้งสองมีอยู่แล้ว"
     },
     "FRIENDSHIP_LEVEL_1": {
-      "label": "Good Friends",
-      "description": "The maximum friend level you have with anyone at the raid. Good Friends get a 3% bonus to attack and can trade non-mythical Pokemon."
+      "label": "เพื่อนที่ดี",
+      "description": "ระดับเพื่อนสูงสุดที่คุณมีกับใครก็ตามในเรด เพื่อนที่ดีได้โบนัสพลังโจมตี 3% และแลกโปเกมอนที่ไม่ใช่โปเกมอนมายาได้"
     },
     "FRIENDSHIP_LEVEL_2": {
-      "label": "Great Friends",
-      "description": "The maximum friend level you have with anyone at the raid. Great Friends get a 5% bonus to attack, 1 extra bonus ball in raids. They can trade non-mythical Pokemon with a 20% stardust discount."
+      "label": "เพื่อนที่ดีมาก",
+      "description": "ระดับเพื่อนสูงสุดที่คุณมีกับใครก็ตามในเรด เพื่อนที่ดีมากได้โบนัสพลังโจมตี 5% และบอลโบนัสเพิ่ม 1 ลูกในเรด แลกโปเกมอนที่ไม่ใช่โปเกมอนมายาได้โดยลดสตาร์ดัสต์ 20%"
     },
     "FRIENDSHIP_LEVEL_3": {
-      "label": "Ultra Friends",
-      "description": "The maximum friend level you have with anyone at the raid. Ultra Friends get a 7% bonus to attack, 2 extra bonus balls in raids. They can trade non-mythical Pokemon with a 92% stardust discount."
+      "label": "เพื่อนสนิท",
+      "description": "ระดับเพื่อนสูงสุดที่คุณมีกับใครก็ตามในเรด เพื่อนสนิทได้โบนัสพลังโจมตี 7% และบอลโบนัสเพิ่ม 2 ลูกในเรด แลกโปเกมอนที่ไม่ใช่โปเกมอนมายาได้โดยลดสตาร์ดัสต์ 92%"
     },
     "FRIENDSHIP_LEVEL_4": {
-      "label": "Best Friends",
-      "description": "The maximum friend level you have with anyone at the raid. Best Friends get a 10% bonus to attack and 4 extra bonus balls in raids. They can trade non-mythical Pokemon with a 96% stardust discount."
+      "label": "เพื่อนรัก",
+      "description": "ระดับเพื่อนสูงสุดที่คุณมีกับใครก็ตามในเรด เพื่อนรักได้โบนัสพลังโจมตี 10% และบอลโบนัสเพิ่ม 4 ลูกในเรด แลกโปเกมอนที่ไม่ใช่โปเกมอนมายาได้โดยลดสตาร์ดัสต์ 96%"
     },
     "FRIENDSHIP_LEVEL_5": {
-      "label": "Forever Friends",
-      "description": "The maximum friend level you have with anyone at the raid. Forever Friends get a 12% bonus to attack and can trade remotely."
+      "label": "เพื่อนตลอดกาล",
+      "description": "ระดับเพื่อนสูงสุดที่คุณมีกับใครก็ตามในเรด เพื่อนตลอดกาลได้โบนัสพลังโจมตี 12% และแลกเปลี่ยนจากระยะไกลได้"
     }
   },
   "autoBattlePartyTypes": {
-    "label": "Auto Raid Party",
+    "label": "ทีมเรดอัตโนมัติ",
     "BATTLE_PARTY_POKEBOX": {
       "label": "Pokebox",
-      "description": "Use the best Pokemon from your Pokebox"
+      "description": "ใช้โปเกมอนที่ดีที่สุดจาก Pokebox ของคุณ"
     },
     "BATTLE_PARTY_LEVEL_20": {
-      "label": "Level 20",
-      "description": "Use the best level 20 Pokemon"
+      "label": "เลเวล 20",
+      "description": "ใช้โปเกมอนเลเวล 20 ที่ดีที่สุด"
     },
     "BATTLE_PARTY_LEVEL_25": {
-      "label": "Level 25",
-      "description": "Use the best level 25 Pokemon"
+      "label": "เลเวล 25",
+      "description": "ใช้โปเกมอนเลเวล 25 ที่ดีที่สุด"
     },
     "BATTLE_PARTY_LEVEL_30": {
-      "label": "Level 30",
-      "description": "Use the best level 30 Pokemon"
+      "label": "เลเวล 30",
+      "description": "ใช้โปเกมอนเลเวล 30 ที่ดีที่สุด"
     },
     "BATTLE_PARTY_LEVEL_35": {
-      "label": "Level 35",
-      "description": "Use the best level 35 Pokemon"
+      "label": "เลเวล 35",
+      "description": "ใช้โปเกมอนเลเวล 35 ที่ดีที่สุด"
     },
     "BATTLE_PARTY_LEVEL_40": {
-      "label": "Level 40",
-      "description": "Use the best level 40 Pokemon"
+      "label": "เลเวล 40",
+      "description": "ใช้โปเกมอนเลเวล 40 ที่ดีที่สุด"
     },
     "BATTLE_PARTY_LEVEL_45": {
-      "label": "Level 45",
-      "description": "Use the best level 45 Pokemon"
+      "label": "เลเวล 45",
+      "description": "ใช้โปเกมอนเลเวล 45 ที่ดีที่สุด"
     },
     "BATTLE_PARTY_LEVEL_50": {
-      "label": "Level 50",
-      "description": "Use the best level 50 Pokemon"
+      "label": "เลเวล 50",
+      "description": "ใช้โปเกมอนเลเวล 50 ที่ดีที่สุด"
     }
   },
   "battlePartyTypes": {
-    "label": "League",
+    "label": "ลีก",
     "COMBAT_LEAGUE_RAIDS_GYMS": {
-      "label": "Raids & Gyms",
-      "description": "6 pokemon with no limits."
+      "label": "เรดและยิม",
+      "description": "โปเกมอน 6 ตัว ไม่มีข้อจำกัด"
     },
     "COMBAT_LEAGUE_DEFAULT_GREAT": {
-      "label": "Great League",
-      "description": "3 Pokemon with a maximum CP of 1500."
+      "label": "เกรทลีก",
+      "description": "โปเกมอน 3 ตัว CP สูงสุด 1500"
     },
     "COMBAT_LEAGUE_DEFAULT_ULTRA": {
-      "label": "Ultra League",
-      "description": "3 Pokemon with a maximum CP of 2500."
+      "label": "อัลตราลีก",
+      "description": "โปเกมอน 3 ตัว CP สูงสุด 2500"
     },
     "COMBAT_LEAGUE_DEFAULT_MASTER": {
-      "label": "Master League",
-      "description": "3 Pokemon with no limits."
+      "label": "มาสเตอร์ลีก",
+      "description": "โปเกมอน 3 ตัว ไม่มีข้อจำกัด"
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_FLYING": {
-      "label": "Flying Cup",
-      "description": "3 Flying Pokemon with a maximum CP of 1500."
+      "label": "ฟลายอิงคัพ",
+      "description": "โปเกมอนประเภทบิน 3 ตัว CP สูงสุด 1500"
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_HALLOWEEN": {
-      "label": "Halloween Cup",
-      "description": "3 Pokemon of Poison, Bug, Ghost, Dark or Fairy types with a maximum CP of 1500."
+      "label": "ฮาโลวีนคัพ",
+      "description": "โปเกมอน 3 ตัว ประเภทพิษ แมลง ผี ความมืด หรือแฟรี่ CP สูงสุด 1500"
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_KANTO": {
-      "label": "Kanto Cup",
-      "description": "3 Pokemon from Gen 1 with a maximum CP of 1500."
+      "label": "คันโตคัพ",
+      "description": "โปเกมอนเจน 1 จำนวน 3 ตัว CP สูงสุด 1500"
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_HOLIDAY": {
-      "label": "Holiday Cup",
-      "description": "3 Pokemon of Normal, Grass, Electric, Ice, Flying, or Ghost types with a maximum CP of 1500."
+      "label": "ฮอลิเดย์คัพ",
+      "description": "โปเกมอน 3 ตัว ประเภทปกติ หญ้า ไฟฟ้า น้ำแข็ง บิน หรือผี CP สูงสุด 1500"
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_REMIX": {
-      "label": "Great League - Remix",
-      "description": "10 most popular Great League Pokemon are banned with a maximum CP of 1500."
+      "label": "เกรทลีก - รีมิกซ์",
+      "description": "แบนโปเกมอนยอดนิยม 10 อันดับของเกรทลีก CP สูงสุด 1500"
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_ELEMENT": {
-      "label": "Great League - Element",
-      "description": "A restricted cup with a maximum CP of 500."
+      "label": "เกรทลีก - เอเลเมนต์",
+      "description": "คัพแบบมีข้อจำกัด CP สูงสุด 500"
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_BIDOOF": {
-      "label": "Great League - Bidoof",
+      "label": "เกรทลีก - Bidoof",
       "description": "Bidoof? Bidoof!"
     },
     "COMBAT_LEAGUE_PREMIER_CUP": {
-      "label": "Premier Cup",
-      "description": "3 non-legendary, non-mythical Pokemon."
+      "label": "พรีเมียร์คัพ",
+      "description": "โปเกมอน 3 ตัวที่ไม่ใช่ในตำนานและไม่ใช่มายา"
     },
     "COMBAT_LEAGUE_ULTRA_PREMIER_CUP": {
-      "label": "Ultra Premier Cup",
-      "description": "3 non-legendary, non-mythical Pokemon with a maximum CP of 2500."
+      "label": "อัลตราพรีเมียร์คัพ",
+      "description": "โปเกมอน 3 ตัวที่ไม่ใช่ในตำนานและไม่ใช่มายา CP สูงสุด 2500"
     },
     "COMBAT_LEAGUE_VS_SEEKER_MASTER_PREMIER_CLASSIC": {
-      "label": "Premier Cup Classic",
-      "description": "3 non-legendary, non-mythical Pokemon."
+      "label": "พรีเมียร์คัพคลาสสิก",
+      "description": "โปเกมอน 3 ตัวที่ไม่ใช่ในตำนานและไม่ใช่มายา"
     },
     "COMBAT_LEAGUE_VS_SEEKER_ULTRA_PREMIER_CLASSIC": {
-      "label": "Ultra Premier Cup Classic",
-      "description": "3 non-legendary, non-mythical Pokemon with a maximum CP of 2500."
+      "label": "อัลตราพรีเมียร์คัพคลาสสิก",
+      "description": "โปเกมอน 3 ตัวที่ไม่ใช่ในตำนานและไม่ใช่มายา CP สูงสุด 2500"
     },
     "COMBAT_LEAGUE_SILPH_SUNRISE_CUP": {
       "label": "Silph Arena Sunrise Cup",
-      "description": "The October Silph Arena Season 3 Cup tournament."
+      "description": "ทัวร์นาเมนต์คัพ Silph Arena ซีซัน 3 ประจำเดือนตุลาคม"
     },
     "COMBAT_LEAGUE_SILPH_MARSH_CUP": {
       "label": "Silph Arena Marsh Cup",
-      "description": "The November Silph Arena Season 3 Cup tournament."
+      "description": "ทัวร์นาเมนต์คัพ Silph Arena ซีซัน 3 ประจำเดือนพฤศจิกายน"
     },
     "COMBAT_LEAGUE_SILPH_NIGHTFALL_CUP": {
       "label": "Silph Arena Nightfall Cup",
-      "description": "The December Silph Arena Season 3 Cup tournament."
+      "description": "ทัวร์นาเมนต์คัพ Silph Arena ซีซัน 3 ประจำเดือนธันวาคม"
     },
     "COMBAT_LEAGUE_SILPH_LABYRINTH_CUP": {
       "label": "Silph Arena Labyrinth Cup",
-      "description": "The February Silph Arena Season 3 Cup tournament."
+      "description": "ทัวร์นาเมนต์คัพ Silph Arena ซีซัน 3 ประจำเดือนกุมภาพันธ์"
     }
   },
   "privacy": {
     "PRIVATE": {
-      "label": "Private",
-      "description": "A raid that can only be joined by people who know the raid party id"
+      "label": "ส่วนตัว",
+      "description": "เรดที่เข้าร่วมได้เฉพาะคนที่รู้รหัสปาร์ตี้เรด"
     },
     "FRIEND": {
-      "label": "Friend",
-      "description": "A raid for your friends to join. A push notification will be sent to your friends"
+      "label": "เพื่อน",
+      "description": "เรดสำหรับให้เพื่อนของคุณเข้าร่วม ระบบจะส่งการแจ้งเตือนถึงเพื่อนของคุณ"
     },
     "GLOBAL": {
-      "label": "Global",
-      "description": "A raid for anyone to join"
+      "label": "ทั่วโลก",
+      "description": "เรดที่ใครก็เข้าร่วมได้"
     }
   },
-  "levelVs": "Level {{attackerLevel}} Attacker Vs. Level {{defenderLevel}} Defender",
-  "levelVsPokebox": "Level {{attackerLevel}} Attacker Vs. Pokebox {{userId}} Defenders",
-  "pokeboxVsLevel": "Pokebox {{userId}} Attackers Vs. Level {{defenderLevel}} Defender",
+  "levelVs": "ตัวโจมตีเลเวล {{attackerLevel}} ปะทะ ตัวป้องกันเลเวล {{defenderLevel}}",
+  "levelVsPokebox": "ตัวโจมตีเลเวล {{attackerLevel}} ปะทะ ตัวป้องกันจาก Pokebox {{userId}}",
+  "pokeboxVsLevel": "ตัวโจมตีจาก Pokebox {{userId}} ปะทะ ตัวป้องกันเลเวล {{defenderLevel}}",
   "resists": {
-    "title": "{{name}} Weaknesses in Pokemon Go",
-    "subtitle": "{{name}} is weak to {{types}} attacks",
-    "resistAlt": "{{name}} is {{resistType}} weak to {{resist}} attacks",
+    "title": "จุดอ่อนของ {{name}} ใน Pokemon Go",
+    "subtitle": "{{name}} แพ้ทางท่าประเภท{{types}}",
+    "resistAlt": "{{name}} แพ้ทางท่า{{resist}} {{resistType}}",
     "types": {
       "1_600000": "1.6 ×",
       "2_560000": "2.56 ×",
       "4_096000": "4.096 ×"
+    }
+  },
+  "adventureEffects": {
+    "BEHEMOTH_BLADE": {
+      "label": "Behemoth Blade (Zacian)",
+      "description": "สร้างดาเมจ +10% ในเรด +5% ในแม็กซ์แบทเทิล"
+    },
+    "BEHEMOTH_BASH": {
+      "label": "Behemoth Bash (Zamazenta)",
+      "description": "พลังป้องกัน +10% ในเรด +5% ในแม็กซ์แบทเทิล"
     }
   }
 }

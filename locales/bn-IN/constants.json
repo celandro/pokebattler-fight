@@ -3163,185 +3163,209 @@
     "CHILLING_WATER_PLUS_4": "$t(constants:moves.CHILLING_WATER_PLUS) 4"
   },
   "types": {
-    "POKEMON_TYPE_ALL": "All",
-    "POKEMON_TYPE_NONE": "Unknown",
-    "POKEMON_TYPE_NORMAL": "Normal",
-    "POKEMON_TYPE_FIGHTING": "Fighting",
-    "POKEMON_TYPE_FLYING": "Flying",
-    "POKEMON_TYPE_POISON": "Poison",
-    "POKEMON_TYPE_GROUND": "Ground",
-    "POKEMON_TYPE_ROCK": "Rock",
-    "POKEMON_TYPE_BUG": "Bug",
-    "POKEMON_TYPE_GHOST": "Ghost",
-    "POKEMON_TYPE_STEEL": "Steel",
-    "POKEMON_TYPE_FIRE": "Fire",
-    "POKEMON_TYPE_WATER": "Water",
-    "POKEMON_TYPE_GRASS": "Grass",
-    "POKEMON_TYPE_ELECTRIC": "Electric",
-    "POKEMON_TYPE_PSYCHIC": "Psychic",
-    "POKEMON_TYPE_ICE": "Ice",
-    "POKEMON_TYPE_DRAGON": "Dragon",
-    "POKEMON_TYPE_DARK": "Dark",
-    "POKEMON_TYPE_FAIRY": "Fairy"
+    "POKEMON_TYPE_ALL": "সব",
+    "POKEMON_TYPE_NONE": "অজানা",
+    "POKEMON_TYPE_NORMAL": "নরমাল",
+    "POKEMON_TYPE_FIGHTING": "ফাইটিং",
+    "POKEMON_TYPE_FLYING": "ফ্লাইং",
+    "POKEMON_TYPE_POISON": "পয়জন",
+    "POKEMON_TYPE_GROUND": "গ্রাউন্ড",
+    "POKEMON_TYPE_ROCK": "রক",
+    "POKEMON_TYPE_BUG": "বাগ",
+    "POKEMON_TYPE_GHOST": "ঘোস্ট",
+    "POKEMON_TYPE_STEEL": "স্টিল",
+    "POKEMON_TYPE_FIRE": "ফায়ার",
+    "POKEMON_TYPE_WATER": "ওয়াটার",
+    "POKEMON_TYPE_GRASS": "গ্রাস",
+    "POKEMON_TYPE_ELECTRIC": "ইলেকট্রিক",
+    "POKEMON_TYPE_PSYCHIC": "সাইকিক",
+    "POKEMON_TYPE_ICE": "আইস",
+    "POKEMON_TYPE_DRAGON": "ড্রাগন",
+    "POKEMON_TYPE_DARK": "ডার্ক",
+    "POKEMON_TYPE_FAIRY": "ফেয়ারি"
   },
   "strategies": {
     "attack": {
       "CINEMATIC_ATTACK_WHEN_POSSIBLE": {
-        "label": "No Dodging",
-        "description": "Use your fast attacks as quick as possible until you can unleash your charge attack"
+        "label": "ডজ ছাড়া",
+        "description": "চার্জড অ্যাটাক ছাড়তে পারার আগ পর্যন্ত যত দ্রুত সম্ভব ফাস্ট অ্যাটাক দিন"
       },
       "QUICK_ATTACK_ONLY": {
-        "label": "Only Fast Moves",
-        "description": "Use your fast moves as quick as possible!"
+        "label": "শুধু ফাস্ট অ্যাটাক",
+        "description": "যত দ্রুত সম্ভব ফাস্ট অ্যাটাক দিন!"
       },
       "DODGE_SPECIALS2": {
-        "label": "Dodge Specials",
-        "description": "Use fast attacks until you can dodge their special, then use your charge attack."
+        "label": "চার্জড অ্যাটাক ডজ",
+        "description": "তাদের চার্জড অ্যাটাক ডজ করতে পারা পর্যন্ত ফাস্ট অ্যাটাক দিন, তারপর আপনার চার্জড অ্যাটাক ব্যবহার করুন।"
       },
       "DODGE_SPECIALS": {
-        "label": "Dodge Specials PRO",
-        "description": "Use fast and charge moves as soon as you can, but dodge their charge attack!"
+        "label": "চার্জড অ্যাটাক ডজ PRO",
+        "description": "যত তাড়াতাড়ি পারেন ফাস্ট ও চার্জড অ্যাটাক দিন, তবে তাদের চার্জড অ্যাটাক ডজ করুন!"
       },
       "DODGE_ALL2": {
-        "label": "Dodge All",
-        "description": "Use fast attacks and dodge their moves until you can dodge their charge attack, then use your charge attack!"
+        "label": "সব ডজ",
+        "description": "তাদের চার্জড অ্যাটাক ডজ করতে পারা পর্যন্ত ফাস্ট অ্যাটাক দিন আর তাদের মুভ ডজ করুন, তারপর আপনার চার্জড অ্যাটাক ব্যবহার করুন!"
       },
       "DODGE_ALL": {
-        "label": "Dodge All PRO",
-        "description": "Use fast attacks and charge attacks in between dodging all their moves!"
+        "label": "সব ডজ PRO",
+        "description": "তাদের সব মুভ ডজ করার ফাঁকে ফাস্ট অ্যাটাক ও চার্জড অ্যাটাক দিন!"
       },
       "DODGE_WEAVE_CAUTIOUS": {
-        "label": "Dodge All Weave",
-        "description": "This uses an attack pattern strategy that assumes that the worst case 1.5s delay between attacks could happen every time. This strategy should be reproducible by a human."
+        "label": "সব ডজ উইভ",
+        "description": "এটি এমন একটি আক্রমণ ধারার কৌশল যা ধরে নেয় প্রতিবারই আক্রমণের মাঝে সবচেয়ে খারাপ ১.৫ সে. দেরি হতে পারে। একজন মানুষ এই কৌশল অনুসরণ করতে পারবে।"
       },
       "PVP": {
         "label": "PvP",
         "description": "This strategy uses pvp mechanices."
       },
       "undefined": {
-        "label": "Unknown",
-        "description": "This should not occur. Please let us know this happened!"
+        "label": "অজানা",
+        "description": "এমন হওয়ার কথা নয়। এটা ঘটলে আমাদের জানান!"
+      },
+      "PVP_POKE": {
+        "label": "PvPoke AI",
+        "description": "PvPoke ব্যাটল AI: শিল্ড বেটিং ও মুভ অপ্টিমাইজেশন, Pokébattler-এর মন্টে কার্লো সিমুলেশনে চালিত।"
+      },
+      "BAIT_NONE": {
+        "label": "PvPoke AI - কখনো বেট নয়",
+        "description": "PvPoke ব্যাটল AI যা কখনো শিল্ড বেট করে না: সবসময় সবচেয়ে শক্তিশালী চার্জড অ্যাটাক ছোড়ে।"
+      },
+      "BAIT_17": {
+        "label": "PvPoke AI - বেট ১৭%",
+        "description": "PvPoke ব্যাটল AI যা ১৭% সিমুলেশনে শিল্ড বেট করে।"
+      },
+      "BAIT_33": {
+        "label": "PvPoke AI - বেট ৩৩%",
+        "description": "PvPoke ব্যাটল AI যা ৩৩% সিমুলেশনে শিল্ড বেট করে।"
+      },
+      "BAIT_50": {
+        "label": "PvPoke AI - বেট ৫০%",
+        "description": "PvPoke ব্যাটল AI যা ৫০% সিমুলেশনে শিল্ড বেট করে।"
+      },
+      "LEGACY_RAID_STRATEGY": {
+        "label": "সর্বোত্তম",
+        "description": "এই কৌশল একটি বাগ এড়িয়ে চলে। দেখুন https://www.reddit.com/r/TheSilphRoad/comments/1rrf4ef/_/"
       }
     },
     "dodge": {
-      "label": "Dodge Strategy",
+      "label": "ডজ কৌশল",
       "DODGE_100": {
-        "label": "Perfect Dodging",
-        "description": "Tries to dodge 100% of the time. This dodge strategy will almost never miss a dodge. You may still get hit in certain unavoidable situations such as when using a special move"
+        "label": "নিখুঁত ডজ",
+        "description": "১০০% সময় ডজ করার চেষ্টা করে। এই ডজ কৌশল প্রায় কখনোই ডজ ফসকায় না। তবু কিছু অনিবার্য পরিস্থিতিতে আঘাত লাগতে পারে, যেমন চার্জড অ্যাটাক ব্যবহারের সময়"
       },
       "DODGE_REACTION_TIME": {
-        "label": "Realistic Dodging",
-        "description": "Attempts to simulate a realistic human dodger. Dodges vary from 50% success rate for a fast 1 second move to 90% success rate for a slow 3.5s move. In addition, if the attacker is using either super effective or not effective attacks, there is an additional 25% penalty to dodging, dropping the success rate to 37.5% to 67.5%. Finally a small bonus for faster attacker moves is added based on how much faster the move is than the dodge flash."
+        "label": "বাস্তবসম্মত ডজ",
+        "description": "একজন বাস্তব মানুষের ডজ সিমুলেট করার চেষ্টা করে। ১ সেকেন্ডের দ্রুত মুভে সাফল্যের হার ৫০% থেকে ৩.৫ সে.-এর ধীর মুভে ৯০% পর্যন্ত। তার ওপর আক্রমণকারী সুপার ইফেক্টিভ বা কম কার্যকর অ্যাটাক ব্যবহার করলে ডজে অতিরিক্ত ২৫% জরিমানা হয়, ফলে সাফল্যের হার নেমে হয় ৩৭.৫% থেকে ৬৭.৫%। শেষে, মুভটি ডজ ফ্ল্যাশের চেয়ে কতটা দ্রুত তার ভিত্তিতে দ্রুততর আক্রমণকারী মুভের জন্য সামান্য বোনাস যোগ হয়।"
       },
       "DODGE_REACTION_TIME2": {
-        "label": "Realistic Dodging Pro",
-        "description": "Attempts to simulate a realistic experienced human dodger. Dodges vary from 70% success rate for a fast 1 second move to 90% success rate for a slow 3.5s move. In addition, if the attacker is using either super effective or not effective attacks, there is an additional 10% penalty to dodging, dropping the success rate to 63.0% to 81.0%. Finally a small bonus for faster attack moves is added based on how much faster the move is than the dodge flash."
+        "label": "বাস্তবসম্মত ডজ Pro",
+        "description": "একজন অভিজ্ঞ বাস্তব মানুষের ডজ সিমুলেট করার চেষ্টা করে। ১ সেকেন্ডের দ্রুত মুভে সাফল্যের হার ৭০% থেকে ৩.৫ সে.-এর ধীর মুভে ৯০% পর্যন্ত। তার ওপর আক্রমণকারী সুপার ইফেক্টিভ বা কম কার্যকর অ্যাটাক ব্যবহার করলে ডজে অতিরিক্ত ১০% জরিমানা হয়, ফলে সাফল্যের হার নেমে হয় ৬৩.০% থেকে ৮১.০%। শেষে, মুভটি ডজ ফ্ল্যাশের চেয়ে কতটা দ্রুত তার ভিত্তিতে দ্রুততর আক্রমণ মুভের জন্য সামান্য বোনাস যোগ হয়।"
       },
       "DODGE_25": {
-        "label": "25% Dodging",
-        "description": "Chooses to dodge 25% of the time"
+        "label": "২৫% ডজ",
+        "description": "২৫% সময় ডজ করা বেছে নেয়"
       },
       "DODGE_50": {
-        "label": "50% Dodging",
-        "description": "Chooses to dodge 50% of the time"
+        "label": "৫০% ডজ",
+        "description": "৫০% সময় ডজ করা বেছে নেয়"
       },
       "DODGE_75": {
-        "label": "75% Dodging",
-        "description": "Chooses to dodge 75% of the time"
+        "label": "৭৫% ডজ",
+        "description": "৭৫% সময় ডজ করা বেছে নেয়"
       },
       "DODGE_90": {
-        "label": "90% Dodging",
-        "description": "Chooses to dodge 90% of the time"
+        "label": "৯০% ডজ",
+        "description": "৯০% সময় ডজ করা বেছে নেয়"
       }
     },
     "meta": {
-      "label": "Move Meta",
+      "label": "মুভ মেটা",
       "DUAL_MOVE": {
-        "label": "All Dual Charge Moves",
-        "description": "All Pokemon use the best charge move combinations. Up to 30 movesets are returned."
+        "label": "সব ডুয়াল চার্জড অ্যাটাক",
+        "description": "সব পোকেমন সেরা চার্জড অ্যাটাক সমন্বয় ব্যবহার করে। সর্বোচ্চ ৩০টি মুভসেট দেখানো হয়।"
       },
       "SINGLE_MOVE": {
-        "label": "All Single Charge Moves",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 12 movesets are returned."
+        "label": "সব একক চার্জড অ্যাটাক",
+        "description": "সব পোকেমন দ্বিতীয় মুভ না শিখে সেরা চার্জড অ্যাটাক ব্যবহার করে। সর্বোচ্চ ১২টি মুভসেট দেখানো হয়।"
       },
       "DUAL_MOVE_6": {
-        "label": "Dual Charge Moves - Top 6",
-        "description": "All Pokemon use the best charge move combinations. Up to 6 movesets are considered"
+        "label": "ডুয়াল চার্জড অ্যাটাক - সেরা ৬",
+        "description": "সব পোকেমন সেরা চার্জড অ্যাটাক সমন্বয় ব্যবহার করে। সর্বোচ্চ ৬টি মুভসেট বিবেচনা করা হয়"
       },
       "SINGLE_MOVE_6": {
-        "label": "Single Charge Move - Top 6 ",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 6 movesets are considered"
+        "label": "একক চার্জড অ্যাটাক - সেরা ৬ ",
+        "description": "সব পোকেমন দ্বিতীয় মুভ না শিখে সেরা চার্জড অ্যাটাক ব্যবহার করে। সর্বোচ্চ ৬টি মুভসেট বিবেচনা করা হয়"
       },
       "DUAL_MOVE_3": {
-        "label": "Dual Charge Moves - Top 3",
-        "description": "All Pokemon use the best charge move combinations. Up to 3 movesets are considered"
+        "label": "ডুয়াল চার্জড অ্যাটাক - সেরা ৩",
+        "description": "সব পোকেমন সেরা চার্জড অ্যাটাক সমন্বয় ব্যবহার করে। সর্বোচ্চ ৩টি মুভসেট বিবেচনা করা হয়"
       },
       "SINGLE_MOVE_3": {
-        "label": "Single Charge Move - Top 3 ",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 3 movesets are considered"
+        "label": "একক চার্জড অ্যাটাক - সেরা ৩ ",
+        "description": "সব পোকেমন দ্বিতীয় মুভ না শিখে সেরা চার্জড অ্যাটাক ব্যবহার করে। সর্বোচ্চ ৩টি মুভসেট বিবেচনা করা হয়"
       },
       "DUAL_MOVE_1": {
-        "label": "Top Dual Charge Moves",
-        "description": "All Pokemon use the best charge move combinations. Only the best moveset is considered"
+        "label": "সেরা ডুয়াল চার্জড অ্যাটাক",
+        "description": "সব পোকেমন সেরা চার্জড অ্যাটাক সমন্বয় ব্যবহার করে। শুধু সেরা মুভসেটটি বিবেচনা করা হয়"
       },
       "SINGLE_MOVE_1": {
-        "label": "Best Single Charge Move",
-        "description": "All Pokemon use the best charge moves without learning a second move. Only the best moveset is considered"
+        "label": "সেরা একক চার্জড অ্যাটাক",
+        "description": "সব পোকেমন দ্বিতীয় মুভ না শিখে সেরা চার্জড অ্যাটাক ব্যবহার করে। শুধু সেরা মুভসেটটি বিবেচনা করা হয়"
       },
       "CURRENT_DUAL_MOVE": {
-        "label": "Current Dual Charge Moves",
-        "description": "All Pokemon use the best charge move combinations. Up to 30 currently available movesets are returned."
+        "label": "বর্তমান ডুয়াল চার্জড অ্যাটাক",
+        "description": "সব পোকেমন সেরা চার্জড অ্যাটাক সমন্বয় ব্যবহার করে। বর্তমানে উপলব্ধ সর্বোচ্চ ৩০টি মুভসেট দেখানো হয়।"
       },
       "CURRENT_SINGLE_MOVE": {
-        "label": "Current Single Charge Moves",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 12 currently available movesets are returned."
+        "label": "বর্তমান একক চার্জড অ্যাটাক",
+        "description": "সব পোকেমন দ্বিতীয় মুভ না শিখে সেরা চার্জড অ্যাটাক ব্যবহার করে। বর্তমানে উপলব্ধ সর্বোচ্চ ১২টি মুভসেট দেখানো হয়।"
       },
       "CURRENT_DUAL_MOVE_6": {
-        "label": "Dual Charge Moves - Current 6",
-        "description": "All Pokemon use the best charge move combinations. Up to 6currently available  movesets are considered"
+        "label": "ডুয়াল চার্জড অ্যাটাক - বর্তমান ৬",
+        "description": "সব পোকেমন সেরা চার্জড অ্যাটাক সমন্বয় ব্যবহার করে। বর্তমানে উপলব্ধ সর্বোচ্চ ৬টি মুভসেট বিবেচনা করা হয়"
       },
       "CURRENT_SINGLE_MOVE_6": {
-        "label": "Single Charge Move - Current 6 ",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 6 currently available movesets are considered"
+        "label": "একক চার্জড অ্যাটাক - বর্তমান ৬ ",
+        "description": "সব পোকেমন দ্বিতীয় মুভ না শিখে সেরা চার্জড অ্যাটাক ব্যবহার করে। বর্তমানে উপলব্ধ সর্বোচ্চ ৬টি মুভসেট বিবেচনা করা হয়"
       },
       "CURRENT_DUAL_MOVE_3": {
-        "label": "Dual Charge Moves - Current 3",
-        "description": "All Pokemon use the best charge move combinations. Up to 3 currently available movesets are considered"
+        "label": "ডুয়াল চার্জড অ্যাটাক - বর্তমান ৩",
+        "description": "সব পোকেমন সেরা চার্জড অ্যাটাক সমন্বয় ব্যবহার করে। বর্তমানে উপলব্ধ সর্বোচ্চ ৩টি মুভসেট বিবেচনা করা হয়"
       },
       "CURRENT_SINGLE_MOVE_3": {
-        "label": "Single Charge Move - Current 3 ",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 3 currently available movesets are considered"
+        "label": "একক চার্জড অ্যাটাক - বর্তমান ৩ ",
+        "description": "সব পোকেমন দ্বিতীয় মুভ না শিখে সেরা চার্জড অ্যাটাক ব্যবহার করে। বর্তমানে উপলব্ধ সর্বোচ্চ ৩টি মুভসেট বিবেচনা করা হয়"
       },
       "CURRENT_DUAL_MOVE_1": {
-        "label": "Top Current Dual Charge Moves",
-        "description": "All Pokemon use the best charge move combinations. Only the best moveset currently available is considered"
+        "label": "সেরা বর্তমান ডুয়াল চার্জড অ্যাটাক",
+        "description": "সব পোকেমন সেরা চার্জড অ্যাটাক সমন্বয় ব্যবহার করে। বর্তমানে উপলব্ধ শুধু সেরা মুভসেটটি বিবেচনা করা হয়"
       },
       "CURRENT_SINGLE_MOVE_1": {
-        "label": "Top Current Single Charge Move",
-        "description": "All Pokemon use the best charge moves without learning a second move. Only the best moveset currently available is considered"
+        "label": "সেরা বর্তমান একক চার্জড অ্যাটাক",
+        "description": "সব পোকেমন দ্বিতীয় মুভ না শিখে সেরা চার্জড অ্যাটাক ব্যবহার করে। বর্তমানে উপলব্ধ শুধু সেরা মুভসেটটি বিবেচনা করা হয়"
       }
     },
     "shield": {
-      "label": "Shield Strategy",
+      "label": "শিল্ড কৌশল",
       "SHIELD_RANDOM": {
-        "label": "Randomly Shield",
-        "description": "Shields once 33% of the time and twice 17% of the time"
+        "label": "র‍্যান্ডম শিল্ড",
+        "description": "৩৩% সময় একবার এবং ১৭% সময় দুবার শিল্ড দেয়"
       },
       "SHIELD_0": {
-        "label": "Never Shield",
-        "description": "Never tries to shield"
+        "label": "কখনো শিল্ড নয়",
+        "description": "কখনো শিল্ড দেওয়ার চেষ্টা করে না"
       },
       "SHIELD_1": {
-        "label": "Shield Once",
-        "description": "Shields the first special move it can"
+        "label": "একবার শিল্ড",
+        "description": "সুযোগ পাওয়া প্রথম চার্জড অ্যাটাকে শিল্ড দেয়"
       },
       "SHIELD_2": {
-        "label": "Shield Twice",
-        "description": "Shields the first two special moves it can"
+        "label": "দুবার শিল্ড",
+        "description": "সুযোগ পাওয়া প্রথম দুটি চার্জড অ্যাটাকে শিল্ড দেয়"
       }
     },
     "defenderShield": {
-      "label": "Defender Shield Strategy",
+      "label": "প্রতিরক্ষাকারীর শিল্ড কৌশল",
       "SHIELD_RANDOM": {
         "label": "$t(strategies.shield.SHIELD_RANDOM.label)",
         "description": "$t(strategies.shield.SHIELD_RANDOM.description)"
@@ -3361,402 +3385,412 @@
     },
     "defense": {
       "DEFENSE": {
-        "label": "Expected Defender",
-        "description": "Statistically valid expected result. Attacks come every 2 seconds and special attacks are always 1 attack late."
+        "label": "প্রত্যাশিত ডিফেন্ডার",
+        "description": "পরিসংখ্যানগতভাবে গ্রহণযোগ্য প্রত্যাশিত ফলাফল। প্রতি ২ সেকেন্ডে আক্রমণ আসে এবং চার্জড অ্যাটাক সবসময় ১টি আক্রমণ দেরিতে আসে।"
       },
       "DEFENSE_LUCKY": {
-        "label": "Lucky Defender",
-        "description": "About as bad as it can get. Attacks come every 1.95s and special attacks are as early as possible"
+        "label": "ভাগ্যবান ডিফেন্ডার",
+        "description": "যতটা খারাপ হওয়া সম্ভব প্রায় ততটা। প্রতি ১.৯৫ সে.-এ আক্রমণ আসে এবং চার্জড অ্যাটাক যত তাড়াতাড়ি সম্ভব আসে"
       },
       "DEFENSE_RANDOM": {
-        "label": "Random",
-        "description": "Full random simulation! Attacks come between 1.5 and 2.5s apart. Special attacks are used 50% of the time if the defender has enough energy"
+        "label": "র‍্যান্ডম",
+        "description": "পুরো র‍্যান্ডম সিমুলেশন! আক্রমণ ১.৫ থেকে ২.৫ সে. ব্যবধানে আসে। প্রতিরক্ষাকারীর যথেষ্ট এনার্জি থাকলে ৫০% সময় চার্জড অ্যাটাক ব্যবহার করে"
       },
       "DEFENSE_RANDOM_MC_FAST": {
-        "label": "Monte Carlo - Bronze",
-        "description": "A more accurate result. 10 random simulations are run and averaged together to make one overall result. The median result based on overall rating is used for combat logs as an example. Most useful in combination with non-perfect dodge strategies."
+        "label": "মন্টে কার্লো - ব্রোঞ্জ",
+        "description": "আরও নির্ভুল ফলাফল। ১০টি র‍্যান্ডম সিমুলেশন চালিয়ে গড় করে একটি সামগ্রিক ফলাফল তৈরি হয়। উদাহরণ হিসেবে সামগ্রিক রেটিং অনুযায়ী মধ্যম ফলাফলটি কমব্যাট লগে ব্যবহার করা হয়। অনিখুঁত ডজ কৌশলের সঙ্গে সবচেয়ে বেশি কাজে লাগে।"
       },
       "DEFENSE_RANDOM_MC_MID": {
-        "label": "Monte Carlo - Silver",
-        "description": "A highly accurate result. 50 random simulations are run and averaged together to make one overall result. The median result based on overall rating is used for combat logs as an example. Most useful in combination with non-perfect dodge strategies."
+        "label": "মন্টে কার্লো - সিলভার",
+        "description": "খুবই নির্ভুল ফলাফল। ৫০টি র‍্যান্ডম সিমুলেশন চালিয়ে গড় করে একটি সামগ্রিক ফলাফল তৈরি হয়। উদাহরণ হিসেবে সামগ্রিক রেটিং অনুযায়ী মধ্যম ফলাফলটি কমব্যাট লগে ব্যবহার করা হয়। অনিখুঁত ডজ কৌশলের সঙ্গে সবচেয়ে বেশি কাজে লাগে।"
       },
       "DEFENSE_RANDOM_MC": {
-        "label": "Monte Carlo - Gold",
-        "description": "The most accurate result. 200 random simulations are run and averaged together to make one overall result. The median result based on overall rating is used for combat logs as an example. Most useful in combination with non-perfect dodge strategies."
+        "label": "মন্টে কার্লো - গোল্ড",
+        "description": "সবচেয়ে নির্ভুল ফলাফল। ২০০টি র‍্যান্ডম সিমুলেশন চালিয়ে গড় করে একটি সামগ্রিক ফলাফল তৈরি হয়। উদাহরণ হিসেবে সামগ্রিক রেটিং অনুযায়ী মধ্যম ফলাফলটি কমব্যাট লগে ব্যবহার করা হয়। অনিখুঁত ডজ কৌশলের সঙ্গে সবচেয়ে বেশি কাজে লাগে।"
       },
       "DEFENSE_RANDOM_MC_EX": {
-        "label": "Monte Carlo - Platinum",
-        "description": "A special benefit for Fanatics and Champions. An excessively accurate result. 500 random simulations are run and combined together to make one overall result based on your aggregation choice. Most useful when looking at percentiles"
+        "label": "মন্টে কার্লো - প্লাটিনাম",
+        "description": "Fanatics ও Champions-দের জন্য বিশেষ সুবিধা। অত্যন্ত নির্ভুল ফলাফল। ৫০০টি র‍্যান্ডম সিমুলেশন চালিয়ে আপনার পছন্দের অ্যাগ্রিগেশন অনুযায়ী একটি সামগ্রিক ফলাফল তৈরি হয়। পার্সেন্টাইল দেখার সময় সবচেয়ে কাজে লাগে"
       },
       "DEFENSE_PATTERN": {
-        "label": "Defense Pattern - RNG",
-        "description": "An extremely predictable random number generator is used for this single simulation. This is used internally by Pokebattler for optimizing Monte Carlo simulations with random dodging"
+        "label": "ডিফেন্স প্যাটার্ন - RNG",
+        "description": "এই একক সিমুলেশনে খুবই অনুমানযোগ্য একটি র‍্যান্ডম সংখ্যা জেনারেটর ব্যবহার করা হয়। র‍্যান্ডম ডজসহ মন্টে কার্লো সিমুলেশন অপ্টিমাইজ করতে Pokebattler অভ্যন্তরীণভাবে এটি ব্যবহার করে"
       },
       "DEFENSE_PATTERN2": {
-        "label": "Defense Pattern",
-        "description": "A pattern of delays and attacks is used for this single simulation. This is used internally by Pokebattler for optimizing Monte-Carlo simulations without dodging"
+        "label": "ডিফেন্স প্যাটার্ন",
+        "description": "এই একক সিমুলেশনে দেরি ও আক্রমণের একটি নির্দিষ্ট ধারা ব্যবহার করা হয়। ডজ ছাড়া মন্টে কার্লো সিমুলেশন অপ্টিমাইজ করতে Pokebattler অভ্যন্তরীণভাবে এটি ব্যবহার করে"
       }
     },
     "max": {
       "shield": {
-        "label": "Max Shield Level",
+        "label": "ম্যাক্স শিল্ড লেভেল",
         "MAX_SHIELD0": {
-          "label": "No Shield"
+          "label": "শিল্ড নেই"
         },
         "MAX_SHIELD1": {
-          "label": "Level 1"
+          "label": "লেভেল ১"
         },
         "MAX_SHIELD2": {
-          "label": "Level 2"
+          "label": "লেভেল ২"
         },
         "MAX_SHIELD3": {
-          "label": "Max!"
+          "label": "ম্যাক্স!"
         }
       },
       "heal": {
-        "label": "Max Heal Level",
+        "label": "ম্যাক্স হিল লেভেল",
         "MAX_HEAL0": {
-          "label": "No Heal"
+          "label": "হিল নেই"
         },
         "MAX_HEAL1": {
-          "label": "Level 1"
+          "label": "লেভেল ১"
         },
         "MAX_HEAL2": {
-          "label": "Level 2"
+          "label": "লেভেল ২"
         },
         "MAX_HEAL3": {
-          "label": "Max!"
+          "label": "ম্যাক্স!"
         }
       },
       "power": {
-        "label": "Max Power Level",
+        "label": "ম্যাক্স পাওয়ার লেভেল",
         "MAX_POWER1": {
-          "label": "Level 1"
+          "label": "লেভেল ১"
         },
         "MAX_POWER2": {
-          "label": "Level 2"
+          "label": "লেভেল ২"
         },
         "MAX_POWER3": {
-          "label": "Max!"
+          "label": "ম্যাক্স!"
         }
       }
     }
   },
   "generations": {
-    "label": "Generations",
+    "label": "জেনারেশন",
     "GEN_1": {
-      "label": "Gen 1"
+      "label": "জেন ১"
     },
     "GEN_2": {
-      "label": "Gen 2"
+      "label": "জেন ২"
     },
     "GEN_3": {
-      "label": "Gen 3"
+      "label": "জেন ৩"
     },
     "GEN_4": {
-      "label": "Gen 4"
+      "label": "জেন ৪"
     },
     "GEN_5": {
-      "label": "Gen 5"
+      "label": "জেন ৫"
     },
     "GEN_6": {
-      "label": "Gen 6"
+      "label": "জেন ৬"
     },
     "GEN_7": {
-      "label": "Gen 7"
+      "label": "জেন ৭"
     },
     "GEN_8": {
-      "label": "Gen 8"
+      "label": "জেন ৮"
     }
   },
   "sorts": {
-    "label": "Sort Order",
+    "label": "সাজানোর ক্রম",
     "OVERALL": {
       "label": "$t(common:properties.overall)",
-      "description": "A weighted strength score"
+      "description": "ওজনভিত্তিক শক্তি স্কোর"
     },
     "POWER": {
       "label": "$t(common:properties.power)",
-      "description": "The percent of opponents health removed within the time limit"
+      "description": "সময়সীমার মধ্যে প্রতিপক্ষের HP-র কত শতাংশ কমানো হলো"
     },
     "WIN": {
       "label": "$t(common:properties.win)",
-      "description": "Chance of victory"
+      "description": "জয়ের সম্ভাবনা"
     },
     "TIME": {
       "label": "$t(common:properties.time)",
-      "description": "Time to win assuming infinite number of Pokemon"
+      "description": "অসীম সংখ্যক পোকেমন ধরে নিয়ে জয়ের সময়"
     },
     "POTIONS": {
       "label": "$t(common:properties.potions)",
-      "description": "1 point for each potion and 5 points for each revive"
+      "description": "প্রতিটি পোশনে ১ পয়েন্ট এবং প্রতিটি রিভাইভে ৫ পয়েন্ট"
     },
     "TDO": {
       "label": "$t(common:properties.tdo)",
-      "description": "Damage done per Pokemon"
+      "description": "প্রতি পোকেমনে করা ক্ষতি"
     },
     "ESTIMATOR": {
       "label": "$t(common:properties.estimator)",
-      "description": "Approximate number of players required to win"
+      "description": "জিততে প্রয়োজনীয় আনুমানিক খেলোয়াড় সংখ্যা"
     },
     "WEATHER": {
-      "label": "Weather",
-      "description": "Best in weather"
+      "label": "আবহাওয়া",
+      "description": "আবহাওয়ায় সেরা"
     },
     "DODGE_SPECIALS": {
-      "label": "Dodge Specials",
-      "description": "Best when dodging"
+      "label": "চার্জড অ্যাটাক ডজ",
+      "description": "ডজ করলে সেরা"
     },
     "40+W+F": {
-      "label": "40 + Boosts",
-      "description": "Level 40, Weather, Best Friends"
+      "label": "৪০ + বুস্ট",
+      "description": "লেভেল ৪০, আবহাওয়া, বেস্ট ফ্রেন্ড"
     }
   },
   "levels": {
-    "20": "Level 20",
-    "25": "Level 25",
-    "30": "Level 30",
-    "35": "Level 35",
-    "40": "Level 40",
-    "40+W+F": "40 + Boosts"
+    "20": "লেভেল ২০",
+    "25": "লেভেল ২৫",
+    "30": "লেভেল ৩০",
+    "35": "লেভেল ৩৫",
+    "40": "লেভেল ৪০",
+    "40+W+F": "৪০ + বুস্ট"
   },
   "weatherConditions": {
     "NO_WEATHER": {
-      "label": "Extreme",
-      "description": "No bonus to any Pokemon"
+      "label": "চরম",
+      "description": "কোনো পোকেমনে বোনাস নেই"
     },
     "CLEAR": {
-      "label": "Sunny/Clear",
-      "description": "20% bonus to Grass, Ground and Fire attacks"
+      "label": "রোদ/পরিষ্কার",
+      "description": "গ্রাস, গ্রাউন্ড ও ফায়ার অ্যাটাকে ২০% বোনাস"
     },
     "RAINY": {
-      "label": "Rainy",
-      "description": "20% bonus to Water, Electric and Bug attacks"
+      "label": "বৃষ্টি",
+      "description": "ওয়াটার, ইলেকট্রিক ও বাগ অ্যাটাকে ২০% বোনাস"
     },
     "PARTLY_CLOUDY": {
-      "label": "Partly Cloudy",
-      "description": "20% bonus to Normal and Rock attacks"
+      "label": "আংশিক মেঘলা",
+      "description": "নরমাল ও রক অ্যাটাকে ২০% বোনাস"
     },
     "OVERCAST": {
-      "label": "Cloudy",
-      "description": "20% bonus to Fairy, Fighting and Poison attacks"
+      "label": "মেঘলা",
+      "description": "ফেয়ারি, ফাইটিং ও পয়জন অ্যাটাকে ২০% বোনাস"
     },
     "WINDY": {
-      "label": "Windy",
-      "description": "20% bonus to Dragon, Flying and Psychic attacks"
+      "label": "ঝোড়ো হাওয়া",
+      "description": "ড্রাগন, ফ্লাইং ও সাইকিক অ্যাটাকে ২০% বোনাস"
     },
     "SNOW": {
-      "label": "Snow",
-      "description": "20% bonus to Ice and Steel attacks"
+      "label": "তুষার",
+      "description": "আইস ও স্টিল অ্যাটাকে ২০% বোনাস"
     },
     "FOG": {
-      "label": "Fog",
-      "description": "20% bonus to Dark and Ghost attacks"
+      "label": "কুয়াশা",
+      "description": "ডার্ক ও ঘোস্ট অ্যাটাকে ২০% বোনাস"
     }
   },
   "aggregations": {
     "AVERAGE": {
-      "label": "Average",
-      "description": "Average the results of the Monte Carlo simulations together. Note: The combat log and detailed damage reports are based on the median"
+      "label": "গড়",
+      "description": "মন্টে কার্লো সিমুলেশনগুলোর ফলাফলের গড় করে। দ্রষ্টব্য: কমব্যাট লগ ও বিস্তারিত ক্ষতির রিপোর্ট মধ্যমার ভিত্তিতে তৈরি"
     },
     "MEDIAN": {
-      "label": "Expected - 50%",
-      "description": "Order the results of the Monte Carlo simulations together by Overall Rating and return the 50th percentile."
+      "label": "প্রত্যাশিত - ৫০%",
+      "description": "মন্টে কার্লো সিমুলেশনের ফলাফলগুলো সামগ্রিক রেটিং অনুযায়ী সাজিয়ে ৫০তম পার্সেন্টাইল দেখায়।"
     },
     "PERCENTILE_99": {
-      "label": "Extremely lucky - 99%",
-      "description": "Order the results of the Monte Carlo simulations together by Overall Rating and return the 99th percentile."
+      "label": "অত্যন্ত ভাগ্যবান - ৯৯%",
+      "description": "মন্টে কার্লো সিমুলেশনের ফলাফলগুলো সামগ্রিক রেটিং অনুযায়ী সাজিয়ে ৯৯তম পার্সেন্টাইল দেখায়।"
     },
     "PERCENTILE_95": {
-      "label": "Very lucky - 95%",
-      "description": "Order the results of the Monte Carlo simulations together by Overall Rating and return the 95th percentile."
+      "label": "খুব ভাগ্যবান - ৯৫%",
+      "description": "মন্টে কার্লো সিমুলেশনের ফলাফলগুলো সামগ্রিক রেটিং অনুযায়ী সাজিয়ে ৯৫তম পার্সেন্টাইল দেখায়।"
     },
     "PERCENTILE_75": {
-      "label": "Lucky - 75%",
-      "description": "Order the results of the Monte Carlo simulations together by Overall Rating and return the 75th percentile."
+      "label": "ভাগ্যবান - ৭৫%",
+      "description": "মন্টে কার্লো সিমুলেশনের ফলাফলগুলো সামগ্রিক রেটিং অনুযায়ী সাজিয়ে ৭৫তম পার্সেন্টাইল দেখায়।"
     },
     "PERCENTILE_25": {
-      "label": "Unlucky - 25%",
-      "description": "Order the results of the Monte Carlo simulations together by Overall Rating and return the 25th percentile."
+      "label": "দুর্ভাগা - ২৫%",
+      "description": "মন্টে কার্লো সিমুলেশনের ফলাফলগুলো সামগ্রিক রেটিং অনুযায়ী সাজিয়ে ২৫তম পার্সেন্টাইল দেখায়।"
     },
     "PERCENTILE_5": {
-      "label": "Very Unlucky - 5%",
-      "description": "Order the results of the Monte Carlo simulations together by Overall Rating and return the 5th percentile."
+      "label": "খুব দুর্ভাগা - ৫%",
+      "description": "মন্টে কার্লো সিমুলেশনের ফলাফলগুলো সামগ্রিক রেটিং অনুযায়ী সাজিয়ে ৫ম পার্সেন্টাইল দেখায়।"
     },
     "PERCENTILE_1": {
-      "label": "Extremely unlucky - 1%",
-      "description": "Order the results of the Monte Carlo simulations together by Overall Rating and return the 1st percentile."
+      "label": "অত্যন্ত দুর্ভাগা - ১%",
+      "description": "মন্টে কার্লো সিমুলেশনের ফলাফলগুলো সামগ্রিক রেটিং অনুযায়ী সাজিয়ে ১ম পার্সেন্টাইল দেখায়।"
     }
   },
   "friendLevels": {
     "FRIENDSHIP_LEVEL_UNSET": {
-      "label": "Not Friends",
-      "description": "If you are not friends with anyone else in the raid, you get no bonus to attack."
+      "label": "বন্ধু নয়",
+      "description": "রেইডে অন্য কারও সঙ্গে বন্ধুত্ব না থাকলে আক্রমণে কোনো বোনাস পাবেন না।"
     },
     "FRIENDSHIP_LEVEL_0": {
-      "label": "New Friends",
-      "description": "If you are new friends with anyone else in the raid, you get no bonus to attack. You can only trade regular Pokemon both players already own."
+      "label": "নতুন ফ্রেন্ড",
+      "description": "রেইডে অন্য কারও সঙ্গে শুধু নতুন বন্ধুত্ব থাকলে আক্রমণে কোনো বোনাস পাবেন না। শুধু দুজনেরই আগে থেকে আছে এমন সাধারণ পোকেমন ট্রেড করতে পারবেন।"
     },
     "FRIENDSHIP_LEVEL_1": {
-      "label": "Good Friends",
-      "description": "The maximum friend level you have with anyone at the raid. Good Friends get a 3% bonus to attack and can trade non-mythical Pokemon."
+      "label": "গুড ফ্রেন্ড",
+      "description": "রেইডে যে কারও সঙ্গে আপনার সর্বোচ্চ বন্ধুত্বের স্তর। গুড ফ্রেন্ডরা আক্রমণে ৩% বোনাস পায় এবং মিথিক্যাল নয় এমন পোকেমন ট্রেড করতে পারে।"
     },
     "FRIENDSHIP_LEVEL_2": {
-      "label": "Great Friends",
-      "description": "The maximum friend level you have with anyone at the raid. Great Friends get a 5% bonus to attack, 1 extra bonus ball in raids. They can trade non-mythical Pokemon with a 20% stardust discount."
+      "label": "গ্রেট ফ্রেন্ড",
+      "description": "রেইডে যে কারও সঙ্গে আপনার সর্বোচ্চ বন্ধুত্বের স্তর। গ্রেট ফ্রেন্ডরা আক্রমণে ৫% বোনাস ও রেইডে ১টি বাড়তি বোনাস বল পায়। তারা ২০% স্টারডাস্ট ছাড়ে মিথিক্যাল নয় এমন পোকেমন ট্রেড করতে পারে।"
     },
     "FRIENDSHIP_LEVEL_3": {
-      "label": "Ultra Friends",
-      "description": "The maximum friend level you have with anyone at the raid. Ultra Friends get a 7% bonus to attack, 2 extra bonus balls in raids. They can trade non-mythical Pokemon with a 92% stardust discount."
+      "label": "আল্ট্রা ফ্রেন্ড",
+      "description": "রেইডে যে কারও সঙ্গে আপনার সর্বোচ্চ বন্ধুত্বের স্তর। আল্ট্রা ফ্রেন্ডরা আক্রমণে ৭% বোনাস ও রেইডে ২টি বাড়তি বোনাস বল পায়। তারা ৯২% স্টারডাস্ট ছাড়ে মিথিক্যাল নয় এমন পোকেমন ট্রেড করতে পারে।"
     },
     "FRIENDSHIP_LEVEL_4": {
-      "label": "Best Friends",
-      "description": "The maximum friend level you have with anyone at the raid. Best Friends get a 10% bonus to attack and 4 extra bonus balls in raids. They can trade non-mythical Pokemon with a 96% stardust discount."
+      "label": "বেস্ট ফ্রেন্ড",
+      "description": "রেইডে যে কারও সঙ্গে আপনার সর্বোচ্চ বন্ধুত্বের স্তর। বেস্ট ফ্রেন্ডরা আক্রমণে ১০% বোনাস ও রেইডে ৪টি বাড়তি বোনাস বল পায়। তারা ৯৬% স্টারডাস্ট ছাড়ে মিথিক্যাল নয় এমন পোকেমন ট্রেড করতে পারে।"
     },
     "FRIENDSHIP_LEVEL_5": {
-      "label": "Forever Friends",
-      "description": "The maximum friend level you have with anyone at the raid. Forever Friends get a 12% bonus to attack and can trade remotely."
+      "label": "ফরএভার ফ্রেন্ড",
+      "description": "রেইডে যে কারও সঙ্গে আপনার সর্বোচ্চ বন্ধুত্বের স্তর। ফরএভার ফ্রেন্ডরা আক্রমণে ১২% বোনাস পায় এবং দূর থেকে ট্রেড করতে পারে।"
     }
   },
   "autoBattlePartyTypes": {
-    "label": "Auto Raid Party",
+    "label": "অটো রেইড পার্টি",
     "BATTLE_PARTY_POKEBOX": {
       "label": "Pokebox",
-      "description": "Use the best Pokemon from your Pokebox"
+      "description": "আপনার Pokebox-এর সেরা পোকেমন ব্যবহার করুন"
     },
     "BATTLE_PARTY_LEVEL_20": {
-      "label": "Level 20",
-      "description": "Use the best level 20 Pokemon"
+      "label": "লেভেল ২০",
+      "description": "লেভেল ২০-এর সেরা পোকেমন ব্যবহার করুন"
     },
     "BATTLE_PARTY_LEVEL_25": {
-      "label": "Level 25",
-      "description": "Use the best level 25 Pokemon"
+      "label": "লেভেল ২৫",
+      "description": "লেভেল ২৫-এর সেরা পোকেমন ব্যবহার করুন"
     },
     "BATTLE_PARTY_LEVEL_30": {
-      "label": "Level 30",
-      "description": "Use the best level 30 Pokemon"
+      "label": "লেভেল ৩০",
+      "description": "লেভেল ৩০-এর সেরা পোকেমন ব্যবহার করুন"
     },
     "BATTLE_PARTY_LEVEL_35": {
-      "label": "Level 35",
-      "description": "Use the best level 35 Pokemon"
+      "label": "লেভেল ৩৫",
+      "description": "লেভেল ৩৫-এর সেরা পোকেমন ব্যবহার করুন"
     },
     "BATTLE_PARTY_LEVEL_40": {
-      "label": "Level 40",
-      "description": "Use the best level 40 Pokemon"
+      "label": "লেভেল ৪০",
+      "description": "লেভেল ৪০-এর সেরা পোকেমন ব্যবহার করুন"
     },
     "BATTLE_PARTY_LEVEL_45": {
-      "label": "Level 45",
-      "description": "Use the best level 45 Pokemon"
+      "label": "লেভেল ৪৫",
+      "description": "লেভেল ৪৫-এর সেরা পোকেমন ব্যবহার করুন"
     },
     "BATTLE_PARTY_LEVEL_50": {
-      "label": "Level 50",
-      "description": "Use the best level 50 Pokemon"
+      "label": "লেভেল ৫০",
+      "description": "লেভেল ৫০-এর সেরা পোকেমন ব্যবহার করুন"
     }
   },
   "battlePartyTypes": {
-    "label": "League",
+    "label": "লিগ",
     "COMBAT_LEAGUE_RAIDS_GYMS": {
-      "label": "Raids & Gyms",
-      "description": "6 pokemon with no limits."
+      "label": "রেইড ও জিম",
+      "description": "কোনো সীমা ছাড়া ৬টি পোকেমন।"
     },
     "COMBAT_LEAGUE_DEFAULT_GREAT": {
-      "label": "Great League",
-      "description": "3 Pokemon with a maximum CP of 1500."
+      "label": "গ্রেট লিগ",
+      "description": "সর্বোচ্চ ১৫০০ CP-র ৩টি পোকেমন।"
     },
     "COMBAT_LEAGUE_DEFAULT_ULTRA": {
-      "label": "Ultra League",
-      "description": "3 Pokemon with a maximum CP of 2500."
+      "label": "আল্ট্রা লিগ",
+      "description": "সর্বোচ্চ ২৫০০ CP-র ৩টি পোকেমন।"
     },
     "COMBAT_LEAGUE_DEFAULT_MASTER": {
-      "label": "Master League",
-      "description": "3 Pokemon with no limits."
+      "label": "মাস্টার লিগ",
+      "description": "কোনো সীমা ছাড়া ৩টি পোকেমন।"
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_FLYING": {
-      "label": "Flying Cup",
-      "description": "3 Flying Pokemon with a maximum CP of 1500."
+      "label": "ফ্লাইং কাপ",
+      "description": "সর্বোচ্চ ১৫০০ CP-র ৩টি ফ্লাইং পোকেমন।"
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_HALLOWEEN": {
-      "label": "Halloween Cup",
-      "description": "3 Pokemon of Poison, Bug, Ghost, Dark or Fairy types with a maximum CP of 1500."
+      "label": "হ্যালোউইন কাপ",
+      "description": "সর্বোচ্চ ১৫০০ CP-র পয়জন, বাগ, ঘোস্ট, ডার্ক বা ফেয়ারি ধরনের ৩টি পোকেমন।"
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_KANTO": {
-      "label": "Kanto Cup",
-      "description": "3 Pokemon from Gen 1 with a maximum CP of 1500."
+      "label": "কান্টো কাপ",
+      "description": "সর্বোচ্চ ১৫০০ CP-র জেন ১-এর ৩টি পোকেমন।"
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_HOLIDAY": {
-      "label": "Holiday Cup",
-      "description": "3 Pokemon of Normal, Grass, Electric, Ice, Flying, or Ghost types with a maximum CP of 1500."
+      "label": "হলিডে কাপ",
+      "description": "সর্বোচ্চ ১৫০০ CP-র নরমাল, গ্রাস, ইলেকট্রিক, আইস, ফ্লাইং বা ঘোস্ট ধরনের ৩টি পোকেমন।"
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_REMIX": {
-      "label": "Great League - Remix",
-      "description": "10 most popular Great League Pokemon are banned with a maximum CP of 1500."
+      "label": "গ্রেট লিগ - রিমিক্স",
+      "description": "সর্বোচ্চ ১৫০০ CP, গ্রেট লিগের ১০টি সবচেয়ে জনপ্রিয় পোকেমন নিষিদ্ধ।"
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_ELEMENT": {
-      "label": "Great League - Element",
-      "description": "A restricted cup with a maximum CP of 500."
+      "label": "গ্রেট লিগ - এলিমেন্ট",
+      "description": "সর্বোচ্চ ৫০০ CP-র একটি সীমিত কাপ।"
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_BIDOOF": {
-      "label": "Great League - Bidoof",
+      "label": "গ্রেট লিগ - Bidoof",
       "description": "Bidoof? Bidoof!"
     },
     "COMBAT_LEAGUE_PREMIER_CUP": {
-      "label": "Premier Cup",
-      "description": "3 non-legendary, non-mythical Pokemon."
+      "label": "প্রিমিয়ার কাপ",
+      "description": "লেজেন্ডারি ও মিথিক্যাল নয় এমন ৩টি পোকেমন।"
     },
     "COMBAT_LEAGUE_ULTRA_PREMIER_CUP": {
-      "label": "Ultra Premier Cup",
-      "description": "3 non-legendary, non-mythical Pokemon with a maximum CP of 2500."
+      "label": "আল্ট্রা প্রিমিয়ার কাপ",
+      "description": "সর্বোচ্চ ২৫০০ CP-র লেজেন্ডারি ও মিথিক্যাল নয় এমন ৩টি পোকেমন।"
     },
     "COMBAT_LEAGUE_VS_SEEKER_MASTER_PREMIER_CLASSIC": {
-      "label": "Premier Cup Classic",
-      "description": "3 non-legendary, non-mythical Pokemon."
+      "label": "প্রিমিয়ার কাপ ক্লাসিক",
+      "description": "লেজেন্ডারি ও মিথিক্যাল নয় এমন ৩টি পোকেমন।"
     },
     "COMBAT_LEAGUE_VS_SEEKER_ULTRA_PREMIER_CLASSIC": {
-      "label": "Ultra Premier Cup Classic",
-      "description": "3 non-legendary, non-mythical Pokemon with a maximum CP of 2500."
+      "label": "আল্ট্রা প্রিমিয়ার কাপ ক্লাসিক",
+      "description": "সর্বোচ্চ ২৫০০ CP-র লেজেন্ডারি ও মিথিক্যাল নয় এমন ৩টি পোকেমন।"
     },
     "COMBAT_LEAGUE_SILPH_SUNRISE_CUP": {
-      "label": "Silph Arena Sunrise Cup",
-      "description": "The October Silph Arena Season 3 Cup tournament."
+      "label": "Silph Arena সানরাইজ কাপ",
+      "description": "অক্টোবরের Silph Arena সিজন ৩ কাপ টুর্নামেন্ট।"
     },
     "COMBAT_LEAGUE_SILPH_MARSH_CUP": {
-      "label": "Silph Arena Marsh Cup",
-      "description": "The November Silph Arena Season 3 Cup tournament."
+      "label": "Silph Arena মার্শ কাপ",
+      "description": "নভেম্বরের Silph Arena সিজন ৩ কাপ টুর্নামেন্ট।"
     },
     "COMBAT_LEAGUE_SILPH_NIGHTFALL_CUP": {
-      "label": "Silph Arena Nightfall Cup",
-      "description": "The December Silph Arena Season 3 Cup tournament."
+      "label": "Silph Arena নাইটফল কাপ",
+      "description": "ডিসেম্বরের Silph Arena সিজন ৩ কাপ টুর্নামেন্ট।"
     },
     "COMBAT_LEAGUE_SILPH_LABYRINTH_CUP": {
-      "label": "Silph Arena Labyrinth Cup",
-      "description": "The February Silph Arena Season 3 Cup tournament."
+      "label": "Silph Arena ল্যাবিরিন্থ কাপ",
+      "description": "ফেব্রুয়ারির Silph Arena সিজন ৩ কাপ টুর্নামেন্ট।"
     }
   },
   "privacy": {
     "PRIVATE": {
-      "label": "Private",
-      "description": "A raid that can only be joined by people who know the raid party id"
+      "label": "প্রাইভেট",
+      "description": "এমন রেইড যাতে শুধু রেইড পার্টি id জানা মানুষই যোগ দিতে পারে"
     },
     "FRIEND": {
-      "label": "Friend",
-      "description": "A raid for your friends to join. A push notification will be sent to your friends"
+      "label": "বন্ধু",
+      "description": "আপনার বন্ধুদের যোগ দেওয়ার রেইড। আপনার বন্ধুদের কাছে পুশ নোটিফিকেশন যাবে"
     },
     "GLOBAL": {
-      "label": "Global",
-      "description": "A raid for anyone to join"
+      "label": "গ্লোবাল",
+      "description": "যে কেউ যোগ দিতে পারে এমন রেইড"
     }
   },
-  "levelVs": "Level {{attackerLevel}} Attacker Vs. Level {{defenderLevel}} Defender",
-  "levelVsPokebox": "Level {{attackerLevel}} Attacker Vs. Pokebox {{userId}} Defenders",
-  "pokeboxVsLevel": "Pokebox {{userId}} Attackers Vs. Level {{defenderLevel}} Defender",
+  "levelVs": "লেভেল {{attackerLevel}} আক্রমণকারী বনাম লেভেল {{defenderLevel}} প্রতিরক্ষাকারী",
+  "levelVsPokebox": "লেভেল {{attackerLevel}} আক্রমণকারী বনাম Pokebox {{userId}} প্রতিরক্ষাকারী",
+  "pokeboxVsLevel": "Pokebox {{userId}} আক্রমণকারী বনাম লেভেল {{defenderLevel}} প্রতিরক্ষাকারী",
   "resists": {
-    "title": "{{name}} Weaknesses in Pokemon Go",
-    "subtitle": "{{name}} is weak to {{types}} attacks",
-    "resistAlt": "{{name}} is {{resistType}} weak to {{resist}} attacks",
+    "title": "পোকেমন গো-তে {{name}}-এর দুর্বলতা",
+    "subtitle": "{{name}} {{types}} অ্যাটাকে দুর্বল",
+    "resistAlt": "{{name}} {{resist}} অ্যাটাকে {{resistType}} দুর্বল",
     "types": {
       "1_600000": "1.6 ×",
       "2_560000": "2.56 ×",
       "4_096000": "4.096 ×"
+    }
+  },
+  "adventureEffects": {
+    "BEHEMOTH_BLADE": {
+      "label": "Behemoth Blade (Zacian)",
+      "description": "রেইডে +১০% ক্ষতি, ম্যাক্স ব্যাটলে +৫%।"
+    },
+    "BEHEMOTH_BASH": {
+      "label": "Behemoth Bash (Zamazenta)",
+      "description": "রেইডে +১০% ডিফেন্স, ম্যাক্স ব্যাটলে +৫%।"
     }
   }
 }

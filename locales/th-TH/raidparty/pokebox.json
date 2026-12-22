@@ -1,51 +1,51 @@
 {
   "title": "Pokebox",
-  "addPokemon": "Add Pokemon",
+  "addPokemon": "เพิ่มโปเกมอน",
   "errors": {
-    "failed": "Couldn't load Pokebox"
+    "failed": "โหลด Pokebox ไม่ได้"
   },
   "add": {
-    "title": "New Pokemon",
-    "failed": "Could not add this pokemon",
-    "full": "Your pokebox is full. Subscribe for more server storage",
-    "autocomplete": "Enter Pokemon Name Or Type"
+    "title": "โปเกมอนใหม่",
+    "failed": "เพิ่มโปเกมอนตัวนี้ไม่ได้",
+    "full": "Pokebox ของคุณเต็มแล้ว สมัครสมาชิกเพื่อเพิ่มพื้นที่เก็บบนเซิร์ฟเวอร์",
+    "autocomplete": "ใส่ชื่อหรือประเภทโปเกมอน"
   },
   "edit": {
-    "title": "Edit Pokemon",
-    "full": "Your pokebox is overflowing. Resubscribe or delete excess Pokemon",
-    "failed": "Sadly editing this pokemon failed"
+    "title": "แก้ไขโปเกมอน",
+    "full": "Pokebox ของคุณล้นแล้ว สมัครสมาชิกใหม่หรือลบโปเกมอนส่วนเกิน",
+    "failed": "น่าเสียดาย แก้ไขโปเกมอนตัวนี้ไม่สำเร็จ"
   },
   "delete": {
-    "title": "Delete Pokemon",
-    "failed": "Sadly deleting this pokemon failed"
+    "title": "ลบโปเกมอน",
+    "failed": "น่าเสียดาย ลบโปเกมอนตัวนี้ไม่สำเร็จ"
   },
   "bulkImport": {
-    "title": "Bulk Import Pokemon",
-    "failed": "Sadly bulk importing pokemon failed",
-    "selectAll": "Select All",
-    "clearSelection": "Clear Selection",
-    "importNPokemon": "Import {{count}}/{{total}}",
-    "beginImport": "Begin Import",
-    "paste": "Paste",
+    "title": "นำเข้าโปเกมอนแบบกลุ่ม",
+    "failed": "น่าเสียดาย นำเข้าโปเกมอนแบบกลุ่มไม่สำเร็จ",
+    "selectAll": "เลือกทั้งหมด",
+    "clearSelection": "ล้างการเลือก",
+    "importNPokemon": "นำเข้า {{count}}/{{total}}",
+    "beginImport": "เริ่มนำเข้า",
+    "paste": "วาง",
     "errors": {
-      "parse": "Pasted data was not a supported format. Please make sure to include a header row.",
-      "pokemonId": "$t(common:pokemon) is not valid.",
-      "quickMove": "$t(pokeform.quickMove.label) is not valid.",
-      "cinematicMove": "$t(pokeform.cinematicMove.label) is not valid.",
-      "cinematicMove2": "$t(pokeform.cinematicMove2.label) is not valid.",
-      "level": "$t(pokeform.level.label) is not  is not a number between 1 and 41",
-      "individualAttack": "$t(pokeform.individualAttack.label) is not a number between 0 and 15.",
-      "individualDefense": "$t(pokeform.individualDefense.label) is not a number between 0 and 15",
-      "individualStamina": "$t(pokeform.individualStamina.label) is not a number between 0 and 15",
-      "cp": "$t(pokeform.cp.label) is not a number"
+      "parse": "ข้อมูลที่วางไม่ใช่รูปแบบที่รองรับ โปรดตรวจให้แน่ใจว่ามีแถวหัวตาราง",
+      "pokemonId": "$t(common:pokemon)ไม่ถูกต้อง",
+      "quickMove": "$t(pokeform.quickMove.label)ไม่ถูกต้อง",
+      "cinematicMove": "$t(pokeform.cinematicMove.label)ไม่ถูกต้อง",
+      "cinematicMove2": "$t(pokeform.cinematicMove2.label)ไม่ถูกต้อง",
+      "level": "$t(pokeform.level.label)ไม่ใช่ตัวเลขระหว่าง 1 ถึง 41",
+      "individualAttack": "$t(pokeform.individualAttack.label)ไม่ใช่ตัวเลขระหว่าง 0 ถึง 15",
+      "individualDefense": "$t(pokeform.individualDefense.label)ไม่ใช่ตัวเลขระหว่าง 0 ถึง 15",
+      "individualStamina": "$t(pokeform.individualStamina.label)ไม่ใช่ตัวเลขระหว่าง 0 ถึง 15",
+      "cp": "$t(pokeform.cp.label)ไม่ใช่ตัวเลข"
     }
   },
   "bulkDelete": {
-    "title": "Bulk Delete Pokemon",
-    "failed": "Sadly bulk deleting pokemon failed",
-    "selectAll": "Select All",
-    "clearSelection": "Clear Selection",
-    "deleteNPokemon": "Delete {{count}} pokemon"
+    "title": "ลบโปเกมอนแบบกลุ่ม",
+    "failed": "น่าเสียดาย ลบโปเกมอนแบบกลุ่มไม่สำเร็จ",
+    "selectAll": "เลือกทั้งหมด",
+    "clearSelection": "ล้างการเลือก",
+    "deleteNPokemon": "ลบโปเกมอน {{count}} ตัว"
   },
   "pokeform": {
     "cp": {
@@ -53,35 +53,35 @@
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "nickname": {
-      "label": "Nickname",
+      "label": "ชื่อเล่น",
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "quickMove": {
-      "label": "Quick Move",
+      "label": "ท่าโจมตีปกติ",
       "placeholder": "$t(common:placeholders.dropdown.required)"
     },
     "cinematicMove": {
-      "label": "Charge Move",
+      "label": "ท่าชาร์จ",
       "placeholder": "$t(common:placeholders.dropdown.required)"
     },
     "cinematicMove2": {
-      "label": "Second Charge Move",
+      "label": "ท่าชาร์จที่สอง",
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "individualAttack": {
-      "label": "Attack",
+      "label": "พลังโจมตี",
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "individualDefense": {
-      "label": "Defense",
+      "label": "พลังป้องกัน",
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "individualStamina": {
-      "label": "Stamina",
+      "label": "ความอึด",
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "level": {
-      "label": "Level",
+      "label": "เลเวล",
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "submit": {
@@ -91,17 +91,36 @@
       "label": "$t(common:save)"
     },
     "megaLevel": {
-      "placeholder": "$t(common:placeholders.dropdown.optional)"
+      "placeholder": "$t(common:placeholders.dropdown.optional)",
+      "label": "เลเวลเมก้า"
+    },
+    "megaFormLevel": {
+      "label": "เลเวล {{form}}"
     }
   },
   "poketile": {
     "cp": "$t(cp)",
-    "temporary": "Saving to server"
+    "temporary": "กำลังบันทึกลงเซิร์ฟเวอร์"
   },
   "noPokemon": {
-    "title": "No Pokemon Found",
-    "clearFilter": "Clear Search Filter",
-    "description": "Pokebattler Raid Party requires you to add your best Pokemon in order to find the best counters! The more you add, the more accurate the raid party suggestions will be!",
-    "addPokemon": "The fastest way to add Pokemon is by clicking the plus button on the boss counters page. You can also add Pokemon one by one or by using the bulk import functionality."
+    "title": "ไม่พบโปเกมอน",
+    "clearFilter": "ล้างตัวกรองการค้นหา",
+    "description": "Pokebattler Raid Party ต้องให้คุณเพิ่มโปเกมอนที่ดีที่สุดเพื่อหาตัวแก้ทางที่ดีที่สุด! ยิ่งเพิ่มมาก คำแนะนำปาร์ตี้เรดก็ยิ่งแม่นยำ!",
+    "addPokemon": "วิธีเพิ่มโปเกมอนที่เร็วที่สุดคือกดปุ่มบวกในหน้าตัวแก้ทางบอส คุณยังเพิ่มทีละตัวหรือใช้การนำเข้าแบบกลุ่มได้ด้วย"
+  },
+  "verify": {
+    "title": "ยืนยัน",
+    "helpBody": "เลือก Pokémon ที่ต้องการยืนยัน คัดลอกข้อความค้นหา วางในช่องค้นหากล่องของ Pokémon GO แคปหน้าจอผลลัพธ์ แล้วอัปโหลดที่นี่ การยืนยันใช้ {{coins}} เหรียญ และมีอายุ {{days}} วัน — สแกนซ้ำได้ฟรีขณะที่ยังมีผล",
+    "helpBodyVerified": "บัญชีของคุณได้รับการยืนยันแล้ว เลือก Pokémon คัดลอกข้อความค้นหา แคปหน้าจอกล่องที่กรองแล้วใน Pokémon GO แล้วอัปโหลด — สแกนซ้ำได้ฟรีขณะที่การยืนยันยังมีผล",
+    "copySearchString": "คัดลอกคำค้น",
+    "searchStringCopied": "คัดลอกข้อความค้นหาแล้ว — วางในช่องค้นหากล่องของ Pokémon GO แล้วแคปหน้าจอ",
+    "numSelected": "เลือกแล้ว {{count}}",
+    "clearSelection": "ล้าง",
+    "uploadButton": "อัปโหลดภาพหน้าจอและยืนยัน ({{count}})",
+    "noPermission": "ต้องได้รับอนุญาตเข้าถึงคลังรูปภาพเพื่ออัปโหลดภาพหน้าจอของคุณ",
+    "success": "ยืนยัน Pokémon {{count}} ตัวแล้ว! ✓",
+    "noneMatched": "เซิร์ฟเวอร์จับคู่ Pokémon ที่เลือกกับภาพหน้าจอนั้นไม่ได้ ลบชื่อเล่น ตรวจให้เห็น CP ชัด แล้วลองอีกครั้ง",
+    "notEnoughCoins": "เหรียญไม่พอสำหรับการยืนยัน",
+    "failed": "ยืนยันไม่สำเร็จ โปรดลองอีกครั้ง"
   }
 }

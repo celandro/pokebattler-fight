@@ -1,443 +1,519 @@
 {
-  "title": "Raid Counters",
+  "title": "রেইড কাউন্টার",
   "meta": {
-    "description": "Find Pokemon Go raid counters with weather, friendship and even your own Pokebox. Get the 30 best counters with the world's #1 custom raid guide.",
+    "description": "আবহাওয়া, বন্ধুত্ব এমনকি আপনার নিজের Pokebox-সহ পোকেমন গো রেইড কাউন্টার খুঁজুন। বিশ্বের ১ নম্বর কাস্টম রেইড গাইড দিয়ে সেরা ৩০টি কাউন্টার পান।",
     "image": "https://static.pokebattler.com/images/og_raid_counters.jpg"
   },
-  "linkLabel": "Raid Counters",
-  "intro": "Pokemon Go raids are here! Find out which Pokémon will counter raid bosses the best with the world's most accurate custom Pokemon Go Raid Guide. Just select the raid below to see the best counters for each moveset!",
+  "linkLabel": "রেইড কাউন্টার",
+  "intro": "পোকেমন গো রেইড এসে গেছে! বিশ্বের সবচেয়ে নির্ভুল কাস্টম পোকেমন গো রেইড গাইড দিয়ে জানুন কোন পোকেমন রেইড বসদের সবচেয়ে ভালো কাউন্টার করবে। প্রতিটি মুভসেটের সেরা কাউন্টার দেখতে নিচের রেইডটি বেছে নিন!",
   "breakingNews": {
-    "title": "Breaking News",
-    "subtitle": "Popular Raids In Pokemon Go",
-    "header": "$t(constants:pokemon.{{pokemonId}}) Counters"
+    "title": "ব্রেকিং নিউজ",
+    "subtitle": "পোকেমন গো-র জনপ্রিয় রেইড",
+    "header": "$t(constants:pokemon.{{pokemonId}}) কাউন্টার",
+    "maxLink": "বর্তমান ম্যাক্স ব্যাটল"
   },
   "articles": {
-    "title": "Latest Raid News!",
-    "subtitle": "Articles and Videos About Pokemon Go Raids From Top Players And Researchers"
+    "title": "সর্বশেষ রেইড খবর!",
+    "subtitle": "শীর্ষ খেলোয়াড় ও গবেষকদের পোকেমন গো রেইড নিয়ে নিবন্ধ ও ভিডিও"
   },
   "guide": {
-    "title": "Pokebattler $t(constants:pokemon.{{pokemonId}}) Raid Counter Guides",
-    "subtitle": "How To Defeat $t(constants:pokemon.{{pokemonId}}) in Pokemon Go",
-    "infographicDownload": "Download $t(constants:pokemon.{{pokemonId}}) Infographic",
-    "infographicDownloadButton": "Download High Resolution Infographic",
-    "article": "Read The Full $t(constants:pokemon.{{pokemonId}}) Raid Counter Guide Below"
+    "title": "Pokebattler $t(constants:pokemon.{{pokemonId}}) রেইড কাউন্টার গাইড",
+    "subtitle": "পোকেমন গো-তে $t(constants:pokemon.{{pokemonId}}) কীভাবে হারাবেন",
+    "infographicDownload": "$t(constants:pokemon.{{pokemonId}}) ইনফোগ্রাফিক ডাউনলোড করুন",
+    "infographicDownloadButton": "হাই রেজোলিউশন ইনফোগ্রাফিক ডাউনলোড করুন",
+    "article": "নিচে সম্পূর্ণ $t(constants:pokemon.{{pokemonId}}) রেইড কাউন্টার গাইড পড়ুন"
   },
   "tierList": {
-    "raidTier": "Raid Tier",
-    "guessTier": "Guess Tier",
+    "raidTier": "রেইড টিয়ার",
+    "guessTier": "অনুমিত টিয়ার",
     "common": {
-      "boss": "Boss",
-      "raidTier": "Raid Tier",
-      "difficulty": "Difficulty"
+      "boss": "বস",
+      "raidTier": "রেইড টিয়ার",
+      "difficulty": "কঠিনতা"
     },
     "RAID_LEVEL_NEWS": {
-      "title": "News",
-      "subtitle": "Scheduled Raids",
-      "intro": "Currently scheduled Pokemon Go raids."
+      "title": "খবর",
+      "subtitle": "নির্ধারিত রেইড",
+      "intro": "বর্তমানে নির্ধারিত পোকেমন গো রেইড।"
     },
     "RAID_LEVEL_BREAKING_NEWS": {
-      "title": "News",
-      "subtitle": "Scheduled Raids",
-      "intro": "Currently scheduled Pokemon Go raids."
+      "title": "খবর",
+      "subtitle": "নির্ধারিত রেইড",
+      "intro": "বর্তমানে নির্ধারিত পোকেমন গো রেইড।"
     },
     "RAID_LEVEL_REMOTE": {
-      "title": "Remote",
-      "subtitle": "Multi-person raids",
-      "intro": "Difficult Pokemon Go raids, designed for 2 or more players."
+      "title": "রিমোট",
+      "subtitle": "একাধিক জনের রেইড",
+      "intro": "কঠিন পোকেমন গো রেইড, ২ বা তার বেশি খেলোয়াড়ের জন্য তৈরি।"
     },
     "RAID_LEVEL_MAX": {
-      "title": "Max",
-      "subtitle": "In person Dynamax and Gigantamax Raids raids",
-      "intro": "Very difficult max battles you can only fight with Max Pokemon that reward Max Pokemon"
+      "title": "ম্যাক্স",
+      "subtitle": "সশরীরে ডায়নাম্যাক্স ও জাইগ্যান্টাম্যাক্স রেইড",
+      "intro": "খুব কঠিন ম্যাক্স ব্যাটল, যা শুধু ম্যাক্স পোকেমন দিয়েই লড়া যায় এবং পুরস্কার হিসেবে ম্যাক্স পোকেমন দেয়"
     },
     "RAID_LEVEL_SHADOW": {
-      "title": "Shadow",
-      "subtitle": "In person shadow raids",
-      "intro": "More difficult raids that reward Shadow Pokemon"
+      "title": "শ্যাডো",
+      "subtitle": "সশরীরে শ্যাডো রেইড",
+      "intro": "আরও কঠিন রেইড, পুরস্কার হিসেবে শ্যাডো পোকেমন দেয়"
     },
     "RAID_LEVEL_LOCAL": {
-      "title": "Local",
-      "subtitle": "Local raids",
-      "intro": "Easy Pokemon Go raids, designed to be defeated by a single player."
+      "title": "লোকাল",
+      "subtitle": "লোকাল রেইড",
+      "intro": "সহজ পোকেমন গো রেইড, একজন খেলোয়াড়ই হারাতে পারেন এমনভাবে তৈরি।"
     },
     "RAID_LEVEL_ALL_RAIDS": {
-      "title": "Raids",
-      "subtitle": "Standard raids",
-      "intro": "The original Pokemon Go raids, uses a standard raid pass or remote raid pass."
+      "title": "রেইড",
+      "subtitle": "সাধারণ রেইড",
+      "intro": "আসল পোকেমন গো রেইড, সাধারণ রেইড পাস বা রিমোট রেইড পাস লাগে।"
     },
     "RAID_LEVEL_MEGAS": {
-      "title": "Megas",
-      "subtitle": "Mega raids",
-      "intro": "Mega and super mega raids only."
+      "title": "মেগা",
+      "subtitle": "মেগা রেইড",
+      "intro": "শুধু মেগা ও সুপার মেগা রেইড।"
     },
     "RAID_LEVEL_NO_MEGAS": {
-      "title": "Non-Mega",
-      "subtitle": "Non-mega raids",
-      "intro": "All standard raids except megas."
+      "title": "নন-মেগা",
+      "subtitle": "নন-মেগা রেইড",
+      "intro": "মেগা বাদে সব সাধারণ রেইড।"
     },
     "RAID_LEVEL_1": {
-      "title": "Tier 1",
-      "subtitle": "Solo Raid",
-      "intro": "Tier 1 raids are quite easy to defeat by yourself. A level 20 player with imperfect pokemon should be able to beat this by themselves. These raids are a good way to collect candy for pokemon that are not common in your area."
+      "title": "টিয়ার ১",
+      "subtitle": "একক রেইড",
+      "intro": "টিয়ার ১ রেইড একাই হারানো বেশ সহজ। অনিখুঁত পোকেমন নিয়ে লেভেল ২০-এর একজন খেলোয়াড়ও একা এটি হারাতে পারবেন। আপনার এলাকায় সচরাচর পাওয়া যায় না এমন পোকেমনের ক্যান্ডি সংগ্রহের ভালো উপায় এই রেইড।"
     },
     "RAID_LEVEL_2": {
-      "title": "Tier 2",
-      "subtitle": "Hard Solo Raid",
-      "intro": "Tier 2 raids are targeted at level 30-40 players who can easily defeat these Pokemon. Lower level players should team up to beat these Pokemon."
+      "title": "টিয়ার ২",
+      "subtitle": "কঠিন একক রেইড",
+      "intro": "টিয়ার ২ রেইড লেভেল ৩০-৪০-এর খেলোয়াড়দের জন্য, যাঁরা সহজেই এই পোকেমনগুলো হারাতে পারেন। নিচু লেভেলের খেলোয়াড়দের এগুলো হারাতে দল বাঁধা উচিত।"
     },
     "RAID_LEVEL_3": {
-      "title": "Tier 3",
-      "subtitle": "Group Raid",
-      "intro": "Tier 3 raids are targeted at groups of 2 level 30-40 players. They can be soloed by a level 40 player with a little luck and perfect play with awesome Pokemon."
+      "title": "টিয়ার ৩",
+      "subtitle": "দলীয় রেইড",
+      "intro": "টিয়ার ৩ রেইড লেভেল ৩০-৪০-এর ২ জনের দলের জন্য। একটু ভাগ্য ও দারুণ পোকেমন নিয়ে নিখুঁত খেলায় লেভেল ৪০-এর একজন খেলোয়াড় একাও পারেন।"
     },
     "RAID_LEVEL_4": {
-      "title": "Tier 4",
-      "subtitle": "Hard Group Raid",
-      "intro": "Tier 4 raids are targeted at groups of 2-3 level 30-40 players with higher attack and defense than a legendary raid but lower hp"
+      "title": "টিয়ার ৪",
+      "subtitle": "কঠিন দলীয় রেইড",
+      "intro": "টিয়ার ৪ রেইড লেভেল ৩০-৪০-এর ২-৩ জনের দলের জন্য; লেজেন্ডারি রেইডের চেয়ে অ্যাটাক ও ডিফেন্স বেশি, তবে hp কম"
     },
     "RAID_LEVEL_4_5": {
-      "title": "Tier 4.5",
-      "subtitle": "Easy Legendary Raid",
-      "intro": "Tier 4.5 raids are easier versions of legendary bosses intended at groups of 2-4 level 30-40 players. They are typically seen during short duration events."
+      "title": "টিয়ার ৪.৫",
+      "subtitle": "সহজ লেজেন্ডারি রেইড",
+      "intro": "টিয়ার ৪.৫ রেইড হলো লেজেন্ডারি বসের সহজ সংস্করণ, লেভেল ৩০-৪০-এর ২-৪ জনের দলের জন্য। সাধারণত স্বল্পমেয়াদি ইভেন্টে দেখা যায়।"
     },
     "RAID_LEVEL_5": {
-      "title": "Tier 5",
-      "subtitle": "Legendary Raid",
-      "intro": "The current legendary raids are a great way to obtain strong pokemon! They are often done with groups of 4-10 level 30-40 players. Some intrepid experts have done some of these raids with as few as 2-3 players."
+      "title": "টিয়ার ৫",
+      "subtitle": "লেজেন্ডারি রেইড",
+      "intro": "বর্তমান লেজেন্ডারি রেইডগুলো শক্তিশালী পোকেমন পাওয়ার দারুণ উপায়! সাধারণত লেভেল ৩০-৪০-এর ৪-১০ জনের দল এগুলো করে। কিছু সাহসী বিশেষজ্ঞ মাত্র ২-৩ জন খেলোয়াড় নিয়েও এর কিছু রেইড করেছেন।"
     },
     "RAID_LEVEL_MEGA": {
-      "title": "Mega Tier",
-      "subtitle": "Easy Mega Raid",
-      "intro": "The current mega raids are the best way to obtain mega energy to power up the strongest pokemon! They are often done with groups of 2-3 level 30-40 players. "
+      "title": "মেগা টিয়ার",
+      "subtitle": "সহজ মেগা রেইড",
+      "intro": "বর্তমান মেগা রেইডগুলো সবচেয়ে শক্তিশালী পোকেমন পাওয়ার আপ করার মেগা এনার্জি পাওয়ার সেরা উপায়! সাধারণত লেভেল ৩০-৪০-এর ২-৩ জনের দল এগুলো করে। "
     },
     "RAID_LEVEL_MEGA_5": {
-      "title": "Mega Legendary Tier",
-      "subtitle": "Mega Legendary Raid",
-      "intro": "The current mega raids are the best way to obtain mega energy to power up the strongest pokemon! They are often done with groups of 6-10 level 30-40 players. Some intrepid experts have done some of these raids with as few as 2-5 players."
+      "title": "মেগা লেজেন্ডারি টিয়ার",
+      "subtitle": "মেগা লেজেন্ডারি রেইড",
+      "intro": "বর্তমান মেগা রেইডগুলো সবচেয়ে শক্তিশালী পোকেমন পাওয়ার আপ করার মেগা এনার্জি পাওয়ার সেরা উপায়! সাধারণত লেভেল ৩০-৪০-এর ৬-১০ জনের দল এগুলো করে। কিছু সাহসী বিশেষজ্ঞ মাত্র ২-৫ জন খেলোয়াড় নিয়েও এর কিছু রেইড করেছেন।"
     },
     "RAID_LEVEL_PRIMAL": {
-      "title": "Primal Tier",
-      "subtitle": "Primal Raid",
-      "intro": "Primal raids feature Primal Reversion pokemon and are among the most difficult raids available. They are typically done with groups of 6-10 level 30-40 players."
+      "title": "প্রাইমাল টিয়ার",
+      "subtitle": "প্রাইমাল রেইড",
+      "intro": "প্রাইমাল রেইডে প্রাইমাল রিভার্সন পোকেমন থাকে এবং এগুলো সবচেয়ে কঠিন রেইডগুলোর মধ্যে। সাধারণত লেভেল ৩০-৪০-এর ৬-১০ জনের দল এগুলো করে।"
     },
     "RAID_LEVEL_ULTRA_BEAST": {
-      "title": "Ultra Beast Tier",
-      "subtitle": "Ultra Beast Raid",
-      "intro": "Ultra Beast raids are equivalent to the legendary tier in difficulty"
+      "title": "আল্ট্রা বিস্ট টিয়ার",
+      "subtitle": "আল্ট্রা বিস্ট রেইড",
+      "intro": "আল্ট্রা বিস্ট রেইডের কঠিনতা লেজেন্ডারি টিয়ারের সমান"
     },
     "RAID_LEVEL_6": {
-      "title": "Tier 6",
-      "subtitle": "Legendary Raid - Bonus Hp",
-      "intro": "These raids have bonus hp compared to Tier 5 raids.  These are in person raids typically done with groups of 5-10 players."
+      "title": "টিয়ার ৬",
+      "subtitle": "লেজেন্ডারি রেইড - বোনাস Hp",
+      "intro": "এই রেইডগুলোতে টিয়ার ৫ রেইডের তুলনায় বোনাস hp আছে।  এগুলো সশরীরে রেইড, সাধারণত ৫-১০ জনের দল করে।"
     },
     "RAID_LEVEL_ELITE": {
-      "title": "Elite Tier",
-      "subtitle": "Elite Raid - Bonus Hp",
-      "intro": "These raids have bonus hp and stats compared to Tier 5 raids.   These are in person raids typically done with groups of 6-12 players."
+      "title": "এলিট টিয়ার",
+      "subtitle": "এলিট রেইড - বোনাস Hp",
+      "intro": "এই রেইডগুলোতে টিয়ার ৫ রেইডের তুলনায় বোনাস hp ও স্ট্যাট আছে।   এগুলো সশরীরে রেইড, সাধারণত ৬-১২ জনের দল করে।"
     },
     "RAID_LEVEL_1_SHADOW": {
-      "title": "Shadow Tier 1",
-      "subtitle": "Easy Shadow Raid",
-      "intro": "Shadow Tier 1 raids are fairly easy to defeat by yourself. A level 20 player with imperfect pokemon should be able to beat this by themselves. These raids are a good way to collect candy for pokemon that are not common in your area."
+      "title": "শ্যাডো টিয়ার ১",
+      "subtitle": "সহজ শ্যাডো রেইড",
+      "intro": "শ্যাডো টিয়ার ১ রেইড একাই হারানো মোটামুটি সহজ। অনিখুঁত পোকেমন নিয়ে লেভেল ২০-এর একজন খেলোয়াড়ও একা এটি হারাতে পারবেন। আপনার এলাকায় সচরাচর পাওয়া যায় না এমন পোকেমনের ক্যান্ডি সংগ্রহের ভালো উপায় এই রেইড।"
     },
     "RAID_LEVEL_3_SHADOW": {
-      "title": "Shadow Tier 3",
-      "subtitle": "Easy Group Shadow Raid",
-      "intro": "Shadow Tier 3 raids are targeted at groups of 2 level 30-40 players. They can be soloed by a level 40+ player with a little luck and perfect play with awesome Pokemon."
+      "title": "শ্যাডো টিয়ার ৩",
+      "subtitle": "সহজ দলীয় শ্যাডো রেইড",
+      "intro": "শ্যাডো টিয়ার ৩ রেইড লেভেল ৩০-৪০-এর ২ জনের দলের জন্য। একটু ভাগ্য ও দারুণ পোকেমন নিয়ে নিখুঁত খেলায় লেভেল ৪০+ একজন খেলোয়াড় একাও পারেন।"
     },
     "RAID_LEVEL_5_SHADOW": {
-      "title": "Shadow Tier 5",
-      "subtitle": "Shadow Legendary Raid",
-      "intro": "Shadow Legendary raids are extremely difficult but are the best way to obtain strong pokemon! They are in person only raids that are often done with groups of 5-10 level 30-50 players. Some intrepid experts have done some of these raids with as few as 2-3 players. The Campfire feature is a great way to find other players for these very difficult raids"
+      "title": "শ্যাডো টিয়ার ৫",
+      "subtitle": "শ্যাডো লেজেন্ডারি রেইড",
+      "intro": "শ্যাডো লেজেন্ডারি রেইড অত্যন্ত কঠিন, তবে শক্তিশালী পোকেমন পাওয়ার সেরা উপায়! এগুলো শুধু সশরীরে রেইড, সাধারণত লেভেল ৩০-৫০-এর ৫-১০ জনের দল করে। কিছু সাহসী বিশেষজ্ঞ মাত্র ২-৩ জন খেলোয়াড় নিয়েও এর কিছু রেইড করেছেন। এই খুব কঠিন রেইডের জন্য অন্য খেলোয়াড় খুঁজতে Campfire ফিচার দারুণ"
     },
     "RAID_LEVEL_1_MAX": {
-      "title": "Max Tier 1",
-      "subtitle": "Easy Dynamax Max Battle",
-      "intro": "Max Tier 1 Dynamax raids are fairly easy to defeat by yourself but you can only use Dynamax pokemon. A level 20 player with imperfect pokemon should be able to beat this by themselves. These raids are a good way to begin your dynamax pokemon collection."
+      "title": "ম্যাক্স টিয়ার ১",
+      "subtitle": "সহজ ডায়নাম্যাক্স ম্যাক্স ব্যাটল",
+      "intro": "ম্যাক্স টিয়ার ১ ডায়নাম্যাক্স রেইড একাই হারানো মোটামুটি সহজ, তবে শুধু ডায়নাম্যাক্স পোকেমন ব্যবহার করা যায়। অনিখুঁত পোকেমন নিয়ে লেভেল ২০-এর একজন খেলোয়াড়ও একা এটি হারাতে পারবেন। ডায়নাম্যাক্স পোকেমন সংগ্রহ শুরু করার ভালো উপায় এই রেইড।"
     },
     "RAID_LEVEL_2_MAX": {
-      "title": "Max Tier 2",
-      "subtitle": "Difficult Dynamax Max Battle",
-      "intro": "Max Tier 2 Dynamax raids are possible to defeat by yourself but you can only use Dynamax pokemon. A level 20 player with imperfect evolved pokemon should be able to beat this by themselves. These raids are a good way to begin your dynamax pokemon collection."
+      "title": "ম্যাক্স টিয়ার ২",
+      "subtitle": "কঠিন ডায়নাম্যাক্স ম্যাক্স ব্যাটল",
+      "intro": "ম্যাক্স টিয়ার ২ ডায়নাম্যাক্স রেইড একাই হারানো সম্ভব, তবে শুধু ডায়নাম্যাক্স পোকেমন ব্যবহার করা যায়। অনিখুঁত বিবর্তিত পোকেমন নিয়ে লেভেল ২০-এর একজন খেলোয়াড়ও একা এটি হারাতে পারবেন। ডায়নাম্যাক্স পোকেমন সংগ্রহ শুরু করার ভালো উপায় এই রেইড।"
     },
     "RAID_LEVEL_3_MAX": {
-      "title": "Max Tier 3",
-      "subtitle": "Easy Group Dynamax Max Battle",
-      "intro": "Max Tier 3 Dynamax raids are targeted at groups of 2-4 in person level 30-40 players with 3x lvl 30-40 powered up Dynamax Pokemon. They can typically be soloed by a level 40+ player with dodging and awesome Pokemon."
+      "title": "ম্যাক্স টিয়ার ৩",
+      "subtitle": "সহজ দলীয় ডায়নাম্যাক্স ম্যাক্স ব্যাটল",
+      "intro": "ম্যাক্স টিয়ার ৩ ডায়নাম্যাক্স রেইড সশরীরে লেভেল ৩০-৪০-এর ২-৪ জনের দলের জন্য, যাঁদের আছে ৩টি পাওয়ার আপ করা লেভেল ৩০-৪০-এর ডায়নাম্যাক্স পোকেমন। সাধারণত ডজ ও দারুণ পোকেমন নিয়ে লেভেল ৪০+ একজন খেলোয়াড় একাও পারেন।"
     },
     "RAID_LEVEL_4_MAX": {
-      "title": "Max Event Tier 4",
-      "subtitle": "Event Dynamax Group Max Battle",
-      "intro": "Max Tier 4 Event Dynamax battles are found in special events! They are in person only raids that are often done with groups of 2-4 level 30-50 players. The Campfire feature is a great way to find other players for these very difficult raids"
+      "title": "ম্যাক্স ইভেন্ট টিয়ার ৪",
+      "subtitle": "ইভেন্ট ডায়নাম্যাক্স দলীয় ম্যাক্স ব্যাটল",
+      "intro": "ম্যাক্স টিয়ার ৪ ইভেন্ট ডায়নাম্যাক্স ব্যাটল বিশেষ ইভেন্টে পাওয়া যায়! এগুলো শুধু সশরীরে রেইড, সাধারণত লেভেল ৩০-৫০-এর ২-৪ জনের দল করে। এই খুব কঠিন রেইডের জন্য অন্য খেলোয়াড় খুঁজতে Campfire ফিচার দারুণ"
     },
     "RAID_LEVEL_5_MAX": {
-      "title": "Legendary Max Tier 5",
-      "subtitle": "Group Legendary Max Battle",
-      "intro": "Max Tier 5 Legendary battles are difficult but are the best way to obtain strong Dynamax Pokemon! They are in person only raids that are often done with groups of 2-8 level 30-50 players. The Campfire feature is a great way to find other players for these very difficult raids"
+      "title": "লেজেন্ডারি ম্যাক্স টিয়ার ৫",
+      "subtitle": "দলীয় লেজেন্ডারি ম্যাক্স ব্যাটল",
+      "intro": "ম্যাক্স টিয়ার ৫ লেজেন্ডারি ব্যাটল কঠিন, তবে শক্তিশালী ডায়নাম্যাক্স পোকেমন পাওয়ার সেরা উপায়! এগুলো শুধু সশরীরে রেইড, সাধারণত লেভেল ৩০-৫০-এর ২-৮ জনের দল করে। এই খুব কঠিন রেইডের জন্য অন্য খেলোয়াড় খুঁজতে Campfire ফিচার দারুণ"
     },
     "RAID_LEVEL_6_MAX": {
-      "title": "G-Max Tier 6",
-      "subtitle": "Group Gigantamax Max Battle",
-      "intro": "Max Tier 6 Gigantamax battles are difficult but are the source of  Gigantamax Pokemon! They are in person only raids that are often done with groups of 5-20 level 30-40 players. The Campfire feature is a great way to find other players for these very difficult raids"
+      "title": "G-Max টিয়ার ৬",
+      "subtitle": "দলীয় জাইগ্যান্টাম্যাক্স ম্যাক্স ব্যাটল",
+      "intro": "ম্যাক্স টিয়ার ৬ জাইগ্যান্টাম্যাক্স ব্যাটল কঠিন, তবে এগুলোই জাইগ্যান্টাম্যাক্স পোকেমনের উৎস! এগুলো শুধু সশরীরে রেইড, সাধারণত লেভেল ৩০-৪০-এর ৫-২০ জনের দল করে। এই খুব কঠিন রেইডের জন্য অন্য খেলোয়াড় খুঁজতে Campfire ফিচার দারুণ"
     },
     "RAID_LEVEL_6_5_MAX": {
-      "title": "G-Max Tier 6.5",
-      "subtitle": "Difficult Group Gigantamax Max Battle",
-      "intro": "Max Tier 6.5 Gigantamax battles are even more difficult! They are in person only raids that are often done with groups of 10-30 level 30-40 players. The Campfire feature is a great way to find other players for these very difficult raids"
+      "title": "G-Max টিয়ার ৬.৫",
+      "subtitle": "কঠিন দলীয় জাইগ্যান্টাম্যাক্স ম্যাক্স ব্যাটল",
+      "intro": "ম্যাক্স টিয়ার ৬.৫ জাইগ্যান্টাম্যাক্স ব্যাটল আরও কঠিন! এগুলো শুধু সশরীরে রেইড, সাধারণত লেভেল ৩০-৪০-এর ১০-৩০ জনের দল করে। এই খুব কঠিন রেইডের জন্য অন্য খেলোয়াড় খুঁজতে Campfire ফিচার দারুণ"
     },
     "RAID_LEVEL_UNSET": {
-      "title": "Tier ?",
-      "subtitle": "Unknown Raids",
-      "intro": "These Pokemon may be parts of future Pokemon raid tiers. Use this if a new raid has come out and the site has not been updated yet. You can also use this section for analysis of what would happen if you had a legendary Magikarp raid too!"
+      "title": "টিয়ার ?",
+      "subtitle": "অজানা রেইড",
+      "intro": "এই পোকেমনগুলো ভবিষ্যতের পোকেমন রেইড টিয়ারের অংশ হতে পারে। নতুন রেইড এসেছে কিন্তু সাইট এখনও আপডেট হয়নি, তখন এটি ব্যবহার করুন। লেজেন্ডারি Magikarp রেইড হলে কী হতো সেটাও এই বিভাগে বিশ্লেষণ করতে পারেন!"
     },
     "RAID_LEVEL_4_EVENTS": {
-      "title": "Special Tier 4",
-      "subtitle": "Special Event Raids",
-      "intro": "These Pokemon have been raids at past events such as Yokohama. They may come back again unannounced."
+      "title": "বিশেষ টিয়ার ৪",
+      "subtitle": "বিশেষ ইভেন্ট রেইড",
+      "intro": "এই পোকেমনগুলো Yokohama-র মতো অতীত ইভেন্টে রেইড বস ছিল। ঘোষণা ছাড়াই আবার ফিরতে পারে।"
     },
     "RAID_LEVEL_1_LEGACY": {
-      "title": "Legacy Tier 1",
-      "subtitle": "Easy Solo Raid",
-      "intro": "These raids are not currently in the raid rotations."
+      "title": "লিগ্যাসি টিয়ার ১",
+      "subtitle": "সহজ একক রেইড",
+      "intro": "এই রেইডগুলো বর্তমানে রেইড রোটেশনে নেই।"
     },
     "RAID_LEVEL_2_LEGACY": {
-      "title": "Legacy Tier 2",
-      "subtitle": "Hard Solo Raid",
-      "intro": "These raids are not currently in the raid rotations."
+      "title": "লিগ্যাসি টিয়ার ২",
+      "subtitle": "কঠিন একক রেইড",
+      "intro": "এই রেইডগুলো বর্তমানে রেইড রোটেশনে নেই।"
     },
     "RAID_LEVEL_3_LEGACY": {
-      "title": "Legacy Tier 3",
-      "subtitle": "Easy Group Raid",
-      "intro": "These raids are not currently in the raid rotations."
+      "title": "লিগ্যাসি টিয়ার ৩",
+      "subtitle": "সহজ দলীয় রেইড",
+      "intro": "এই রেইডগুলো বর্তমানে রেইড রোটেশনে নেই।"
     },
     "RAID_LEVEL_4_LEGACY": {
-      "title": "Legacy Tier 4",
-      "subtitle": "Hard Group Raid",
-      "intro": "These raids are not currently in the raid rotations."
+      "title": "লিগ্যাসি টিয়ার ৪",
+      "subtitle": "কঠিন দলীয় রেইড",
+      "intro": "এই রেইডগুলো বর্তমানে রেইড রোটেশনে নেই।"
     },
     "RAID_LEVEL_4_5_LEGACY": {
-      "title": "Legacy Tier 4.5",
-      "subtitle": "Easy Legendary Raid",
-      "intro": "These are previously seen easy legendary raid bosses."
+      "title": "লিগ্যাসি টিয়ার ৪.৫",
+      "subtitle": "সহজ লেজেন্ডারি রেইড",
+      "intro": "এগুলো আগে দেখা যাওয়া সহজ লেজেন্ডারি রেইড বস।"
     },
     "RAID_LEVEL_5_LEGACY": {
-      "title": "Legacy Tier 5",
-      "subtitle": "Legendary Raid",
-      "intro": "These raids have been available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "লিগ্যাসি টিয়ার ৫",
+      "subtitle": "লেজেন্ডারি রেইড",
+      "intro": "এই রেইডগুলো আগে পাওয়া যেত, তবে বর্তমানে রেইড রোটেশনে নেই। ভবিষ্যতে বিশেষ ইভেন্টে ফিরতে পারে।"
     },
     "RAID_LEVEL_MEGA_LEGACY": {
-      "title": "Legacy Mega Tier",
-      "subtitle": "Easy Mega Raid",
-      "intro": "These mega raids are no longer available in raids."
+      "title": "লিগ্যাসি মেগা টিয়ার",
+      "subtitle": "সহজ মেগা রেইড",
+      "intro": "এই মেগা রেইডগুলো আর রেইডে পাওয়া যায় না।"
     },
     "RAID_LEVEL_MEGA_5_LEGACY": {
-      "title": "Legacy Legendary Mega Tier",
-      "subtitle": "Mega Raid",
-      "intro": "These legendary mega raids are no longer available in raids."
+      "title": "লিগ্যাসি লেজেন্ডারি মেগা টিয়ার",
+      "subtitle": "মেগা রেইড",
+      "intro": "এই লেজেন্ডারি মেগা রেইডগুলো আর রেইডে পাওয়া যায় না।"
     },
     "RAID_LEVEL_ULTRA_BEAST_LEGACY": {
-      "title": "Legacy Ultra Beast Tier",
-      "subtitle": "Ultra Beast Raid",
-      "intro": "Ultra Beast raids have been datamined but information is not currently available. Current assumption is they are equivalent to the mega legendary tier in difficulty"
+      "title": "লিগ্যাসি আল্ট্রা বিস্ট টিয়ার",
+      "subtitle": "আল্ট্রা বিস্ট রেইড",
+      "intro": "আল্ট্রা বিস্ট রেইড ডেটামাইন করা হয়েছে, তবে তথ্য এখনও পাওয়া যাচ্ছে না। বর্তমান অনুমান হলো এর কঠিনতা মেগা লেজেন্ডারি টিয়ারের সমান"
     },
     "RAID_LEVEL_6_LEGACY": {
-      "title": "Legacy Tier 6",
-      "subtitle": "Legendary Raid - Bonus Hp",
-      "intro": "These legendary raids with bonus hp have been available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "লিগ্যাসি টিয়ার ৬",
+      "subtitle": "লেজেন্ডারি রেইড - বোনাস Hp",
+      "intro": "বোনাস hp-সহ এই লেজেন্ডারি রেইডগুলো আগে পাওয়া যেত, তবে বর্তমানে রেইড রোটেশনে নেই। ভবিষ্যতে বিশেষ ইভেন্টে ফিরতে পারে।"
     },
     "RAID_LEVEL_ELITE_LEGACY": {
-      "title": "Legacy Elite Tier",
-      "subtitle": "Elite Raid - Bonus Hp",
-      "intro": "These elite raids have been available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "লিগ্যাসি এলিট টিয়ার",
+      "subtitle": "এলিট রেইড - বোনাস Hp",
+      "intro": "এই এলিট রেইডগুলো আগে পাওয়া যেত, তবে বর্তমানে রেইড রোটেশনে নেই। ভবিষ্যতে বিশেষ ইভেন্টে ফিরতে পারে।"
     },
     "RAID_LEVEL_1_SHADOW_LEGACY": {
-      "title": "Legacy Shadow Tier 1",
-      "subtitle": "Easy Shadow Raid",
-      "intro": "These Shadow Tier 1 raids  were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "লিগ্যাসি শ্যাডো টিয়ার ১",
+      "subtitle": "সহজ শ্যাডো রেইড",
+      "intro": "এই শ্যাডো টিয়ার ১ রেইডগুলো  আগে পাওয়া যেত, তবে বর্তমানে রেইড রোটেশনে নেই। ভবিষ্যতে বিশেষ ইভেন্টে ফিরতে পারে।"
     },
     "RAID_LEVEL_3_SHADOW_LEGACY": {
-      "title": "Legacy Shadow Tier 3",
-      "subtitle": "Easy Group Shadow Raid",
-      "intro": "These Shadow Tier 3 raids were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "লিগ্যাসি শ্যাডো টিয়ার ৩",
+      "subtitle": "সহজ দলীয় শ্যাডো রেইড",
+      "intro": "এই শ্যাডো টিয়ার ৩ রেইডগুলো আগে পাওয়া যেত, তবে বর্তমানে রেইড রোটেশনে নেই। ভবিষ্যতে বিশেষ ইভেন্টে ফিরতে পারে।"
     },
     "RAID_LEVEL_5_SHADOW_LEGACY": {
-      "title": "Legacy Shadow Tier 5",
-      "subtitle": "Shadow Legendary Raid",
-      "intro": "These Shadow Legendary raids  were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "লিগ্যাসি শ্যাডো টিয়ার ৫",
+      "subtitle": "শ্যাডো লেজেন্ডারি রেইড",
+      "intro": "এই শ্যাডো লেজেন্ডারি রেইডগুলো  আগে পাওয়া যেত, তবে বর্তমানে রেইড রোটেশনে নেই। ভবিষ্যতে বিশেষ ইভেন্টে ফিরতে পারে।"
     },
     "RAID_LEVEL_1_MAX_LEGACY": {
-      "title": "Legacy Max Tier 1",
-      "subtitle": "Easy Max Dynamax Battle",
-      "intro": "These Max Tier 1 Dynamax battles  were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "লিগ্যাসি ম্যাক্স টিয়ার ১",
+      "subtitle": "সহজ ম্যাক্স ডায়নাম্যাক্স ব্যাটল",
+      "intro": "এই ম্যাক্স টিয়ার ১ ডায়নাম্যাক্স ব্যাটলগুলো  আগে পাওয়া যেত, তবে বর্তমানে রেইড রোটেশনে নেই। ভবিষ্যতে বিশেষ ইভেন্টে ফিরতে পারে।"
     },
     "RAID_LEVEL_2_MAX_LEGACY": {
-      "title": "Legacy Max Tier 2",
-      "subtitle": "Difficult Dynamax Max Battle",
-      "intro": "These Max Tier 2 Dynamax battles  were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "লিগ্যাসি ম্যাক্স টিয়ার ২",
+      "subtitle": "কঠিন ডায়নাম্যাক্স ম্যাক্স ব্যাটল",
+      "intro": "এই ম্যাক্স টিয়ার ২ ডায়নাম্যাক্স ব্যাটলগুলো  আগে পাওয়া যেত, তবে বর্তমানে রেইড রোটেশনে নেই। ভবিষ্যতে বিশেষ ইভেন্টে ফিরতে পারে।"
     },
     "RAID_LEVEL_3_MAX_LEGACY": {
-      "title": "Legacy Max Tier 3",
-      "subtitle": "Easy Group Dynamax Max Battle",
-      "intro": "These Max Tier 3 Dynamax battles were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "লিগ্যাসি ম্যাক্স টিয়ার ৩",
+      "subtitle": "সহজ দলীয় ডায়নাম্যাক্স ম্যাক্স ব্যাটল",
+      "intro": "এই ম্যাক্স টিয়ার ৩ ডায়নাম্যাক্স ব্যাটলগুলো আগে পাওয়া যেত, তবে বর্তমানে রেইড রোটেশনে নেই। ভবিষ্যতে বিশেষ ইভেন্টে ফিরতে পারে।"
     },
     "RAID_LEVEL_4_MAX_LEGACY": {
-      "title": "Legacy Max Event Tier 4",
-      "subtitle": "Event Dynamax Group Max Battle",
-      "intro": "Max Tier 4 Event Dynamax battles are found in special events! They are in person only raids that are often done with groups of 4-8 level 30-50 players. The Campfire feature is a great way to find other players for these very difficult raids"
+      "title": "লিগ্যাসি ম্যাক্স ইভেন্ট টিয়ার ৪",
+      "subtitle": "ইভেন্ট ডায়নাম্যাক্স দলীয় ম্যাক্স ব্যাটল",
+      "intro": "ম্যাক্স টিয়ার ৪ ইভেন্ট ডায়নাম্যাক্স ব্যাটল বিশেষ ইভেন্টে পাওয়া যায়! এগুলো শুধু সশরীরে রেইড, সাধারণত লেভেল ৩০-৫০-এর ৪-৮ জনের দল করে। এই খুব কঠিন রেইডের জন্য অন্য খেলোয়াড় খুঁজতে Campfire ফিচার দারুণ"
     },
     "RAID_LEVEL_5_MAX_LEGACY": {
-      "title": "Legacy Max Tier 5",
-      "subtitle": "Legendary Group Dynamax Max Battle",
-      "intro": "These Legendaary Max Tier 5 Dynamax battles were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "লিগ্যাসি ম্যাক্স টিয়ার ৫",
+      "subtitle": "লেজেন্ডারি দলীয় ডায়নাম্যাক্স ম্যাক্স ব্যাটল",
+      "intro": "এই লেজেন্ডারি ম্যাক্স টিয়ার ৫ ডায়নাম্যাক্স ব্যাটলগুলো আগে পাওয়া যেত, তবে বর্তমানে রেইড রোটেশনে নেই। ভবিষ্যতে বিশেষ ইভেন্টে ফিরতে পারে।"
     },
     "RAID_LEVEL_6_MAX_LEGACY": {
-      "title": "Legacy G-Max Tier 6",
-      "subtitle": "Group Gigantamax Max Battle",
-      "intro": "These Tier 6 Gigantamax battles were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "লিগ্যাসি G-Max টিয়ার ৬",
+      "subtitle": "দলীয় জাইগ্যান্টাম্যাক্স ম্যাক্স ব্যাটল",
+      "intro": "এই টিয়ার ৬ জাইগ্যান্টাম্যাক্স ব্যাটলগুলো আগে পাওয়া যেত, তবে বর্তমানে রেইড রোটেশনে নেই। ভবিষ্যতে বিশেষ ইভেন্টে ফিরতে পারে।"
     },
     "RAID_LEVEL_6_5_MAX_LEGACY": {
-      "title": "Legacy Difficult G-Max Tier 6.5",
-      "subtitle": "Difficult Group Gigantamax Max Battle",
-      "intro": "These Tier 6.5 Gigantamax battles were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "লিগ্যাসি কঠিন G-Max টিয়ার ৬.৫",
+      "subtitle": "কঠিন দলীয় জাইগ্যান্টাম্যাক্স ম্যাক্স ব্যাটল",
+      "intro": "এই টিয়ার ৬.৫ জাইগ্যান্টাম্যাক্স ব্যাটলগুলো আগে পাওয়া যেত, তবে বর্তমানে রেইড রোটেশনে নেই। ভবিষ্যতে বিশেষ ইভেন্টে ফিরতে পারে।"
     },
     "RAID_LEVEL_4_5_FUTURE": {
-      "title": "Future Tier 4.5",
-      "subtitle": "Easy Legendary Raid",
-      "intro": "These are  easy legendary raid bosses that are not in the game yet. Their stats and moves are still subject to change"
+      "title": "আসন্ন টিয়ার ৪.৫",
+      "subtitle": "সহজ লেজেন্ডারি রেইড",
+      "intro": "এগুলো  সহজ লেজেন্ডারি রেইড বস, যা এখনও গেমে আসেনি। এদের স্ট্যাট ও মুভ এখনও বদলাতে পারে"
     },
     "RAID_LEVEL_5_FUTURE": {
-      "title": "Future Tier 5",
-      "subtitle": "Legendary Raid",
-      "intro": "These tier 5 raids are not in the game yet! Their stats and moves are still subject to change."
+      "title": "আসন্ন টিয়ার ৫",
+      "subtitle": "লেজেন্ডারি রেইড",
+      "intro": "এই টিয়ার ৫ রেইডগুলো এখনও গেমে আসেনি! এদের স্ট্যাট ও মুভ এখনও বদলাতে পারে।"
     },
     "RAID_LEVEL_6_FUTURE": {
-      "title": "Future Tier 6",
-      "subtitle": "Legendary Raid - Bonus Hp",
-      "intro": "These legendary raids with bonus hp are not in the game yet! Their stats and moves are still subject to change."
+      "title": "আসন্ন টিয়ার ৬",
+      "subtitle": "লেজেন্ডারি রেইড - বোনাস Hp",
+      "intro": "বোনাস hp-সহ এই লেজেন্ডারি রেইডগুলো এখনও গেমে আসেনি! এদের স্ট্যাট ও মুভ এখনও বদলাতে পারে।"
     },
     "RAID_LEVEL_ELITE_FUTURE": {
-      "title": "Future Elite Tier",
-      "subtitle": "Elite Raid - Bonus Hp",
-      "intro": "These elite raids are not in the game yet! Their stats and moves are still subject to change."
+      "title": "আসন্ন এলিট টিয়ার",
+      "subtitle": "এলিট রেইড - বোনাস Hp",
+      "intro": "এই এলিট রেইডগুলো এখনও গেমে আসেনি! এদের স্ট্যাট ও মুভ এখনও বদলাতে পারে।"
     },
     "RAID_LEVEL_MEGA_FUTURE": {
-      "title": "Future Mega Tier",
-      "subtitle": "Mega Raid",
-      "intro": "These mega raids are not in the game yet."
+      "title": "আসন্ন মেগা টিয়ার",
+      "subtitle": "মেগা রেইড",
+      "intro": "এই মেগা রেইডগুলো এখনও গেমে আসেনি।"
     },
     "RAID_LEVEL_MEGA_5_FUTURE": {
-      "title": "Future Mega Legendary Tier",
-      "subtitle": "Mega Legendary Raid",
-      "intro": "These mega legendary raids are not in the game yet."
+      "title": "আসন্ন মেগা লেজেন্ডারি টিয়ার",
+      "subtitle": "মেগা লেজেন্ডারি রেইড",
+      "intro": "এই মেগা লেজেন্ডারি রেইডগুলো এখনও গেমে আসেনি।"
     },
     "RAID_LEVEL_ULTRA_BEAST_FUTURE": {
-      "title": "Future Ultra Beast Tier",
-      "subtitle": "Ultra Beast Raid",
-      "intro": "Ultra Beast raids have been datamined but information is not currently available. They are equivalent to the mega legendary tier in difficulty"
+      "title": "আসন্ন আল্ট্রা বিস্ট টিয়ার",
+      "subtitle": "আল্ট্রা বিস্ট রেইড",
+      "intro": "আল্ট্রা বিস্ট রেইড ডেটামাইন করা হয়েছে, তবে তথ্য এখনও পাওয়া যাচ্ছে না। এর কঠিনতা মেগা লেজেন্ডারি টিয়ারের সমান"
     },
     "RAID_LEVEL_1_SHADOW_FUTURE": {
-      "title": "Future Shadow Tier 1",
-      "subtitle": "Easy Shadow Raid",
-      "intro": "These Shadow Tier 1 raids are not in the game yet. They may appear in the future for special events."
+      "title": "আসন্ন শ্যাডো টিয়ার ১",
+      "subtitle": "সহজ শ্যাডো রেইড",
+      "intro": "এই শ্যাডো টিয়ার ১ রেইডগুলো এখনও গেমে আসেনি। ভবিষ্যতে বিশেষ ইভেন্টে দেখা যেতে পারে।"
     },
     "RAID_LEVEL_3_SHADOW_FUTURE": {
-      "title": "Future Shadow Tier 3",
-      "subtitle": "Easy Group Shadow Raid",
-      "intro": "These Shadow Tier 3 raids are not in the game yet. They may appear in the future for special events."
+      "title": "আসন্ন শ্যাডো টিয়ার ৩",
+      "subtitle": "সহজ দলীয় শ্যাডো রেইড",
+      "intro": "এই শ্যাডো টিয়ার ৩ রেইডগুলো এখনও গেমে আসেনি। ভবিষ্যতে বিশেষ ইভেন্টে দেখা যেতে পারে।"
     },
     "RAID_LEVEL_5_SHADOW_FUTURE": {
-      "title": "Future Shadow Tier 5",
-      "subtitle": "Shadow Legendary Raid",
-      "intro": "These Shadow Tier 5 raids are not in the game yet. They may appear in the future for special events."
+      "title": "আসন্ন শ্যাডো টিয়ার ৫",
+      "subtitle": "শ্যাডো লেজেন্ডারি রেইড",
+      "intro": "এই শ্যাডো টিয়ার ৫ রেইডগুলো এখনও গেমে আসেনি। ভবিষ্যতে বিশেষ ইভেন্টে দেখা যেতে পারে।"
     },
     "RAID_LEVEL_1_MAX_FUTURE": {
-      "title": "Future Max Tier 1",
-      "subtitle": "Easy Dynamax Max Battle",
-      "intro": "These Max Tier 1 Dynamax battles are not in the game yet. They may appear in the future for special events."
+      "title": "আসন্ন ম্যাক্স টিয়ার ১",
+      "subtitle": "সহজ ডায়নাম্যাক্স ম্যাক্স ব্যাটল",
+      "intro": "এই ম্যাক্স টিয়ার ১ ডায়নাম্যাক্স ব্যাটলগুলো এখনও গেমে আসেনি। ভবিষ্যতে বিশেষ ইভেন্টে দেখা যেতে পারে।"
     },
     "RAID_LEVEL_2_MAX_FUTURE": {
-      "title": "Future Max Tier 2",
-      "subtitle": "Difficult Dynamax Max Battle",
-      "intro": "These Max Tier 2 Dynamax battles are not in the game yet. They may appear in the future for special events."
+      "title": "আসন্ন ম্যাক্স টিয়ার ২",
+      "subtitle": "কঠিন ডায়নাম্যাক্স ম্যাক্স ব্যাটল",
+      "intro": "এই ম্যাক্স টিয়ার ২ ডায়নাম্যাক্স ব্যাটলগুলো এখনও গেমে আসেনি। ভবিষ্যতে বিশেষ ইভেন্টে দেখা যেতে পারে।"
     },
     "RAID_LEVEL_3_MAX_FUTURE": {
-      "title": "Future Max Tier 3",
-      "subtitle": "Easy Dynamax Group Max Battle",
-      "intro": "These Max Tier 3 Dynamax battles are not in the game yet. They may appear in the future for special events."
+      "title": "আসন্ন ম্যাক্স টিয়ার ৩",
+      "subtitle": "সহজ ডায়নাম্যাক্স দলীয় ম্যাক্স ব্যাটল",
+      "intro": "এই ম্যাক্স টিয়ার ৩ ডায়নাম্যাক্স ব্যাটলগুলো এখনও গেমে আসেনি। ভবিষ্যতে বিশেষ ইভেন্টে দেখা যেতে পারে।"
     },
     "RAID_LEVEL_4_MAX_FUTURE": {
-      "title": "Future Max Event Tier 4",
-      "subtitle": "Event Dynamax Group Max Battle",
-      "intro": "These Max Tier 4 Dynamax battles that are found in special events! They are in person only raids that are often done with groups of 2-8 level 30-50 players. The Campfire feature is a great way to find other players for these very difficult raids"
+      "title": "আসন্ন ম্যাক্স ইভেন্ট টিয়ার ৪",
+      "subtitle": "ইভেন্ট ডায়নাম্যাক্স দলীয় ম্যাক্স ব্যাটল",
+      "intro": "বিশেষ ইভেন্টে পাওয়া যায় এমন এই ম্যাক্স টিয়ার ৪ ডায়নাম্যাক্স ব্যাটল! এগুলো শুধু সশরীরে রেইড, সাধারণত লেভেল ৩০-৫০-এর ২-৮ জনের দল করে। এই খুব কঠিন রেইডের জন্য অন্য খেলোয়াড় খুঁজতে Campfire ফিচার দারুণ"
     },
     "RAID_LEVEL_5_MAX_FUTURE": {
-      "title": "Future Legendary Max Tier 5",
-      "subtitle": "Difficult Group Legendary Max Battle",
-      "intro": "These Max Tier 5 Legendary battles are not in the game yet. They may appear in the future for special events."
+      "title": "আসন্ন লেজেন্ডারি ম্যাক্স টিয়ার ৫",
+      "subtitle": "কঠিন দলীয় লেজেন্ডারি ম্যাক্স ব্যাটল",
+      "intro": "এই ম্যাক্স টিয়ার ৫ লেজেন্ডারি ব্যাটলগুলো এখনও গেমে আসেনি। ভবিষ্যতে বিশেষ ইভেন্টে দেখা যেতে পারে।"
     },
     "RAID_LEVEL_6_MAX_FUTURE": {
-      "title": "Future G-Max Tier 6",
-      "subtitle": "Difficult Group Gigantamax Max Battle",
-      "intro": "These Max Tier 6 Gigantamax battles are not in the game yet. They may appear in the future for special events."
+      "title": "আসন্ন G-Max টিয়ার ৬",
+      "subtitle": "কঠিন দলীয় জাইগ্যান্টাম্যাক্স ম্যাক্স ব্যাটল",
+      "intro": "এই ম্যাক্স টিয়ার ৬ জাইগ্যান্টাম্যাক্স ব্যাটলগুলো এখনও গেমে আসেনি। ভবিষ্যতে বিশেষ ইভেন্টে দেখা যেতে পারে।"
     },
     "RAID_LEVEL_6_5_MAX_FUTURE": {
-      "title": "Future G-Max Tier 6.5",
-      "subtitle": "Difficult Group Gigantamax Max Battle",
-      "intro": "These Max Tier 6 Gigantamax battles are not in the game yet. They may appear in the future for special events."
+      "title": "আসন্ন G-Max টিয়ার ৬.৫",
+      "subtitle": "কঠিন দলীয় জাইগ্যান্টাম্যাক্স ম্যাক্স ব্যাটল",
+      "intro": "এই ম্যাক্স টিয়ার ৬ জাইগ্যান্টাম্যাক্স ব্যাটলগুলো এখনও গেমে আসেনি। ভবিষ্যতে বিশেষ ইভেন্টে দেখা যেতে পারে।"
+    },
+    "RAID_LEVEL_MEGA_ENHANCED_4": {
+      "title": "সুপার মেগা টিয়ার",
+      "subtitle": "সুপার মেগা রেইড",
+      "intro": "সুপার মেগা রেইড হলো টিয়ার ৭ রেইড। এর মেকানিক্স নিয়ে এখনও সক্রিয় গবেষণা চলছে, আরও ডেটা যাচাই হলে অনুমানগুলো বদলাতে পারে।"
+    },
+    "RAID_LEVEL_MEGA_ENHANCED_5": {
+      "title": "সুপার মেগা লেজেন্ডারি টিয়ার",
+      "subtitle": "সুপার মেগা লেজেন্ডারি রেইড",
+      "intro": "সুপার মেগা লেজেন্ডারি রেইডে (টিয়ার ৭) ১২টি শিল্ড থাকে এবং শিল্ড থাকাকালে বসকে আঘাত করা যায় না। শুধু মেগা পোকেমনই শিল্ড ভাঙতে ও ক্ষতি করতে পারে, তাই একটি মেগা আবশ্যক - প্রাইমালরা শিল্ড ভাঙতে পারে না এবং সব রেইড ফলাফল থেকে বাদ।"
+    },
+    "RAID_LEVEL_MEGA_ENHANCED_4_LEGACY": {
+      "title": "লিগ্যাসি সুপার মেগা টিয়ার",
+      "subtitle": "সুপার মেগা রেইড",
+      "intro": "এই সুপার মেগা রেইডগুলো আর রেইডে পাওয়া যায় না।"
+    },
+    "RAID_LEVEL_MEGA_ENHANCED_5_LEGACY": {
+      "title": "লিগ্যাসি সুপার মেগা লেজেন্ডারি টিয়ার",
+      "subtitle": "সুপার মেগা লেজেন্ডারি রেইড",
+      "intro": "এই সুপার মেগা লেজেন্ডারি রেইডগুলো আর রেইডে পাওয়া যায় না।"
+    },
+    "RAID_LEVEL_MEGA_ENHANCED_4_FUTURE": {
+      "title": "আসন্ন সুপার মেগা টিয়ার",
+      "subtitle": "সুপার মেগা রেইড",
+      "intro": "এই সুপার মেগা রেইডগুলো এখনও গেমে আসেনি।"
+    },
+    "RAID_LEVEL_MEGA_ENHANCED_5_FUTURE": {
+      "title": "আসন্ন সুপার মেগা লেজেন্ডারি টিয়ার",
+      "subtitle": "সুপার মেগা লেজেন্ডারি রেইড",
+      "intro": "এই সুপার মেগা লেজেন্ডারি রেইডগুলো এখনও গেমে আসেনি।"
     }
   },
   "custom": {
-    "title": "Custom Raid",
-    "levelsLabel": "Attacker Levels",
-    "buttonLabel": "Find best raider",
-    "attackersLabel": "Attackers"
+    "title": "কাস্টম রেইড",
+    "levelsLabel": "আক্রমণকারীর লেভেল",
+    "buttonLabel": "সেরা রেইডার খুঁজুন",
+    "attackersLabel": "আক্রমণকারী"
   },
   "results": {
-    "title": "{{defender}} Counters",
+    "title": "{{defender}} কাউন্টার",
     "meta": {
-      "description": "The best Pokemon Go {{defender}} counters are {{counter1}}, {{counter2}}, {{counter3}}, {{counter4}}, {{counter5}} & {{counter6}}. Login to see your custom results!",
+      "description": "পোকেমন গো-তে সেরা {{defender}} কাউন্টার হলো {{counter1}}, {{counter2}}, {{counter3}}, {{counter4}}, {{counter5}} ও {{counter6}}। আপনার কাস্টম ফলাফল দেখতে লগইন করুন!",
       "image": "{{infographicShareURL}}"
     },
-    "calculating": "Calculating Raid Results",
+    "calculating": "রেইড ফলাফল হিসাব করা হচ্ছে",
     "counters": {
-      "title": "counters",
-      "subtitle": "Best Attackers by",
-      "description": "The following analysis shows the Pokemon that are the strongest raiders in terms of {{sort}} against {{pokemon}}.",
-      "moveSetOrderingDescription": "The move sets are ordered from hardest to raid against to the easiest, make sure to check multiple, the results can vary greatly!",
-      "difficultyNote": "Raid bosses are much harder than a normal battle, you should consider carefully your options.",
-      "chooseMovesetLabel": "Choose Moveset"
+      "title": "কাউন্টার",
+      "subtitle": "সেরা আক্রমণকারী, যে ভিত্তিতে:",
+      "description": "নিচের বিশ্লেষণে দেখানো হয়েছে {{pokemon}}-এর বিরুদ্ধে {{sort}}-এর দিক থেকে কোন পোকেমন সবচেয়ে শক্তিশালী রেইডার।",
+      "moveSetOrderingDescription": "মুভসেটগুলো সবচেয়ে কঠিন থেকে সবচেয়ে সহজ ক্রমে সাজানো, একাধিক দেখে নিন, ফলাফল অনেকটাই আলাদা হতে পারে!",
+      "difficultyNote": "রেইড বস সাধারণ ব্যাটলের চেয়ে অনেক কঠিন, আপনার বিকল্পগুলো ভেবেচিন্তে বাছুন।",
+      "chooseMovesetLabel": "মুভসেট বেছে নিন"
     },
     "hardestMovesets": {
-      "title": "Most Difficult Raids",
-      "subtitle": "For {{pokemon}} by {{sort}}",
-      "tableTitle": "Hardest movesets to raid against",
-      "description": "Raid difficulty can vary greatly based on the moveset of the defending pokemon!"
+      "title": "সবচেয়ে কঠিন রেইড",
+      "subtitle": "{{sort}} অনুযায়ী {{pokemon}}-এর জন্য",
+      "tableTitle": "যেসব মুভসেটের বিরুদ্ধে রেইড সবচেয়ে কঠিন",
+      "description": "প্রতিরক্ষাকারী পোকেমনের মুভসেট অনুযায়ী রেইডের কঠিনতা অনেকটাই বদলাতে পারে!"
     },
     "analysis": {
-      "title": "About This Analysis",
-      "description": "This raid analysis was based off simulating combat with a defending {{defender.pokemon}} with {{defender.cp}} CP and {{attackers}}. The simulation was run with the {{attackStrategy}} attack strategy based on the {{defenseStrategy}} simulation type. {{numSims}} simulations were performed with each possible moveset of {{defender.pokemon}} simulated against every single Pokemon with every possible moveset. The best 30 attackers with their best moveset based on {{sort}} were kept and are displayed here. You can click on any of the attackers to see the simulation that was performed and to try different movesets.",
+      "title": "এই বিশ্লেষণ সম্পর্কে",
+      "description": "এই রেইড বিশ্লেষণটি {{defender.cp}} CP-র প্রতিরক্ষাকারী {{defender.pokemon}} ও {{attackers}}-এর মধ্যে লড়াই সিমুলেট করে করা হয়েছে। সিমুলেশনটি {{defenseStrategy}} সিমুলেশন ধরনের ভিত্তিতে {{attackStrategy}} আক্রমণ কৌশলে চালানো হয়েছে। {{defender.pokemon}}-এর প্রতিটি সম্ভাব্য মুভসেটে প্রত্যেক পোকেমনের প্রতিটি সম্ভাব্য মুভসেটের বিরুদ্ধে {{numSims}}টি সিমুলেশন করা হয়েছে। {{sort}}-এর ভিত্তিতে নিজেদের সেরা মুভসেটসহ সেরা ৩০ আক্রমণকারী রাখা হয়েছে এবং এখানে দেখানো হয়েছে। যে সিমুলেশন চালানো হয়েছে তা দেখতে এবং অন্য মুভসেট পরখ করতে যেকোনো আক্রমণকারীতে ক্লিক করতে পারেন।",
       "attackers": {
-        "byLevel": "level {{attackerLevel}} attackers",
-        "pokebox": "the custom Pokemon from user #{{userId}}'s pokebox"
+        "byLevel": "লেভেল {{attackerLevel}} আক্রমণকারী",
+        "pokebox": "ব্যবহারকারী #{{userId}}-এর pokebox থেকে কাস্টম পোকেমন"
       },
-      "numParty": "Party power is complicated to simulate, the results below are estimates."
+      "numParty": "পার্টি পাওয়ার সিমুলেট করা জটিল, নিচের ফলাফলগুলো অনুমান।"
     },
     "related": {
-      "title": "Related Counters"
+      "title": "সম্পর্কিত কাউন্টার"
     },
-    "description": "Pokebattler's {{pokemon}} raid counters guide is designed to help you beat {{pokemon}} with your best counters. You can find the best counters overall to defeat {{pokemon}} in the infographic and article and use our customizable tool for results from millions of simulations of Pokemon, or your own Pokebox full of Pokemon for a truly personalized experience. ",
+    "description": "Pokebattler-এর {{pokemon}} রেইড কাউন্টার গাইড আপনার সেরা কাউন্টার দিয়ে {{pokemon}}-কে হারাতে সাহায্য করার জন্য তৈরি। ইনফোগ্রাফিক ও নিবন্ধে {{pokemon}}-কে হারানোর সামগ্রিক সেরা কাউন্টারগুলো পাবেন, আর সত্যিকারের ব্যক্তিগত অভিজ্ঞতার জন্য আমাদের কাস্টমাইজযোগ্য টুলে পোকেমনের লক্ষ লক্ষ সিমুলেশনের ফলাফল বা আপনার পোকেমন-ভরা নিজের Pokebox ব্যবহার করুন। ",
     "patreon": {
-      "description": "More accurate results for unknown movesets provided thanks to the support of subscribers. Subscribers receive additional pokebox space, even higher accuracy results for all movesets and more.",
-      "link": "See all the benefits you get for signing up",
-      "thanks": "Thanks for your support!"
+      "description": "সাবস্ক্রাইবারদের সহায়তায় অজানা মুভসেটের জন্য আরও নির্ভুল ফলাফল দেওয়া হচ্ছে। সাবস্ক্রাইবাররা বাড়তি pokebox জায়গা, সব মুভসেটে আরও বেশি নির্ভুল ফলাফল এবং আরও অনেক কিছু পান।",
+      "link": "সাইন আপ করলে যেসব সুবিধা পান সব দেখুন",
+      "thanks": "আপনার সহায়তার জন্য ধন্যবাদ!"
+    },
+    "superMegaWarning": {
+      "title": "সুপার মেগা রেইড সতর্কতা",
+      "invulnerable": "এনরেজ পর্যায়ে কোনো শিল্ড বাকি থাকা পর্যন্ত বসকে আঘাত করা যায় না — প্রতিটি শিল্ড না ভাঙা পর্যন্ত কোনো পোকেমন তার ক্ষতি করতে পারে না।",
+      "shieldBreaking": "শুধু সত্যিকারের মেগা ইভোলিউশনের চার্জড অ্যাটাকই শিল্ড ভাঙতে পারে, এবং প্রতি এনরেজে প্রত্যেক খেলোয়াড় সর্বোচ্চ একটি শিল্ড ভাঙতে পারেন। আপনি প্রাইমাল ব্যবহার করতে পারবেন না: Primal Groudon ও Primal Kyogre শিল্ড ভাঙতে পারে না, তাই প্রস্তাবিত কাউন্টার থেকে এগুলো বাদ।",
+      "playersNeeded": "১১ জুলাই থেকে মেগা Mewtwo রেইডে শিল্ড ভাঙতে মেগা ব্যবহার করছেন এমন ১০ জন খেলোয়াড় লাগে।",
+      "megaMewtwoX": "ব্যতিক্রম: Dynamic Punch ব্যবহার করা Mega Mewtwo X একটির বদলে দুটি শিল্ড ভাঙে।",
+      "research": "অনুগ্রহ করে Pokebattler রেইড পার্টি Discord-এর গবেষণা চ্যানেলে রেইড লগ ও আপনার পর্যবেক্ষণ শেয়ার করুন:"
     }
   },
   "raidAttackers": {
-    "title": "Best Raid Attackers Pokemon GO - {{type}} {{move}} | Pokebattler",
+    "title": "পোকেমন গো-র সেরা রেইড আক্রমণকারী - {{type}} {{move}} | Pokebattler",
     "meta": {
       "description": "The best Pokemon Go {{type}} {{move}} raid attackers are {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}} & {{top6}}. Find the best attackers for all raid bosses with Pokebattler!"
     },
-    "details": "Attackers are aggregated using a ranking algorithm that gives points based on performance, at level 40 with no friend or weather boost ordered by estimator. 5 points are given for a first place showing, 4 points for a second place, 3 points for a fourth place, 2 points for an 8th place, 1 point for a 16th place. Points are then weighted by the tier, (10x for tier 5/mega, 4x for tier 3 and 0x for tier 1)"
+    "details": "আক্রমণকারীদের একটি র‍্যাঙ্কিং অ্যালগরিদম দিয়ে একত্র করা হয়, যা পারফরম্যান্স অনুযায়ী পয়েন্ট দেয়; লেভেল ৪০-এ, বন্ধুত্ব বা আবহাওয়া বুস্ট ছাড়া, estimator অনুযায়ী সাজিয়ে। প্রথম স্থানে ৫ পয়েন্ট, দ্বিতীয় স্থানে ৪ পয়েন্ট, চতুর্থ স্থানে ৩ পয়েন্ট, ৮ম স্থানে ২ পয়েন্ট, ১৬তম স্থানে ১ পয়েন্ট। তারপর টিয়ার অনুযায়ী পয়েন্টের ওজন ধরা হয়, (টিয়ার ৫/মেগায় ১০ গুণ, টিয়ার ৩-এ ৪ গুণ এবং টিয়ার ১-এ ০ গুণ)",
+    "pokemonTypeFilterLabel": "পোকেমনের ধরন",
+    "moveTypeFilterLabel": "মুভের ধরন",
+    "filterHints": {
+      "pokemonType": "যেকোনো একটি ধরন স্লট মিলতে হবে",
+      "moveType": "ফাস্ট বা চার্জড অ্যাটাকের যেকোনো একটি এই ধরনের হতে হবে"
+    },
+    "pageTitles": {
+      "all": "পোকেমন গো-র সেরা রেইড আক্রমণকারী",
+      "pokemon": "পোকেমন গো-র সেরা {{typeNamePokemon}} রেইড আক্রমণকারী",
+      "move": "{{typeNameMove}} মুভ ব্যবহারকারী সেরা রেইড আক্রমণকারী",
+      "both": "{{typeNameMove}} মুভ ব্যবহারকারী সেরা {{typeNamePokemon}} রেইড আক্রমণকারী"
+    },
+    "intros": {
+      "all": "সব রেইড বস মিলিয়ে পোকেমন গো-র সেরা রেইড আক্রমণকারী হলো {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}} ও {{top6}}।",
+      "pokemon": "পোকেমন গো-র সেরা {{typeNamePokemon}} রেইড আক্রমণকারী হলো {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}} ও {{top6}}।",
+      "move": "{{typeNameMove}} মুভ ব্যবহারকারী পোকেমন গো-র সেরা রেইড আক্রমণকারী হলো {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}} ও {{top6}}।",
+      "both": "{{typeNameMove}} ব্যবহারকারী পোকেমন গো-র সেরা {{typeNamePokemon}} রেইড আক্রমণকারী হলো {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}} ও {{top6}}।"
+    },
+    "seo": {
+      "titles": {
+        "all": "পোকেমন গো-র সেরা রেইড আক্রমণকারী (সব ধরন) | Pokebattler",
+        "pokemon": "পোকেমন গো-র সেরা {{typeNamePokemon}} রেইড আক্রমণকারী | Pokebattler",
+        "move": "{{typeNameMove}} মুভ ব্যবহারকারী সেরা রেইড আক্রমণকারী | পোকেমন গো | Pokebattler",
+        "both": "{{typeNameMove}} মুভ ব্যবহারকারী সেরা {{typeNamePokemon}} রেইড আক্রমণকারী | Pokebattler"
+      },
+      "descriptions": {
+        "all": "কোনো ধরন ফিল্টার ছাড়া পোকেমন গো রেইড আক্রমণকারী র‍্যাঙ্কিং। শীর্ষ বাছাইয়ের মধ্যে আছে {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}} ও {{top6}}। Pokebattler-এ পয়েন্ট, ম্যাচআপ বা estimator দিয়ে তুলনা করুন।",
+        "pokemon": "{{typeNamePokemon}} প্রজাতিতে (যেকোনো ধরন স্লট) ফিল্টার করা পোকেমন গো রেইড আক্রমণকারী। উল্লেখযোগ্য: {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}}, {{top6}}। আলাদা পেজ — মুভ-ধরনের র‍্যাঙ্কিং থেকে ভিন্ন।",
+        "move": "অন্তত একটি {{typeNameMove}}-ধরনের ফাস্ট বা চার্জড অ্যাটাক আছে এমন পোকেমন গো রেইড আক্রমণকারী। উল্লেখযোগ্য: {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}}, {{top6}}। আলাদা পেজ — পোকেমন-ধরনের র‍্যাঙ্কিং থেকে ভিন্ন।",
+        "both": "{{typeNameMove}}-ধরনের মুভ-সহ পোকেমন গো-র {{typeNamePokemon}} রেইড আক্রমণকারী। উল্লেখযোগ্য: {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}}, {{top6}}। প্রজাতির ধরন ও মুভের ধরন দুটো দিয়েই ফিল্টার করা।"
+      }
+    },
+    "superMega": {
+      "helpTitle": "সুপার মেগা রেইড কীভাবে জিতবেন",
+      "helpBody": "সুপার মেগা বস মাঝপথে এনরেজ হয়ে শিল্ড তোলে। শিল্ড থাকা অবস্থায় বসকে আঘাত করা যায় না এবং শুধু সত্যিকারের মেগা ইভোলিউশনের চার্জড অ্যাটাকেই তার ক্ষতি করা যায় (যেমন Mega Rayquaza — Primal Groudon ও Primal Kyogre-র মতো প্রাইমাল গণ্য হয় না)। দলের শেষ স্লটে একটি মেগা রাখুন, যাতে বস এনরেজ হলে সেটি আপনাআপনি নেমে চার্জড অ্যাটাক দিয়ে একটি শিল্ড ভাঙে। প্রাইমাল ও নন-মেগারাও দারুণ ক্ষতি করে, তবে শিল্ড ভাঙতে পারে না, তাই প্রায় ১২টি শিল্ডওয়ালা একটি মিথিক্যাল সুপার মেগা বসের জন্য প্রায় ১২ বা তার বেশি খেলোয়াড়ের পূর্ণ লবি লাগে, সবাই মেগা আনবেন।",
+      "primalNote": "দ্রষ্টব্য: প্রস্তাবিত কাউন্টার তালিকায় প্রাইমাল নেই। প্রাইমালরা প্রচুর ক্ষতি করে, তবে সুপার মেগা বসের শিল্ড ভাঙতে পারে না — কেবল সত্যিকারের মেগা ইভোলিউশনই পারে।"
+    }
   },
   "raidAttackerDetails": {
     "title": "{{attackerName}} Raid Attacker Analysis",
@@ -446,157 +522,270 @@
       "title": "Raid Attacker - {{attackerName}} {{move1Name}} {{move2Name}}",
       "description": "The best raid bosses for {{attackerName}} to defeat in Pokemon Go using {{move1Name}} and {{move2Name}} are {{counter1}}, {{counter2}}, {{counter3}}, {{counter4}}, {{counter5}} & {{counter6}}. Find the best raid bosses for {{attackerName}} to defeat in Pokemon Go using {{move1Name}} and {{move2Name}}. Find out exactly how useful {{attackerName}} is in Pokemon Go raids!"
     },
-    "availableMoves": "Available Moves",
-    "counters": "Counters"
+    "availableMoves": "উপলব্ধ মুভ",
+    "counters": "কাউন্টার"
   },
   "raidParty": {
-    "title": "Pokebattler Raid Party",
+    "title": "Pokebattler রেইড পার্টি",
     "meta": {
-      "description": "Pokebattler Raid Party v1.0 is here!  Designed to help you raid with confidence and minimal effort to defeat those raid bosses the first try. Pokebattler Raid Party App was created by Pokebattler.com to help organize and promote Pokemon Go raids by providing key features that are not provided by the game.",
+      "description": "Pokebattler রেইড পার্টি v1.0 এসে গেছে!  প্রথম চেষ্টাতেই রেইড বস হারাতে আত্মবিশ্বাসের সঙ্গে ও ন্যূনতম পরিশ্রমে রেইড করতে সাহায্য করার জন্য তৈরি। গেমে নেই এমন গুরুত্বপূর্ণ ফিচার দিয়ে পোকেমন গো রেইড আয়োজন ও প্রচারে সাহায্য করতে Pokebattler.com এই Pokebattler রেইড পার্টি অ্যাপ তৈরি করেছে।",
       "image": "https://static.pokebattler.com/images/pokebattler_raid_party.png"
     },
     "result": {
-      "title": "Pokebattler Raid Party #{{raidPartyId}}",
-      "info": "Pokebattler Raid Party is currently only available in app form. Website version coming soon! To see this raid party, simply download the app, login and reload this page.",
-      "deepLink": "If you have the app installed, this page should automatically open the app. On IOS, you may need to open this link in Safari and pull down the page for the open in Pokebattler Raid Party to appear.",
-      "deepLink2": "If you are having trouble, you can manually join raid party #{{raidPartyId}}."
+      "title": "Pokebattler রেইড পার্টি #{{raidPartyId}}",
+      "info": "Pokebattler রেইড পার্টি বর্তমানে শুধু অ্যাপ আকারে পাওয়া যায়। ওয়েবসাইট সংস্করণ শিগগিরই আসছে! এই রেইড পার্টি দেখতে অ্যাপটি ডাউনলোড করুন, লগইন করুন এবং এই পেজটি রিলোড করুন।",
+      "deepLink": "অ্যাপ ইনস্টল করা থাকলে এই পেজ থেকে অ্যাপটি আপনাআপনি খুলবে। IOS-এ Safari-তে এই লিঙ্ক খুলে পেজটি নিচে টানতে হতে পারে, তাহলে open in Pokebattler Raid Party দেখা যাবে।",
+      "deepLink2": "সমস্যা হলে আপনি নিজে থেকেই রেইড পার্টি #{{raidPartyId}}-এ যোগ দিতে পারেন।"
     },
     "download": {
-      "installation": "Download the Pokebattler Raid Party App for your device",
+      "installation": "আপনার ডিভাইসের জন্য Pokebattler রেইড পার্টি অ্যাপ ডাউনলোড করুন",
       "android": {
         "title": "Android",
-        "subtitle": "Download from the Play Store"
+        "subtitle": "Play Store থেকে ডাউনলোড করুন"
       },
       "ios": {
         "title": "iOS",
-        "subtitle": "Download from the Apple App Store"
+        "subtitle": "Apple App Store থেকে ডাউনলোড করুন"
       }
     },
     "screenshots": {
-      "title": "Prepare for remote raids with friends",
-      "description": "Here are just a few of the features in the Pokebattler Raid Party App. Additional functionality is being added rapidly, download the app to see the newest features"
+      "title": "বন্ধুদের সঙ্গে রিমোট রেইডের প্রস্তুতি নিন",
+      "description": "Pokebattler রেইড পার্টি অ্যাপের কয়েকটি ফিচার এখানে দেওয়া হলো। দ্রুত নতুন নতুন ফিচার যোগ হচ্ছে, সর্বশেষ ফিচার দেখতে অ্যাপটি ডাউনলোড করুন"
     }
   },
   "raidPartyResult": {
-    "title": "Pokebattler Raid Party #{{raidPartyId}}",
+    "title": "Pokebattler রেইড পার্টি #{{raidPartyId}}",
     "meta": {
-      "description": "Join the Pokebattler Raid Party #{{raidPartyId}} to see if your group will win. Download the app and raid with confidence with just one click!",
+      "description": "আপনার দল জিতবে কিনা দেখতে Pokebattler রেইড পার্টি #{{raidPartyId}}-এ যোগ দিন। অ্যাপটি ডাউনলোড করুন এবং এক ক্লিকেই আত্মবিশ্বাসের সঙ্গে রেইড করুন!",
       "image": "https://static.pokebattler.com/images/pokebattler_raid_party.png"
     },
-    "info": "Pokebattler Raid Party is currently only available in app form. Website version coming soon! To see this raid party, simply download the app, login and reload this page.",
-    "deepLink": "If you have the app installed, this page should automatically open the app. On IOS, you may need to open this link in Safari and pull down the page for the open in Pokebattler Raid Party to appear.",
-    "deepLink2": "If you are having trouble, you can manually join raid party #{{raidPartyId}}.",
-    "deepLink3": "Discord users: You will need to change your Discord settings for Browser to open in Safari or Chrome",
-    "customLink": "Open in App"
+    "info": "Pokebattler রেইড পার্টি বর্তমানে শুধু অ্যাপ আকারে পাওয়া যায়। ওয়েবসাইট সংস্করণ শিগগিরই আসছে! এই রেইড পার্টি দেখতে অ্যাপটি ডাউনলোড করুন, লগইন করুন এবং এই পেজটি রিলোড করুন।",
+    "deepLink": "অ্যাপ ইনস্টল করা থাকলে এই পেজ থেকে অ্যাপটি আপনাআপনি খুলবে। IOS-এ Safari-তে এই লিঙ্ক খুলে পেজটি নিচে টানতে হতে পারে, তাহলে open in Pokebattler Raid Party দেখা যাবে।",
+    "deepLink2": "সমস্যা হলে আপনি নিজে থেকেই রেইড পার্টি #{{raidPartyId}}-এ যোগ দিতে পারেন।",
+    "deepLink3": "Discord ব্যবহারকারী: ব্রাউজার যাতে Safari বা Chrome-এ খোলে সে জন্য আপনাকে Discord-এর সেটিংস বদলাতে হবে",
+    "customLink": "অ্যাপে খুলুন"
   },
   "raidNetworkDiscords": {
     "title": "Raid Network",
-    "info": "Discord servers in the Pokebattler Raid Network are available to join in the Pokebattler Raid Party app if they do not fill up. You can join their servers directly to fill raids sooner!",
-    "join": "Have a raiding discord and interested in joining the Pokebattler Raid Network? Join the Pokebattler Raid App discord and ping an admin",
-    "discordLink": "Go to {{guildName}} Discord server",
+    "info": "Pokebattler Raid Network-এর Discord সার্ভারগুলো পূর্ণ না হলে Pokebattler রেইড পার্টি অ্যাপে যোগ দেওয়ার জন্য পাওয়া যায়। রেইড আরও তাড়াতাড়ি ভরতে আপনি সরাসরি তাদের সার্ভারে যোগ দিতে পারেন!",
+    "join": "আপনার কি রেইডিং discord আছে এবং Pokebattler Raid Network-এ যোগ দিতে আগ্রহী? Pokebattler Raid App discord-এ যোগ দিয়ে কোনো অ্যাডমিনকে ping করুন",
+    "discordLink": "{{guildName}} Discord সার্ভারে যান",
     "properties": {
-      "activeRaidersCount": "Avg Raiders",
-      "raidsCreated": "# Raids",
-      "yesterday": "Yesterday",
-      "lastWeek": "Last Week",
-      "lastMonth": "Last Month",
-      "lastYear": "Last Year",
-      "country": "Country",
-      "language": "Language",
+      "activeRaidersCount": "গড় রেইডার",
+      "raidsCreated": "রেইডের সংখ্যা",
+      "yesterday": "গতকাল",
+      "lastWeek": "গত সপ্তাহ",
+      "lastMonth": "গত মাস",
+      "lastYear": "গত বছর",
+      "country": "দেশ",
+      "language": "ভাষা",
       "name": "$t(common:name)"
     }
   },
   "infographics": {
-    "title": "Infographics",
-    "subTitle": "Pokemon Go Raid Counter Infographics",
+    "title": "ইনফোগ্রাফিক",
+    "subTitle": "পোকেমন গো রেইড কাউন্টার ইনফোগ্রাফিক",
     "meta": {
-      "description": "Get your Pokemon Go Raid Infographics from CaptGoldfish and JaceMakings. These infographics are intended for new players and do not include megas or shadow. These raid counters will help you beat the raid boss with the fewest number of trainers!",
+      "description": "CaptGoldfish ও JaceMakings-এর তৈরি পোকেমন গো রেইড ইনফোগ্রাফিক নিন। এই ইনফোগ্রাফিকগুলো নতুন খেলোয়াড়দের জন্য এবং এতে মেগা বা শ্যাডো নেই। এই রেইড কাউন্টারগুলো সবচেয়ে কম ট্রেনার নিয়ে রেইড বস হারাতে সাহায্য করবে!",
       "image": "https://static.pokebattler.com/images/og_raid_counters.jpg"
     },
     "articles": {
-      "title": "Pokemon Go Raid Infographics",
-      "subtitle": "High quality counters with hand drawn graphics"
+      "title": "পোকেমন গো রেইড ইনফোগ্রাফিক",
+      "subtitle": "হাতে আঁকা গ্রাফিকসহ উন্নত মানের কাউন্টার"
     },
     "authors": {
       "captgoldfish": {
         "name": "CaptGoldfish",
         "link": "https://twitter.com/CaptGoldfish",
-        "title": "CaptGoldfish's Raid Counter Infographics",
+        "title": "CaptGoldfish-এর রেইড কাউন্টার ইনফোগ্রাফিক",
         "button": {
           "title": "CaptGoldfish",
-          "subtitle": "Hand drawn Pokemon Go raid boss infographics designed for portrait mode"
+          "subtitle": "পোর্ট্রেট মোডের জন্য তৈরি হাতে আঁকা পোকেমন গো রেইড বস ইনফোগ্রাফিক"
         },
         "meta": {
-          "description": "Pokemon Go Raid Infographics from CaptGoldfish! These infographics are intended for new players and do not include megas or shadow. These raid counters will help you beat the raid boss with the fewest number of trainers!",
+          "description": "CaptGoldfish-এর পোকেমন গো রেইড ইনফোগ্রাফিক! এই ইনফোগ্রাফিকগুলো নতুন খেলোয়াড়দের জন্য এবং এতে মেগা বা শ্যাডো নেই। এই রেইড কাউন্টারগুলো সবচেয়ে কম ট্রেনার নিয়ে রেইড বস হারাতে সাহায্য করবে!",
           "image": "https://static.pokebattler.com/CaptGoldfish/icon.png"
         }
       },
       "jace": {
         "name": "Jace",
         "link": "https://twitter.com/JaceMakings",
-        "title": "Jace's Raid Counter Infographics",
+        "title": "Jace-এর রেইড কাউন্টার ইনফোগ্রাফিক",
         "button": {
           "title": "Jace",
-          "subtitle": "High quality Pokemon Go raid boss infographics designed for landscape mode"
+          "subtitle": "ল্যান্ডস্কেপ মোডের জন্য তৈরি উন্নত মানের পোকেমন গো রেইড বস ইনফোগ্রাফিক"
         },
         "meta": {
-          "description": "Pokemon Go Raid Infographics from Jace! These infographics are intended for new players and do not include megas or shadow. These raid counters will help you beat the raid boss with the fewest number of trainers!",
+          "description": "Jace-এর পোকেমন গো রেইড ইনফোগ্রাফিক! এই ইনফোগ্রাফিকগুলো নতুন খেলোয়াড়দের জন্য এবং এতে মেগা বা শ্যাডো নেই। এই রেইড কাউন্টারগুলো সবচেয়ে কম ট্রেনার নিয়ে রেইড বস হারাতে সাহায্য করবে!",
           "image": "https://static.pokebattler.com/graphics/Jace.jpg"
         }
       }
     }
   },
   "pokebox": {
-    "login": "Pokebattler Raid counters can be customized to show you the exact Pokemon you actually own using your own personal Pokebox. Log in, add your best Pokemon to your personal Pokebox, and  see which pokemon you own are the best!",
-    "enabled": "Showing custom results for your Pokebox. The 30 best counters that you own are shown below.",
-    "disabled": "Showing results for level {{level}} attackers. The best 30 counters at that level are shown below.",
-    "friend": "Showing results for user {{userId}}. Their best 30 counters are shown below.",
-    "switchLevel": "Switch To $t(common:attackerTypes.level)",
-    "switchPokebox": "Switch To $t(common:attackerTypes.pokebox)"
+    "login": "আপনার নিজের ব্যক্তিগত Pokebox ব্যবহার করে Pokebattler রেইড কাউন্টার কাস্টমাইজ করা যায়, যাতে আপনার কাছে সত্যিই যে পোকেমন আছে ঠিক সেগুলো দেখায়। লগইন করুন, আপনার সেরা পোকেমনগুলো ব্যক্তিগত Pokebox-এ যোগ করুন এবং  দেখুন আপনার কোন পোকেমনগুলো সেরা!",
+    "enabled": "আপনার Pokebox-এর কাস্টম ফলাফল দেখানো হচ্ছে। আপনার কাছে থাকা সেরা ৩০টি কাউন্টার নিচে দেখানো হলো।",
+    "disabled": "লেভেল {{level}} আক্রমণকারীদের ফলাফল দেখানো হচ্ছে। সেই লেভেলের সেরা ৩০টি কাউন্টার নিচে দেখানো হলো।",
+    "friend": "ব্যবহারকারী {{userId}}-এর ফলাফল দেখানো হচ্ছে। তাঁর সেরা ৩০টি কাউন্টার নিচে দেখানো হলো।",
+    "switchLevel": "$t(common:attackerTypes.level)-এ বদলান",
+    "switchPokebox": "$t(common:attackerTypes.pokebox)-এ বদলান"
   },
   "emptyResults": {
-    "LEVEL": "There were no results returned for this calculation. The server may be having issues.",
-    "POKEBOX": "There were no results returned for this calculation. Perhaps you have not entered any pokemon in your pokebox yet?",
-    "FRIEND": "There were no results returned for this calculation. Perhaps your friend has not entered any Pokemon in their pokebox yet? Try a different trainer."
+    "LEVEL": "এই হিসাবের কোনো ফলাফল পাওয়া যায়নি। সার্ভারে সমস্যা হতে পারে।",
+    "POKEBOX": "এই হিসাবের কোনো ফলাফল পাওয়া যায়নি। হয়তো আপনি এখনও আপনার pokebox-এ কোনো পোকেমন যোগ করেননি?",
+    "FRIEND": "এই হিসাবের কোনো ফলাফল পাওয়া যায়নি। হয়তো আপনার বন্ধু এখনও তাঁর pokebox-এ কোনো পোকেমন যোগ করেননি? অন্য ট্রেনার দিয়ে চেষ্টা করুন।"
   },
   "people": {
     "title": "Pokebattler Estimator",
-    "difficultyRating": "Difficulty rating: {{rating}}",
-    "adviceLink": "See what happens if you power up",
+    "difficultyRating": "কঠিনতার রেটিং: {{rating}}",
+    "adviceLink": "পাওয়ার আপ করলে কী হয় দেখুন",
     "estimate": {
-      "close": "Beating {{pokemon}} should take {{numPeople}} trainers with Pokemon of this strength. It will be a very close fight. Bring one more trainer if you can to be safe.",
-      "almost": "Beating {{pokemon}} should take {{numPeople}} trainers with Pokemon of this strength. If you are very lucky, you might be able to beat it with 1 less trainer.",
-      "trivial": "Beating {{pokemon}} should take {{numPeople}} trainer with Pokemon of this strength. This fight will be over before it's begun. It's so easy you could just use the in game suggestions and win.",
-      "normal": "Beating {{pokemon}} should take {{numPeople}} trainers with Pokemon of this strength. Make sure your group is prepared before the fight.",
-      "difficult": "Beating {{pokemon}} should take {{numPeople}} trainers with Pokemon of this strength. It will be a difficult fight, make sure everyone uses their best Pokemon."
+      "close": "{{pokemon}}-কে হারাতে এই শক্তির পোকেমনসহ {{numPeople}} জন ট্রেনার লাগবে। লড়াই খুব হাড্ডাহাড্ডি হবে। নিরাপদ থাকতে পারলে আরও একজন ট্রেনার আনুন।",
+      "almost": "{{pokemon}}-কে হারাতে এই শক্তির পোকেমনসহ {{numPeople}} জন ট্রেনার লাগবে। ভাগ্য খুব ভালো হলে একজন কম ট্রেনার দিয়েও হারাতে পারেন।",
+      "trivial": "{{pokemon}}-কে হারাতে এই শক্তির পোকেমনসহ {{numPeople}} জন ট্রেনার লাগবে। শুরু হওয়ার আগেই লড়াই শেষ হয়ে যাবে। এটি এত সহজ যে গেমের প্রস্তাবিত দল নিয়েই জিততে পারেন।",
+      "normal": "{{pokemon}}-কে হারাতে এই শক্তির পোকেমনসহ {{numPeople}} জন ট্রেনার লাগবে। লড়াইয়ের আগে দল প্রস্তুত আছে কিনা দেখে নিন।",
+      "difficult": "{{pokemon}}-কে হারাতে এই শক্তির পোকেমনসহ {{numPeople}} জন ট্রেনার লাগবে। লড়াই কঠিন হবে, সবাই যেন নিজের সেরা পোকেমন ব্যবহার করেন।"
     }
   },
   "battle": {
-    "resultLink": "See this result as a battle party"
+    "resultLink": "এই ফলাফল ব্যাটল পার্টি হিসেবে দেখুন",
+    "soloAttemptsLink": "সেরা কাউন্টার দিয়ে একক চেষ্টা সিমুলেট করুন",
+    "soloTechniquesLink": "একক রেইডের উন্নত কৌশল"
   },
-  "helpLink": "Watch the Raid tutorial video",
+  "helpLink": "রেইড টিউটোরিয়াল ভিডিও দেখুন",
   "silph": {
-    "text": "Current raid boss list provided by",
+    "text": "বর্তমান রেইড বস তালিকা সরবরাহ করেছে",
     "link": "The Silph Road"
   },
   "guides": {
     "meta": {
-      "image": "https://static.pokebattler.com/images/professor_geekbeek_generic.jpg"
+      "image": "https://static.pokebattler.com/images/professor_geekbeek_generic.jpg",
+      "description": "প্রফেসর Geekbeak-এর পোকেমন গো রেইড গাইড নিন। এই ভিজ্যুয়াল গাইডগুলো সেরা কাউন্টার ও কৌশল দিয়ে রেইড বসের জন্য প্রস্তুত হতে সাহায্য করে!"
     },
     "author": {
       "meta": {
-        "image": "https://static.pokebattler.com/images/professor_geekbeek_generic.jpg"
-      }
+        "image": "https://static.pokebattler.com/images/professor_geekbeek_generic.jpg",
+        "description": "প্রফেসর Geekbeak-এর পোকেমন গো রেইড গাইড! এই ভিজ্যুয়াল গাইডগুলো সেরা কাউন্টার ও কৌশল দিয়ে রেইড বসের জন্য প্রস্তুত হতে সাহায্য করে!"
+      },
+      "name": "প্রফেসর Geekbeak",
+      "title": "প্রফেসর Geekbeak-এর রেইড গাইড"
+    },
+    "title": "গাইড",
+    "subTitle": "প্রফেসর Geekbeak-এর পোকেমন গো রেইড গাইড",
+    "articles": {
+      "title": "পোকেমন গো রেইড গাইড",
+      "subtitle": "প্রফেসর Geekbeak-এর ভিজ্যুয়াল রেইড গাইড"
     }
   },
   "max": {
     "meta": {
-      "image": "https://static.pokebattler.com/images/og_raid_counters.jpg"
+      "image": "https://static.pokebattler.com/images/og_raid_counters.jpg",
+      "description": "পোকেমন গো ডায়নাম্যাক্স ও জাইগ্যান্টাম্যাক্স ম্যাক্স ব্যাটল কাউন্টার খুঁজুন। বিশ্বের ১ নম্বর কাস্টম ম্যাক্স ব্যাটল গাইড দিয়ে সেরা আক্রমণকারী, হিলার ও শিল্ডার পান।"
     },
     "boss": {
       "meta": {
-        "image": "https://static.pokebattler.com/images/og_raid_counters.jpg"
-      }
+        "image": "https://static.pokebattler.com/images/og_raid_counters.jpg",
+        "description": "বিশ্বের ১ নম্বর কাস্টম ম্যাক্স ব্যাটল গাইড দিয়ে পোকেমন গো-তে {{pokemon}} ম্যাক্স ব্যাটলের সেরা কাউন্টার, হিলার ও শিল্ডার খুঁজুন।"
+      },
+      "title": "{{pokemon}} ম্যাক্স ব্যাটল কাউন্টার ({{tier}})",
+      "intro": "{{pokemon}} ম্যাক্স ব্যাটলের সেরা কাউন্টারগুলো এখানে। আপনার দলের সেরা পোকেমন দেখতে নিচে আক্রমণকারী, ডিফেন্ডার, চার্জার, হিলার বা শিল্ডার ভূমিকা বেছে নিন, তারপর পূর্ণ কাস্টম কাউন্টার তালিকার জন্য ট্যাপ করুন।",
+      "rankings": {
+        "attack": {
+          "label": "আক্রমণকারী",
+          "description": "ম্যাক্স ফেজে বড় ক্ষতি"
+        },
+        "charge": {
+          "label": "ডিফেন্ডার",
+          "description": "মিটার ভরে, আঘাত সয়"
+        },
+        "meterCharge": {
+          "label": "চার্জার",
+          "description": "দ্রুত মিটার, স্প্রেড সয়ে টেকে"
+        },
+        "heal": {
+          "label": "হিলার",
+          "description": "দলকে সারিয়ে তোলে"
+        },
+        "shield": {
+          "label": "শিল্ডার",
+          "description": "শিল্ড ও টন্ট"
+        },
+        "party": {
+          "label": "লবি",
+          "description": "৪ জন ট্রেনারের লবি গড়ুন এবং ব্যাটলে সিমুলেট করুন।"
+        }
+      },
+      "counters": {
+        "attack": "সেরা {{pokemon}} আক্রমণকারী",
+        "charge": "সেরা {{pokemon}} ডিফেন্ডার",
+        "meterCharge": "সেরা {{pokemon}} চার্জার",
+        "heal": "সেরা {{pokemon}} হিলার",
+        "shield": "সেরা {{pokemon}} শিল্ডার"
+      },
+      "party": {
+        "title": "{{pokemon}} ম্যাক্স ব্যাটল লবি",
+        "description": "ম্যাক্স ব্যাটল লবিতে সর্বোচ্চ ৪ জন ট্রেনার, প্রত্যেকে ৩টি করে পোকেমন আনেন: একজন আক্রমণকারী আনেন ২টি চার্জার ও ১টি আক্রমণকারী, রক্ষণাত্মক ট্রেনার আনেন ২টি ডিফেন্ডার ও ১টি আক্রমণকারী, হিলার আনেন ১টি হিলার ও ২টি ডিফেন্ডার, শিল্ডার আনেন ৩টি শিল্ডার। আপনার ভূমিকা ও অন্য ট্রেনারদের ভূমিকা বেছে নিন - বা ছোট লবির জন্য কোনো জায়গায় 'কেউ না' রাখুন - তারপর দেখুন পুরো লবি {{pokemon}}-এর বিরুদ্ধে কেমন করে।",
+        "roles": {
+          "attack": "আক্রমণকারী",
+          "defensive": "রক্ষণাত্মক",
+          "heal": "হিলার",
+          "shield": "শিল্ডার",
+          "none": "কেউ না"
+        },
+        "slotRoles": {
+          "attack": "আক্রমণকারী",
+          "charge": "ডিফেন্ডার",
+          "meter_charge": "চার্জার",
+          "shield": "শিল্ডার",
+          "heal": "হিলার"
+        },
+        "slotHints": {
+          "attack": "শুধু ম্যাক্স ফেজে",
+          "charge": "ম্যাক্স মিটার ভরে",
+          "meter_charge": "ম্যাক্স মিটার দ্রুত ভরে",
+          "shield": "দলকে রক্ষা করে",
+          "heal": "দলকে সারিয়ে তোলে"
+        },
+        "you": "আপনি",
+        "trainer": "ট্রেনার {{number}}",
+        "yourRole": "আপনার ভূমিকা",
+        "theirRole": "তাঁর ভূমিকা",
+        "lobbyNote": "অন্য ট্রেনারদের আপনার দেওয়া ভূমিকা অনুযায়ী সাধারণ দল হিসেবে সিমুলেট করা হয়।",
+        "swapNote": "চার্জাররা ম্যাক্স মিটার দ্রুত ভরে এবং দুটি স্প্রেড অ্যাটাক সয়ে টেকে; ডিফেন্ডাররা ধীরে ভরে, তবে বেশিক্ষণ মাঠে টেকে। আক্রমণকারী শুধু ম্যাক্স ফেজে নামে, তারপর আবার উঠে যায়।",
+        "teamUnavailable": "এই মুহূর্তে এই বসের জন্য আমরা {{role}} দল বাছতে পারিনি।",
+        "teamFailed": "{{role}} দল লোড করা যায়নি। আবার চেষ্টা করুন।",
+        "error": "এই লবি সিমুলেট করা যায়নি। পরে আবার চেষ্টা করুন।",
+        "openSimulator": "ম্যাক্স ব্যাটল সিমুলেটরে কাস্টমাইজ করুন",
+        "viewLog": "ব্যাটল লগ দেখুন",
+        "emptySeat": "এই জায়গায় কেউ নেই।",
+        "genericFallback": "সাধারণ বাছাই",
+        "alternatives": "বদলান",
+        "unavailable": "এই মুহূর্তে এই বসের জন্য আপনার দল গড়া যায়নি। একটু পরে আবার চেষ্টা করুন।",
+        "retry": "আবার চেষ্টা",
+        "tankUptime": "শিল্ডারের টিকে থাকার সময়"
+      },
+      "pokeboxToggle": "আমার Pokebox ব্যবহার করুন",
+      "fullCounters": "{{pokemon}} কাউন্টারের পূর্ণ তালিকা দেখুন"
+    },
+    "title": "ম্যাক্স ব্যাটল কাউন্টার",
+    "linkLabel": "ম্যাক্স ব্যাটল কাউন্টার",
+    "raidsLink": "বর্তমান রেইড",
+    "breakingNews": {
+      "title": "ম্যাক্স ব্যাটল খবর",
+      "subtitle": "এখন চলছে বা এক সপ্তাহের মধ্যে শুরু হবে এমন ম্যাক্স ব্যাটল"
+    },
+    "intro": "ম্যাক্স ব্যাটল এসে গেছে! বিশ্বের সবচেয়ে নির্ভুল কাস্টম পোকেমন গো ম্যাক্স ব্যাটল গাইড দিয়ে জানুন কোন পোকেমন ডায়নাম্যাক্স ও জাইগ্যান্টাম্যাক্স বসদের সবচেয়ে ভালো কাউন্টার করে। প্রতিটি মুভসেটের সেরা কাউন্টার দেখতে নিচের একটি ম্যাক্স ব্যাটল বস বেছে নিন!",
+    "current": {
+      "title": "বর্তমান ম্যাক্স ব্যাটল",
+      "description": "বর্তমানে Power Spot-এ দেখা যাচ্ছে এমন ডায়নাম্যাক্স ও জাইগ্যান্টাম্যাক্স বস।"
+    },
+    "upcoming": {
+      "title": "আসন্ন ম্যাক্স ব্যাটল",
+      "description": "শিগগিরই Power Spot-এ দেখা যাবে এমন ডায়নাম্যাক্স ও জাইগ্যান্টাম্যাক্স বস।"
+    },
+    "legacy": {
+      "title": "লিগ্যাসি ম্যাক্স ব্যাটল",
+      "description": "অতীতে Power Spot-এ দেখা গিয়েছিল এমন ডায়নাম্যাক্স ও জাইগ্যান্টাম্যাক্স বস।"
     }
   }
 }

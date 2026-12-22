@@ -1,68 +1,68 @@
 {
-  "title": "Raid Advice",
+  "title": "রেইড পরামর্শ",
   "meta": {
-    "description": "Pokemon Go Raid Advice helps you find out which Pokemon to Power up to beat Raid Bosses and spend candy and stardust most efficiently",
+    "description": "পোকেমন গো রেইড পরামর্শ আপনাকে জানায় রেইড বস হারাতে কোন পোকেমনকে পাওয়ার আপ করবেন এবং কীভাবে ক্যান্ডি ও স্টারডাস্ট সবচেয়ে ভালোভাবে খরচ করবেন",
     "image": "https://static.pokebattler.com/images/og_raid_advice.jpg"
   },
-  "linkLabel": "Raid Guide",
-  "pokeboxRequired": "Pokebattler Advice requires you to enter your Pokemon into your Pokebox to work properly. Simply log in and add your strongest Pokemon to your Pokebox to help find the best pokemon to power up.",
-  "intro": "Pokebattler Advice is a custom feature designed to help you optimize your Pokebox for specific raids. Simply select the raid boss you wish to find the best potential Pokemon to fight against it with, and enter the stardust and candy you have available to see how your Pokemon will look after they are powered up. This tool will help you decide which Pokemon will gain the most from that stardust and candy so you know how to spend it with maximum efficiency.",
-  "intro2": "After you have run a simulation, click on any Pokemon to see how much improvement you get after each Power Up. There are often breakpoints where you can stop powering your Pokemon up after you hit them to save yourself some stardust and candy! This is different than other breakpoint tools you have seen as it empirically finds breakpoints, even ones that are not obvious.",
+  "linkLabel": "রেইড গাইড",
+  "pokeboxRequired": "Pokebattler পরামর্শ ঠিকভাবে কাজ করতে আপনার পোকেমনগুলো Pokebox-এ যোগ করতে হবে। শুধু লগ ইন করুন এবং আপনার সবচেয়ে শক্তিশালী পোকেমনগুলো Pokebox-এ যোগ করুন, তাহলে পাওয়ার আপ করার জন্য সেরা পোকেমন খুঁজে পাওয়া সহজ হবে।",
+  "intro": "Pokebattler পরামর্শ একটি কাস্টম ফিচার, যা নির্দিষ্ট রেইডের জন্য আপনার Pokebox-কে সেরা করে তুলতে সাহায্য করে। যে রেইড বসের বিরুদ্ধে লড়ার জন্য সেরা সম্ভাবনাময় পোকেমন খুঁজতে চান সেটি বেছে নিন, তারপর আপনার কাছে থাকা স্টারডাস্ট ও ক্যান্ডি লিখুন, দেখবেন পাওয়ার আপের পর আপনার পোকেমন কেমন হবে। এই টুল আপনাকে ঠিক করতে সাহায্য করে কোন পোকেমন সেই স্টারডাস্ট ও ক্যান্ডি থেকে সবচেয়ে বেশি লাভ পাবে, যাতে আপনি সেগুলো সর্বোচ্চ দক্ষতায় খরচ করতে পারেন।",
+  "intro2": "সিমুলেশন চালানোর পর যেকোনো পোকেমনে ক্লিক করে দেখুন প্রতিটি পাওয়ার আপের পর কতটা উন্নতি হয়। প্রায়ই এমন ব্রেকপয়েন্ট থাকে যেখানে পৌঁছে পাওয়ার আপ থামিয়ে কিছু স্টারডাস্ট ও ক্যান্ডি বাঁচাতে পারেন! আপনার দেখা অন্য ব্রেকপয়েন্ট টুলগুলোর থেকে এটি আলাদা, কারণ এটি পরীক্ষার ভিত্তিতে ব্রেকপয়েন্ট খুঁজে বের করে, এমনকি যেগুলো সহজে চোখে পড়ে না সেগুলোও।",
   "inputs": {
-    "title": "Advice Settings",
-    "subtitle": "What Do You Need Advice For?"
+    "title": "পরামর্শ সেটিংস",
+    "subtitle": "কিসের জন্য পরামর্শ চান?"
   },
-  "buttonLabel": "Power Up Pokemon",
+  "buttonLabel": "পোকেমন পাওয়ার আপ",
   "results": {
-    "title": "Raid Advice for {{attacker}} vs {{defender}}",
+    "title": "{{defender}}-এর বিরুদ্ধে {{attacker}}-এর রেইড পরামর্শ",
     "meta": {
-      "description": "Pokemon Go Raid Advice Results for {{attacker}} vs. {{defender}} finds the best pokemon to powerup to defeat every raid boss.",
+      "description": "{{defender}}-এর বিরুদ্ধে {{attacker}}-এর পোকেমন গো রেইড পরামর্শের ফলাফল প্রতিটি রেইড বসকে হারাতে পাওয়ার আপ করার সেরা পোকেমন খুঁজে দেয়।",
       "image": "https://static.pokebattler.com/images/og_raid_advice.jpg"
     },
-    "calculating": "Calculating Raid Advice",
+    "calculating": "রেইড পরামর্শ হিসাব করা হচ্ছে",
     "counters": {
-      "title": "counters",
-      "subtitle": "Best Powered Up Attackers by",
-      "description": "The following analysis shows the Pokemon that have the potential to be the strongest raiders in terms of {{sort}} against {{pokemon}}.",
-      "moveSetOrderingDescription": "The move sets are ordered from hardest to raid against to the easiest, make sure to check multiple, the results can vary greatly!",
-      "chooseMovesetLabel": "Choose Moveset"
+      "title": "কাউন্টার",
+      "subtitle": "পাওয়ার আপ করা সেরা আক্রমণকারী, ক্রম:",
+      "description": "নিচের বিশ্লেষণে দেখানো হয়েছে {{pokemon}}-এর বিরুদ্ধে {{sort}}-এর বিচারে কোন পোকেমনগুলো সবচেয়ে শক্তিশালী রেইডার হওয়ার সম্ভাবনা রাখে।",
+      "moveSetOrderingDescription": "মুভসেটগুলো সবচেয়ে কঠিন রেইড থেকে সবচেয়ে সহজ রেইডের ক্রমে সাজানো। একাধিক মুভসেট দেখে নিন, ফলাফল অনেকটা আলাদা হতে পারে!",
+      "chooseMovesetLabel": "মুভসেট বেছে নিন"
     },
     "hardestMovesets": {
-      "title": "Most Difficult Raids",
-      "subtitle": "For {{pokemon}} by {{sort}}",
-      "tableTitle": "Hardest movesets to raid against",
-      "description": "Raid difficulty can vary greatly based on the moveset of the defending pokemon!"
+      "title": "সবচেয়ে কঠিন রেইড",
+      "subtitle": "{{pokemon}}-এর জন্য, {{sort}} অনুযায়ী",
+      "tableTitle": "রেইডে সবচেয়ে কঠিন মুভসেট",
+      "description": "প্রতিরক্ষাকারী পোকেমনের মুভসেট অনুযায়ী রেইডের কঠিনতা অনেকটা বদলে যেতে পারে!"
     },
     "analysis": {
-      "title": "About This Analysis",
-      "description": "This raid advice was based off simulating combat with a defending {{defender.pokemon}} with {{defender.cp}} CP and {{attackers}}. The simulation was run with the {{attackStrategy}} attack strategy based on the {{defenseStrategy}} simulation type. {{numSims}} simulations were performed with each possible moveset of {{defender.pokemon}} simulated against every single Pokemon with every possible moveset. The best 20 attackers with their best moveset based on {{sort}} were kept and are displayed here. You can click on any of the attackers to see the simulation that was performed and to try different movesets.",
+      "title": "এই বিশ্লেষণ সম্পর্কে",
+      "description": "এই রেইড পরামর্শটি তৈরি হয়েছে {{defender.cp}} CP-র প্রতিরক্ষাকারী {{defender.pokemon}} এবং {{attackers}}-এর লড়াই সিমুলেট করে। সিমুলেশনটি চালানো হয়েছে {{defenseStrategy}} সিমুলেশন ধরনের ভিত্তিতে {{attackStrategy}} আক্রমণ কৌশলে। {{defender.pokemon}}-এর প্রতিটি সম্ভাব্য মুভসেটকে প্রতিটি পোকেমনের প্রতিটি সম্ভাব্য মুভসেটের বিরুদ্ধে {{numSims}}টি সিমুলেশন করা হয়েছে। {{sort}} অনুযায়ী সেরা মুভসেটসহ সেরা ২০টি আক্রমণকারী রাখা হয়েছে এবং এখানে দেখানো হচ্ছে। যেকোনো আক্রমণকারীতে ক্লিক করে চালানো সিমুলেশনটি দেখতে পারেন এবং ভিন্ন মুভসেট পরখ করতে পারেন।",
       "attackers": {
-        "byLevel": "level {{attackerLevel}} attackers",
-        "pokebox": "the custom Pokemon from user #{{userId}}'s pokebox"
+        "byLevel": "লেভেল {{attackerLevel}} আক্রমণকারী",
+        "pokebox": "ব্যবহারকারী #{{userId}}-এর Pokebox-এর কাস্টম পোকেমন"
       }
     },
-    "description": "Welcome to the Pokebattler raid advice for {{pokemon}}. You can find the best potential counters based on the moveset of each boss. This guide is customizable in several different ways. You can choose the attack level and attack strategy that you like to use as well as various sort options. You can also choose the amount of stardust and candies you have available."
+    "description": "{{pokemon}}-এর জন্য Pokebattler রেইড পরামর্শে স্বাগতম। প্রতিটি বসের মুভসেট অনুযায়ী সেরা সম্ভাব্য কাউন্টার এখানে পাবেন। এই গাইডটি নানাভাবে নিজের মতো করে সাজানো যায়। আপনার পছন্দের আক্রমণ লেভেল ও আক্রমণ কৌশল এবং বিভিন্ন সাজানোর বিকল্প বেছে নিতে পারেন। আপনার কাছে কত স্টারডাস্ট ও ক্যান্ডি আছে সেটাও বেছে নিতে পারেন।"
   },
   "result": {
-    "title": "Raid Advice Details for {{attacker}} vs {{defender}}",
+    "title": "{{defender}}-এর বিরুদ্ধে {{attacker}}-এর রেইড পরামর্শের বিস্তারিত",
     "meta": {
-      "description": "Pokemon Go Raid Advice Details for {{attacker}} vs. {{defender}} shows breakpoints and stardust efficiency",
+      "description": "{{defender}}-এর বিরুদ্ধে {{attacker}}-এর পোকেমন গো রেইড পরামর্শের বিস্তারিত ব্রেকপয়েন্ট ও স্টারডাস্ট দক্ষতা দেখায়",
       "image": "https://static.pokebattler.com/images/og_raid_advice_details.jpg"
     },
     "subTitle": "{{attacker}} vs. {{defender}}",
-    "description": "The result of each Power Up of a {{attacker}} vs. a {{defender}} raid boss is shown below. The results will vary based on the moves of {{defender}}.",
-    "summaryStart": "Starting Results",
-    "summaryEnd": "Powered Up Results",
-    "graphTitle": "{{yAxis}} Versus {{xAxis}}",
-    "detail": "Detailed Results For Each Power Up",
-    "back": "Back to Advice Settings",
+    "description": "{{defender}} রেইড বসের বিরুদ্ধে {{attacker}}-এর প্রতিটি পাওয়ার আপের ফলাফল নিচে দেখানো হলো। {{defender}}-এর মুভ অনুযায়ী ফলাফল আলাদা হবে।",
+    "summaryStart": "শুরুর ফলাফল",
+    "summaryEnd": "পাওয়ার আপের পর ফলাফল",
+    "graphTitle": "{{yAxis}} বনাম {{xAxis}}",
+    "detail": "প্রতিটি পাওয়ার আপের বিস্তারিত ফলাফল",
+    "back": "পরামর্শ সেটিংসে ফিরে যান",
     "powerUpDialog": {
-      "title": "Power Up",
-      "description": "Do you want to power up {{pokemon}} {{powerUps}} times to {{cp}}?",
-      "submit": "Yes",
+      "title": "পাওয়ার আপ",
+      "description": "আপনি কি {{pokemon}}-কে {{powerUps}} বার পাওয়ার আপ করে {{cp}}-তে নিতে চান?",
+      "submit": "হ্যাঁ",
       "cancel": "No"
     }
   },
-  "raidLink": "See this result without the Power Ups",
-  "helpLink": "Watch the Raid Advice tutorial video"
+  "raidLink": "পাওয়ার আপ ছাড়া এই ফলাফল দেখুন",
+  "helpLink": "রেইড পরামর্শের টিউটোরিয়াল ভিডিও দেখুন"
 }

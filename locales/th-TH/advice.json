@@ -1,68 +1,68 @@
 {
-  "title": "Raid Advice",
+  "title": "คำแนะนำเรด",
   "meta": {
-    "description": "Pokemon Go Raid Advice helps you find out which Pokemon to Power up to beat Raid Bosses and spend candy and stardust most efficiently",
+    "description": "คำแนะนำเรด Pokemon Go ช่วยให้คุณรู้ว่าควรเพิ่มพลังโปเกมอนตัวไหนเพื่อเอาชนะบอสเรด และใช้ลูกอมกับสตาร์ดัสต์ได้คุ้มค่าที่สุด",
     "image": "https://static.pokebattler.com/images/og_raid_advice.jpg"
   },
-  "linkLabel": "Raid Guide",
-  "pokeboxRequired": "Pokebattler Advice requires you to enter your Pokemon into your Pokebox to work properly. Simply log in and add your strongest Pokemon to your Pokebox to help find the best pokemon to power up.",
-  "intro": "Pokebattler Advice is a custom feature designed to help you optimize your Pokebox for specific raids. Simply select the raid boss you wish to find the best potential Pokemon to fight against it with, and enter the stardust and candy you have available to see how your Pokemon will look after they are powered up. This tool will help you decide which Pokemon will gain the most from that stardust and candy so you know how to spend it with maximum efficiency.",
-  "intro2": "After you have run a simulation, click on any Pokemon to see how much improvement you get after each Power Up. There are often breakpoints where you can stop powering your Pokemon up after you hit them to save yourself some stardust and candy! This is different than other breakpoint tools you have seen as it empirically finds breakpoints, even ones that are not obvious.",
+  "linkLabel": "คู่มือเรด",
+  "pokeboxRequired": "Pokebattler Advice จะทำงานได้ถูกต้องก็ต่อเมื่อคุณใส่โปเกมอนของคุณลงใน Pokebox แล้ว เพียงเข้าสู่ระบบแล้วเพิ่มโปเกมอนที่แข็งแกร่งที่สุดของคุณลงใน Pokebox เพื่อช่วยหาตัวที่ควรเพิ่มพลังมากที่สุด",
+  "intro": "Pokebattler Advice เป็นฟีเจอร์พิเศษที่ออกแบบมาเพื่อช่วยให้คุณใช้ Pokebox ให้เหมาะกับเรดแต่ละแบบที่สุด เพียงเลือกบอสเรดที่ต้องการหาโปเกมอนที่มีศักยภาพดีที่สุดมาสู้ แล้วกรอกจำนวนสตาร์ดัสต์และลูกอมที่คุณมี เพื่อดูว่าโปเกมอนของคุณจะเป็นอย่างไรหลังเพิ่มพลัง เครื่องมือนี้จะช่วยคุณตัดสินใจว่าโปเกมอนตัวไหนจะได้ประโยชน์จากสตาร์ดัสต์และลูกอมนั้นมากที่สุด คุณจะได้ใช้อย่างคุ้มค่าสูงสุด",
+  "intro2": "หลังจากรันการจำลองแล้ว คลิกที่โปเกมอนตัวไหนก็ได้เพื่อดูว่าพัฒนาขึ้นเท่าไรหลังการเพิ่มพลังแต่ละครั้ง หลายครั้งจะมีจุดเบรกพอยต์ที่เมื่อไปถึงแล้วคุณหยุดเพิ่มพลังได้ เพื่อประหยัดสตาร์ดัสต์และลูกอม! เครื่องมือนี้ต่างจากเครื่องมือเบรกพอยต์อื่นที่คุณเคยเห็น เพราะหาเบรกพอยต์จากผลการทดลองจริง แม้แต่จุดที่มองไม่เห็นชัด",
   "inputs": {
-    "title": "Advice Settings",
-    "subtitle": "What Do You Need Advice For?"
+    "title": "ตั้งค่าคำแนะนำ",
+    "subtitle": "คุณต้องการคำแนะนำเรื่องอะไร"
   },
-  "buttonLabel": "Power Up Pokemon",
+  "buttonLabel": "เพิ่มพลังโปเกมอน",
   "results": {
-    "title": "Raid Advice for {{attacker}} vs {{defender}}",
+    "title": "คำแนะนำเรด: {{attacker}} ปะทะ {{defender}}",
     "meta": {
-      "description": "Pokemon Go Raid Advice Results for {{attacker}} vs. {{defender}} finds the best pokemon to powerup to defeat every raid boss.",
+      "description": "ผลคำแนะนำเรด Pokemon Go สำหรับ {{attacker}} ปะทะ {{defender}} หาโปเกมอนที่ควรเพิ่มพลังที่สุดเพื่อเอาชนะบอสเรดทุกตัว",
       "image": "https://static.pokebattler.com/images/og_raid_advice.jpg"
     },
-    "calculating": "Calculating Raid Advice",
+    "calculating": "กำลังคำนวณคำแนะนำเรด",
     "counters": {
-      "title": "counters",
-      "subtitle": "Best Powered Up Attackers by",
-      "description": "The following analysis shows the Pokemon that have the potential to be the strongest raiders in terms of {{sort}} against {{pokemon}}.",
-      "moveSetOrderingDescription": "The move sets are ordered from hardest to raid against to the easiest, make sure to check multiple, the results can vary greatly!",
-      "chooseMovesetLabel": "Choose Moveset"
+      "title": "ตัวแก้ทาง",
+      "subtitle": "ตัวโจมตีหลังเพิ่มพลังที่ดีที่สุด เรียงตาม",
+      "description": "การวิเคราะห์ต่อไปนี้แสดงโปเกมอนที่มีศักยภาพเป็นตัวตีเรดที่แข็งแกร่งที่สุดในแง่ {{sort}} เมื่อสู้กับ {{pokemon}}",
+      "moveSetOrderingDescription": "ชุดท่าเรียงจากที่ตีเรดยากที่สุดไปหาง่ายที่สุด อย่าลืมดูหลายๆ ชุด เพราะผลอาจต่างกันมาก!",
+      "chooseMovesetLabel": "เลือกชุดท่า"
     },
     "hardestMovesets": {
-      "title": "Most Difficult Raids",
-      "subtitle": "For {{pokemon}} by {{sort}}",
-      "tableTitle": "Hardest movesets to raid against",
-      "description": "Raid difficulty can vary greatly based on the moveset of the defending pokemon!"
+      "title": "เรดที่ยากที่สุด",
+      "subtitle": "สำหรับ {{pokemon}} เรียงตาม {{sort}}",
+      "tableTitle": "ชุดท่าที่ตีเรดยากที่สุด",
+      "description": "ความยากของเรดอาจต่างกันมากตามชุดท่าของโปเกมอนที่ป้องกัน!"
     },
     "analysis": {
-      "title": "About This Analysis",
-      "description": "This raid advice was based off simulating combat with a defending {{defender.pokemon}} with {{defender.cp}} CP and {{attackers}}. The simulation was run with the {{attackStrategy}} attack strategy based on the {{defenseStrategy}} simulation type. {{numSims}} simulations were performed with each possible moveset of {{defender.pokemon}} simulated against every single Pokemon with every possible moveset. The best 20 attackers with their best moveset based on {{sort}} were kept and are displayed here. You can click on any of the attackers to see the simulation that was performed and to try different movesets.",
+      "title": "เกี่ยวกับการวิเคราะห์นี้",
+      "description": "คำแนะนำเรดนี้อ้างอิงจากการจำลองการต่อสู้กับ {{defender.pokemon}} ฝ่ายป้องกันที่มี {{defender.cp}} CP โดยใช้{{attackers}} การจำลองใช้รูปแบบการโจมตี {{attackStrategy}} และประเภทการจำลอง {{defenseStrategy}} โดยจำลอง {{numSims}} ครั้ง ให้ {{defender.pokemon}} ทุกชุดท่าที่เป็นไปได้สู้กับโปเกมอนทุกตัวในทุกชุดท่าที่เป็นไปได้ เราเก็บตัวโจมตีที่ดีที่สุด 20 ตัวพร้อมชุดท่าที่ดีที่สุดตาม {{sort}} และแสดงไว้ที่นี่ คุณคลิกที่ตัวโจมตีตัวไหนก็ได้เพื่อดูการจำลองที่ทำไว้และลองชุดท่าอื่น",
       "attackers": {
-        "byLevel": "level {{attackerLevel}} attackers",
-        "pokebox": "the custom Pokemon from user #{{userId}}'s pokebox"
+        "byLevel": "ตัวโจมตีเลเวล {{attackerLevel}}",
+        "pokebox": "โปเกมอนกำหนดเองจาก Pokebox ของผู้ใช้ #{{userId}}"
       }
     },
-    "description": "Welcome to the Pokebattler raid advice for {{pokemon}}. You can find the best potential counters based on the moveset of each boss. This guide is customizable in several different ways. You can choose the attack level and attack strategy that you like to use as well as various sort options. You can also choose the amount of stardust and candies you have available."
+    "description": "ยินดีต้อนรับสู่คำแนะนำเรดของ Pokebattler สำหรับ {{pokemon}} คุณจะพบตัวแก้ทางที่มีศักยภาพดีที่สุดตามชุดท่าของบอสแต่ละแบบ คู่มือนี้ปรับแต่งได้หลายอย่าง คุณเลือกเลเวลและรูปแบบการโจมตีที่ต้องการใช้ รวมถึงตัวเลือกการเรียงต่างๆ ได้ และยังเลือกจำนวนสตาร์ดัสต์กับลูกอมที่คุณมีได้ด้วย"
   },
   "result": {
-    "title": "Raid Advice Details for {{attacker}} vs {{defender}}",
+    "title": "รายละเอียดคำแนะนำเรด: {{attacker}} ปะทะ {{defender}}",
     "meta": {
-      "description": "Pokemon Go Raid Advice Details for {{attacker}} vs. {{defender}} shows breakpoints and stardust efficiency",
+      "description": "รายละเอียดคำแนะนำเรด Pokemon Go สำหรับ {{attacker}} ปะทะ {{defender}} แสดงเบรกพอยต์และความคุ้มค่าของสตาร์ดัสต์",
       "image": "https://static.pokebattler.com/images/og_raid_advice_details.jpg"
     },
     "subTitle": "{{attacker}} vs. {{defender}}",
-    "description": "The result of each Power Up of a {{attacker}} vs. a {{defender}} raid boss is shown below. The results will vary based on the moves of {{defender}}.",
-    "summaryStart": "Starting Results",
-    "summaryEnd": "Powered Up Results",
-    "graphTitle": "{{yAxis}} Versus {{xAxis}}",
-    "detail": "Detailed Results For Each Power Up",
-    "back": "Back to Advice Settings",
+    "description": "ด้านล่างแสดงผลของการเพิ่มพลังแต่ละครั้งของ {{attacker}} เมื่อสู้กับบอสเรด {{defender}} ผลลัพธ์จะต่างกันไปตามท่าของ {{defender}}",
+    "summaryStart": "ผลเริ่มต้น",
+    "summaryEnd": "ผลหลังเพิ่มพลัง",
+    "graphTitle": "{{yAxis}} เทียบกับ {{xAxis}}",
+    "detail": "ผลโดยละเอียดของการเพิ่มพลังแต่ละครั้ง",
+    "back": "กลับไปตั้งค่าคำแนะนำ",
     "powerUpDialog": {
-      "title": "Power Up",
-      "description": "Do you want to power up {{pokemon}} {{powerUps}} times to {{cp}}?",
-      "submit": "Yes",
+      "title": "เพิ่มพลัง",
+      "description": "ต้องการเพิ่มพลัง {{pokemon}} {{powerUps}} ครั้งเป็น {{cp}} ไหม",
+      "submit": "ใช่",
       "cancel": "No"
     }
   },
-  "raidLink": "See this result without the Power Ups",
-  "helpLink": "Watch the Raid Advice tutorial video"
+  "raidLink": "ดูผลนี้แบบไม่เพิ่มพลัง",
+  "helpLink": "ดูวิดีโอสอนใช้คำแนะนำเรด"
 }

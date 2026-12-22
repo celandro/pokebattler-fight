@@ -1,302 +1,307 @@
 {
   "news": {
-    "title": "Pokemon GO Battle League PvP News",
-    "description": "What's happening in Pokemon Go PvP right now. GO Battle League and Silph Cups are the most popular way to pvp. Pokebattler has analysis from top Pokemon Go PvP Trainers for competitive PvP. Learn from the best on how to beat your friends in head to head combat!",
+    "title": "পোকেমন গো ব্যাটল লিগ PvP খবর",
+    "description": "পোকেমন গো PvP-তে এই মুহূর্তে কী ঘটছে। GO ব্যাটল লিগ ও Silph কাপ হলো pvp খেলার সবচেয়ে জনপ্রিয় উপায়। প্রতিযোগিতামূলক PvP-র জন্য Pokebattler-এ আছে শীর্ষ পোকেমন গো PvP ট্রেনারদের বিশ্লেষণ। মুখোমুখি লড়াইয়ে বন্ধুদের কীভাবে হারাবেন তা সেরাদের কাছ থেকে শিখুন!",
     "meta": {
       "description": "$t(pvp:news.description)",
       "image": "https://static.pokebattler.com/images/og_news_rankings.PNG"
     },
-    "join": "Calling all Pokemon GO Battle League PvP influencers and aspiring influencers: Get your voice heard by featuring your videos, articles, and infographics on Pokebattler.com.",
-    "joinCTA": "Contact us for details"
+    "join": "সব পোকেমন গো ব্যাটল লিগ PvP ইনফ্লুয়েন্সার ও হবু ইনফ্লুয়েন্সারদের ডাকছি: Pokebattler.com-এ আপনার ভিডিও, নিবন্ধ ও ইনফোগ্রাফিক প্রকাশ করে আপনার কথা শোনান।",
+    "joinCTA": "বিস্তারিত জানতে যোগাযোগ করুন"
   },
   "matrix": {
-    "title": "PvP Matrix Simulator",
-    "description": "See the results of your team of Pokemon battling an opposing team of Pokemon",
-    "loggedOut": "This feature is for logged in users only for performance reasons. It allows you to investigate every possible combination of results of two sets of pokemon. Create a free account in seconds to try this exciting new feature!",
-    "benefits": "Subscribers are able to run matrix simulations on a larger number of Pokemon and combinations of moves among other benefits.",
-    "zeroTypes": "Your subscription level does not allow for Matrix simulations by type. Upgrade today!",
+    "title": "PvP ম্যাট্রিক্স সিমুলেটর",
+    "description": "আপনার পোকেমন দল প্রতিপক্ষের পোকেমন দলের সঙ্গে লড়লে কী ফল হয় দেখুন",
+    "loggedOut": "পারফরম্যান্সের কারণে এই ফিচার শুধু লগ ইন করা ব্যবহারকারীদের জন্য। এতে দুই সেট পোকেমনের ফলাফলের প্রতিটি সম্ভাব্য সমন্বয় খতিয়ে দেখতে পারবেন। এই দারুণ নতুন ফিচার পরখ করতে কয়েক সেকেন্ডে বিনামূল্যে অ্যাকাউন্ট বানান!",
+    "benefits": "সাবস্ক্রাইবাররা অন্যান্য সুবিধার পাশাপাশি আরও বেশি পোকেমন ও মুভ সমন্বয়ে ম্যাট্রিক্স সিমুলেশন চালাতে পারেন।",
+    "zeroTypes": "আপনার সাবস্ক্রিপশন স্তরে ধরন অনুযায়ী ম্যাট্রিক্স সিমুলেশন করা যায় না। আজই আপগ্রেড করুন!",
     "meta": {
       "description": "$t(pvp:matrix.description)",
       "image": "https://static.pokebattler.com/images/og_pvp_matrix.PNG"
     },
-    "submit": "Calculate",
-    "swap": "Swap",
-    "copy": "Copy",
+    "submit": "হিসাব করুন",
+    "swap": "অদলবদল",
+    "copy": "কপি",
     "results": {
-      "description": "The attackers that were chosen are shown on the left in order of {{sort}}. The matchups for each of the attackers then follow, with the best matchups first and the worst matchups last.  The numbers in the ovals are the {{sort}} for the matchup, with blue being favorable, red being unfavorable and white being an even matchup",
+      "description": "বেছে নেওয়া আক্রমণকারীদের {{sort}} অনুযায়ী বাঁদিকে দেখানো হয়েছে। এরপর প্রতিটি আক্রমণকারীর ম্যাচআপ আসে, সেরা ম্যাচআপ আগে আর সবচেয়ে খারাপ শেষে।  ডিম্বাকৃতির ভেতরের সংখ্যাগুলো সেই ম্যাচআপের {{sort}}; নীল মানে অনুকূল, লাল মানে প্রতিকূল আর সাদা মানে সমানে সমান ম্যাচআপ",
       "error": {
-        "title": "No Results Returned",
-        "description": "No pokemon matched your result. Only relavant Pokemon are covered by this tool. You likely need to change your League type or pick Pokemon closer to the maximum CP for this league."
+        "title": "কোনো ফলাফল পাওয়া যায়নি",
+        "description": "আপনার ফলাফলের সঙ্গে কোনো পোকেমন মেলেনি। এই টুলে শুধু প্রাসঙ্গিক পোকেমন আছে। সম্ভবত লিগের ধরন বদলাতে হবে, বা এই লিগের সর্বোচ্চ CP-র কাছাকাছি পোকেমন বাছতে হবে।"
       },
       "shared": {
-        "title": "Custom Matrix Result",
-        "subtitle": "Created on {{date}}",
-        "description": "This result was created by user #{{userId}}. You can check out different matchups by running your own free matrix simulations!",
-        "params": "Below were the parameters used to create this result. You can create your own result by logging in and running a matrix simulation"
+        "title": "কাস্টম ম্যাট্রিক্স ফলাফল",
+        "subtitle": "তৈরি হয়েছে {{date}} তারিখে",
+        "description": "এই ফলাফল তৈরি করেছেন ব্যবহারকারী #{{userId}}। নিজের বিনামূল্যের ম্যাট্রিক্স সিমুলেশন চালিয়ে ভিন্ন ভিন্ন ম্যাচআপ দেখতে পারেন!",
+        "params": "নিচে এই ফলাফল তৈরিতে ব্যবহৃত প্যারামিটার দেওয়া হলো। লগ ইন করে ম্যাট্রিক্স সিমুলেশন চালিয়ে নিজের ফলাফল বানাতে পারেন"
       },
       "share": {
-        "title": "Your Custom Matrix Result",
-        "subtitle": "Created on {{date}}",
-        "description": "This result was created by you. You can share this result with your friends who don't have Pokebattler accounts!",
-        "params": "Modify your simulation settings below to see other matchups"
+        "title": "আপনার কাস্টম ম্যাট্রিক্স ফলাফল",
+        "subtitle": "তৈরি হয়েছে {{date}} তারিখে",
+        "description": "এই ফলাফল আপনি তৈরি করেছেন। যেসব বন্ধুর Pokebattler অ্যাকাউন্ট নেই তাদের সঙ্গেও এই ফলাফল শেয়ার করতে পারেন!",
+        "params": "অন্য ম্যাচআপ দেখতে নিচের সিমুলেশন সেটিংস বদলান"
       }
     },
     "params": {
-      "addPokemon": "Add Pokemon",
-      "showMoveTypes": "Show Move Types",
-      "showPokemonTypes": "Show Pokemon Types",
-      "chooseParty": "Choose Battle Party",
+      "addPokemon": "পোকেমন যোগ করুন",
+      "showMoveTypes": "মুভের ধরন দেখান",
+      "showPokemonTypes": "পোকেমনের ধরন দেখান",
+      "chooseParty": "ব্যাটল পার্টি বেছে নিন",
       "requiresSubscription": {
-        "title": "Maximum Matrix Size Reached",
-        "description": "Support Pokebattler for higher limits"
+        "title": "ম্যাট্রিক্সের সর্বোচ্চ আকারে পৌঁছে গেছেন",
+        "description": "উচ্চতর সীমার জন্য Pokebattler-কে সমর্থন করুন"
       },
       "attackerLeague": {
-        "title": "Choose Attackers",
-        "subtitle": "Matrix limits are based on your subscription",
+        "title": "আক্রমণকারী বেছে নিন",
+        "subtitle": "ম্যাট্রিক্সের সীমা আপনার সাবস্ক্রিপশনের ওপর নির্ভর করে",
         "pokemonCategory": {
-          "title": "Choose Your Pokemon",
-          "subtitle": "{{numPokemon}}/{{maxPokemon}} Pokemon",
-          "description": "Touch a Pokemon to customize the moves or stats."
+          "title": "আপনার পোকেমন বেছে নিন",
+          "subtitle": "{{numPokemon}}/{{maxPokemon}} পোকেমন",
+          "description": "মুভ বা স্ট্যাট বদলাতে কোনো পোকেমনে ট্যাপ করুন।"
         },
         "pokemonType": {
-          "title": "Choose Your Types",
-          "subtitle": "{{numTypes}}/{{maxTypes}} Types",
-          "description": "Add all Pokemon of these types to your attackers."
+          "title": "আপনার ধরন বেছে নিন",
+          "subtitle": "{{numTypes}}/{{maxTypes}} ধরন",
+          "description": "এই ধরনগুলোর সব পোকেমন আপনার আক্রমণকারীদের তালিকায় যোগ করুন।"
         }
       },
       "defenderLeague": {
-        "title": "Choose Defenders",
-        "subtitle": "Upgrade for larger matrix sims",
+        "title": "প্রতিরক্ষাকারী বেছে নিন",
+        "subtitle": "বড় ম্যাট্রিক্স সিমের জন্য আপগ্রেড করুন",
         "pokemonCategory": {
-          "title": "Choose Their Pokemon",
-          "subtitle": "{{numPokemon}}/{{maxPokemon}} Pokemon",
-          "description": "Touch a Pokemon to customize the moves or stats."
+          "title": "তাদের পোকেমন বেছে নিন",
+          "subtitle": "{{numPokemon}}/{{maxPokemon}} পোকেমন",
+          "description": "মুভ বা স্ট্যাট বদলাতে কোনো পোকেমনে ট্যাপ করুন।"
         },
         "pokemonType": {
-          "title": "Choose Their Types",
-          "subtitle": "{{numTypes}}/{{maxTypes}} Types",
-          "description": "Add all Pokemon of these types to your defenders."
+          "title": "তাদের ধরন বেছে নিন",
+          "subtitle": "{{numTypes}}/{{maxTypes}} ধরন",
+          "description": "এই ধরনগুলোর সব পোকেমন আপনার প্রতিরক্ষাকারীদের তালিকায় যোগ করুন।"
         }
       }
     }
   },
   "rankings": {
-    "title": "PvP Rankings",
-    "description": "Pokemon GO Battle League PvP Rankings of which Pokemon are the strongest.",
+    "title": "PvP র‍্যাঙ্কিং",
+    "description": "কোন পোকেমন সবচেয়ে শক্তিশালী তার পোকেমন গো ব্যাটল লিগ PvP র‍্যাঙ্কিং।",
     "meta": {
-      "description": "Pokebattler's Pokemon GO Battle League PvP rankings finds the best PvP Pokemon in Pvp! Find out who is strongest in Great League, Master League, Ultra League and all the Silph Cups!",
+      "description": "Pokebattler-এর পোকেমন গো ব্যাটল লিগ PvP র‍্যাঙ্কিং PvP-র সেরা PvP পোকেমন খুঁজে দেয়! গ্রেট লিগ, মাস্টার লিগ, আল্ট্রা লিগ ও সব Silph কাপে কে সবচেয়ে শক্তিশালী জানুন!",
       "image": "https://static.pokebattler.com/images/og_pvp_rankings.PNG"
     },
     "welcome": {
-      "title": "Pokemon GO Battle League PvP is upon us!",
-      "paragraph1": "Pokebattler supports both GO Battle League and Silph Arena Cups. Our Random Shield settings are a great way to quickly analyze which Pokemon have the advantage over others. But dive in to see all the different shield scenarios. ",
-      "paragraph2": "The Top 30 rankings give you an idea of what wins against the general field. The Counters rankings lets you know which Pokemon beat the Top 30 mons.  Finally, current meta and predicted meta matrix links allow you to see how the top 24 most popular Pokemon fair against a short list of meta Pokemon.  Pokemon GO Battle League PVP is very complex but these rankings should get you started!",
-      "closing": "We hope you are as excited as we are about what PvP brings to Pokemon Go. We hope these lists help guide you to building a strong team. Pokebattler will continue working on providing more refined lists and additional PvP features as time goes on.",
-      "link": "Older Silph Cup Rankings"
+      "title": "পোকেমন গো ব্যাটল লিগ PvP এসে গেছে!",
+      "paragraph1": "Pokebattler GO ব্যাটল লিগ ও Silph Arena কাপ দুটোই সমর্থন করে। কোন পোকেমন অন্যদের চেয়ে সুবিধায় আছে তা দ্রুত বিশ্লেষণের দারুণ উপায় আমাদের র‍্যান্ডম শিল্ড সেটিংস। তবে সব আলাদা শিল্ড পরিস্থিতি দেখতে আরও গভীরে যান। ",
+      "paragraph2": "সেরা ৩০ র‍্যাঙ্কিং থেকে বোঝা যায় সাধারণভাবে সবার বিরুদ্ধে কী জেতে। কাউন্টার র‍্যাঙ্কিং জানায় কোন পোকেমন সেরা ৩০-কে হারায়।  শেষে, বর্তমান মেটা ও অনুমিত মেটা ম্যাট্রিক্স লিঙ্কে দেখতে পারেন সবচেয়ে জনপ্রিয় ২৪টি পোকেমন মেটা পোকেমনের একটি ছোট তালিকার বিরুদ্ধে কেমন করে।  পোকেমন গো ব্যাটল লিগ PvP খুবই জটিল, তবে এই র‍্যাঙ্কিং আপনাকে শুরু করতে সাহায্য করবে!",
+      "closing": "PvP পোকেমন গো-তে যা নিয়ে এসেছে তা নিয়ে আশা করি আপনিও আমাদের মতোই উৎসাহী। আশা করি এই তালিকাগুলো আপনাকে শক্তিশালী দল গড়তে পথ দেখাবে। সময়ের সঙ্গে Pokebattler আরও পরিমার্জিত তালিকা ও বাড়তি PvP ফিচার দিতে কাজ চালিয়ে যাবে।",
+      "link": "পুরনো Silph কাপ র‍্যাঙ্কিং"
     },
     "old": {
-      "title": "Old Silph Cups!",
-      "paragraph1": "Silph Leagues are in person Pokemon Go PvP tournaments with rules that rotate each season. They have different rules each month and the Pokemon that are the best changes quite a bit month to month!",
-      "paragraph2": "Below are the older Silph Leagues that Pokebattler still supports",
-      "closing": "Silph Leagues are a lot of fun! Hope these old Silph Cup rankings help you see what types of Pokemon can be the best given different rules",
-      "link": "Current Pokemon GO Pvp Rankings"
+      "title": "পুরনো Silph কাপ!",
+      "paragraph1": "Silph লিগ হলো সামনাসামনি পোকেমন গো PvP টুর্নামেন্ট, যার নিয়ম প্রতি সিজনে পালা করে বদলায়। প্রতি মাসে নিয়ম আলাদা, আর সেরা পোকেমনও মাসে মাসে অনেকটা বদলে যায়!",
+      "paragraph2": "নিচে পুরনো সেই Silph লিগগুলো, যেগুলো Pokebattler এখনও সমর্থন করে",
+      "closing": "Silph লিগ খুবই মজার! আশা করি পুরনো Silph কাপের এই র‍্যাঙ্কিং আপনাকে বুঝতে সাহায্য করবে ভিন্ন ভিন্ন নিয়মে কোন ধরনের পোকেমন সেরা হতে পারে",
+      "link": "বর্তমান পোকেমন গো PvP র‍্যাঙ্কিং"
     },
     "buttons": {
-      "attacker": "Well Rounded",
-      "defender": "Counters",
-      "gotoRankings": "Go to Ranking",
+      "attacker": "সবদিকে ভালো",
+      "defender": "কাউন্টার",
+      "gotoRankings": "র‍্যাঙ্কিংয়ে যান",
       "predicted": {
-        "label": "Predicted Meta",
-        "description": "Matrix Analysis of the Top Tier Pokemon "
+        "label": "অনুমিত মেটা",
+        "description": "শীর্ষ স্তরের পোকেমনের ম্যাট্রিক্স বিশ্লেষণ "
       },
       "current": {
-        "label": "Current Meta",
-        "description": "Matrix Analysis of the Top Tier Pokemon "
+        "label": "বর্তমান মেটা",
+        "description": "শীর্ষ স্তরের পোকেমনের ম্যাট্রিক্স বিশ্লেষণ "
       },
       "defenders": {
-        "label": "Top 30",
-        "description": "Toughest Pokemon To Beat Overall"
+        "label": "সেরা ৩০",
+        "description": "সামগ্রিকভাবে হারানো সবচেয়ে কঠিন পোকেমন"
       },
       "attackers": {
-        "label": "Counters",
-        "description": "Best Counters to the Top 30"
+        "label": "কাউন্টার",
+        "description": "সেরা ৩০-এর সেরা কাউন্টার"
       },
       "pokedex": {
-        "label": "Pokedex",
-        "description": "Matchups and Counters to every Pokemon"
+        "label": "Pokédex",
+        "description": "প্রতিটি পোকেমনের ম্যাচআপ ও কাউন্টার"
       }
     },
     "featured": {
       "title": {
-        "attacker": "Avg Combat Stats Vs. Top 30 Well Rounded Pokemon",
-        "defender": "Avg Combat Stats Vs. All Possible Pokemon"
+        "attacker": "সবদিকে ভালো সেরা ৩০টি পোকেমনের বিরুদ্ধে গড় লড়াই পরিসংখ্যান",
+        "defender": "সব সম্ভাব্য পোকেমনের বিরুদ্ধে গড় লড়াই পরিসংখ্যান"
       },
-      "deepLink": "See more details for {{pokemon}}"
+      "deepLink": "{{pokemon}}-এর আরও বিস্তারিত দেখুন"
     },
     "list": {
-      "title": "PvP {{league}} Rankings - {{typeSelection}}",
-      "titleBar": "PvP {{league}} Rankings",
-      "subtitle": "Top 30 {{typeSelection}}",
+      "title": "PvP {{league}} র‍্যাঙ্কিং - {{typeSelection}}",
+      "titleBar": "PvP {{league}} র‍্যাঙ্কিং",
+      "subtitle": "সেরা ৩০ {{typeSelection}}",
       "meta": {
-        "description": "See The Pokemon GO {{typeSelection}} For {{league}} PvP With Pokebattler's Custom Simulation Based PvP Rankings!",
+        "description": "Pokebattler-এর কাস্টম সিমুলেশনভিত্তিক PvP র‍্যাঙ্কিং দিয়ে {{league}} PvP-র পোকেমন গো {{typeSelection}} দেখুন!",
         "image": "https://static.pokebattler.com/images/og_pvp_rankings.png"
       },
       "descriptions": {
-        "title": "About these Rankings",
-        "text": "This PvP {{type}} ranking is based off simulating combat with {{league}} Pokemon. The ranking simulation was run with the {{strategies.attack}} attack strategy. $t(common:simulation, {'count': {{numSims}}}) performed with {{details}}.",
-        "help1": "You can click on any of the Pokemon below to see the results for different movesets or click the grouping icon second from the right in the top right to see them ungrouped. Sort order can be changed by clicking the top right sort icon and selecting the type of sort you prefer.",
-        "helpAlert": "Don't have all these moves? Change the Move Meta above to see non-dual and non-tm rankings!",
-        "attackers": "counters",
-        "defenders": "well rounded",
+        "title": "এই র‍্যাঙ্কিং সম্পর্কে",
+        "text": "এই PvP {{type}} র‍্যাঙ্কিং তৈরি হয়েছে {{league}} পোকেমন নিয়ে লড়াই সিমুলেট করে। র‍্যাঙ্কিং সিমুলেশন চালানো হয়েছে {{strategies.attack}} আক্রমণ কৌশলে। {{details}} নিয়ে $t(common:simulation, {'count': {{numSims}}}) চালানো হয়েছে।",
+        "help1": "ভিন্ন মুভসেটের ফলাফল দেখতে নিচের যেকোনো পোকেমনে ক্লিক করুন, অথবা গ্রুপ ছাড়া দেখতে ওপরে ডানদিকে ডান থেকে দ্বিতীয় গ্রুপিং আইকনে ক্লিক করুন। ওপরে ডানদিকের সাজানোর আইকনে ক্লিক করে পছন্দের ধরন বেছে ক্রম বদলাতে পারেন।",
+        "helpAlert": "এই সব মুভ আপনার নেই? ডুয়াল ও TM ছাড়া র‍্যাঙ্কিং দেখতে ওপরের মুভ মেটা বদলান!",
+        "attackers": "কাউন্টার",
+        "defenders": "সবদিকে ভালো",
         "details": {
-          "attackers": "every currently available Pokemon with every possible moveset simulated against the top 30 well rounded Pokemon with every possible moveset. The best 30 counters with their best moveset based on {{sort}} with all Pokemon who each {{shieldStrategy}} were kept and are displayed here.",
-          "defenders": "each possible moveset simulated against Pokemon with every possible moveset. The results of all possible combats were averaged and the best 30 well rounded Pokemon with their best moveset based on {{sort}} with all Pokemon who each {{shieldStrategy}} were kept and are displayed here."
+          "attackers": "বর্তমানে উপলব্ধ প্রতিটি পোকেমনকে সব সম্ভাব্য মুভসেটসহ সবদিকে ভালো সেরা ৩০টি পোকেমনের সব সম্ভাব্য মুভসেটের বিরুদ্ধে সিমুলেট করা হয়েছে। {{sort}} অনুযায়ী সেরা মুভসেটসহ সেরা ৩০টি কাউন্টার, যেখানে প্রতিটি পোকেমন {{shieldStrategy}}, রাখা হয়েছে এবং এখানে দেখানো হচ্ছে।",
+          "defenders": "প্রতিটি সম্ভাব্য মুভসেটকে সব সম্ভাব্য মুভসেটওয়ালা পোকেমনের বিরুদ্ধে সিমুলেট করা হয়েছে। সব সম্ভাব্য লড়াইয়ের ফলাফল গড় করা হয়েছে, এবং {{sort}} অনুযায়ী সেরা মুভসেটসহ সবদিকে ভালো সেরা ৩০টি পোকেমন, যেখানে প্রতিটি পোকেমন {{shieldStrategy}}, রাখা হয়েছে এবং এখানে দেখানো হচ্ছে।"
         }
       },
-      "loading": "Generating {{type}} ranking results. Many millions of simulations were required to perform this analysis but the results will be soon. Please do not reload your browser.",
+      "loading": "{{type}} র‍্যাঙ্কিং ফলাফল তৈরি হচ্ছে। এই বিশ্লেষণে লাখ লাখ সিমুলেশন লেগেছে, তবে ফলাফল শিগগিরই আসবে। দয়া করে ব্রাউজার রিলোড করবেন না।",
       "typeSelection": {
-        "label": "Ranking Type",
-        "attacker": "Counters",
-        "defender": "Well Rounded",
+        "label": "র‍্যাঙ্কিংয়ের ধরন",
+        "attacker": "কাউন্টার",
+        "defender": "সবদিকে ভালো",
         "attackers": "$t(pvp:rankings.list.typeSelection.attacker)",
         "defenders": "$t(pvp:rankings.list.typeSelection.defender)"
       },
       "settings": {
-        "level": "Pokemon Levels"
+        "level": "পোকেমন লেভেল"
       }
     }
   },
   "pokedex": {
-    "title": "{{league}} Pokedex",
+    "title": "{{league}} Pokédex",
     "meta": {
-      "description": "Pokemon GO Battle League {{league}} Pokedex is a customizable guide to what Pokemon counter {{defender}} and what Pokemon {{defender}} has the best attack matchups against in PVP.",
+      "description": "পোকেমন গো ব্যাটল লিগ {{league}} Pokédex একটি নিজের মতো সাজানো গাইড: PvP-তে কোন পোকেমন {{defender}}-কে কাউন্টার করে এবং কোন পোকেমনের বিরুদ্ধে {{defender}}-এর অ্যাটাক ম্যাচআপ সবচেয়ে ভালো।",
       "image": "https://static.pokebattler.com/images/og_pvp_pokedex.jpg"
     },
-    "intro": "Welcome to the Pokebattler Pokemon Go Battle League PvP Pokedex for {{defender}}. You can find {{defender}}'s best PvP movesets as well as their matchups against the most common defenders in {{league}}. You can also find the best counters to {{defender}} as well as the moves that help defend best against those counters. Feel free to change the options below to see the effect of different combat situations or to change the ordering to your liking. As always, the results on this page are generated by the Pokebattler Pokemon Go PvP Simulator. You can drill down to any individual simulation by simply clicking on the image of the pokemon opponent",
-    "loading": "Generating detailed PvP analysis for {{defender}}. More than a million simulations are required to generate this page. It won't take long though.",
-    "invalid": "{{defender}} is not considered part of {{league}} by Pokebattler. Either its CP is too low to be useful or it is not possible to obtain one that has a low enough CP to qualify or it is in the ban list. The results below are for entertainment value only.",
+    "intro": "{{defender}}-এর Pokebattler পোকেমন গো ব্যাটল লিগ PvP Pokédex-এ স্বাগতম। এখানে {{defender}}-এর সেরা PvP মুভসেট এবং {{league}}-এ সবচেয়ে সাধারণ প্রতিরক্ষাকারীদের বিরুদ্ধে তার ম্যাচআপ পাবেন। {{defender}}-এর সেরা কাউন্টার এবং সেই কাউন্টারগুলো সবচেয়ে ভালো ঠেকানোর মুভও পাবেন। ভিন্ন লড়াই পরিস্থিতির প্রভাব দেখতে বা পছন্দমতো ক্রম বদলাতে নিচের বিকল্পগুলো বদলে দেখুন। বরাবরের মতো, এই পেজের ফলাফল Pokebattler পোকেমন গো PvP সিমুলেটর দিয়ে তৈরি। প্রতিপক্ষ পোকেমনের ছবিতে ক্লিক করলেই যেকোনো একক সিমুলেশনের বিস্তারিত দেখতে পারেন",
+    "loading": "{{defender}}-এর বিস্তারিত PvP বিশ্লেষণ তৈরি হচ্ছে। এই পেজ বানাতে দশ লাখেরও বেশি সিমুলেশন লাগে। তবে বেশি সময় লাগবে না।",
+    "invalid": "Pokebattler {{defender}}-কে {{league}}-এর অংশ মনে করে না। হয় এর CP কাজে লাগার পক্ষে খুব কম, নয়তো যোগ্য হওয়ার মতো যথেষ্ট কম CP-র একটি পাওয়া সম্ভব নয়, অথবা এটি নিষিদ্ধ তালিকায় আছে। নিচের ফলাফল শুধু বিনোদনের জন্য।",
     "about": {
-      "title": "About this Pokemon GO Battle League PvP {{league}} Analysis",
-      "text1": "This analysis for {{pokemon}} is based off simulating {{league}} PvP combat. The ranking simulation was run using {{shieldStrategy}} based on the Monte Carlo simulation type. Every possible Pokemon with every possible moveset was considered to find the best counters to beat {{defender}}. Up to 10 simulations were performed against each of the best movesets for those counters/matchups for a total of {{simulationCount}} simulations. The best 30 counters as well as the results of the matchups against the {{league}} well rounded defenders is shown here based on {{sort}} are displayed here.",
-      "text2": "You can click on any of the attackers to see the results of additional movesets. Sort order can be changed by clicking the sort icon in the top right of each result and selecting the type of sort you prefer",
+      "title": "এই পোকেমন গো ব্যাটল লিগ PvP {{league}} বিশ্লেষণ সম্পর্কে",
+      "text1": "{{pokemon}}-এর এই বিশ্লেষণ তৈরি হয়েছে {{league}} PvP লড়াই সিমুলেট করে। র‍্যাঙ্কিং সিমুলেশন চালানো হয়েছে মন্টে কার্লো সিমুলেশন ধরনের ভিত্তিতে {{shieldStrategy}} ব্যবহার করে। {{defender}}-কে হারানোর সেরা কাউন্টার খুঁজতে প্রতিটি সম্ভাব্য পোকেমনকে প্রতিটি সম্ভাব্য মুভসেটসহ বিবেচনা করা হয়েছে। সেই কাউন্টার/ম্যাচআপগুলোর সেরা মুভসেটের প্রতিটির বিরুদ্ধে সর্বোচ্চ ১০টি সিমুলেশন চালানো হয়েছে, মোট {{simulationCount}}টি সিমুলেশন। সেরা ৩০টি কাউন্টার এবং {{league}}-এর সবদিকে ভালো প্রতিরক্ষাকারীদের বিরুদ্ধে ম্যাচআপের ফলাফল {{sort}} অনুযায়ী এখানে দেখানো হচ্ছে।",
+      "text2": "বাড়তি মুভসেটের ফলাফল দেখতে যেকোনো আক্রমণকারীতে ক্লিক করুন। প্রতিটি ফলাফলের ওপরে ডানদিকের সাজানোর আইকনে ক্লিক করে পছন্দের ধরন বেছে ক্রম বদলাতে পারেন",
       "text3": {
-        "text": "TBD Additional information can be found in the {{link}}",
-        "link": "help section"
+        "text": "TBD আরও তথ্য পাবেন {{link}}-এ",
+        "link": "সাহায্য বিভাগ"
       }
     },
     "bestAttack": {
-      "title": "Best General Movesets",
+      "title": "সেরা সাধারণ মুভসেট",
       "subtitle": "By {{sort}}",
-      "rankingTitle": "Avg Combat Stats Vs. Well Rounded Defenders"
+      "rankingTitle": "সবদিকে ভালো প্রতিরক্ষাকারীদের বিরুদ্ধে গড় লড়াই পরিসংখ্যান"
     },
     "bestDefense": {
-      "title": "Best Defensive Movesets",
+      "title": "সেরা প্রতিরক্ষা মুভসেট",
       "subtitle": "By {{sort}}",
-      "rankingTitle": "Avg Combat Stats of Top 6 Counters Vs {{defender}} "
+      "rankingTitle": "{{defender}}-এর বিরুদ্ধে সেরা ৬টি কাউন্টারের গড় লড়াই পরিসংখ্যান "
     },
     "attackMatchups": {
-      "title": "General Matchups",
+      "title": "সাধারণ ম্যাচআপ",
       "subtitle": "By {{sort}}",
-      "text": "Below you can find the matchups for {{defender}} versus the most well rounded {{league}} opponents. This ranking show the best matchups in terms of {{sort}} first."
+      "text": "নিচে {{league}}-এর সবচেয়ে সবদিকে ভালো প্রতিপক্ষদের বিরুদ্ধে {{defender}}-এর ম্যাচআপ দেওয়া হলো। এই র‍্যাঙ্কিংয়ে {{sort}}-এর বিচারে সেরা ম্যাচআপগুলো আগে দেখানো হয়।"
     },
     "bestCounters": {
-      "title": "{{defender}} Counters",
+      "title": "{{defender}} কাউন্টার",
       "subtitle": "By {{sort}}",
-      "text": "The best counters for {{defender}} in {{league}} are below. You will find the best counters in terms of {{sort}} at the top of this list. These Pokemon might not be great in general but they are the best for defeating {{defender}} "
+      "text": "{{league}}-এ {{defender}}-এর সেরা কাউন্টার নিচে দেওয়া হলো। {{sort}}-এর বিচারে সেরা কাউন্টারগুলো তালিকার ওপরে পাবেন। এই পোকেমনগুলো সাধারণভাবে দারুণ না-ও হতে পারে, তবে {{defender}}-কে হারাতে এরাই সেরা "
     }
   },
   "rankingTypes": {
-    "label": "Ranking Type",
+    "label": "র‍্যাঙ্কিংয়ের ধরন",
     "attackers": {
-      "label": "Counters",
-      "description": "The best counters against the top 30 well rounded Pokemon"
+      "label": "কাউন্টার",
+      "description": "সবদিকে ভালো সেরা ৩০টি পোকেমনের বিরুদ্ধে সেরা কাউন্টার"
     },
     "defenders": {
-      "label": "Well Rounded",
-      "description": "The top 30 well rounded Pokemon against every possible opponent and moveset"
+      "label": "সবদিকে ভালো",
+      "description": "প্রতিটি সম্ভাব্য প্রতিপক্ষ ও মুভসেটের বিরুদ্ধে সবদিকে ভালো সেরা ৩০টি পোকেমন"
     }
   },
   "articles": {
-    "title": "Latest PvP News!",
-    "subtitle": "Articles and Videos From Top PvP Players"
+    "title": "সর্বশেষ PvP খবর!",
+    "subtitle": "শীর্ষ PvP খেলোয়াড়দের নিবন্ধ ও ভিডিও"
   },
   "navigation": {
     "leagues": {
       "COMBAT_LEAGUE_DEFAULT_GREAT": {
-        "title": "Great League",
-        "intro": "Pokemon GO Battle League begins each season with Great League. It is mostly free of legendaries and has a wide array of possible Pokemon. It is dominated by low attack defensive Pokemon like Galarian Stunfisk and Azumarill."
+        "title": "গ্রেট লিগ",
+        "intro": "পোকেমন গো ব্যাটল লিগের প্রতিটি সিজন শুরু হয় গ্রেট লিগ দিয়ে। এতে লেজেন্ডারি প্রায় নেই এবং সম্ভাব্য পোকেমনের বিশাল সমাহার আছে। Galarian Stunfisk ও Azumarill-এর মতো কম অ্যাটাকের ডিফেন্সিভ পোকেমনের দাপট এখানে।"
       },
       "COMBAT_LEAGUE_DEFAULT_ULTRA": {
-        "title": "Ultra League",
-        "intro": "Pokemon GO Battle League continues with Ultra League second in each season. Ultra league is a Pokemon Go PvP format that favors defensive heavy hitters such as Giratina and Cresselia. Most competitive Pokemon are expensive to power up but there are some lower stardust options."
+        "title": "আল্ট্রা লিগ",
+        "intro": "প্রতি সিজনে দ্বিতীয় ধাপে পোকেমন গো ব্যাটল লিগ আল্ট্রা লিগ দিয়ে চলে। আল্ট্রা লিগ এমন একটি পোকেমন গো PvP ফরম্যাট যেখানে Giratina ও Cresselia-র মতো ডিফেন্সিভ ভারী আঘাতকারীরা সুবিধা পায়। বেশিরভাগ প্রতিযোগিতামূলক পোকেমন পাওয়ার আপ করা ব্যয়বহুল, তবে কম স্টারডাস্টের কিছু বিকল্পও আছে।"
       },
       "COMBAT_LEAGUE_DEFAULT_MASTER": {
-        "title": "Master League",
-        "intro": "Pokemon GO Battle League will then have Master League third in each season. Master League is a Pokemon Go PvP format without any limits and is dominated by level 40 defensive Legendaries and dragon types with dual charge moves. This is a very expensive league to be competitive in and is not recommended for beginners."
+        "title": "মাস্টার লিগ",
+        "intro": "এরপর প্রতি সিজনে তৃতীয় ধাপে পোকেমন গো ব্যাটল লিগে আসে মাস্টার লিগ। মাস্টার লিগ কোনো সীমা ছাড়া একটি পোকেমন গো PvP ফরম্যাট, যেখানে লেভেল ৪০-এর ডিফেন্সিভ লেজেন্ডারি ও দুটি চার্জড অ্যাটাকওয়ালা ড্রাগন ধরনের দাপট। এই লিগে প্রতিযোগিতা করা খুবই ব্যয়বহুল, তাই নতুনদের জন্য সুপারিশ করা হয় না।"
       },
       "COMBAT_LEAGUE_PREMIER_CUP": {
-        "title": "Premier Cup",
-        "intro": "Pokemon GO Battle League has added Premier Cup to run at the same time as Master League. Premier Cup is like Master League but does not allow Mythical or Legendary Pokemon. It  is dominated by level 40 pseudo-legendaries with dual charge moves. This is a slightly more affordable league than Master league but is also not recommended for beginners."
+        "title": "প্রিমিয়ার কাপ",
+        "intro": "মাস্টার লিগের সঙ্গে একই সময়ে চালাতে পোকেমন গো ব্যাটল লিগ প্রিমিয়ার কাপ যোগ করেছে। প্রিমিয়ার কাপ মাস্টার লিগের মতোই, তবে মিথিক্যাল বা লেজেন্ডারি পোকেমন চলে না। এখানে দুটি চার্জড অ্যাটাকওয়ালা লেভেল ৪০-এর সিউডো-লেজেন্ডারিদের দাপট। এটি মাস্টার লিগের চেয়ে কিছুটা সাশ্রয়ী, তবু নতুনদের জন্য সুপারিশ করা হয় না।"
       },
       "COMBAT_LEAGUE_ULTRA_PREMIER_CUP": {
-        "title": "Ultra Premier Cup",
-        "intro": "Pokemon GO Battle League has added an Ultra League version of Premier Cup to run at the same time as Ultra League. Ultra Premier Cup is like Ultra League but does not allow Mythical or Legendary Pokemon.  It is dominated by community day Pokemon with powerful legacy moves that are not available without elite TMs."
+        "title": "আল্ট্রা প্রিমিয়ার কাপ",
+        "intro": "আল্ট্রা লিগের সঙ্গে একই সময়ে চালাতে পোকেমন গো ব্যাটল লিগ প্রিমিয়ার কাপের একটি আল্ট্রা লিগ সংস্করণ যোগ করেছে। আল্ট্রা প্রিমিয়ার কাপ আল্ট্রা লিগের মতোই, তবে মিথিক্যাল বা লেজেন্ডারি পোকেমন চলে না।  এলিট TM ছাড়া পাওয়া যায় না এমন শক্তিশালী লিগ্যাসি মুভওয়ালা কমিউনিটি ডে পোকেমনের দাপট এখানে।"
       },
       "COMBAT_LEAGUE_VS_SEEKER_MASTER_PREMIER_CLASSIC": {
-        "title": "Premier Cup Classic",
-        "intro": "Pokemon GO Battle League has added Premier Cup to run at the same time as Master League. Premier Cup is like Master League but does not allow Mythical or Legendary Pokemon. It  is dominated by level 40 pseudo-legendaries with dual charge moves. This is a slightly more affordable league than Master league but is also not recommended for beginners."
+        "title": "প্রিমিয়ার কাপ ক্লাসিক",
+        "intro": "মাস্টার লিগের সঙ্গে একই সময়ে চালাতে পোকেমন গো ব্যাটল লিগ প্রিমিয়ার কাপ যোগ করেছে। প্রিমিয়ার কাপ মাস্টার লিগের মতোই, তবে মিথিক্যাল বা লেজেন্ডারি পোকেমন চলে না। এখানে দুটি চার্জড অ্যাটাকওয়ালা লেভেল ৪০-এর সিউডো-লেজেন্ডারিদের দাপট। এটি মাস্টার লিগের চেয়ে কিছুটা সাশ্রয়ী, তবু নতুনদের জন্য সুপারিশ করা হয় না।"
       },
       "COMBAT_LEAGUE_VS_SEEKER_ULTRA_PREMIER_CLASSIC": {
-        "title": "Ultra Premier Cup Classic",
-        "intro": "Pokemon GO Battle League has added an Ultra League version of Premier Cup to run at the same time as Ultra League. Ultra Premier Cup is like Ultra League but does not allow Mythical or Legendary Pokemon.  It is dominated by community day Pokemon with powerful legacy moves that are not available without elite TMs."
+        "title": "আল্ট্রা প্রিমিয়ার কাপ ক্লাসিক",
+        "intro": "আল্ট্রা লিগের সঙ্গে একই সময়ে চালাতে পোকেমন গো ব্যাটল লিগ প্রিমিয়ার কাপের একটি আল্ট্রা লিগ সংস্করণ যোগ করেছে। আল্ট্রা প্রিমিয়ার কাপ আল্ট্রা লিগের মতোই, তবে মিথিক্যাল বা লেজেন্ডারি পোকেমন চলে না।  এলিট TM ছাড়া পাওয়া যায় না এমন শক্তিশালী লিগ্যাসি মুভওয়ালা কমিউনিটি ডে পোকেমনের দাপট এখানে।"
       },
       "COMBAT_LEAGUE_VS_SEEKER_GREAT_REMIX": {
-        "title": "Great League Remix",
-        "intro": "A special form of Great League with the 10 most popular Pokemon for Pokemon GO Battle League have been banned"
+        "title": "গ্রেট লিগ রিমিক্স",
+        "intro": "গ্রেট লিগের একটি বিশেষ রূপ, যেখানে পোকেমন গো ব্যাটল লিগের ১০টি সবচেয়ে জনপ্রিয় পোকেমন নিষিদ্ধ"
       },
       "COMBAT_LEAGUE_VS_SEEKER_GREAT_ELEMENT": {
-        "title": "Great League Element",
-        "intro": "A restricted cup with a maximum cp of 500."
+        "title": "গ্রেট লিগ এলিমেন্ট",
+        "intro": "সর্বোচ্চ ৫০০ cp-র একটি সীমিত কাপ।"
       },
       "COMBAT_LEAGUE_VS_SEEKER_GREAT_BIDOOF": {
-        "title": "Great League Bidoof",
+        "title": "গ্রেট লিগ Bidoof",
         "intro": "Bidoof? Bidoof!"
       },
       "COMBAT_LEAGUE_SILPH_SUNRISE_CUP": {
         "title": "{{title}}",
-        "intro": "The Silph Arena Season 3 cup for October featuring Pokemon that are Flying, Grass, Fire, Ground or Normal types that are not Rock types, or Megas. The Silph Arena is a monthly set of community tournaments that has different rules each month.  For more information, visit https://silph.gg/."
+        "intro": "অক্টোবরের Silph Arena সিজন ৩ কাপ, যেখানে আছে ফ্লাইং, গ্রাস, ফায়ার, গ্রাউন্ড বা নরমাল ধরনের পোকেমন, তবে রক ধরন বা মেগা নয়। Silph Arena হলো মাসিক কমিউনিটি টুর্নামেন্টের একটি সিরিজ, যার নিয়ম প্রতি মাসে আলাদা।  আরও তথ্যের জন্য দেখুন: https://silph.gg/."
       },
       "COMBAT_LEAGUE_SILPH_MARSH_CUP": {
         "title": "{{title}}",
-        "intro": "The Silph Arena Season 3 cup for November featuring Pokemon that are Poison, Ghost, Bug, Grass or Water types except for Tropius, Abomasnow and Megas. The Silph Arena is a monthly set of community tournaments that has different rules each month.  For more information, visit https://silph.gg/."
+        "intro": "নভেম্বরের Silph Arena সিজন ৩ কাপ, যেখানে আছে Tropius, Abomasnow ও মেগা বাদে পয়জন, ঘোস্ট, বাগ, গ্রাস বা ওয়াটার ধরনের পোকেমন। Silph Arena হলো মাসিক কমিউনিটি টুর্নামেন্টের একটি সিরিজ, যার নিয়ম প্রতি মাসে আলাদা।  আরও তথ্যের জন্য দেখুন: https://silph.gg/."
       },
       "COMBAT_LEAGUE_SILPH_LABYRINTH_CUP": {
         "title": "{{title}}",
-        "intro": "The Silph Arena Season 3 cup for February requiring all Pokemon be of different types, and banning the strongest Pokemon. The Silph Arena is a monthly set of community tournaments that has different rules each month.  For more information, visit https://silph.gg/."
+        "intro": "ফেব্রুয়ারির Silph Arena সিজন ৩ কাপ, যেখানে সব পোকেমন আলাদা ধরনের হতে হবে এবং সবচেয়ে শক্তিশালী পোকেমনগুলো নিষিদ্ধ। Silph Arena হলো মাসিক কমিউনিটি টুর্নামেন্টের একটি সিরিজ, যার নিয়ম প্রতি মাসে আলাদা।  আরও তথ্যের জন্য দেখুন: https://silph.gg/."
       },
       "COMBAT_LEAGUE_VS_SEEKER_GREAT_HALLOWEEN": {
-        "title": "Halloween Cup",
-        "intro": "The Great League Halloween Cup is the first official typed cup from Niantic. Only Pokemon that are Poison, Bug, Ghost, Dark or Fairy type are allowed. It will be held from October 26th to November 3rd from 6pm til midnight."
+        "title": "হ্যালোউইন কাপ",
+        "intro": "গ্রেট লিগ হ্যালোউইন কাপ হলো Niantic-এর প্রথম আনুষ্ঠানিক ধরনভিত্তিক কাপ। শুধু পয়জন, বাগ, ঘোস্ট, ডার্ক বা ফেয়ারি ধরনের পোকেমন চলে। এটি অনুষ্ঠিত হবে ২৬ অক্টোবর থেকে ৩ নভেম্বর, সন্ধ্যা ৬টা থেকে মাঝরাত পর্যন্ত।"
       },
       "COMBAT_LEAGUE_VS_SEEKER_GREAT_FLYING": {
-        "title": "Flying Cup",
-        "intro": "The Great League Flying Cup is the second official typed cup from Niantic. Only Pokemon that can fly are allowed It will be held on November 5th from 6pm til midnight."
+        "title": "ফ্লাইং কাপ",
+        "intro": "গ্রেট লিগ ফ্লাইং কাপ হলো Niantic-এর দ্বিতীয় আনুষ্ঠানিক ধরনভিত্তিক কাপ। শুধু উড়তে পারে এমন পোকেমন চলে। এটি অনুষ্ঠিত হবে ৫ নভেম্বর, সন্ধ্যা ৬টা থেকে মাঝরাত পর্যন্ত।"
       },
       "COMBAT_LEAGUE_VS_SEEKER_GREAT_KANTO": {
-        "title": "Kanto Cup",
-        "intro": "The Great League Kanto Cup is an official typed cup from Niantic from November 16 to November 23. Only Kanto region Pokemon with pokedex numbers between 1 and 151 are eligible."
+        "title": "কান্টো কাপ",
+        "intro": "গ্রেট লিগ কান্টো কাপ হলো Niantic-এর একটি আনুষ্ঠানিক ধরনভিত্তিক কাপ, ১৬ নভেম্বর থেকে ২৩ নভেম্বর পর্যন্ত। শুধু ১ থেকে ১৫১ Pokédex নম্বরের কান্টো অঞ্চলের পোকেমন যোগ্য।"
       },
       "COMBAT_LEAGUE_VS_SEEKER_GREAT_HOLIDAY": {
-        "title": "Holiday Cup",
-        "intro": "The Great League Holiday Cup is an official typed cup from Niantic from December 28 to January 4. Only Pokemon that are Normal, Grass, Electric, Ice, Flying, and Ghost types are eligible."
+        "title": "হলিডে কাপ",
+        "intro": "গ্রেট লিগ হলিডে কাপ হলো Niantic-এর একটি আনুষ্ঠানিক ধরনভিত্তিক কাপ, ২৮ ডিসেম্বর থেকে ৪ জানুয়ারি পর্যন্ত। শুধু নরমাল, গ্রাস, ইলেকট্রিক, আইস, ফ্লাইং ও ঘোস্ট ধরনের পোকেমন যোগ্য।"
       }
     },
     "pokemonCondition": {
-      "WITH_POKEMON_CP_LIMIT": "Max CP",
-      "WITH_POKEMON_TYPE": "Pokemon Types",
-      "WITH_POKEMON_CATEGORY": "Category",
-      "WITH_POKEDEX_GENERATION": "Generations",
-      "NONE": "No Limits"
+      "WITH_POKEMON_CP_LIMIT": "সর্বোচ্চ CP",
+      "WITH_POKEMON_TYPE": "পোকেমনের ধরন",
+      "WITH_POKEMON_CATEGORY": "ক্যাটাগরি",
+      "WITH_POKEDEX_GENERATION": "জেনারেশন",
+      "NONE": "কোনো সীমা নেই"
     }
+  },
+  "maintenance": {
+    "title": "GoFest চলাকালে PvP রক্ষণাবেক্ষণের জন্য বন্ধ",
+    "body": "GoFest চলাকালে আমাদের সার্ভার রেইডে মন দিচ্ছে, তাই PvP র‍্যাঙ্কিং ও ব্যাটল সিমুলেটর সাময়িকভাবে অনুপলব্ধ। এই সময়ে PvP র‍্যাঙ্কিংয়ের জন্য আমরা pvpoke.com সুপারিশ করি।",
+    "cta": "pvpoke.com-এ যান"
   }
 }

@@ -1,76 +1,76 @@
 {
   "index": {
-    "title": "Gym Rankings",
+    "title": "อันดับยิม",
     "meta": {
-      "description": "Pokebattler's Pokemon Go Gym Rankings are the world's #1 most accurate, showing the top attackers and defenders for gyms based on your preferences.",
+      "description": "อันดับยิม Pokemon Go ของ Pokebattler แม่นยำที่สุดในโลก แสดงตัวโจมตีและตัวป้องกันยิมอันดับต้นตามการตั้งค่าของคุณ",
       "image": "https://static.pokebattler.com/images/og_gym_rankings.jpg"
     },
     "welcome": {
-      "title": "Welcome to Pokebattler Rankings 2.0!",
-      "paragraph1": "Welcome to the new, state of the art personalized rankings section of Pokebattler. Unlike other sites, you get to choose exactly what combination of settings you wish to build your own customized rankings! This site is extremely customizable, allowing you to choose your attacker level, defender level, attack strategy, dodge strategy, sort and grouping options.",
-      "paragraph2": "This page works by running over 30,000,000 combat simulations for each ranking setting. This covers every single possible combination of attacker, attacker move, defender and defender moves for your chosen setting. There are hundreds of thousands of different combinations of settings to choose from for both attacker and defender rankings! Feel free to try different ones until you get what you like."
+      "title": "ยินดีต้อนรับสู่ Pokebattler Rankings 2.0!",
+      "paragraph1": "ยินดีต้อนรับสู่ส่วนอันดับเฉพาะบุคคลใหม่ล้ำสมัยของ Pokebattler ต่างจากเว็บอื่นตรงที่คุณเลือกชุดการตั้งค่าได้เองเพื่อสร้างอันดับของคุณ! เว็บไซต์นี้ปรับแต่งได้สูงมาก เลือกเลเวลตัวโจมตี เลเวลตัวป้องกัน กลยุทธ์โจมตี กลยุทธ์หลบ การเรียง และการจัดกลุ่มได้",
+      "paragraph2": "หน้านี้ทำงานโดยจำลองการต่อสู้กว่า 30,000,000 ครั้งสำหรับการตั้งค่าอันดับแต่ละแบบ ครอบคลุมทุกชุดที่เป็นไปได้ของตัวโจมตี ท่าของตัวโจมตี ตัวป้องกัน และท่าของตัวป้องกันตามการตั้งค่าที่เลือก มีชุดการตั้งค่านับแสนแบบให้เลือกทั้งอันดับตัวโจมตีและตัวป้องกัน! ลองแบบต่างๆ ได้จนกว่าจะได้ที่ชอบ"
     },
     "recommendations": {
-      "title": "Setting Recommendations",
+      "title": "คำแนะนำการตั้งค่า",
       "paragraph1": {
-        "text": "A good starting point for most players is the {{link1}}. It assumes a level 25 attacker and simulates attacking a hard level 30 gym. I like to use my attacks as soon as I can and try and dodge the specials. The results may surprise you. You can also try some fun things like {{link2}} or {{link3}}.",
-        "link1": "default attacker rankings",
-        "link2": "low level dodging attacker",
-        "link3": "level 40 battles"
+        "text": "จุดเริ่มต้นที่ดีสำหรับผู้เล่นส่วนใหญ่คือ{{link1}} ซึ่งสมมติตัวโจมตีเลเวล 25 และจำลองการโจมตียิมเลเวล 30 ที่ยาก ผมชอบใช้การโจมตีทันทีที่ทำได้และพยายามหลบท่าชาร์จ ผลอาจทำให้คุณประหลาดใจ คุณลองอะไรสนุกๆ อย่าง{{link2}}หรือ{{link3}}ได้ด้วย",
+        "link1": "อันดับตัวโจมตีค่าเริ่มต้น",
+        "link2": "ตัวโจมตีเลเวลต่ำแบบหลบ",
+        "link3": "การต่อสู้เลเวล 40"
       },
       "paragraph2": {
-        "text": "For those looking on what defenders are difficult to beat with an underleveled defender try the {{link1}}. It assumes a level 25 attacker and simulates defending with a level 30 pokemon. You can also try and make things a bit more fair with {{link2}} or {{link3}}.",
-        "link1": "default defender rankings",
-        "link2": "level 30 dodge all defender rankings",
-        "link3": "high level combat"
+        "text": "สำหรับคนที่อยากรู้ว่าตัวป้องกันตัวไหนเอาชนะได้ยากเมื่อใช้ตัวป้องกันเลเวลต่ำ ลอง{{link1}} ซึ่งสมมติตัวโจมตีเลเวล 25 และจำลองการป้องกันด้วยโปเกมอนเลเวล 30 หรือจะทำให้ยุติธรรมขึ้นด้วย{{link2}}หรือ{{link3}}ก็ได้",
+        "link1": "อันดับตัวป้องกันค่าเริ่มต้น",
+        "link2": "อันดับตัวป้องกันเลเวล 30 แบบหลบทุกท่า",
+        "link3": "การต่อสู้เลเวลสูง"
       }
     },
     "buttons": {
-      "attacker": "Attacker",
-      "defender": "Defender",
-      "gotoRankings": "Go to Ranking"
+      "attacker": "ตัวโจมตี",
+      "defender": "ตัวป้องกัน",
+      "gotoRankings": "ไปที่อันดับ"
     }
   },
   "list": {
-    "title": "Gym {{typeSelection}}",
+    "title": "ยิม {{typeSelection}}",
     "meta": {
-      "description": "Pokebattler's Pokemon Go {{typeSelection}} are customizable based on level of attacker, level of defender, dodging ability and more!",
+      "description": "{{typeSelection}} ของ Pokemon Go จาก Pokebattler ปรับแต่งได้ตามเลเวลตัวโจมตี เลเวลตัวป้องกัน ความสามารถในการหลบ และอื่นๆ!",
       "image": "https://static.pokebattler.com/images/og_pvp_rankings.jpg"
     },
     "descriptions": {
-      "title": "About these Rankings",
-      "text": "This {{type}} ranking is based off simulating combat with level {{levels.attacker}} attackers battling level {{levels.defender}} defenders. The ranking simulation was run with the {{strategies.attack}} attack strategy using {{strategies.dodge}} based on the $t(constants:strategies.defense.DEFENSE_RANDOM_MC.label) simulation type. $t(common:simulation, {'count': {{numSims}}}) performed with {{details}}.",
-      "textPokeboxAttackers": "This {{type}} ranking is based off simulating combat with trainer {{userId}}'s attackers battling level {{levels.defender}} defenders. The ranking simulation was run with the {{strategies.attack}} attack strategy using {{strategies.dodge}} based on the $t(constants:strategies.defense.DEFENSE_RANDOM_MC.label) simulation type. $t(common:simulation, {'count': {{numSims}}}) performed with {{details}}.",
-      "textPokeboxDefenders": "This {{type}} ranking is based off simulating combat with level {{levels.attacker}} attackers battling trainer {{userId}}'s defenders. The ranking simulation was run with the {{strategies.attack}} attack strategy using {{strategies.dodge}} based on the $t(constants:strategies.defense.DEFENSE_RANDOM_MC.label) simulation type. $t(common:simulation, {'count': {{numSims}}}) performed with {{details}}.",
-      "help1": "You can click on any of the {{type}} to see the results for different movesets or click the grouping icon second from the right in the top right to see them ungrouped. Sort order can be changed by clicking the top right sort icon and selecting the type of sort you prefer.",
-      "help2": "Additional information regarding these advanced ranking simulations can be found in the {{link}}.",
-      "attackers": "attackers",
-      "defenders": "defenders",
+      "title": "เกี่ยวกับอันดับเหล่านี้",
+      "text": "อันดับ{{type}}นี้อิงจากการจำลองการต่อสู้ระหว่างตัวโจมตีเลเวล {{levels.attacker}} กับตัวป้องกันเลเวล {{levels.defender}} การจำลองอันดับใช้กลยุทธ์โจมตี {{strategies.attack}} และ {{strategies.dodge}} บนการจำลองแบบ $t(constants:strategies.defense.DEFENSE_RANDOM_MC.label) โดยทำ $t(common:simulation, {'count': {{numSims}}}) กับ {{details}}",
+      "textPokeboxAttackers": "อันดับ{{type}}นี้อิงจากการจำลองการต่อสู้ระหว่างตัวโจมตีของเทรนเนอร์ {{userId}} กับตัวป้องกันเลเวล {{levels.defender}} การจำลองอันดับใช้กลยุทธ์โจมตี {{strategies.attack}} และ {{strategies.dodge}} บนการจำลองแบบ $t(constants:strategies.defense.DEFENSE_RANDOM_MC.label) โดยทำ $t(common:simulation, {'count': {{numSims}}}) กับ {{details}}",
+      "textPokeboxDefenders": "อันดับ{{type}}นี้อิงจากการจำลองการต่อสู้ระหว่างตัวโจมตีเลเวล {{levels.attacker}} กับตัวป้องกันของเทรนเนอร์ {{userId}} การจำลองอันดับใช้กลยุทธ์โจมตี {{strategies.attack}} และ {{strategies.dodge}} บนการจำลองแบบ $t(constants:strategies.defense.DEFENSE_RANDOM_MC.label) โดยทำ $t(common:simulation, {'count': {{numSims}}}) กับ {{details}}",
+      "help1": "คุณคลิก{{type}}ตัวใดก็ได้เพื่อดูผลของชุดท่าต่างๆ หรือคลิกไอคอนจัดกลุ่มตัวที่สองจากขวาที่มุมขวาบนเพื่อดูแบบไม่จัดกลุ่ม เปลี่ยนลำดับการเรียงได้โดยคลิกไอคอนเรียงที่มุมขวาบนแล้วเลือกแบบที่ต้องการ",
+      "help2": "ข้อมูลเพิ่มเติมเกี่ยวกับการจำลองอันดับขั้นสูงเหล่านี้ดูได้ใน {{link}}",
+      "attackers": "ตัวโจมตี",
+      "defenders": "ตัวป้องกัน",
       "details": {
-        "attackers": "each fully evolved pokemon attacker with every possible moveset simulated against the best 30 defenders with every possible moveset with the Expected strategy. The best 30 attackers with their best moveset based on {{sort}} were kept and are displayed here.",
-        "defenders": "each possible moveset simulated against attackers with every possible moveset with the expected strategy. The worst 6 counters for each pokemon were found and used to determine the best 30 defenders with their best moveset based on {{sort}} were kept and are displayed here."
+        "attackers": "ตัวโจมตีที่เป็นโปเกมอนร่างพัฒนาสุดท้ายแต่ละตัวพร้อมทุกชุดท่าที่เป็นไปได้ จำลองเทียบกับตัวป้องกัน 30 อันดับแรกพร้อมทุกชุดท่าด้วยกลยุทธ์ Expected ตัวโจมตี 30 อันดับแรกพร้อมชุดท่าที่ดีที่สุดตาม {{sort}} ถูกเก็บไว้และแสดงที่นี่",
+        "defenders": "ทุกชุดท่าที่เป็นไปได้จำลองเทียบกับตัวโจมตีพร้อมทุกชุดท่าด้วยกลยุทธ์ Expected หาตัวแก้ทางที่แย่ที่สุด 6 ตัวของโปเกมอนแต่ละตัวและใช้กำหนดตัวป้องกัน 30 อันดับแรกพร้อมชุดท่าที่ดีที่สุดตาม {{sort}} ซึ่งถูกเก็บไว้และแสดงที่นี่"
       }
     },
-    "loading": "Generating {{type}} ranking results. Many millions of simulations were required to perform this analysis but the results will be soon",
+    "loading": "กำลังสร้างผลอันดับ{{type}} การวิเคราะห์นี้ต้องใช้การจำลองหลายล้านครั้ง แต่ผลจะมาเร็วๆ นี้",
     "typeSelection": {
-      "attacker": "Attacker Rankings",
-      "defender": "Defender Rankings",
+      "attacker": "อันดับตัวโจมตี",
+      "defender": "อันดับตัวป้องกัน",
       "attackers": "$t(rankings:list.typeSelection.attacker)",
       "defenders": "$t(rankings:list.typeSelection.defender)"
     },
     "settings": {
-      "level": "Pokemon Levels"
+      "level": "เลเวลโปเกมอน"
     },
     "featured": {
-      "title": "Rank {{rank}}"
+      "title": "อันดับ {{rank}}"
     }
   },
   "featured": {
     "title": {
-      "attacker": "Avg Combat Stats Vs. Best 30 Defenders",
-      "defender": "Avg Combat Stats Vs. Worst 6 Matchups",
-      "raid": "Avg Combat Stats Vs. {{pokemon}}"
+      "attacker": "สถิติการต่อสู้เฉลี่ยกับตัวป้องกัน 30 อันดับแรก",
+      "defender": "สถิติการต่อสู้เฉลี่ยกับแมตช์อัปแย่ที่สุด 6 อันดับ",
+      "raid": "สถิติการต่อสู้เฉลี่ยกับ {{pokemon}}"
     },
-    "deepLink": "See more details for {{pokemon}}"
+    "deepLink": "ดูรายละเอียดเพิ่มเติมของ {{pokemon}}"
   }
 }

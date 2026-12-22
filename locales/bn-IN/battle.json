@@ -1,154 +1,307 @@
 {
-  "title": "Gym Battle Simulator",
+  "title": "জিম ব্যাটল সিমুলেটর",
   "meta": {
-    "description": "Pokebattler Gym Simulator gives the World's #1 most accurate results for gym battles including weather bonuses and second by second analysis.",
+    "description": "Pokebattler জিম সিমুলেটর আবহাওয়া বোনাস ও প্রতি সেকেন্ডের বিশ্লেষণসহ জিম ব্যাটলের বিশ্বের ১ নম্বর সবচেয়ে নির্ভুল ফলাফল দেয়।",
     "image": "https://static.pokebattler.com/images/og_gym_simulator.jpg"
   },
-  "raidBattlePartyTitle": "Raid Battle Party Simulator",
+  "raidBattlePartyTitle": "রেইড ব্যাটল পার্টি সিমুলেটর",
   "raid": {
-    "title": "Raid Simulator",
+    "title": "রেইড সিমুলেটর",
     "meta": {
-      "description": "Pokebattler Raid Simulator is the World's #1 most accurate. Get results for up to 20 battle parties, friends bonuses and weather bonuses.",
+      "description": "Pokebattler রেইড সিমুলেটর বিশ্বের ১ নম্বর সবচেয়ে নির্ভুল। সর্বোচ্চ ২০টি ব্যাটল পার্টি, বন্ধুত্ব বোনাস ও আবহাওয়া বোনাসসহ ফলাফল পান।",
       "image": "https://static.pokebattler.com/images/og_raid_simulator.jpg"
     }
   },
   "pvp": {
-    "title": "PvP Simulator",
+    "title": "PvP সিমুলেটর",
     "meta": {
-      "description": "Pokebattler PvP Simulator lets you battle your friends Pokemon to see how comes out on top with the World's #1 Most accurate simulator.",
+      "description": "Pokebattler PvP সিমুলেটরে বন্ধুদের পোকেমনের সঙ্গে লড়ে দেখুন কে জেতে, বিশ্বের ১ নম্বর সবচেয়ে নির্ভুল সিমুলেটরে।",
       "image": "https://static.pokebattler.com/images/og_pvp_simulator.jpg"
     }
   },
-  "recommended": "Recommended",
-  "startButton": "Battle",
-  "attacker": "Attacker",
-  "attackerPlaceHolder": "Choose $t(attacker)",
-  "defender": "Defender",
-  "defenderPlaceHolder": "Choose $t(defender)",
+  "recommended": "প্রস্তাবিত",
+  "startButton": "ব্যাটল",
+  "attacker": "আক্রমণকারী",
+  "attackerPlaceHolder": "$t(attacker) বেছে নিন",
+  "defender": "প্রতিরক্ষাকারী",
+  "defenderPlaceHolder": "$t(defender) বেছে নিন",
   "pokemonListTypes": {
-    "pokebox": "My Pokebox",
-    "all": "All Pokemon"
+    "pokebox": "আমার Pokebox",
+    "all": "সব পোকেমন"
   },
   "relatedBattles": {
-    "title": "Related Battles",
-    "description": "Choose the parameter you wish to change below and click the link to rerun the current simulation with the new parameter. Results are changed immediately.",
-    "modify": "Modify",
-    "switch": "Switch to modify {{type}}",
-    "parameterTitle": "Change Parameter"
+    "title": "সম্পর্কিত ব্যাটল",
+    "description": "নিচে যে প্যারামিটার বদলাতে চান সেটি বেছে নিন এবং নতুন প্যারামিটারে বর্তমান সিমুলেশন আবার চালাতে লিঙ্কে ক্লিক করুন। ফলাফল সঙ্গে সঙ্গে বদলে যায়।",
+    "modify": "বদলান",
+    "switch": "{{type}} বদলাতে যান",
+    "parameterTitle": "প্যারামিটার বদলান"
   },
   "results": {
     "title": {
-      "base": "Battle Result: You",
-      "win": "$t(results.title.base) win!",
-      "lose": "$t(results.title.base) lose!"
+      "base": "ব্যাটলের ফল: আপনি",
+      "win": "$t(results.title.base) জিতেছেন!",
+      "lose": "$t(results.title.base) হেরেছেন!"
     },
-    "about": "About this Battle",
-    "description": "A level {{attacker.level}} {{attacker.name}} with {{attacker.cp}} CP {{result}} a level {{defender.level}} {{defender.name}} with {{defender.cp}} CP in this battle simulation. The attacking {{attacker.name}} was using {{attacker.quickMove}} as its quick and {{attacker.specialMove}} as its special move. The defending {{defender.name}} was using {{defender.quickMove}} as its quick and {{defender.specialMove}} as its special move. The combat simulation was run with the {{strategies.attack}} attack strategy using {{strategies.dodge}} based on the {{strategies.defense}} simulation type with {{weatherCondition}} weather. $t(common:simulation, {'count': {{numSims}}}) performed to generate this battle result.",
+    "about": "এই ব্যাটল সম্পর্কে",
+    "description": "এই ব্যাটল সিমুলেশনে লেভেল {{attacker.level}} {{attacker.name}} ({{attacker.cp}} CP) {{result}} লেভেল {{defender.level}} {{defender.name}} ({{defender.cp}} CP)। আক্রমণকারী {{attacker.name}} ফাস্ট অ্যাটাক হিসেবে {{attacker.quickMove}} এবং চার্জড অ্যাটাক হিসেবে {{attacker.specialMove}} ব্যবহার করেছে। প্রতিরক্ষাকারী {{defender.name}} ফাস্ট অ্যাটাক হিসেবে {{defender.quickMove}} এবং চার্জড অ্যাটাক হিসেবে {{defender.specialMove}} ব্যবহার করেছে। লড়াইয়ের সিমুলেশনটি চালানো হয়েছে {{strategies.defense}} সিমুলেশন ধরনের ভিত্তিতে, {{strategies.attack}} আক্রমণ কৌশল ও {{strategies.dodge}} ব্যবহার করে, {{weatherCondition}} আবহাওয়ায়। এই ব্যাটলের ফল তৈরি করতে $t(common:simulation, {'count': {{numSims}}}) চালানো হয়েছে।",
     "gym": {
-      "title": "{{attacker.name}} vs. {{defender.name}} Battle Simulation",
+      "title": "{{attacker.name}} বনাম {{defender.name}} ব্যাটল সিমুলেশন",
       "meta": {
-        "description": "Gym battle results for {{attacker.name}} with {{attacker.quickMove}} and {{attacker.specialMove}} vs. {{defender.name}} with {{defender.quickMove}} and {{defender.specialMove}}",
+        "description": "{{attacker.quickMove}} ও {{attacker.specialMove}} সহ {{attacker.name}} বনাম {{defender.quickMove}} ও {{defender.specialMove}} সহ {{defender.name}}-এর জিম ব্যাটল ফলাফল",
         "image": "https://static.pokebattler.com/gym/{{attacker.id}}/{{defender.id}}.png"
       }
     },
     "explore": {
-      "title": "Explore this result",
-      "subtitle": "Click to load your breakdown",
-      "select": "Chart Type",
+      "title": "এই ফলাফল ঘেঁটে দেখুন",
+      "subtitle": "বিশদ বিশ্লেষণ লোড করতে ক্লিক করুন",
+      "select": "চার্টের ধরন",
       "columns": {
         "attackerId": "Id",
-        "attackerGroup": "Group",
-        "attackerOrder": "Order",
-        "battlePartyUserId": "User",
-        "battlePartyTrainer": "Trainer",
-        "combatTime": "Combat Time",
-        "currentTime": "Current Time",
-        "damageDealt": "Damage Out",
-        "damageReceived": "Damage In",
-        "energy": "Energy",
-        "move": "Move",
-        "moveType": "Move Type",
-        "attacker": "Attacker",
-        "defender": "Defender",
-        "actor": "Actor"
+        "attackerGroup": "গ্রুপ",
+        "attackerOrder": "ক্রম",
+        "battlePartyUserId": "ব্যবহারকারী",
+        "battlePartyTrainer": "ট্রেনার",
+        "combatTime": "লড়াইয়ের সময়",
+        "currentTime": "বর্তমান সময়",
+        "damageDealt": "দেওয়া ক্ষতি",
+        "damageReceived": "নেওয়া ক্ষতি",
+        "energy": "এনার্জি",
+        "move": "মুভ",
+        "moveType": "মুভের ধরন",
+        "attacker": "আক্রমণকারী",
+        "defender": "প্রতিরক্ষাকারী",
+        "actor": "অ্যাক্টর"
       },
       "pivotTypes": {
         "damageByTrainer": {
-          "title": "Damage by Trainer",
-          "description": "Damage output by each trainer is shown here."
+          "title": "ট্রেনার অনুযায়ী ক্ষতি",
+          "description": "প্রতিটি ট্রেনার কত ক্ষতি করেছে তা এখানে দেখানো হয়।"
         },
         "damageByPokemon": {
-          "title": "Damage by Pokemon",
-          "description": "Damage output for each of your Pokemon is shown here."
+          "title": "পোকেমন অনুযায়ী ক্ষতি",
+          "description": "আপনার প্রতিটি পোকেমন কত ক্ষতি করেছে তা এখানে দেখানো হয়।"
         },
         "dpsByPokemon": {
-          "title": "DPS by Pokemon",
-          "description": "DPS for each of your Pokemon is shown here."
+          "title": "পোকেমন অনুযায়ী DPS",
+          "description": "আপনার প্রতিটি পোকেমনের DPS এখানে দেখানো হয়।"
         },
         "damageByGroup": {
-          "title": "Damage by Group",
-          "description": "Damage output for each Group by Pokemon is shown."
+          "title": "গ্রুপ অনুযায়ী ক্ষতি",
+          "description": "পোকেমন ধরে প্রতিটি গ্রুপের ক্ষতি দেখানো হয়।"
         },
         "custom": {
-          "title": "Custom Analysis",
-          "description": "You can perform advanced analysis here! This works best on desktop or in landscape mode."
+          "title": "কাস্টম বিশ্লেষণ",
+          "description": "এখানে আপনি উন্নত বিশ্লেষণ করতে পারেন! এটি ডেস্কটপে বা ল্যান্ডস্কেপ মোডে সবচেয়ে ভালো কাজ করে।"
         }
       }
     },
     "battleParty": {
-      "title": "{{attacker.name}} vs. {{defender.name}} Raid Simulation",
+      "title": "{{attacker.name}} বনাম {{defender.name}} রেইড সিমুলেশন",
       "meta": {
-        "description": "Raid simulator results for {{attacker.name}} vs. {{defender.name}} with {{defender.quickMove}} and {{defender.specialMove}}",
+        "description": "{{defender.quickMove}} ও {{defender.specialMove}} সহ {{defender.name}}-এর বিরুদ্ধে {{attacker.name}}-এর রেইড সিমুলেটর ফলাফল",
         "image": "https://static.pokebattler.com/images/og_raid_simulator.jpg"
       },
-      "description": "User {{attacker.userId}} with battle party {{attacker.battlePartyId}} {{result}} a {{defender.tier}} {{defender.name}} with {{defender.cp}} CP in this battle simulation.  The combat simulation was run with the {{strategies.attack}} attack strategy using {{strategies.dodge}} based on the {{strategies.defense}} simulation type with {{weatherCondition}} weather. $t(common:simulation, {'count': {{numSims}}}) performed to generate this battle result."
+      "description": "এই ব্যাটল সিমুলেশনে ব্যাটল পার্টি {{attacker.battlePartyId}} সহ ব্যবহারকারী {{attacker.userId}} {{result}} {{defender.tier}} {{defender.name}} ({{defender.cp}} CP)। লড়াইয়ের সিমুলেশনটি চালানো হয়েছে {{strategies.defense}} সিমুলেশন ধরনের ভিত্তিতে, {{strategies.attack}} আক্রমণ কৌশল ও {{strategies.dodge}} ব্যবহার করে, {{weatherCondition}} আবহাওয়ায়। এই ব্যাটলের ফল তৈরি করতে $t(common:simulation, {'count': {{numSims}}}) চালানো হয়েছে।"
     },
     "pvp": {
-      "title": "{{attacker.name}} vs. {{defender.name}} PvP Simulation",
+      "title": "{{attacker.name}} বনাম {{defender.name}} PvP সিমুলেশন",
       "meta": {
-        "description": "PvP simulator results for {{attacker.name}} vs. {{defender.name}}",
+        "description": "{{attacker.name}} বনাম {{defender.name}}-এর PvP সিমুলেটর ফলাফল",
         "image": "https://static.pokebattler.com/images/og_pvp_simulator.jpg"
       },
-      "description": "User {{attacker.userId}} with battle party {{attacker.battlePartyId}} {{result}} user {{defender.userId}} with battle party {{defender.battlePartyId}} in this battle simulation.  The combat simulation was run with the {{strategies.attack}} attack strategy using {{strategies.dodge}} versus the {{strategies.defense}} attack strategy using {{strategies.defenseDodge}} with {{weatherCondition}} weather. $t(common:simulation, {'count': {{numSims}}}) performed to generate this battle result.",
-      "descriptionShields": "User {{attacker.userId}} with battle party {{attacker.battlePartyId}} {{result}} user {{defender.userId}} with battle party {{defender.battlePartyId}} in this battle simulation.  The combat simulation was run with the {{strategies.attack}} attack strategy using {{strategies.shield}} versus the {{strategies.defense}} attack strategy using {{strategies.defenseShield}}. $t(common:simulation, {'count': {{numSims}}}) performed to generate this battle result."
+      "description": "এই ব্যাটল সিমুলেশনে ব্যাটল পার্টি {{attacker.battlePartyId}} সহ ব্যবহারকারী {{attacker.userId}} {{result}} ব্যাটল পার্টি {{defender.battlePartyId}} সহ ব্যবহারকারী {{defender.userId}}। লড়াইয়ের সিমুলেশনটি চালানো হয়েছে {{strategies.attack}} আক্রমণ কৌশল ও {{strategies.dodge}} বনাম {{strategies.defense}} আক্রমণ কৌশল ও {{strategies.defenseDodge}} ব্যবহার করে, {{weatherCondition}} আবহাওয়ায়। এই ব্যাটলের ফল তৈরি করতে $t(common:simulation, {'count': {{numSims}}}) চালানো হয়েছে।",
+      "descriptionShields": "এই ব্যাটল সিমুলেশনে ব্যাটল পার্টি {{attacker.battlePartyId}} সহ ব্যবহারকারী {{attacker.userId}} {{result}} ব্যাটল পার্টি {{defender.battlePartyId}} সহ ব্যবহারকারী {{defender.userId}}। লড়াইয়ের সিমুলেশনটি চালানো হয়েছে {{strategies.attack}} আক্রমণ কৌশল ও {{strategies.shield}} বনাম {{strategies.defense}} আক্রমণ কৌশল ও {{strategies.defenseShield}} ব্যবহার করে। এই ব্যাটলের ফল তৈরি করতে $t(common:simulation, {'count': {{numSims}}}) চালানো হয়েছে।"
     },
     "help": {
-      "text": "You can find out more about the way that these simulations are calculated by looking at the {{helpLink}}. References to the Pokemon Go combat research can be found in the {{aboutLink}}.",
+      "text": "এই সিমুলেশনগুলো কীভাবে হিসাব করা হয় সে সম্পর্কে আরও জানতে {{helpLink}} দেখুন। পোকেমন গো লড়াই গবেষণার সূত্রগুলো {{aboutLink}}-এ পাবেন।",
       "links": {
-        "repo": "project site"
+        "repo": "প্রজেক্ট সাইট"
       }
     },
     "result": {
-      "win": "defeats",
-      "lose": "is defeated by"
+      "win": "জয়ী হয়েছে, প্রতিপক্ষ:",
+      "lose": "পরাজিত হয়েছে, প্রতিপক্ষ:"
     },
     "assistants": {
-      "title": "Extra Trainers Feature",
-      "both": "The results below include {{numExplicit}} additional trainers and {{numRandom}} random level additional battle parties level 30-40.  This is intended to simulate a realistic raid combat outcome with multiple trainers. The win% above shows the chance to win before your battle party faints if you have these additional people helping you. Often rejoining in this scenario will allow you to win. The power, time to win, potions and overall rating are all based on what your own battle party of 6 can do and does not include the other battle parties. This page will eventually show much more information - only the combat log is complete at this time. There is also be a better interface for selecting how many trainers and additional battle parties helping you on the ",
-      "explicit": "The results below include {{numExplicit}} additional trainers.  This is intended to simulate a realistic actual combat scenario.  The win% above shows the chance to win before your battle party faints if you have these additional people helping you. Often rejoining in this scenario will make you win. The power, time to win, potions and overall rating are all based on what your entire battle party of 6 can do. This page will eventually show much more information only the combat log is complete at this time. There is also be a better UI for selecting how many and which battle parties are helping you on the",
-      "random": "The results below include {{numRandom}} random additional battle parties between levels 30-40. This is intended to simulate a realistic raid combat outcome with multiple trainers. The win% above shows the chance to win before your battle party faints if you have these additional people helping you. Often rejoining in this scenario will allow you to win. The power, time to win, potions and overall rating are all based on what your own battle party of 6 can do and does not include the other battle parties. This page will eventually show much more information - only the combat log is complete at this time. ",
-      "link": "raid simulation page.",
-      "name": "Assistant"
+      "title": "অতিরিক্ত ট্রেনার ফিচার",
+      "both": "নিচের ফলাফলে {{numExplicit}} জন অতিরিক্ত ট্রেনার এবং লেভেল ৩০-৪০-এর {{numRandom}}টি র‍্যান্ডম লেভেলের অতিরিক্ত ব্যাটল পার্টি ধরা হয়েছে।  একাধিক ট্রেনারসহ বাস্তবসম্মত রেইড লড়াইয়ের ফল সিমুলেট করাই এর উদ্দেশ্য। উপরের জয়ের % দেখায় এই অতিরিক্ত মানুষগুলো সাহায্য করলে আপনার ব্যাটল পার্টি অজ্ঞান হওয়ার আগে জেতার সম্ভাবনা কত। এমন অবস্থায় আবার যোগ দিলে প্রায়ই জিততে পারবেন। পাওয়ার, জয়ের সময়, পোশন ও সামগ্রিক রেটিং সবই শুধু আপনার নিজের ৬টির ব্যাটল পার্টি যা করতে পারে তার ভিত্তিতে, অন্য ব্যাটল পার্টিগুলো এতে ধরা হয় না। এই পেজে পরে আরও অনেক তথ্য দেখানো হবে - আপাতত শুধু কমব্যাট লগ সম্পূর্ণ। কতজন ট্রেনার ও অতিরিক্ত ব্যাটল পার্টি আপনাকে সাহায্য করবে তা বাছার জন্য আরও ভালো ইন্টারফেসও আসবে এখানে: ",
+      "explicit": "নিচের ফলাফলে {{numExplicit}} জন অতিরিক্ত ট্রেনার ধরা হয়েছে।  বাস্তবসম্মত লড়াইয়ের পরিস্থিতি সিমুলেট করাই এর উদ্দেশ্য।  উপরের জয়ের % দেখায় এই অতিরিক্ত মানুষগুলো সাহায্য করলে আপনার ব্যাটল পার্টি অজ্ঞান হওয়ার আগে জেতার সম্ভাবনা কত। এমন অবস্থায় আবার যোগ দিলে প্রায়ই আপনি জিতবেন। পাওয়ার, জয়ের সময়, পোশন ও সামগ্রিক রেটিং সবই আপনার পুরো ৬টির ব্যাটল পার্টি যা করতে পারে তার ভিত্তিতে। এই পেজে পরে আরও অনেক তথ্য দেখানো হবে, আপাতত শুধু কমব্যাট লগ সম্পূর্ণ। কতজন এবং কোন কোন ব্যাটল পার্টি আপনাকে সাহায্য করছে তা বাছার জন্য আরও ভালো UI-ও আসবে এখানে: ",
+      "random": "নিচের ফলাফলে লেভেল ৩০-৪০-এর {{numRandom}}টি র‍্যান্ডম অতিরিক্ত ব্যাটল পার্টি ধরা হয়েছে। একাধিক ট্রেনারসহ বাস্তবসম্মত রেইড লড়াইয়ের ফল সিমুলেট করাই এর উদ্দেশ্য। উপরের জয়ের % দেখায় এই অতিরিক্ত মানুষগুলো সাহায্য করলে আপনার ব্যাটল পার্টি অজ্ঞান হওয়ার আগে জেতার সম্ভাবনা কত। এমন অবস্থায় আবার যোগ দিলে প্রায়ই জিততে পারবেন। পাওয়ার, জয়ের সময়, পোশন ও সামগ্রিক রেটিং সবই শুধু আপনার নিজের ৬টির ব্যাটল পার্টি যা করতে পারে তার ভিত্তিতে, অন্য ব্যাটল পার্টিগুলো এতে ধরা হয় না। এই পেজে পরে আরও অনেক তথ্য দেখানো হবে - আপাতত শুধু কমব্যাট লগ সম্পূর্ণ। ",
+      "link": "রেইড সিমুলেশন পেজ।",
+      "name": "সহকারী"
     },
-    "logTitle": "Combat Log"
+    "logTitle": "কমব্যাট লগ"
   },
-  "runAgain": "Run this random simulation again",
-  "runSolo": "Run as solo attempt",
-  "addBattleParty": "Save this battle party",
+  "runAgain": "এই র‍্যান্ডম সিমুলেশন আবার চালান",
+  "runSolo": "একক প্রচেষ্টা হিসেবে চালান",
+  "addBattleParty": "এই ব্যাটল পার্টি সংরক্ষণ করুন",
   "maxSim": {
     "meta": {
-      "image": "https://static.pokebattler.com/images/og_raid_counters.jpg"
+      "image": "https://static.pokebattler.com/images/og_raid_counters.jpg",
+      "description": "আপনার নিজের ব্যাটল পার্টি, কাস্টম বস স্ট্যাট, হিলার ও শিল্ডার নিয়ে পোকেমন গো ম্যাক্স ব্যাটল সিমুলেট করুন।"
     },
     "slotRole": {
-      "none": "-"
-    }
+      "none": "-",
+      "title": "ভূমিকা"
+    },
+    "title": "ম্যাক্স ব্যাটল সিমুলেটর",
+    "description": "একটি পুরো ম্যাক্স ব্যাটল সিমুলেট করুন। ডায়নাম্যাক্স বা জাইগ্যান্টাম্যাক্স বস বেছে নিন (অথবা বসের স্ট্যাট পুরোপুরি নিজে ঠিক করুন), আপনার ব্যাটল পার্টি বেছে নিন এবং ম্যাক্স ফেজের হিল ও শিল্ডসহ সম্পূর্ণ ব্যাটল লগ দেখুন। হুবহু আপনার সিমুলেশনটি শেয়ার করতে ফলাফল পেজের URL শেয়ার করুন।",
+    "boss": {
+      "title": "ম্যাক্স বস",
+      "custom": "কাস্টম বস স্ট্যাট",
+      "customHp": "কাস্টম বস HP",
+      "customCpm": "কাস্টম বস CPM",
+      "customAtkMult": "কাস্টম আক্রমণ গুণক",
+      "customEnergyGainMult": "কাস্টম এনার্জি অর্জন গুণক"
+    },
+    "players": "খেলোয়াড়",
+    "healers": "হিলার সহকারী",
+    "shielders": "শিল্ডার সহকারী",
+    "maxStrategy": {
+      "title": "ম্যাক্স মুভ কৌশল",
+      "POWER_ONLY": "শুধু ম্যাক্স পাওয়ার",
+      "HEAL_ONLY": "শুধু ম্যাক্স হিল",
+      "SHIELD_ONLY": "শুধু ম্যাক্স শিল্ড",
+      "MAX_POWER_NONE": "ম্যাক্স মুভ নয়"
+    },
+    "picker": {
+      "role": "এই স্লটের ভূমিকা",
+      "sortedBy": "আগে এই বসের জন্য সেরা {{role}}, তারপর CP অনুযায়ী",
+      "sortedByCp": "CP অনুযায়ী সাজানো (র‍্যাঙ্কিং নেই)",
+      "loadingRanking": "র‍্যাঙ্কিং লোড হচ্ছে... (ততক্ষণ CP অনুযায়ী সাজানো)",
+      "notDynamax": "ডায়নাম্যাক্স করতে পারে না - ম্যাক্স ব্যাটলে অনুমতি নেই",
+      "unavailable": "উপলব্ধ নয়"
+    },
+    "party": {
+      "title": "আপনার ব্যাটল পার্টি"
+    },
+    "results": {
+      "description": "{{defender.name}}-এর বিরুদ্ধে এই ম্যাক্স ব্যাটল সিমুলেশনটি Pokebattler সিমুলেটর {{numSims}}টি পূর্ণ ব্যাটল সিমুলেশন চালিয়ে হিসাব করেছে, যাতে ম্যাক্স ফেজের পাওয়ার, হিল ও শিল্ড মুভ ধরা হয়েছে।"
+    },
+    "edit": "সিমুলেশন সম্পাদনা",
+    "error": "সিমুলেশনটি সম্পূর্ণ করা যায়নি। আপনার দেওয়া তথ্য যাচাই করে আবার চেষ্টা করুন।"
   },
   "soloAttempts": {
     "attempts": {
-      "unknownSpare": "-"
+      "unknownSpare": "-",
+      "seed": "সিড",
+      "result": "ফলাফল",
+      "margin": "ব্যবধান",
+      "deaths": "অজ্ঞান",
+      "win": "জয়",
+      "loss": "হার",
+      "spare": "{{seconds}} সে. হাতে",
+      "hpLeft": "{{percent}} HP বাকি",
+      "showing": "{{total}}টি প্রচেষ্টার প্রথম {{shown}}টি দেখানো হচ্ছে"
+    },
+    "title": "একক প্রচেষ্টা",
+    "description": "একই লড়াই বহুবার চালানো হয়। প্রতিটি প্রচেষ্টা আলাদা রেইড: চার্টে দেখা যায় প্রতিটি কত কাছে গিয়েছিল, আর যেকোনোটিকে সম্পূর্ণ ব্যাটল লগ হিসেবে খোলা যায়।",
+    "attemptsLabel": "প্রচেষ্টা",
+    "loading": "প্রচেষ্টাগুলো চালানো হচ্ছে...",
+    "failed": "এই মুহূর্তে প্রচেষ্টাগুলো চালানো যায়নি। প্রচেষ্টার সংখ্যা বদলান বা আবার চেষ্টা করুন।",
+    "clickHint": "কোনো প্রচেষ্টাকে পুরো কমব্যাট লগসহ একক ব্যাটল হিসেবে খুলতে বার বা সারিতে ক্লিক করুন।",
+    "notSolo": "একক প্রচেষ্টা দেখানো হয় একক রেইডের জন্য: একজন ট্রেনার, আর কোনো খেলোয়াড় সাহায্য করছে না। এই লড়াইয়ে অন্য ট্রেনার আছে।",
+    "runSolo": "এই লড়াই একা চালান",
+    "headline": {
+      "winRatio": "এক প্রচেষ্টায় জেতার সম্ভাবনা",
+      "withinFive": "৫ বারের মধ্যে জেতার সম্ভাবনা",
+      "winsLosses": "জয় / হার",
+      "attempts": "সিমুলেট করা প্রচেষ্টা"
+    },
+    "chart": {
+      "axis": "হার: সময় শেষে বসের বাকি HP। জয়: হাতে থাকা সেকেন্ড।",
+      "axisNoSpare": "হার: সময় শেষে বসের বাকি HP। জয়গুলো একটি বারে দেখানো হয়েছে - এই ফলাফলে রেইড টাইমার জানানো হয়নি।",
+      "lossBin": "{{from}}-{{to}}% HP বাকি",
+      "winBin": "{{from}}-{{to}} সে. হাতে",
+      "winsAll": "জয়",
+      "tooltip": "{{attempts}}টি প্রচেষ্টা - সিড {{seeds}}",
+      "moreSeeds": "{{seeds}} +আরও {{extra}}টি",
+      "empty": "কোনো প্রচেষ্টা নেই"
+    },
+    "slots": {
+      "slot": "স্লট",
+      "pokemon": "পোকেমন",
+      "damage": "মোট ক্ষতি",
+      "alive": "টিকে থাকার সেকেন্ড",
+      "chargeMoves": "চার্জড অ্যাটাক",
+      "deaths": "অজ্ঞান"
     }
   },
   "soloTechniques": {
-    "summaryOn": "{{count}} on"
+    "summaryOn": "{{count}} on",
+    "title": "উন্নত একক রেইড কৌশল",
+    "description": "Solo Raid Archive শব্দকোষের ম্যানুয়াল কৌশল। যেগুলো আপনি সত্যিই প্রয়োগ করবেন সেগুলোতে টিক দিন, লড়াইটি সেগুলোসহ আবার সিমুলেট হবে; লিঙ্কে আপনার পছন্দ থেকে যায়, তাই শেয়ার করতে পারেন। ডিফল্টে সবগুলো বন্ধ।",
+    "subscribersOnly": "একক রেইড কৌশল সাবস্ক্রাইবারদের ফিচার। চালু করতে সাবস্ক্রাইব করুন।",
+    "archiveLink": "একক রেইড আর্কাইভ",
+    "archiveDescription": "উদাহরণ ক্লিপসহ প্রতিটি কৌশল ব্যাখ্যা করে।",
+    "learnMore": "আরও জানুন",
+    "clearAll": "সব বন্ধ করুন",
+    "summaryOff": "সব বন্ধ: সাধারণ সিমুলেশন",
+    "notSimulated": {
+      "title": "আর্কাইভে আছে, এখনও সিমুলেট হয় না",
+      "description": "এই কৌশলগুলো সিমুলেটরে এখনও যোগ হয়নি, তাই চালু করা যাবে না।"
+    },
+    "types": {
+      "CATCH_TANK": {
+        "label": "ক্যাচ ট্যাঙ্ক",
+        "description": "বসের বড় চার্জড অ্যাটাক সামলাতে একটি ট্যাঙ্ক নামান, তারপর পাওয়া এনার্জি দিয়ে দ্রুত চার্জড অ্যাটাক ছুড়ুন।"
+      },
+      "CLEAN_EXIT": {
+        "label": "ক্লিন এক্সিট",
+        "description": "বসের চার্জড অ্যাটাক অ্যানিমেশন চলাকালে বেরিয়ে আবার লবিতে ঢুকুন, এতে কোনো এনার্জি বা সময় নষ্ট হয় না।"
+      },
+      "HOT_SWAP": {
+        "label": "হট সোয়াপ",
+        "description": "বর্তমান আক্রমণকারী আর একটি চার্জড অ্যাটাকে পৌঁছাতে না পারলে সঙ্গে সঙ্গে পরেরটিতে বদলান।"
+      },
+      "HOTSWAP_CHAIN": {
+        "label": "হটসোয়াপ চেইন",
+        "description": "বস পরপর চার্জড অ্যাটাক করলে এক আক্রমণকারী থেকে সরাসরি পরেরটিতে ক্যাচ ট্যাঙ্ক করুন।"
+      },
+      "CHARGE_MOVE_BUFFER": {
+        "label": "চার্জড অ্যাটাক বাফার",
+        "description": "বদলানোর সময় চার্জড অ্যাটাক বাফার করুন, যাতে নতুন আক্রমণকারী সঙ্গে সঙ্গে সেটি ছোড়ে।"
+      },
+      "TRAILING_CATCH_TANK": {
+        "label": "ট্রেইলিং ক্যাচ ট্যাঙ্ক",
+        "description": "কম খরচের মুভওয়ালা ৬ষ্ঠ পোকেমন, আবার যোগ দেওয়ার ঠিক আগে পিছু পিছু আসা চার্জড অ্যাটাক সামলাতে রাখা হয়।"
+      },
+      "DOUBLE_CATCH_TANK": {
+        "label": "ডাবল ক্যাচ ট্যাঙ্ক",
+        "description": "একটি ক্যাচ ট্যাঙ্ক আলাদা দুবার বদলে দুটি চার্জড অ্যাটাক সামলায়, তারপর একটি ভারী চার্জড অ্যাটাক ছোড়ে।"
+      },
+      "SUBSTITUTE": {
+        "label": "সাবস্টিটিউট",
+        "description": "২য় চক্র থেকে আপনার প্রধান আক্রমণকারী ২ নম্বর স্লটে থাকে, যাতে আবার যোগ দিয়েই মারাত্মক চার্জড অ্যাটাকে না পড়েন।"
+      },
+      "TICK_PERFECT_CAST": {
+        "label": "টিক-পারফেক্ট কাস্ট",
+        "description": "চার্জড অ্যাটাক ছোড়ার ঠিক আগে শেষ ফাস্ট অ্যাটাকের ট্যাপ সময়মতো দিন, যাতে এনার্জি হিসাবের দেরি এড়ানো যায়।"
+      },
+      "REJOIN": {
+        "label": "আবার যোগ দেওয়া",
+        "description": "৬.৫-৭ সেকেন্ডের রিজয়েন, দ্রুত লড়াইয়ে ফিরতে শুধু পোশন ব্যবহার করে।"
+      },
+      "EXECUTE": {
+        "label": "এক্সিকিউট",
+        "description": "ছোট অ্যানিমেশন বা কম খরচের চার্জড অ্যাটাক দিয়ে বসকে শেষ করুন।"
+      },
+      "COMBO_CHARGE_MOVE": {
+        "label": "কম্বো চার্জড অ্যাটাক",
+        "description": "বসের আসন্ন চার্জড অ্যাটাকে আপনার এনার্জি উপচে পড়বে এমন হলে ছোট একটি চার্জড অ্যাটাক ছুড়ুন।"
+      },
+      "ADVANCED_REJOIN": {
+        "label": "অ্যাডভান্সড রিজয়েন",
+        "description": "৫.৫ সেকেন্ডের রিজয়েন: সোয়াইপ করে পার্টিতে যান এবং বেরোনোর পথে হিল ব্যাগে ট্যাপ করে অ্যানিমেশন বাফার করুন।"
+      },
+      "CHARGE_MOVE_DELAY": {
+        "label": "চার্জড অ্যাটাক বিলম্ব",
+        "description": "১-বার বসের বিরুদ্ধে আপনার চার্জড অ্যাটাক ধরে রাখুন, যাতে বস ফাস্ট অ্যাটাক ব্যবহার করতে বাধ্য হয়।"
+      },
+      "DOUBLE_BATTLE_PARTY": {
+        "label": "ডাবল ব্যাটল পার্টি",
+        "description": "দুটি হুবহু একই ব্যাটল পার্টি: প্রতি দ্বিতীয় রিজয়েন প্রায় ৪০% ছোট হয়।"
+      }
+    }
   }
 }

@@ -1,67 +1,68 @@
 {
-  "title": "Raid Bosses",
-  "selectWeather": "Pick weather",
-  "countersTitle": "Your Counters",
-  "createParty": "Host Party",
-  "loadParty": "View Raid Party #{{id}}",
+  "title": "রেইড বস",
+  "selectWeather": "আবহাওয়া বেছে নিন",
+  "countersTitle": "আপনার কাউন্টার",
+  "createParty": "পার্টি হোস্ট করুন",
+  "loadParty": "রেইড পার্টি #{{id}} দেখুন",
   "raidParties": "$t(raidParties:title)",
-  "joinParty": "Join Party",
-  "joinPrivate": "Join Private Party",
-  "leaveParty": "Leave Party",
-  "finishParty": "Finish Raid",
-  "copyTrainers": "Copy Trainers",
-  "confirmFriend": "Confirm Friend",
-  "viewParty": "View Party",
-  "remote": "Remote",
-  "ready": "Local",
-  "remoteReady": "Remote ✅",
-  "needsFriend": "Friend Invite Sent",
-  "customBoss": "Customize",
-  "actionButtonsDescription": "Simulate your raid party group",
+  "joinParty": "পার্টিতে যোগ দিন",
+  "joinPrivate": "প্রাইভেট পার্টিতে যোগ দিন",
+  "leaveParty": "পার্টি ছাড়ুন",
+  "finishParty": "রেইড শেষ করুন",
+  "copyTrainers": "ট্রেনার কপি করুন",
+  "confirmFriend": "বন্ধু নিশ্চিত করুন",
+  "viewParty": "পার্টি দেখুন",
+  "remote": "রিমোট",
+  "ready": "লোকাল",
+  "remoteReady": "রিমোট ✅",
+  "needsFriend": "ফ্রেন্ড ইনভাইট পাঠানো হয়েছে",
+  "customBoss": "কাস্টমাইজ",
+  "actionButtonsDescription": "আপনার রেইড পার্টি গ্রুপ সিমুলেট করুন",
   "quickSettings": {
-    "title": "Quick Settings"
+    "title": "দ্রুত সেটিংস"
   },
   "summary": {
-    "title": "{{defender}} Raid Simulation",
-    "tab": "Summary",
+    "title": "{{defender}} রেইড সিমুলেশন",
+    "tab": "সারসংক্ষেপ",
     "tabIcon": "poll",
-    "description": "These are your top 6 counters to defeat a {{tier}} {{defender}} raid boss. Click Create RaidParty or Join Raid Party to get help vs. this boss!",
-    "rejoin": "Rejoined in {{rejoinSeconds}}s",
+    "description": "{{tier}} {{defender}} রেইড বসকে হারাতে এগুলো আপনার সেরা ৬টি কাউন্টার। এই বসের বিরুদ্ধে সাহায্য পেতে রেইড পার্টি তৈরি করুন বা রেইড পার্টিতে যোগ দিন-এ ক্লিক করুন!",
+    "rejoin": "{{rejoinSeconds}} সে.-এ আবার যোগ দিয়েছেন",
     "settings": {
-      "suggestPokebox": "Once you get a hang of things, you should tweak your settings to use your Pokebox which you can quickly fill on the alternative tab",
-      "BATTLE_PARTY_LEVEL_20": "Using best level 20 counters. This is a great default setting to get started.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_25": "Using best level 25 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_30": "Using best level 30 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_35": "Using best level 35 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_40": "Using best level 40 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_45": "Using best level 45 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_50": "Using best level 50 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_POKEBOX": "Using your best counters. Don't see what you have here? Add Pokemon in your Pokebox which you can quickly fill on the counters tab"
+      "suggestPokebox": "বিষয়টা রপ্ত হয়ে গেলে, আপনার Pokebox ব্যবহার করতে সেটিংস বদলে নিন, অন্য ট্যাবে যা দ্রুত ভরতে পারেন",
+      "BATTLE_PARTY_LEVEL_20": "লেভেল ২০-এর সেরা কাউন্টার ব্যবহার হচ্ছে। শুরু করার জন্য এটি দারুণ ডিফল্ট সেটিং।  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_25": "লেভেল ২৫-এর সেরা কাউন্টার ব্যবহার হচ্ছে।  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_30": "লেভেল ৩০-এর সেরা কাউন্টার ব্যবহার হচ্ছে।  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_35": "লেভেল ৩৫-এর সেরা কাউন্টার ব্যবহার হচ্ছে।  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_40": "লেভেল ৪০-এর সেরা কাউন্টার ব্যবহার হচ্ছে।  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_45": "লেভেল ৪৫-এর সেরা কাউন্টার ব্যবহার হচ্ছে।  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_50": "লেভেল ৫০-এর সেরা কাউন্টার ব্যবহার হচ্ছে।  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_POKEBOX": "আপনার সেরা কাউন্টার ব্যবহার হচ্ছে। আপনার কাছে যা আছে তা এখানে দেখছেন না? আপনার Pokebox-এ পোকেমন যোগ করুন, কাউন্টার ট্যাবে যা দ্রুত ভরতে পারেন"
     },
-    "emptyPokebox": "Custom results will be here after you add Pokemon to your Pokebox. Try adding pokemon that you have on the 3rd tab."
+    "emptyPokebox": "আপনার Pokebox-এ পোকেমন যোগ করার পর কাস্টম ফলাফল এখানে আসবে। ৩য় ট্যাবে আপনার কাছে থাকা পোকেমন যোগ করে দেখুন।"
   },
   "counters": {
     "settings": {
       "suggestPokebox": "Pokebox কাস্টম রেইড সুপারিশ প্রদান করে"
     },
-    "title": "{{defender}} Counters",
-    "tab": "Counters",
-    "description": "These are your top 6 counters to defeat a {{tier}} {{defender}} raid boss. Add alternative Pokemon to your party below!"
+    "title": "{{defender}} কাউন্টার",
+    "tab": "কাউন্টার",
+    "description": "{{tier}} {{defender}} রেইড বসকে হারাতে এগুলো আপনার সেরা ৬টি কাউন্টার। নিচে আপনার পার্টিতে বিকল্প পোকেমন যোগ করুন!"
   },
   "combatants": {
-    "title": "{{defender}} Raid Party",
-    "tab": "Party",
-    "description": "Pokebattler performed 200 simulations of the raid battle for each possible counter to choose which Pokemon to use. The top 6 were then run in 200 simulations as a party. The following is the combatant details from a typical result."
+    "title": "{{defender}} রেইড পার্টি",
+    "tab": "পার্টি",
+    "description": "কোন পোকেমন ব্যবহার করবেন তা বেছে নিতে Pokebattler প্রতিটি সম্ভাব্য কাউন্টারের জন্য রেইড ব্যাটলের ২০০টি সিমুলেশন চালিয়েছে। তারপর সেরা ৬টিকে পার্টি হিসেবে ২০০টি সিমুলেশনে চালানো হয়েছে। নিচে একটি সাধারণ ফলাফল থেকে লড়াকুদের বিস্তারিত।"
   },
   "joinPartyDialog": {
-    "title": "Join Party",
-    "description": "Enter your friend's party id to see your raid party results",
-    "partyIdPlaceholder": "Pokebattler Raid Party #",
-    "join": "Join",
-    "cancel": "Cancel",
-    "fetch": "Fetch",
+    "title": "পার্টিতে যোগ দিন",
+    "description": "আপনার রেইড পার্টি ফলাফল দেখতে বন্ধুর পার্টি id লিখুন",
+    "partyIdPlaceholder": "Pokebattler রেইড পার্টি #",
+    "join": "যোগ দিন",
+    "cancel": "বাতিল",
+    "fetch": "আনুন",
     "errors": {
-      "pokemonMismatch": "Raid Party {{id}} is for {{raidPartyPokemon}} not {{pokemon}}."
+      "pokemonMismatch": "রেইড পার্টি {{id}} {{raidPartyPokemon}}-এর জন্য, {{pokemon}}-এর নয়।",
+      "notFound": "রেইড পার্টি #{{id}} পাওয়া যায়নি। পার্টি কোড যাচাই করে আবার চেষ্টা করুন।"
     }
   },
   "multiParty": {
@@ -70,39 +71,89 @@
   "raidPartyCard": {
     "title": "{{defender}}",
     "id": "$t(raidBosses:joinParty) #{{id}}",
-    "summary": "{{numReadyPlayers}} out of {{players}} players are ready. {{ownerName}}'s party was created at {{createdAt}}",
-    "emptyPokebox": "Empty Pokebox, Using Defaults",
-    "egg": "Egg"
+    "summary": "{{players}} জন খেলোয়াড়ের মধ্যে {{numReadyPlayers}} জন প্রস্তুত। {{ownerName}}-এর পার্টি তৈরি হয়েছিল {{createdAt}}-এ",
+    "emptyPokebox": "Pokebox খালি, ডিফল্ট ব্যবহার হচ্ছে",
+    "egg": "ডিম",
+    "maxComposition": {
+      "DPS": "{{num}} আক্রমণ",
+      "TANK": "{{num}} শিল্ড",
+      "HEALER": "{{num}} হিল"
+    }
   },
   "raidPartyPlayer": {
     "title": "{{name}}",
     "id": "#{{id}}",
-    "addFriendCode": "Add Friend Code",
-    "userLevel": "Level {{level}}"
+    "addFriendCode": "ফ্রেন্ড কোড যোগ করুন",
+    "userLevel": "লেভেল {{level}}"
   },
   "errors": {
-    "failed": "Failed to get raid bosses!",
-    "party": "Failed to find optimal party",
-    "rankings": "Failed to retrieve attacker rankings"
+    "failed": "রেইড বস আনা যায়নি!",
+    "party": "সেরা পার্টি খুঁজে পাওয়া যায়নি",
+    "rankings": "আক্রমণকারী র‍্যাঙ্কিং আনা যায়নি"
   },
   "chips": {
     "estimator": "Players Needed",
-    "power": "Group Damage",
-    "deaths": "Pokemon Faints",
-    "tdo": "Damage Dealt",
-    "win": "Chance To Win",
-    "time": "Combat Time"
+    "power": "দলের ক্ষতি",
+    "deaths": "পোকেমন অজ্ঞান",
+    "tdo": "দেওয়া ক্ষতি",
+    "win": "জেতার সম্ভাবনা",
+    "time": "লড়াইয়ের সময়"
   },
   "breakingNews": {
-    "from": "From",
-    "until": "Until",
-    "localTime": "Local Time"
+    "from": "থেকে",
+    "until": "পর্যন্ত",
+    "localTime": "স্থানীয় সময়"
   },
-  "autocomplete": "Choose Custom Raid Boss",
+  "autocomplete": "কাস্টম রেইড বস বেছে নিন",
   "advice": {
     "colImprove": "Δ",
     "colLevel": "Lv",
     "colXl": "XL",
-    "vs": "vs."
+    "vs": "vs.",
+    "analyzeCta": "বর্তমান রেইড বিশ্লেষণ করুন",
+    "analyzeHint": "বর্তমান {{count}}টি রেইডের সবগুলোর বিরুদ্ধে আপনার Pokébox যাচাই করুন।",
+    "analyzing": "আপনার Pokébox বিশ্লেষণ হচ্ছে…",
+    "apply": "প্রয়োগ করুন",
+    "biggestTop6": "সেরা ৬ পোকেমনে সবচেয়ে বড় উন্নতি: {{pct}}% Estimator",
+    "budgetHint": "এই বাজেট দিয়ে পরামর্শ আবার হিসাব হয়।",
+    "budgetTitle": "পাওয়ার আপের জন্য হাতে থাকা সম্পদ",
+    "candy": "ক্যান্ডি",
+    "colCandy": "ক্যান্ডি",
+    "colDust": "ডাস্ট",
+    "colEstimator": "Est",
+    "colNow": "এখন",
+    "current": "বর্তমান",
+    "detailError": "এই পোকেমনের পাওয়ার আপ পরামর্শ লোড করা যায়নি।",
+    "detailFootnote2": "লক্ষ্য লেভেল বাছতে কোনো সারিতে ট্যাপ করুন, তারপর প্রয়োগ করুন। Δ = বর্তমানের তুলনায় estimator পরিবর্তন; খরচ ক্রমযোজিত।",
+    "detailNone": "কোনো পাওয়ার আপ ধাপ নেই।",
+    "detailTitle": "পাওয়ার আপ পরামর্শ",
+    "excludeFuture": "ভবিষ্যতের রেইড বাদ দিন",
+    "filterHint": "বর্তমান রেইড ও আমার পোকেমন ট্যাবে প্রযোজ্য।",
+    "filterTitle": "রেইড ফিল্টার করুন",
+    "ifMaxed": "পাওয়ার আপে",
+    "ifPoweredUp": "পাওয়ার আপ করলে",
+    "noBox": "নিজের জন্য পরামর্শ পেতে আপনার Pokébox-এ পোকেমন যোগ করুন।",
+    "noRaids": "এই মুহূর্তে পরামর্শ দেওয়ার মতো কোনো রেইড নেই।",
+    "none": "এই বসের জন্য আপনার Pokébox-এ কাজের কোনো কাউন্টার নেই।",
+    "perMonHint": "বর্তমান কতটি রেইডে সেরা কাউন্টার, সেই অনুযায়ী আপনার পোকেমনের ক্রম। অবস্থান + পাওয়ার আপ দেখতে ট্যাপ করুন।",
+    "processing": "পাওয়ার আপ উন্নতি প্রক্রিয়া হচ্ছে {{done}}/{{total}}…",
+    "progress": "{{total}}টির মধ্যে {{done}}টি রেইড বিশ্লেষণ হচ্ছে…",
+    "progressImprove": "পাওয়ার আপ উন্নতি হিসাব হচ্ছে {{done}}/{{total}}…",
+    "rankN": "র‍্যাঙ্ক #{{n}}",
+    "stardust": "স্টারডাস্ট",
+    "tabPerBoss": "বর্তমান রেইড",
+    "tabPerMon": "আমার পোকেমন",
+    "tabPickBoss": "বিশ্লেষণ",
+    "title": "রেইড পরামর্শ",
+    "topFor": "{{total}}টির মধ্যে {{n}}টি রেইডে সেরা কাউন্টার",
+    "xlCandy": "XL ক্যান্ডি"
+  },
+  "roleBadge": {
+    "ATTACK": "আক্রমণকারী",
+    "DPS": "আক্রমণকারী",
+    "TANK": "শিল্ডার",
+    "SHIELD": "শিল্ডার",
+    "HEAL": "হিলার",
+    "HEALER": "হিলার"
   }
 }

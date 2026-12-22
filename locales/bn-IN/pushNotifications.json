@@ -1,14 +1,14 @@
 {
   "CREATE_PARTY": {
-    "title": "{{attackerName}} Created {{tier}} {{defender}}",
-    "subtitle": "Raid Party #{{raidPartyId}}",
+    "title": "{{attackerName}} {{tier}} {{defender}} তৈরি করেছেন",
+    "subtitle": "রেইড পার্টি #{{raidPartyId}}",
     "line1": "$t(pushNotifications:defaultBody.line1)",
     "line2": "$t(pushNotifications:defaultBody.line2)",
     "line3": "$t(pushNotifications:defaultBody.line3)",
     "line4": "$t(pushNotifications:defaultBody.line4)"
   },
   "ADD_USER": {
-    "title": "{{attackerName}} Joined {{defender}} Raid",
+    "title": "{{attackerName}} {{defender}} রেইডে যোগ দিয়েছেন",
     "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
     "line1": "$t(pushNotifications:defaultBody.line1)",
     "line2": "$t(pushNotifications:defaultBody.line2)",
@@ -16,7 +16,7 @@
     "line4": "$t(pushNotifications:defaultBody.line4)"
   },
   "REMOVE_USER": {
-    "title": "{{attackerName}} Left {{defender}} Raid",
+    "title": "{{attackerName}} {{defender}} রেইড ছেড়ে গেছেন",
     "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
     "line1": "$t(pushNotifications:defaultBody.line1)",
     "line2": "$t(pushNotifications:defaultBody.line2)",
@@ -24,7 +24,7 @@
     "line4": "$t(pushNotifications:defaultBody.line4)"
   },
   "UPDATE_USER": {
-    "title": "{{defender}} Raid Party Update",
+    "title": "{{defender}} রেইড পার্টি আপডেট",
     "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
     "line1": "$t(pushNotifications:defaultBody.line1)",
     "line2": "$t(pushNotifications:defaultBody.line2)",
@@ -32,7 +32,7 @@
     "line4": "$t(pushNotifications:defaultBody.line4)"
   },
   "UPDATE_PARTY": {
-    "title": "{{defender}} Raid Party Update",
+    "title": "{{defender}} রেইড পার্টি আপডেট",
     "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
     "line1": "$t(pushNotifications:defaultBody.line1)",
     "line2": "$t(pushNotifications:defaultBody.line2)",
@@ -40,7 +40,7 @@
     "line4": "$t(pushNotifications:defaultBody.line4)"
   },
   "UPDATE_PRIVACY": {
-    "title": "{{defender}} Raid Party Global",
+    "title": "{{defender}} রেইড পার্টি গ্লোবাল",
     "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
     "line1": "$t(pushNotifications:defaultBody.line1)",
     "line2": "$t(pushNotifications:defaultBody.line2)",
@@ -48,8 +48,8 @@
     "line4": "$t(pushNotifications:defaultBody.line4)"
   },
   "RAID_STARTING": {
-    "title": "{{defender}} Raid Starting In {{timeUntilRaidSeconds}} Seconds",
-    "subtitle": "Look for the invite in game",
+    "title": "{{defender}} রেইড শুরু হবে {{timeUntilRaidSeconds}} সেকেন্ডে",
+    "subtitle": "গেমে আমন্ত্রণ দেখুন",
     "line1": "$t(pushNotifications:defaultBody.line1)",
     "line2": "$t(pushNotifications:defaultBody.line2)",
     "line3": "$t(pushNotifications:defaultBody.line3)",
@@ -57,42 +57,42 @@
   },
   "RAID_STARTING_NOW": {
     "title": "রেইড এখন শুরু হচ্ছে!",
-    "subtitle": "Look for the invite in game",
+    "subtitle": "গেমে আমন্ত্রণ দেখুন",
     "line1": "",
     "line2": "",
     "line3": "",
     "line4": ""
   },
   "RAID_INVITING_NOW": {
-    "title": "Send Raid Invites Now!",
+    "title": "এখনই রেইড আমন্ত্রণ পাঠান!",
     "subtitle": "",
-    "line1": "First copy trainer names with the Copy Trainers Button in the Pokebattler Raid Party App",
-    "line2": "Then in Pokemon Go, join the raid, click invite friends, paste the trainer names",
+    "line1": "প্রথমে Pokebattler রেইড পার্টি অ্যাপের 'ট্রেনার কপি করুন' বোতাম দিয়ে ট্রেনারদের নাম কপি করুন",
+    "line2": "তারপর পোকেমন গো-তে রেইডে যোগ দিন, 'বন্ধুদের আমন্ত্রণ' ক্লিক করুন, ট্রেনারদের নাম পেস্ট করুন",
     "line3": "",
     "line4": ""
   },
   "RAID_DONE": {
-    "title": "{{defender}} Raid Complete",
+    "title": "{{defender}} রেইড সম্পন্ন",
     "subtitle": "",
-    "line1": "Thanks for raiding with Pokebattler Raid Party",
+    "line1": "Pokebattler রেইড পার্টি দিয়ে রেইড করার জন্য ধন্যবাদ",
     "line2": "",
     "line3": "",
     "line4": ""
   },
   "KICKED_USER": {
-    "title": "You have been kicked from the {{defender}} raid",
-    "subtitle": "The host has removed you.",
-    "line1": "Hosts can remove you for a variety of reasons. The most common are:",
-    "line2": "1. You have not sent the friend invite to the host",
-    "line3": "2. Trainer name or level does not match your settings",
-    "line4": "3. The boss is too difficult for someone of your level"
+    "title": "আপনাকে {{defender}} রেইড থেকে বের করে দেওয়া হয়েছে",
+    "subtitle": "হোস্ট আপনাকে সরিয়ে দিয়েছেন।",
+    "line1": "হোস্ট নানা কারণে আপনাকে সরাতে পারেন। সবচেয়ে সাধারণ কারণগুলো:",
+    "line2": "১. আপনি হোস্টকে ফ্রেন্ড ইনভাইট পাঠাননি",
+    "line3": "২. ট্রেনারের নাম বা লেভেল আপনার সেটিংসের সঙ্গে মেলে না",
+    "line4": "৩. আপনার লেভেলের কারও জন্য বসটি খুব কঠিন"
   },
   "defaultBody": {
     "subtitle": "{{tier}} {{defender}} #{{raidPartyId}}",
     "line1": "{{numAttackers}} জনের মধ্যে {{numReadyAttackers}} জন প্রস্তুত",
-    "line2": "{{winPercent}}% Chance to Win",
-    "line3": "{{powerPercent}}% Group Damage",
-    "line4": "{{estimator}} Players Needed"
+    "line2": "জেতার সম্ভাবনা {{winPercent}}%",
+    "line3": "দলের ক্ষতি {{powerPercent}}%",
+    "line4": "{{estimator}} জন খেলোয়াড় প্রয়োজন"
   },
   "discordLine": "#{{discordChannel}} - {{discordServerName}}",
   "globalRaidNetwork": {
@@ -100,24 +100,24 @@
     "username": "Pokebattler Raid Network",
     "title": "{{discordFlag}}**{{defender}}** - {{tier}} ({{discordLanguage}})",
     "titleUnknownLanguage": "{{discordFlag}}**{{defender}}** - {{tier}}",
-    "description": "{{remoteSlotsEmoji}} slots open - {{hostName}} ({{hostKarma}}:+1:)\n\n>>> 1-Click Join using the [Pokebattler Raid Party App](https://www.pokebattler.com/raidParty/{{raidPartyId}}/join) or by permanently joining the Discord server.\n",
-    "descriptionNonDiscord": "{{remoteSlotsEmoji}} slots open - {{hostName}} ({{hostKarma}}:+1:)\n",
+    "description": "{{remoteSlotsEmoji}}টি স্লট খালি - {{hostName}} ({{hostKarma}}:+1:)\n\n>>> [Pokebattler রেইড পার্টি অ্যাপ](https://www.pokebattler.com/raidParty/{{raidPartyId}}/join) দিয়ে অথবা স্থায়ীভাবে Discord সার্ভারে যোগ দিয়ে ১ ক্লিকে যোগ দিন।\n",
+    "descriptionNonDiscord": "{{remoteSlotsEmoji}}টি স্লট খালি - {{hostName}} ({{hostKarma}}:+1:)\n",
     "url": "https://www.pokebattler.com/raidParty/{{raidPartyId}}",
     "field1": {
-      "name": "Join Discord Server",
+      "name": "Discord সার্ভারে যোগ দিন",
       "value": "[{{discordGuildName}}]({{discordGuildInviteUrl}})"
     },
     "field2": {
-      "name": "Discord Raid Link",
-      "value": "[via {{botName}}](https://discord.com/channels/{{discordGuildId}}/{{discordChannelId}}/{{discordMessageId}})"
+      "name": "Discord রেইড লিঙ্ক",
+      "value": "[{{botName}}-এর মাধ্যমে](https://discord.com/channels/{{discordGuildId}}/{{discordChannelId}}/{{discordMessageId}})"
     },
     "field3": {
-      "name": "1-Click Join",
-      "value": "[via Pokebattler Raid Network](https://www.pokebattler.com/raidParty/{{raidPartyId}}/join)"
+      "name": "১ ক্লিকে যোগ দিন",
+      "value": "[Pokebattler Raid Network-এর মাধ্যমে](https://www.pokebattler.com/raidParty/{{raidPartyId}}/join)"
     },
     "field1NonDiscord": {
-      "name": "Only available in app",
-      "value": "[Pokebattler Raid Party App](https://www.pokebattler.com/raidParty/{{raidPartyId}}/join)"
+      "name": "শুধু অ্যাপে পাওয়া যায়",
+      "value": "[Pokebattler রেইড পার্টি অ্যাপ](https://www.pokebattler.com/raidParty/{{raidPartyId}}/join)"
     },
     "thumbnail": "{{pokemonIcon}}",
     "author": {
@@ -125,9 +125,22 @@
       "icon_url": "{{botIcon}}"
     },
     "appAuthor": {
-      "name": "Pokebattler Raid Party App",
+      "name": "Pokebattler রেইড পার্টি অ্যাপ",
       "icon_url": "https://static.pokebattler.com/images/pokebattler_raid_party_logo.png"
     },
-    "footer": "{{numAttackers}} Players - $t(pushNotifications:defaultBody.line2) - $t(pushNotifications:defaultBody.line3) - $t(pushNotifications:defaultBody.line4)"
+    "footer": "{{numAttackers}} জন খেলোয়াড় - $t(pushNotifications:defaultBody.line2) - $t(pushNotifications:defaultBody.line3) - $t(pushNotifications:defaultBody.line4)"
+  },
+  "actions": {
+    "start": "শুরু",
+    "open": "খুলুন",
+    "ready": "আমি প্রস্তুত",
+    "goodHost": "ভালো হোস্ট",
+    "badHost": "খারাপ হোস্ট",
+    "upvoteAll": "সবাইকে আপভোট দিন",
+    "ratePlayers": "খেলোয়াড়দের রেট দিন"
+  },
+  "actionFailed": {
+    "title": "কাজটি সম্পন্ন হয়নি",
+    "body": "রেইড পার্টি #{{raidPartyId}} খুলতে ট্যাপ করুন এবং আবার চেষ্টা করুন।"
   }
 }

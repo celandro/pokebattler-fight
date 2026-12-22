@@ -1,363 +1,367 @@
 {
-  "title": "Log in to Pokebattler",
+  "title": "Pokebattler-এ লগ ইন করুন",
   "meta": {
-    "description": "Pokebattler stores your Pokemon Go Pokemon in its Pokedex for fast raid counters and more!"
+    "description": "দ্রুত রেইড কাউন্টার ও আরও অনেক কিছুর জন্য Pokebattler আপনার পোকেমন গো পোকেমন তার Pokedex-এ সংরক্ষণ করে!"
   },
-  "description": "Create a free account to access your Pokebox and get free personalized counters!",
-  "explanation": "Pokebattler does not and can not log in to your Pokemon Go account. We do not connect to Niantic servers in any way. Pokebattler only uses this login to know who you are across all your devices. You can login on your phone or tablet or computer and see all the Pokemon that you have entered into our site. We do not share your information or use it for marketing purposes or any other way.",
-  "privacy": "For more information, see our privacy policy",
-  "loading": "Fetching Pokebattler Data",
-  "user": "User",
+  "description": "আপনার Pokebox ব্যবহার করতে ও বিনামূল্যে ব্যক্তিগত কাউন্টার পেতে একটি ফ্রি অ্যাকাউন্ট খুলুন!",
+  "explanation": "Pokebattler আপনার পোকেমন গো অ্যাকাউন্টে লগ ইন করে না এবং করতে পারেও না। আমরা কোনোভাবেই Niantic সার্ভারে সংযোগ করি না। Pokebattler এই লগইন শুধু আপনার সব ডিভাইসে আপনাকে চিনতে ব্যবহার করে। আপনি ফোন, ট্যাবলেট বা কম্পিউটারে লগইন করে আমাদের সাইটে যোগ করা সব পোকেমন দেখতে পারেন। আমরা আপনার তথ্য শেয়ার করি না, মার্কেটিং বা অন্য কোনো কাজেও ব্যবহার করি না।",
+  "privacy": "আরও তথ্যের জন্য আমাদের গোপনীয়তা নীতি দেখুন",
+  "loading": "Pokebattler ডেটা আনা হচ্ছে",
+  "user": "ব্যবহারকারী",
   "defaultName": "$t(user:user) #{{userId}}",
   "login": {
-    "connect": "Connect Your Account",
-    "autoCreate": "Authenticating will automatically create your Pokebattler account and log you in",
-    "google": "Sign in with Google",
-    "facebook": "Continue with Facebook",
-    "discord": "Log in with Discord",
-    "patreon": "Log in with Patreon",
-    "patreonDescription": "Pokebattler now supports direct Stripe subscriptions! We highly encourage current Patreon subscribers to migrate to the new subscription plans. Users from countries that Stripe does not support such as Brazil and Mexico as well as users who want to pay through Paypal should continue to use Patreon.",
-    "device": "Skip",
-    "loginReason": "Log in to enable cross device and platform functionality for your account on the Pokebattler.com website and with third party apps such as discord bots",
-    "emailReason": "Pokebattler uses your email address for account linking and customer support purposes only.",
+    "connect": "আপনার অ্যাকাউন্ট যুক্ত করুন",
+    "autoCreate": "যাচাইকরণ করলে আপনার Pokebattler অ্যাকাউন্ট স্বয়ংক্রিয়ভাবে তৈরি হবে এবং আপনি লগ ইন হয়ে যাবেন",
+    "google": "Google দিয়ে সাইন ইন করুন",
+    "facebook": "Facebook দিয়ে চালিয়ে যান",
+    "discord": "Discord দিয়ে লগ ইন করুন",
+    "patreon": "Patreon দিয়ে লগ ইন করুন",
+    "patreonDescription": "Pokebattler এখন সরাসরি Stripe সাবস্ক্রিপশন সমর্থন করে! বর্তমান Patreon সাবস্ক্রাইবারদের আমরা নতুন সাবস্ক্রিপশন প্ল্যানে চলে আসতে জোরালোভাবে উৎসাহ দিচ্ছি। Brazil ও Mexico-র মতো যেসব দেশ Stripe সমর্থন করে না সেখানকার ব্যবহারকারী এবং যাঁরা Paypal দিয়ে দিতে চান, তাঁরা Patreon ব্যবহার চালিয়ে যান।",
+    "device": "এড়িয়ে যান",
+    "loginReason": "Pokebattler.com ওয়েবসাইটে এবং discord বটের মতো তৃতীয় পক্ষের অ্যাপে আপনার অ্যাকাউন্টের ক্রস-ডিভাইস ও প্ল্যাটফর্ম সুবিধা চালু করতে লগ ইন করুন",
+    "emailReason": "Pokebattler আপনার ইমেল ঠিকানা শুধু অ্যাকাউন্ট লিঙ্কিং ও গ্রাহক সহায়তার কাজে ব্যবহার করে।",
     "success": {
-      "title": "Logged in Successfully",
-      "fromApi": "$t(login.success.title)! Please wait a moment to continue."
-    }
+      "title": "সফলভাবে লগ ইন হয়েছে",
+      "fromApi": "$t(login.success.title)! চালিয়ে যেতে একটু অপেক্ষা করুন।"
+    },
+    "appleUnknownError": "Apple সাইন ইন সম্পন্ন করা যায়নি। Settings-এ আপনার Apple ID দিয়ে iCloud-এ সাইন ইন আছেন কিনা নিশ্চিত করে আবার চেষ্টা করুন।",
+    "incomplete": "লগইন শেষ হয়নি। লগইন বোতামে ট্যাপ করে আবার চেষ্টা করুন।"
   },
   "link": {
-    "shortTitle": "Connect Accounts",
-    "title": "Connect Your Social Logins",
-    "description": "You can link your Pokebattler account with multiple login methods. When you perform this action, the account you attempt to link to will be merged into the current account. Make sure you are logged in with the account you wish to keep!",
-    "google": "Connect Google Account",
-    "facebook": "Connect Facebook Account",
-    "discord": "Connect Discord Account",
-    "patreon": "Connect Patreon Account",
-    "allLinked": "Wow! You have linked all your accounts. Congratulations on becoming a Pokebattler Account Master!",
+    "shortTitle": "অ্যাকাউন্ট যুক্ত করুন",
+    "title": "আপনার সোশ্যাল লগইনগুলো যুক্ত করুন",
+    "description": "আপনার Pokebattler অ্যাকাউন্টে একাধিক লগইন পদ্ধতি যুক্ত করতে পারেন। এটি করলে যে অ্যাকাউন্টটি যুক্ত করতে চাইছেন তা বর্তমান অ্যাকাউন্টে মিশে যাবে। যে অ্যাকাউন্টটি রাখতে চান সেটি দিয়েই লগ ইন আছেন কিনা নিশ্চিত করুন!",
+    "google": "Google অ্যাকাউন্ট যুক্ত করুন",
+    "facebook": "Facebook অ্যাকাউন্ট যুক্ত করুন",
+    "discord": "Discord অ্যাকাউন্ট যুক্ত করুন",
+    "patreon": "Patreon অ্যাকাউন্ট যুক্ত করুন",
+    "allLinked": "বাহ! আপনি আপনার সব অ্যাকাউন্ট যুক্ত করে ফেলেছেন। Pokebattler অ্যাকাউন্ট মাস্টার হওয়ার জন্য অভিনন্দন!",
     "success": {
-      "title": "Account Linked Successfully"
+      "title": "অ্যাকাউন্ট সফলভাবে যুক্ত হয়েছে"
     }
   },
   "settings": {
-    "showListImages": "Show Images"
+    "showListImages": "ছবি দেখান"
   },
   "details": {
-    "welcome": "Welcome",
-    "description": "Your trainer information below will be used to customize the site and will be displayed to other users."
+    "welcome": "স্বাগতম",
+    "description": "নিচের আপনার ট্রেনার তথ্য সাইটটি কাস্টমাইজ করতে ব্যবহার করা হবে এবং অন্য ব্যবহারকারীদের দেখানো হবে।"
   },
   "raidParty": {
-    "title": "Raid Party Settings",
-    "description": "Settings for the Pokebattler Raid Party App."
+    "title": "রেইড পার্টি সেটিংস",
+    "description": "Pokebattler রেইড পার্টি অ্যাপের সেটিংস।"
   },
   "loggedIn": {
-    "title": "Public Profile",
-    "description": "You have successfully logged in. Fill out your trainer information below, then click on the Pokebox to add your Pokemon for custom results. Then create Battle Parties for use for custom raid results.",
+    "title": "পাবলিক প্রোফাইল",
+    "description": "আপনি সফলভাবে লগ ইন করেছেন। নিচে আপনার ট্রেনার তথ্য পূরণ করুন, তারপর কাস্টম ফলাফলের জন্য Pokebox-এ ক্লিক করে আপনার পোকেমন যোগ করুন। এরপর কাস্টম রেইড ফলাফলে ব্যবহারের জন্য ব্যাটল পার্টি তৈরি করুন।",
     "meta": {
-      "description": "Store your Pokemon Go User Info and Pokemon."
+      "description": "আপনার পোকেমন গো ব্যবহারকারী তথ্য ও পোকেমন সংরক্ষণ করুন।"
     },
-    "profileButton": "Your Profile",
+    "profileButton": "আপনার প্রোফাইল",
     "discordLink": {
-      "instructions": "To link your discord account, log out and log back in using the discord login option and the email address tied to this account.",
-      "linkAccounts": "Link your Discord account to this Pokebattler account to enable the Pokebattler Raid Network",
-      "error": "Having issues linking? Email admin@pokebattler.com both of your Pokebattler user ids."
+      "instructions": "আপনার discord অ্যাকাউন্ট যুক্ত করতে লগ আউট করুন এবং discord লগইন অপশন ও এই অ্যাকাউন্টের সঙ্গে যুক্ত ইমেল ঠিকানা দিয়ে আবার লগ ইন করুন।",
+      "linkAccounts": "Pokebattler Raid Network চালু করতে আপনার Discord অ্যাকাউন্ট এই Pokebattler অ্যাকাউন্টের সঙ্গে যুক্ত করুন",
+      "error": "যুক্ত করতে সমস্যা হচ্ছে? আপনার দুটি Pokebattler ব্যবহারকারী id-ই admin@pokebattler.com-এ ইমেল করুন।"
     }
   },
   "logout": {
-    "title": "Logged out",
+    "title": "লগ আউট হয়েছে",
     "meta": {
-      "description": "You have successfully logged out of Pokebattler."
+      "description": "আপনি সফলভাবে Pokebattler থেকে লগ আউট করেছেন।"
     },
-    "description": "You have been successfully logged out. Come back later on any device and your Pokebox will be there waiting for you!",
-    "back": "Back to login",
-    "connectAccount": "Connect Account",
-    "button": "Logout"
+    "description": "আপনি সফলভাবে লগ আউট হয়েছেন। পরে যেকোনো ডিভাইস থেকে ফিরে আসুন, আপনার Pokebox আপনার অপেক্ষায় থাকবে!",
+    "back": "লগইনে ফিরুন",
+    "connectAccount": "অ্যাকাউন্ট যুক্ত করুন",
+    "button": "লগ আউট"
   },
   "delete": {
-    "title": "Remove your Pokebattler account",
-    "privacy": "Pokebattler protects your privacy. The only personal data collected for your account is your email address. We only use the email address for account support and linking accounts, never for spam emails. ",
-    "description": "Not using your account and never coming back? You can delete your account from the Pokebattler servers. This will NOT affect your actual Pokemon Go account because we aren't Niantic",
-    "confirmation": "Account removal is permanent and can not be undone! Are you sure?",
-    "success": "Your account has been successfully deleted. You can recreate an empty account by logging back in again.",
-    "back": "Back to Pokebattler",
-    "button": "Delete Account"
+    "title": "আপনার Pokebattler অ্যাকাউন্ট সরান",
+    "privacy": "Pokebattler আপনার গোপনীয়তা রক্ষা করে। আপনার অ্যাকাউন্টের জন্য সংগ্রহ করা একমাত্র ব্যক্তিগত তথ্য হলো আপনার ইমেল ঠিকানা। আমরা ইমেল ঠিকানা শুধু অ্যাকাউন্ট সহায়তা ও অ্যাকাউন্ট লিঙ্কিংয়ের জন্য ব্যবহার করি, কখনো স্প্যাম ইমেলের জন্য নয়। ",
+    "description": "অ্যাকাউন্টটি ব্যবহার করছেন না এবং আর ফিরবেন না? আপনি Pokebattler সার্ভার থেকে আপনার অ্যাকাউন্ট মুছে ফেলতে পারেন। এতে আপনার আসল পোকেমন গো অ্যাকাউন্টে কোনো প্রভাব পড়বে না, কারণ আমরা Niantic নই",
+    "confirmation": "অ্যাকাউন্ট সরানো স্থায়ী এবং তা ফেরানো যায় না! আপনি কি নিশ্চিত?",
+    "success": "আপনার অ্যাকাউন্ট সফলভাবে মুছে ফেলা হয়েছে। আবার লগ ইন করে আপনি একটি খালি অ্যাকাউন্ট তৈরি করতে পারেন।",
+    "back": "Pokebattler-এ ফিরুন",
+    "button": "অ্যাকাউন্ট মুছুন"
   },
   "subscribed": {
-    "title": "Thank You For Your Support",
+    "title": "আপনার সহায়তার জন্য ধন্যবাদ",
     "meta": {
-      "description": "Pokebattler is made free to use for all through the generous subscriptions of people just like you! Your subscription disables advertisements and unlocks powerful features to help you beat that raid boss or your friends in pvp!"
+      "description": "আপনার মতো মানুষদের উদার সাবস্ক্রিপশনের কল্যাণেই Pokebattler সবার জন্য বিনামূল্যে! আপনার সাবস্ক্রিপশন বিজ্ঞাপন বন্ধ করে এবং সেই রেইড বস বা pvp-তে আপনার বন্ধুদের হারাতে সাহায্য করার শক্তিশালী ফিচার আনলক করে!"
     },
-    "patreon": "Patreon subscribers are encouraged to switch to the Stripe based options below for lower prices and better support.  You may email admin@pokebattler.com to receive a coupon applied to your subscription when you switch. Coupon amount will be based on your remaining Patreon subscription. Users in countries Stripe does not support such as Brazil and Mexico as well as users who wish to pay using Paypal should continue using Patreon.",
-    "chooseProduct": "Change Your Subscription",
-    "currentSubscription": "Current Subscription Information",
-    "choosePlan": "Choose Your Plan",
-    "purchase": "Update Your Duration",
-    "currentPlan": "Current Plan",
-    "chargeAmount": "You will be immediately charged a prorated amount of ${{chargeAmount}} immediately. The full amount will be charged at the beginning of each billing cycle.",
+    "patreon": "কম দাম ও ভালো সহায়তার জন্য Patreon সাবস্ক্রাইবারদের নিচের Stripe-ভিত্তিক অপশনে বদলাতে উৎসাহ দেওয়া হচ্ছে।  বদলানোর সময় আপনার সাবস্ক্রিপশনে প্রয়োগ করা একটি কুপন পেতে admin@pokebattler.com-এ ইমেল করতে পারেন। কুপনের পরিমাণ আপনার বাকি থাকা Patreon সাবস্ক্রিপশনের ওপর নির্ভর করবে। Brazil ও Mexico-র মতো যেসব দেশ Stripe সমর্থন করে না সেখানকার ব্যবহারকারী এবং যাঁরা Paypal দিয়ে দিতে চান, তাঁরা Patreon ব্যবহার চালিয়ে যান।",
+    "chooseProduct": "আপনার সাবস্ক্রিপশন বদলান",
+    "currentSubscription": "বর্তমান সাবস্ক্রিপশনের তথ্য",
+    "choosePlan": "আপনার প্ল্যান বেছে নিন",
+    "purchase": "আপনার মেয়াদ আপডেট করুন",
+    "currentPlan": "বর্তমান প্ল্যান",
+    "chargeAmount": "আপনার থেকে অবিলম্বে ${{chargeAmount}} আনুপাতিক অর্থ অবিলম্বে কেটে নেওয়া হবে। প্রতিটি বিলিং চক্রের শুরুতে পুরো অর্থ কাটা হবে।",
     "duringTrial": {
-      "button": "Change Subscription",
-      "description": "During your trial, you may change your subscription freely"
+      "button": "সাবস্ক্রিপশন বদলান",
+      "description": "ট্রায়াল চলাকালে আপনি ইচ্ছামতো সাবস্ক্রিপশন বদলাতে পারেন"
     },
     "upgradeSubscription": {
-      "button": "Upgrade Subscription",
-      "description": "Upgrade your subscription immediately."
+      "button": "সাবস্ক্রিপশন আপগ্রেড করুন",
+      "description": "এখনই আপনার সাবস্ক্রিপশন আপগ্রেড করুন।"
     },
     "downgradeSubscription": {
-      "button": "Downgrade Subscription",
-      "description": "Downgrade your subscription at the end of your current subscription."
+      "button": "সাবস্ক্রিপশন ডাউনগ্রেড করুন",
+      "description": "বর্তমান সাবস্ক্রিপশনের শেষে আপনার সাবস্ক্রিপশন ডাউনগ্রেড করুন।"
     },
     "changeCreditCard": {
-      "title": "Change Your Payment Information",
-      "button": "Update Information"
+      "title": "আপনার পেমেন্টের তথ্য বদলান",
+      "button": "তথ্য আপডেট করুন"
     }
   },
   "subscription": {
-    "title": "Subscribe to Pokebattler",
+    "title": "Pokebattler সাবস্ক্রাইব করুন",
     "meta": {
-      "description": "Pokebattler is made free to use for all through the generous subscriptions of people just like you! Subscribing disables advertisements and unlocks powerful features to help you beat that raid boss or your friends in pvp!",
+      "description": "আপনার মতো মানুষদের উদার সাবস্ক্রিপশনের কল্যাণেই Pokebattler সবার জন্য বিনামূল্যে! সাবস্ক্রাইব করলে বিজ্ঞাপন বন্ধ হয় এবং সেই রেইড বস বা pvp-তে আপনার বন্ধুদের হারাতে সাহায্য করার শক্তিশালী ফিচার আনলক হয়!",
       "image": "https://static.pokebattler.com/images/og_user_subscription.png"
     },
     "app": {
-      "description": "Pokebattler subscriptions are connected to your account and provide enhanced functionality and more detailed analytics across all your devices, app, mobile web and desktop.",
-      "allDevices": "Features",
-      "desktopOnly": "Desktop Only Features",
+      "description": "Pokebattler সাবস্ক্রিপশন আপনার অ্যাকাউন্টের সঙ্গে যুক্ত এবং অ্যাপ, মোবাইল ওয়েব ও ডেস্কটপসহ আপনার সব ডিভাইসে বাড়তি সুবিধা ও আরও বিস্তারিত বিশ্লেষণ দেয়।",
+      "allDevices": "ফিচার",
+      "desktopOnly": "শুধু ডেস্কটপের ফিচার",
       "support": {
-        "description": "Having problems with your subscription?  Pokebattler subscriptions are connected to the account you were logged in with at purchase time. Contact support with your old and new Pokebattler ids to merge your accounts",
-        "restorePurchases": "Restore Purchases",
-        "contactSupport": "Contact Support"
+        "description": "সাবস্ক্রিপশনে সমস্যা হচ্ছে?  কেনার সময় যে অ্যাকাউন্টে লগ ইন ছিলেন, Pokebattler সাবস্ক্রিপশন সেটির সঙ্গেই যুক্ত থাকে। অ্যাকাউন্ট একত্র করতে আপনার পুরোনো ও নতুন Pokebattler id-সহ সাপোর্টে যোগাযোগ করুন",
+        "restorePurchases": "কেনাকাটা পুনরুদ্ধার করুন",
+        "contactSupport": "সাপোর্টে যোগাযোগ করুন"
       },
       "restore": {
-        "begin": "Reprocessing transactions",
-        "complete": "Reprocessing complete",
-        "noneFound": "No prior purchases on this Apple Id"
+        "begin": "লেনদেন পুনরায় প্রক্রিয়া করা হচ্ছে",
+        "complete": "পুনরায় প্রক্রিয়াকরণ সম্পন্ন",
+        "noneFound": "এই Apple Id-তে আগের কোনো কেনাকাটা নেই"
       },
-      "freeTrial": "Your account will be charged after the free trial period ends. You may cancel your subscription before the free trial ends to avoid any charges."
+      "freeTrial": "ফ্রি ট্রায়াল শেষ হওয়ার পর আপনার অ্যাকাউন্ট থেকে অর্থ কাটা হবে। কোনো চার্জ এড়াতে ফ্রি ট্রায়াল শেষ হওয়ার আগেই সাবস্ক্রিপশন বাতিল করতে পারেন।"
     },
-    "paymentRequest": "One Click Subscribe",
-    "paymentRequestDescription": "One Click Subscribe is supported on most mobile devices. You can also choose to enter in your information below instead",
-    "currentProduct": "Current Benefits",
-    "chooseProduct": "Choose Your Plan",
-    "choosePlan": "Choose Your Duration",
-    "purchase": "Start Your Free Trial!",
-    "creditCard": "Enter your credit card information",
-    "paymentType": "Payment Type",
-    "name": "First and Last Name",
-    "email": "Email",
-    "line1": "Address Line 1",
-    "line2": "Address Line 2",
-    "city": "City",
-    "state": "State",
-    "country": "Country",
-    "idealBank": "iDEAL Bank",
-    "description": "Your credit card information is securely handled by Stripe and never sent to Pokebattler. Stripe processes your subscriptions and informs Pokebattler of your subscription status.",
-    "multiMonth": "Save with a multi month plan!",
-    "requiresLogin": "You Must Log In To Subscribe",
-    "ibanDescription": "By providing your IBAN and confirming this payment, you are authorizing Pokebattler.com and Stripe, our payment service provider, to send instructions to your bank to debit your account and your bank to debit your account in accordance with those instructions. You are entitled to a refund from your bank under the terms and conditions of your agreement with your bank. A refund must be claimed within 8 weeks starting from the date on which your account was debited.",
-    "notNeccessary": "The following fields are usually not required. You only need to fill these out if your payment is declined.",
-    "freeTrial": "{{trialPeriodDays}} Day Free Trial",
+    "paymentRequest": "এক ক্লিকে সাবস্ক্রাইব",
+    "paymentRequestDescription": "বেশিরভাগ মোবাইল ডিভাইসে এক ক্লিকে সাবস্ক্রাইব সমর্থিত। চাইলে তার বদলে নিচে আপনার তথ্যও দিতে পারেন",
+    "currentProduct": "বর্তমান সুবিধা",
+    "chooseProduct": "আপনার প্ল্যান বেছে নিন",
+    "choosePlan": "আপনার মেয়াদ বেছে নিন",
+    "purchase": "আপনার ফ্রি ট্রায়াল শুরু করুন!",
+    "creditCard": "আপনার ক্রেডিট কার্ডের তথ্য দিন",
+    "paymentType": "পেমেন্টের ধরন",
+    "name": "নাম ও পদবি",
+    "email": "ইমেল",
+    "line1": "ঠিকানার লাইন ১",
+    "line2": "ঠিকানার লাইন ২",
+    "city": "শহর",
+    "state": "রাজ্য",
+    "country": "দেশ",
+    "idealBank": "iDEAL ব্যাংক",
+    "description": "আপনার ক্রেডিট কার্ডের তথ্য Stripe নিরাপদে পরিচালনা করে এবং তা কখনো Pokebattler-এ পাঠানো হয় না। Stripe আপনার সাবস্ক্রিপশন প্রক্রিয়া করে এবং Pokebattler-কে আপনার সাবস্ক্রিপশনের অবস্থা জানায়।",
+    "multiMonth": "একাধিক মাসের প্ল্যানে সাশ্রয় করুন!",
+    "requiresLogin": "সাবস্ক্রাইব করতে আপনাকে লগ ইন করতে হবে",
+    "ibanDescription": "আপনার IBAN দিয়ে এবং এই পেমেন্ট নিশ্চিত করে আপনি Pokebattler.com এবং আমাদের পেমেন্ট পরিষেবা প্রদানকারী Stripe-কে আপনার অ্যাকাউন্ট ডেবিট করার জন্য আপনার ব্যাংকে নির্দেশ পাঠাতে এবং আপনার ব্যাংককে সেই নির্দেশ অনুযায়ী আপনার অ্যাকাউন্ট ডেবিট করতে অনুমোদন দিচ্ছেন। আপনার ব্যাংকের সঙ্গে আপনার চুক্তির শর্তাবলি অনুযায়ী আপনি আপনার ব্যাংক থেকে অর্থ ফেরত পাওয়ার অধিকারী। আপনার অ্যাকাউন্ট যে তারিখে ডেবিট করা হয়েছিল সেই তারিখ থেকে ৮ সপ্তাহের মধ্যে অর্থ ফেরতের দাবি করতে হবে।",
+    "notNeccessary": "নিচের ঘরগুলো সাধারণত পূরণ করতে হয় না। আপনার পেমেন্ট প্রত্যাখ্যাত হলে তবেই এগুলো পূরণ করুন।",
+    "freeTrial": "{{trialPeriodDays}} দিনের ফ্রি ট্রায়াল",
     "paymentTypes": {
-      "creditCard": "Credit Card",
+      "creditCard": "ক্রেডিট কার্ড",
       "iban": "IBAN",
       "ideal": "IDEAL"
     },
     "confirmation": {
-      "button": "Subscribe",
+      "button": "সাবস্ক্রাইব",
       "description": "$t(user:subscription.choosePlan)"
     },
     "plans": {
       "1month": {
-        "title": "1 month - ${{intervalCost}}/mo",
-        "subtitle": "You will be charged ${{cost}} each month after your {{trialPeriodDays}} day free trial.",
-        "discount": "Save by selecting a multi month plan",
-        "shortTitle": "1 Month",
-        "monthlyPrice": "Buy a single month. Save by selecting a multi month plan!"
+        "title": "১ মাস - ${{intervalCost}}/মাস",
+        "subtitle": "আপনার {{trialPeriodDays}} দিনের ফ্রি ট্রায়ালের পর প্রতি মাসে ${{cost}} কাটা হবে।",
+        "discount": "একাধিক মাসের প্ল্যান বেছে সাশ্রয় করুন",
+        "shortTitle": "১ মাস",
+        "monthlyPrice": "এক মাসের জন্য কিনুন। একাধিক মাসের প্ল্যান বেছে সাশ্রয় করুন!"
       },
       "3month": {
-        "title": "3 months - ${{intervalCost}}/mo",
-        "subtitle": "You will be charged ${{cost}} every 3 months after your {{trialPeriodDays}} day free trial.",
-        "discount": "Save {{discount}}% - {{trialPeriodDays}} Day Free Trial",
-        "shortTitle": "3 Month",
+        "title": "৩ মাস - ${{intervalCost}}/মাস",
+        "subtitle": "আপনার {{trialPeriodDays}} দিনের ফ্রি ট্রায়ালের পর প্রতি ৩ মাসে ${{cost}} কাটা হবে।",
+        "discount": "{{discount}}% সাশ্রয় - {{trialPeriodDays}} দিনের ফ্রি ট্রায়াল",
+        "shortTitle": "৩ মাস",
         "shortDiscount": "-{{discount}}%",
-        "monthlyPrice": "Buy 3 months upfront for {{currency}}{{intervalCost}} per month."
+        "monthlyPrice": "প্রতি মাসে {{currency}}{{intervalCost}} দরে ৩ মাস আগাম কিনুন।"
       },
       "6month": {
-        "title": "6 months - ${{intervalCost}}/mo",
-        "subtitle": "You will be charged ${{cost}} every 6 months after your {{trialPeriodDays}} day free trial.",
-        "discount": "Save {{discount}}% - {{trialPeriodDays}} Day Free Trial",
-        "shortTitle": "6 Month",
+        "title": "৬ মাস - ${{intervalCost}}/মাস",
+        "subtitle": "আপনার {{trialPeriodDays}} দিনের ফ্রি ট্রায়ালের পর প্রতি ৬ মাসে ${{cost}} কাটা হবে।",
+        "discount": "{{discount}}% সাশ্রয় - {{trialPeriodDays}} দিনের ফ্রি ট্রায়াল",
+        "shortTitle": "৬ মাস",
         "shortDiscount": "-{{discount}}%",
-        "monthlyPrice": "Buy 6 months upfront for {{currency}}{{intervalCost}} per month."
+        "monthlyPrice": "প্রতি মাসে {{currency}}{{intervalCost}} দরে ৬ মাস আগাম কিনুন।"
       }
     },
     "products": {
       "ROLE_BASIC": {
-        "title": "Basic Plan",
-        "subtitle": "An affordable subscription that provides great value"
+        "title": "বেসিক প্ল্যান",
+        "subtitle": "সাশ্রয়ী সাবস্ক্রিপশন, দারুণ মূল্যমান"
       },
       "ROLE_STANDARD": {
-        "title": "Standard Plan",
-        "subtitle": "Recommended subscription level for most players"
+        "title": "স্ট্যান্ডার্ড প্ল্যান",
+        "subtitle": "বেশিরভাগ খেলোয়াড়ের জন্য প্রস্তাবিত সাবস্ক্রিপশন স্তর"
       },
       "ROLE_BATTLER": {
-        "title": "Battler Plan",
-        "subtitle": "A higher tier for more analytical players"
+        "title": "ব্যাটলার প্ল্যান",
+        "subtitle": "বেশি বিশ্লেষণপ্রিয় খেলোয়াড়দের জন্য উঁচু স্তর"
       },
       "ROLE_CHAMPION": {
-        "title": "Champion Plan",
-        "subtitle": "The best subscription level for the hard core player"
+        "title": "চ্যাম্পিয়ন প্ল্যান",
+        "subtitle": "হার্ডকোর খেলোয়াড়ের জন্য সেরা সাবস্ক্রিপশন স্তর"
       },
       "ROLE_USER": {
-        "title": "Non-Subscriber",
-        "subtitle": "Free benefits for all users"
+        "title": "নন-সাবস্ক্রাইবার",
+        "subtitle": "সব ব্যবহারকারীর জন্য বিনামূল্যের সুবিধা"
       },
       "ROLE_ADMIN": {
-        "title": "Pokebattler Admin",
-        "subtitle": "You could subscribe but it would be a downgrade"
+        "title": "Pokebattler অ্যাডমিন",
+        "subtitle": "আপনি সাবস্ক্রাইব করতে পারেন, তবে সেটা হবে ডাউনগ্রেড"
       },
       "ROLE_FAN": {
         "title": "Patreon Fan",
-        "subtitle": "If you subscribe below, please remember to cancel your Patreon donations"
+        "subtitle": "নিচে সাবস্ক্রাইব করলে অনুগ্রহ করে আপনার Patreon অনুদান বাতিল করতে ভুলবেন না"
       },
       "ROLE_SUPPORTER": {
         "title": "Patreon Supporter",
-        "subtitle": "If you subscribe below, please remember to cancel your Patreon donations"
+        "subtitle": "নিচে সাবস্ক্রাইব করলে অনুগ্রহ করে আপনার Patreon অনুদান বাতিল করতে ভুলবেন না"
       },
       "ROLE_PATREON": {
         "title": "Patreon Patreon",
-        "subtitle": "If you subscribe below, please remember to cancel your Patreon donations"
+        "subtitle": "নিচে সাবস্ক্রাইব করলে অনুগ্রহ করে আপনার Patreon অনুদান বাতিল করতে ভুলবেন না"
       },
       "ROLE_FANATIC": {
         "title": "Patreon Fanatic",
-        "subtitle": "If you subscribe below, please remember to cancel your Patreon donations"
+        "subtitle": "নিচে সাবস্ক্রাইব করলে অনুগ্রহ করে আপনার Patreon অনুদান বাতিল করতে ভুলবেন না"
       },
       "ROLE_CONTEST": {
-        "title": "Contest Winner",
-        "subtitle": "Equivalent to a Champion plan below"
+        "title": "প্রতিযোগিতা বিজয়ী",
+        "subtitle": "নিচের একটি চ্যাম্পিয়ন প্ল্যানের সমান"
       },
       "ROLE_PATREON_USER": {
-        "title": "Patreon User",
-        "subtitle": "Notice: Your level will revert to a non-subscriber soon"
+        "title": "Patreon ব্যবহারকারী",
+        "subtitle": "বিজ্ঞপ্তি: আপনার স্তর শিগগিরই নন-সাবস্ক্রাইবারে ফিরে যাবে"
       },
       "ROLE_SUPPORTER2": {
         "title": "Patreon Supporter",
-        "subtitle": "If you subscribe below, please remember to cancel your Patreon donations"
+        "subtitle": "নিচে সাবস্ক্রাইব করলে অনুগ্রহ করে আপনার Patreon অনুদান বাতিল করতে ভুলবেন না"
       }
     },
     "upsell": {
-      "rankingByType": "Subscribers have access to ranking features that are too expensive to give to everyone including party power, ranking by type and primal boosts!",
-      "premium": "Premium ranking features"
+      "rankingByType": "সাবস্ক্রাইবাররা এমন র‍্যাঙ্কিং ফিচার পান যা সবাইকে দেওয়া অত্যন্ত ব্যয়বহুল, যার মধ্যে আছে পার্টি পাওয়ার, ধরন অনুযায়ী র‍্যাঙ্কিং ও প্রাইমাল বুস্ট!",
+      "premium": "প্রিমিয়াম র‍্যাঙ্কিং ফিচার"
     },
     "transaction": {
-      "start": "Processing subscription",
-      "verify": "Upgrading your account",
-      "confirm": "Account successfully upgraded",
-      "complete": "Thank you for your support",
-      "restore": "Restoring your subscriptions. This may take some time"
+      "start": "সাবস্ক্রিপশন প্রক্রিয়া করা হচ্ছে",
+      "verify": "আপনার অ্যাকাউন্ট আপগ্রেড করা হচ্ছে",
+      "confirm": "অ্যাকাউন্ট সফলভাবে আপগ্রেড হয়েছে",
+      "complete": "আপনার সহায়তার জন্য ধন্যবাদ",
+      "restore": "আপনার সাবস্ক্রিপশন পুনরুদ্ধার করা হচ্ছে। এতে কিছুটা সময় লাগতে পারে"
     },
     "error": {
-      "playLogin": "Could not complete transaction. Please log in to Google Play and try again",
-      "unknown": "Could not complete transaction! Please contact admin@pokebattler.com",
-      "cancelled": "Subscription cancelled",
-      "verification": "Could not verify transaction! Please contact admin@pokebattler.com",
-      "store": "Error connecting to store",
-      "restore": "Could not restore transactions! Please contact admin@pokebattler.com",
-      "transactionRestore": "Can not apply transaction. Please log in on original account or contact admin@pokebattler.com"
-    }
+      "playLogin": "লেনদেন সম্পন্ন করা যায়নি। Google Play-তে লগ ইন করে আবার চেষ্টা করুন",
+      "unknown": "লেনদেন সম্পন্ন করা যায়নি! অনুগ্রহ করে admin@pokebattler.com-এ যোগাযোগ করুন",
+      "cancelled": "সাবস্ক্রিপশন বাতিল হয়েছে",
+      "verification": "লেনদেন যাচাই করা যায়নি! অনুগ্রহ করে admin@pokebattler.com-এ যোগাযোগ করুন",
+      "store": "স্টোরে সংযোগ করতে ত্রুটি",
+      "restore": "লেনদেন পুনরুদ্ধার করা যায়নি! অনুগ্রহ করে admin@pokebattler.com-এ যোগাযোগ করুন",
+      "transactionRestore": "লেনদেন প্রয়োগ করা যাচ্ছে না। আসল অ্যাকাউন্টে লগ ইন করুন বা admin@pokebattler.com-এ যোগাযোগ করুন",
+      "differentAccount": "এই কেনাকাটা অন্য একটি Pokebattler অ্যাকাউন্টের, তাই এটি পুনরুদ্ধার করা হয়নি।"
+    },
+    "pending": "আপনার পেমেন্ট অপেক্ষমাণ। সম্পন্ন হলে আপনার কেনাকাটা স্বয়ংক্রিয়ভাবে প্রয়োগ হবে।"
   },
   "roles": {
-    "title": "Account Information",
-    "heading": "Current Benefits",
-    "description": "Contribute to Pokebattler for premium benefits including a larger Pokebox and an ad free experience. Pokebattler is only possible by the generous support of people just like you, contributing to the increasing server costs of hosting this site.",
-    "maxPokemon": "Max Pokemon",
-    "maxBattleParties": "Max Battle Parties",
-    "maxNumParty": "Max Party Power Size",
-    "globalRaidHeadStartMs": "Global Raid Head Start",
-    "quality": "Simulation Quality",
-    "thanks": "Thank you for supporting Pokebattler! Your contributions are greatly appreciated.",
-    "support": "Support Pokebattler",
-    "matrixMaxPokemon": "Matrix - Max Pokemon",
-    "matrixMaxType": "Matrix - Max Types",
-    "matrixMetaTypes": "Matrix - Meta Types",
-    "hideAds": "Ad Free Experience",
-    "enabled": "Enabled",
-    "disabled": "Disabled",
-    "rankingByType": "Ranking Filter By Types",
+    "title": "অ্যাকাউন্টের তথ্য",
+    "heading": "বর্তমান সুবিধা",
+    "description": "বড় Pokebox ও বিজ্ঞাপনমুক্ত অভিজ্ঞতাসহ প্রিমিয়াম সুবিধার জন্য Pokebattler-এ অবদান রাখুন। আপনার মতো মানুষদের উদার সহায়তাতেই Pokebattler সম্ভব, যা এই সাইট চালানোর ক্রমবর্ধমান সার্ভার খরচে অবদান রাখে।",
+    "maxPokemon": "সর্বোচ্চ পোকেমন",
+    "maxBattleParties": "সর্বোচ্চ ব্যাটল পার্টি",
+    "maxNumParty": "পার্টি পাওয়ারের সর্বোচ্চ আকার",
+    "globalRaidHeadStartMs": "গ্লোবাল রেইডে আগাম সুযোগ",
+    "quality": "সিমুলেশনের মান",
+    "thanks": "Pokebattler-কে সহায়তা করার জন্য ধন্যবাদ! আপনার অবদানের আমরা অত্যন্ত কদর করি।",
+    "support": "Pokebattler-কে সহায়তা করুন",
+    "matrixMaxPokemon": "ম্যাট্রিক্স - সর্বোচ্চ পোকেমন",
+    "matrixMaxType": "ম্যাট্রিক্স - সর্বোচ্চ ধরন",
+    "matrixMetaTypes": "ম্যাট্রিক্স - মেটা ধরন",
+    "hideAds": "বিজ্ঞাপনমুক্ত অভিজ্ঞতা",
+    "enabled": "চালু",
+    "disabled": "বন্ধ",
+    "rankingByType": "ধরন অনুযায়ী র‍্যাঙ্কিং ফিল্টার",
     "role": {
-      "ROLE_USER": "Pokebattler User",
-      "ROLE_ADMIN": "Pokebattler Admin",
+      "ROLE_USER": "Pokebattler ব্যবহারকারী",
+      "ROLE_ADMIN": "Pokebattler অ্যাডমিন",
       "ROLE_FAN": "Pokebattler Fan",
-      "ROLE_SUPPORTER": "Pokebattler Supporter (Legacy)",
+      "ROLE_SUPPORTER": "Pokebattler Supporter (লিগ্যাসি)",
       "ROLE_PATREON": "Pokebattler Patreon",
       "ROLE_FANATIC": "Pokebattler Fanatic",
-      "ROLE_CONTEST": "Pokebattler Contest Winner",
-      "ROLE_PATREON_USER": "Pokebattler Patreon User",
+      "ROLE_CONTEST": "Pokebattler প্রতিযোগিতা বিজয়ী",
+      "ROLE_PATREON_USER": "Pokebattler Patreon ব্যবহারকারী",
       "ROLE_SUPPORTER2": "Pokebattler Supporter",
-      "ROLE_BASIC": "Basic",
-      "ROLE_STANDARD": "Standard",
-      "ROLE_BATTLER": "Battler",
-      "ROLE_CHAMPION": "Champion"
+      "ROLE_BASIC": "বেসিক",
+      "ROLE_STANDARD": "স্ট্যান্ডার্ড",
+      "ROLE_BATTLER": "ব্যাটলার",
+      "ROLE_CHAMPION": "চ্যাম্পিয়ন"
     }
   },
   "userSubscription": {
     "createdAt": {
-      "label": "Created At",
+      "label": "তৈরির সময়",
       "value": "{{createdAt,shortdate}}"
     },
     "endedAt": {
-      "label": "Ended At",
+      "label": "শেষ হওয়ার সময়",
       "value": "{{endedAt,shortdate}}"
     },
     "currentPeriodStart": {
-      "label": "Current Period Start",
+      "label": "বর্তমান মেয়াদ শুরু",
       "value": "{{currentPeriodStart,shortdate}}"
     },
     "currentPeriodEnd": {
-      "label": "Current Period End",
+      "label": "বর্তমান মেয়াদ শেষ",
       "value": "{{currentPeriodEnd,shortdate}}"
     },
     "trialStart": {
-      "label": "Trial Start",
+      "label": "ট্রায়াল শুরু",
       "value": "{{trialStart,shortdate}}"
     },
     "trialEnd": {
-      "label": "Trial End",
+      "label": "ট্রায়াল শেষ",
       "value": "{{trialEnd,shortdate}}"
     },
     "lastUpdate": {
-      "label": "Last Update",
+      "label": "সর্বশেষ আপডেট",
       "value": "{{lastUpdate,shortdate}}"
     },
     "subscriptionPlatform": {
       "label": "",
       "value": "{{subscriptionPlatform}} - {{role}}"
     },
-    "planId": "Plan Id",
-    "cancel": "Cancel Your Subscription",
-    "renew": "Renew Your Subscription",
+    "planId": "প্ল্যান Id",
+    "cancel": "আপনার সাবস্ক্রিপশন বাতিল করুন",
+    "renew": "আপনার সাবস্ক্রিপশন নবায়ন করুন",
     "platform": {
       "ios": {
-        "title": "App Store Subscription",
-        "manageSubscription": "Manage this App Store subscription ",
+        "title": "App Store সাবস্ক্রিপশন",
+        "manageSubscription": "এই App Store সাবস্ক্রিপশন পরিচালনা করুন ",
         "platformLink": "itms-apps://apps.apple.com/account/subscriptions",
         "link": "https://apps.apple.com/account/subscriptions",
         "icon": "https://static.pokebattler.com/images/pokebattler_raid_party.png"
       },
       "android": {
-        "title": "Play Store Subscription",
-        "manageSubscription": "Manage this Play Store subscription",
+        "title": "Play Store সাবস্ক্রিপশন",
+        "manageSubscription": "এই Play Store সাবস্ক্রিপশন পরিচালনা করুন",
         "platformLink": "https://play.google.com/store/account/subscriptions",
         "link": "https://play.google.com/store/account/subscriptions",
         "icon": "https://static.pokebattler.com/images/pokebattler_raid_party.png"
       },
       "stripe": {
-        "title": "Website Subscription",
-        "manageSubscription": "Manage this Stripe subscription on the website.",
+        "title": "ওয়েবসাইট সাবস্ক্রিপশন",
+        "manageSubscription": "এই Stripe সাবস্ক্রিপশন ওয়েবসাইটে পরিচালনা করুন।",
         "platformLink": "https://www.pokebattler.com/user/subscription",
         "link": "https://www.pokebattler.com/user/subscription",
         "icon": "https://static.pokebattler.com/images/pokebattler_raid_party.png"
       },
       "patreon": {
-        "title": "Patreon Subscription",
-        "manageSubscription": "Manage this Patreon subscription",
+        "title": "Patreon সাবস্ক্রিপশন",
+        "manageSubscription": "এই Patreon সাবস্ক্রিপশন পরিচালনা করুন",
         "platformLink": "https://www.patreon.com/pokebattler",
         "link": "https://www.patreon.com/pokebattler",
         "icon": "https://static.pokebattler.com/images/pokebattler_square.png"
@@ -365,30 +369,30 @@
     },
     "statuses": {
       "trialing": {
-        "title": "Free Trial Period",
-        "description": "Your Pokebattler subscription comes with a trial period to allow you the option to cancel with no charge if you are not happy with the service.",
-        "cancelled": "Your Pokebattler subscription was cancelled. Why not try us again?"
+        "title": "ফ্রি ট্রায়াল মেয়াদ",
+        "description": "আপনার Pokebattler সাবস্ক্রিপশনে একটি ট্রায়াল মেয়াদ আছে, যাতে পরিষেবায় সন্তুষ্ট না হলে কোনো চার্জ ছাড়াই বাতিল করতে পারেন।",
+        "cancelled": "আপনার Pokebattler সাবস্ক্রিপশন বাতিল করা হয়েছে। আমাদের আবার একবার চেষ্টা করে দেখবেন নাকি?"
       },
       "active": {
-        "title": "Active Membership",
-        "description": "Your Pokebattler membership is started.  Your membership is set to renew at {{currentPeriodEnd}}",
-        "cancelled": "Your Pokebattler membership will cancel as of {{currentPeriodEnd}}. Please continue to enjoy your subscription until then!"
+        "title": "সক্রিয় সদস্যপদ",
+        "description": "আপনার Pokebattler সদস্যপদ শুরু হয়েছে।  আপনার সদস্যপদ {{currentPeriodEnd}}-এ নবায়ন হওয়ার জন্য নির্ধারিত",
+        "cancelled": "আপনার Pokebattler সদস্যপদ {{currentPeriodEnd}} থেকে বাতিল হবে। ততদিন আপনার সাবস্ক্রিপশন উপভোগ করতে থাকুন!"
       },
       "incomplete": {
-        "title": "Incomplete Membership",
-        "description": "Your Pokebattler membership requires action by you to complete.  You need to confirm your subscription with your payment provider."
+        "title": "অসম্পূর্ণ সদস্যপদ",
+        "description": "আপনার Pokebattler সদস্যপদ সম্পূর্ণ করতে আপনার পদক্ষেপ দরকার।  আপনার পেমেন্ট প্রদানকারীর কাছে আপনার সাবস্ক্রিপশন নিশ্চিত করতে হবে।"
       },
       "incomplete_expired": {
-        "title": "Incomplete Membership",
-        "description": "Your Pokebattler membership required action by you to complete but that time has passed. You will need to subscribe again."
+        "title": "অসম্পূর্ণ সদস্যপদ",
+        "description": "আপনার Pokebattler সদস্যপদ সম্পূর্ণ করতে আপনার পদক্ষেপ দরকার ছিল, কিন্তু সেই সময় পার হয়ে গেছে। আপনাকে আবার সাবস্ক্রাইব করতে হবে।"
       },
       "past_due": {
-        "title": "Past Due Membership",
-        "description": "Your Pokebattler membership did not go through.  You will need to update your payment information and subscribe again"
+        "title": "বকেয়া সদস্যপদ",
+        "description": "আপনার Pokebattler সদস্যপদের পেমেন্ট সম্পন্ন হয়নি।  আপনার পেমেন্টের তথ্য আপডেট করে আবার সাবস্ক্রাইব করতে হবে"
       },
       "canceled": {
-        "title": "Canceled Membership",
-        "description": "Your Pokebattler membership was canceled.  Your last membership date was {{currentPeriodEnd}}.",
+        "title": "বাতিল সদস্যপদ",
+        "description": "আপনার Pokebattler সদস্যপদ বাতিল করা হয়েছে।  আপনার সদস্যপদের শেষ তারিখ ছিল {{currentPeriodEnd}}।",
         "cancelled": "$t(userSubscription.statuses.canceled.description)"
       },
       "cancelled": {
@@ -399,97 +403,177 @@
     }
   },
   "sponsor": {
-    "title": "Support {{app}}",
+    "title": "{{app}}-কে সহায়তা করুন",
     "meta": {
-      "description": "Assign a percentage of your Pokebattler membership to {{app}}"
+      "description": "আপনার Pokebattler সদস্যপদের একটি শতাংশ {{app}}-কে বরাদ্দ করুন"
     },
-    "description": "Pokebattler now offers a way to sponsor selected Pokebattler partners who provide valuable services for the community. Pokebattler hopes you consider supporting these creators to help keep the community alive and thriving",
-    "cancel": "Cancel Sponsorship",
+    "description": "Pokebattler এখন কমিউনিটিকে মূল্যবান পরিষেবা দেওয়া বাছাই করা Pokebattler পার্টনারদের স্পনসর করার সুযোগ দিচ্ছে। Pokebattler আশা করে, কমিউনিটিকে প্রাণবন্ত ও সমৃদ্ধ রাখতে আপনি এই নির্মাতাদের সহায়তার কথা ভাববেন",
+    "cancel": "স্পনসরশিপ বাতিল করুন",
     "how": {
-      "title": "How it works",
-      "description": "If you choose to sponsor a creator, they will receive a percentage of your subscription before any taxes, fees or discounts.  The higher your subscription level, the higher the percentage.  At the beginning of each month, Pokebattler cuts a check to each creator based on the active subscriptions for the month.  The creators are provided a list of sponsors along with a portion of their public profile information and subscription level.",
-      "description2": "This sponsorship does not cost anything extra and  does not change the terms of your Pokebattler subscription in any way."
+      "title": "যেভাবে কাজ করে",
+      "description": "আপনি কোনো নির্মাতাকে স্পনসর করলে তিনি যেকোনো কর, ফি বা ছাড়ের আগের হিসাবে আপনার সাবস্ক্রিপশনের একটি শতাংশ পাবেন।  আপনার সাবস্ক্রিপশন স্তর যত উঁচু, শতাংশ তত বেশি।  প্রতি মাসের শুরুতে Pokebattler সেই মাসের সক্রিয় সাবস্ক্রিপশনের ভিত্তিতে প্রত্যেক নির্মাতাকে একটি চেক দেয়।  নির্মাতাদের স্পনসরদের একটি তালিকা দেওয়া হয়, সঙ্গে তাঁদের পাবলিক প্রোফাইলের কিছু তথ্য ও সাবস্ক্রিপশন স্তর।",
+      "description2": "এই স্পনসরশিপে বাড়তি কোনো খরচ নেই এবং  এটি আপনার Pokebattler সাবস্ক্রিপশনের শর্ত কোনোভাবেই বদলায় না।"
     },
     "legal": {
-      "title": "Legal",
-      "description": "Sponsoring a 3rd party authorizes Pokebattler to share public profile data with that third party including user id, trainer name and discord name as well as non-public data regarding subscription dates and levels. Email address and account ids are not shared with sponsored creators. Sponsorship applies to Stripe, Apple and Google subscriptions only, Patreon subscriptions are not included."
+      "title": "আইনি তথ্য",
+      "description": "কোনো তৃতীয় পক্ষকে স্পনসর করলে আপনি Pokebattler-কে সেই তৃতীয় পক্ষের সঙ্গে ব্যবহারকারী id, ট্রেনারের নাম ও discord নামসহ পাবলিক প্রোফাইল ডেটা এবং সাবস্ক্রিপশনের তারিখ ও স্তর সংক্রান্ত অ-পাবলিক ডেটা শেয়ার করার অনুমোদন দেন। ইমেল ঠিকানা ও অ্যাকাউন্ট id স্পনসর করা নির্মাতাদের সঙ্গে শেয়ার করা হয় না। স্পনসরশিপ শুধু Stripe, Apple ও Google সাবস্ক্রিপশনে প্রযোজ্য, Patreon সাবস্ক্রিপশন এর অন্তর্ভুক্ত নয়।"
     },
     "button": {
-      "title": "Sponsor {{name}}"
+      "title": "{{name}}-কে স্পনসর করুন"
     },
-    "currentSponsored": "Currently Sponsoring {{name}} ({{app}})",
-    "notSubscribed": "You are not currently subscribed to Pokebattler. You will need to subscribe in order to support {{app}}",
+    "currentSponsored": "বর্তমানে স্পনসর করছেন {{name}} ({{app}})",
+    "notSubscribed": "আপনি বর্তমানে Pokebattler-এর সাবস্ক্রাইবার নন। {{app}}-কে সহায়তা করতে আপনাকে সাবস্ক্রাইব করতে হবে",
     "sponsored": {
       "pokenav": {
-        "description": "PokeNav is a Pokemon Go Discord Bot for raiding, trading and more. It provides Pokebattler counters and raid parties to Discord servers",
-        "quote": "Sponsoring PokeNav helps support its development and cover it's ongoing costs",
-        "thanks": "Thank you for sponsoring PokeNav! Your contribution helps cover its ongoing costs and development.",
+        "description": "PokeNav হলো রেইডিং, ট্রেডিং ও আরও অনেক কিছুর জন্য একটি পোকেমন গো Discord বট। এটি Discord সার্ভারে Pokebattler কাউন্টার ও রেইড পার্টি সরবরাহ করে",
+        "quote": "PokeNav-কে স্পনসর করলে এর উন্নয়নে সহায়তা হয় এবং চলমান খরচ মেটে",
+        "thanks": "PokeNav-কে স্পনসর করার জন্য ধন্যবাদ! আপনার অবদান এর চলমান খরচ ও উন্নয়নে সাহায্য করে।",
         "name": "IVpips",
         "app": "Pokenav",
         "iconUrl": "https://pokenavbot.com/assets/images/logo.png"
       },
       "clembotdark": {
-        "description": "Clembot Dark is a Pokemon Go Discord Bot for raiding",
-        "quote": "Pokebattler is an amazing resource to all your answers related to raiding (customizable per user). Pokebattler integration with Clembot is aimed to bring all that information on discord servers as well, so excited!",
-        "thanks": "Thank you so much for supporting Clembot.",
+        "description": "Clembot Dark হলো রেইডিংয়ের জন্য একটি পোকেমন গো Discord বট",
+        "quote": "রেইডিং সংক্রান্ত আপনার সব প্রশ্নের উত্তরের জন্য Pokebattler এক অসাধারণ ভাণ্ডার (প্রত্যেক ব্যবহারকারীর জন্য কাস্টমাইজযোগ্য)। Clembot-এর সঙ্গে Pokebattler ইন্টিগ্রেশনের লক্ষ্য সেই সব তথ্য discord সার্ভারেও পৌঁছে দেওয়া, ভীষণ উচ্ছ্বসিত!",
+        "thanks": "Clembot-কে সহায়তা করার জন্য অনেক অনেক ধন্যবাদ।",
         "name": "B!",
         "app": "Clembot Dark",
         "iconUrl": "https://cdn.discordapp.com/app-icons/363917328880107522/2f4e04668ff5ef15d309faaec40f9418.png?size=256"
       },
       "pvpoke": {
-        "description": "Pvpoke is open-source tool for simulating, ranking, and building teams for Pokemon GO PvP (player versus player) battles",
-        "quote": "I'm very excited to partner with Pokebattler to help bring the best of battle simulation! With a Pokebattler subscription, you'll be able to store hundreds of your PvP Pokemon to analyze on Pokebattler and PvPoke.com.",
-        "thanks": "Thanks so much for subscribing and for your support for PvPoke! I'll see you in the arena!",
+        "description": "Pvpoke হলো পোকেমন গো PvP (খেলোয়াড় বনাম খেলোয়াড়) ব্যাটলের জন্য সিমুলেশন, র‍্যাঙ্কিং ও দল গঠনের একটি ওপেন-সোর্স টুল",
+        "quote": "ব্যাটল সিমুলেশনের সেরাটা তুলে আনতে Pokebattler-এর সঙ্গে পার্টনার হতে পেরে আমি ভীষণ উচ্ছ্বসিত! Pokebattler সাবস্ক্রিপশন থাকলে আপনি Pokebattler ও PvPoke.com-এ বিশ্লেষণের জন্য আপনার শত শত PvP পোকেমন সংরক্ষণ করতে পারবেন।",
+        "thanks": "সাবস্ক্রাইব করার ও PvPoke-কে সহায়তা করার জন্য অনেক ধন্যবাদ! অ্যারেনায় দেখা হবে!",
         "name": "Matt",
         "app": "PvPoke.com",
         "iconUrl": "https://pvpoke.com/img/app_192.png"
       },
       "nexus": {
-        "description": "Nexus is a discord bot for coordinating raids, trades and getting useful information for Pokémon Go",
-        "quote": "By sponsoring Nexus you are helping to cover costs as the application grows",
-        "thanks": "Thank you for sponsoring Nexus! You make it possible to keep the bot up and running",
+        "description": "Nexus হলো রেইড ও ট্রেড সমন্বয় করা এবং পোকেমন গো-র দরকারি তথ্য পাওয়ার জন্য একটি discord বট",
+        "quote": "Nexus-কে স্পনসর করলে অ্যাপ্লিকেশনটি বড় হওয়ার সঙ্গে সঙ্গে খরচ মেটাতে আপনি সাহায্য করেন",
+        "thanks": "Nexus-কে স্পনসর করার জন্য ধন্যবাদ! আপনার জন্যই বটটি সচল রাখা সম্ভব হয়",
         "name": "10Criz",
         "app": "Nexus",
         "iconUrl": "https://static.pokebattler.com/images/nexus_logo.png"
       },
       "minpoke": {
-        "description": "Minpoke is a Pokémon Go website that provides is a discord bot for coordinating raids, trades and getting useful information for Pokémon Go",
-        "quote": "By sponsoring Minpoke you are helping to cover costs as the application grows",
-        "thanks": "Thank you for sponsoring Minpoke! You make it possible to keep the website up and running",
+        "description": "Minpoke হলো একটি পোকেমন গো ওয়েবসাইট, যা রেইড ও ট্রেড সমন্বয় করা এবং পোকেমন গো-র দরকারি তথ্য পাওয়ার জন্য একটি discord বট সরবরাহ করে",
+        "quote": "Minpoke-কে স্পনসর করলে অ্যাপ্লিকেশনটি বড় হওয়ার সঙ্গে সঙ্গে খরচ মেটাতে আপনি সাহায্য করেন",
+        "thanks": "Minpoke-কে স্পনসর করার জন্য ধন্যবাদ! আপনার জন্যই ওয়েবসাইটটি সচল রাখা সম্ভব হয়",
         "name": "Minpoke",
         "app": "Minpoke",
         "iconUrl": "https://static.pokebattler.com/images/minpokelogo.png"
       },
       "leekduck": {
-        "iconUrl": "https://leekduck.com/assets/img/favicon/apple-touch-icon.png"
+        "iconUrl": "https://leekduck.com/assets/img/favicon/apple-touch-icon.png",
+        "description": "LeekDuck.com হলো পোকেমন গো ইভেন্ট সূচি, রেইড বস তালিকা, রিসার্চ টাস্ক ও এগ পুলের নির্ভরযোগ্য উৎস",
+        "quote": "Pokebattler-এর সঙ্গে জোট বাঁধতে পেরে উচ্ছ্বসিত! আপনার সাবস্ক্রিপশন LeekDuck-এর ইভেন্ট গাইড ও টুলগুলো প্রত্যেক ট্রেনারের জন্য বিনামূল্যে রাখতে সাহায্য করে।",
+        "thanks": "LeekDuck-কে স্পনসর করার জন্য ধন্যবাদ! আপনার সহায়তায় ইভেন্ট গাইড আসতে থাকে।",
+        "name": "LeekDuck",
+        "app": "LeekDuck.com"
       }
     }
   },
   "countryCodes": {
-    "AR": "Argentina",
-    "AU": "Australia",
-    "AT": "Austria",
-    "BE": "Belgium",
-    "BG": "Bulgaria",
-    "CA": "Canada",
-    "DK": "Denmark",
-    "FI": "Finland",
-    "FR": "France",
-    "DE": "Germany",
-    "HK": "Hong Kong",
-    "HU": "Hungary",
-    "IE": "Ireland",
-    "IT": "Italy",
-    "JP": "Japan",
-    "LU": "Luxembourg",
-    "NL": "Netherlands",
-    "NZ": "New Zealand",
-    "NO": "Norway",
-    "PT": "Portugal",
-    "ES": "Spain",
-    "SE": "Sweden",
-    "CH": "Switzerland",
-    "GB": "United Kingdom",
-    "US": "United States"
+    "AR": "আর্জেন্টিনা",
+    "AU": "অস্ট্রেলিয়া",
+    "AT": "অস্ট্রিয়া",
+    "BE": "বেলজিয়াম",
+    "BG": "বুলগেরিয়া",
+    "CA": "কানাডা",
+    "DK": "ডেনমার্ক",
+    "FI": "ফিনল্যান্ড",
+    "FR": "ফ্রান্স",
+    "DE": "জার্মানি",
+    "HK": "হংকং",
+    "HU": "হাঙ্গেরি",
+    "IE": "আয়ারল্যান্ড",
+    "IT": "ইতালি",
+    "JP": "জাপান",
+    "LU": "লুক্সেমবার্গ",
+    "NL": "নেদারল্যান্ডস",
+    "NZ": "নিউজিল্যান্ড",
+    "NO": "নরওয়ে",
+    "PT": "পর্তুগাল",
+    "ES": "স্পেন",
+    "SE": "সুইডেন",
+    "CH": "সুইজারল্যান্ড",
+    "GB": "যুক্তরাজ্য",
+    "US": "যুক্তরাষ্ট্র"
+  },
+  "ads": {
+    "watchToEarn": "{{coins}} কয়েন পেতে একটি বিজ্ঞাপন দেখুন",
+    "rewardPending": "আপনার কয়েন জমা হচ্ছে…",
+    "rewardGranted": "আপনি {{coins}} কয়েন পেয়েছেন!",
+    "notReady": "এখনও কোনো বিজ্ঞাপন প্রস্তুত নেই। একটু পরে আবার চেষ্টা করুন।",
+    "failed": "বিজ্ঞাপনটি দেখানো যায়নি। পরে আবার চেষ্টা করুন।",
+    "primer": {
+      "title": "Pokebattler-এ এখন বিজ্ঞাপন আছে",
+      "body1": "কমিউনিটি বড় হওয়ার সঙ্গে Pokebattler-এর সার্ভার খরচ অনেক বেড়েছে। সেই খরচ মেটাতে এবং Pokebattler চালু রাখতে আমরা বিজ্ঞাপন যোগ করেছি।",
+      "body2": "পরের স্ক্রিনে iOS জানতে চাইবে ট্র্যাকিংয়ের অনুমতি দেবেন কিনা। অনুমতি দিলে আমরা আরও প্রাসঙ্গিক বিজ্ঞাপন দেখাতে পারি — যা থেকে বেশি আয় হয় এবং Pokebattler সবার জন্য চালু ও বিনামূল্যে রাখতে সাহায্য করে। আপনি যেকোনো সময় Settings > Privacy & Security > Tracking থেকে এটি বদলাতে পারেন।",
+      "continue": "চালিয়ে যান"
+    }
+  },
+  "coinHistory": {
+    "title": "কয়েনের ইতিহাস",
+    "recent": "সাম্প্রতিক লেনদেন",
+    "empty": "এখনও কোনো লেনদেন নেই।",
+    "loading": "লোড হচ্ছে…",
+    "types": {
+      "earnedAds": "বিজ্ঞাপন দেখেছেন",
+      "payment": "কয়েন কিনেছেন",
+      "refund": "রিফান্ড",
+      "incomingVote": "ভোট পেয়েছেন",
+      "outgoingVote": "ভোট দিয়েছেন",
+      "joinEarly": "আগেভাগে রেইডে যোগ দিয়েছেন",
+      "hostBoost": "রেইড বুস্ট করেছেন"
+    }
+  },
+  "store": {
+    "coins": {
+      "title": "কয়েন কিনুন",
+      "description": "কয়েন দিয়ে রেইড হোস্ট বুস্ট ও আরও অনেক কিছু আনলক হয়। থাম্বস আপ পেয়ে বা বিজ্ঞাপন দেখে বিনামূল্যে আয় করুন। প্যাক কিনে অ্যাপকে সহায়তা করুন।  বড় প্যাকে বড় ছাড়!",
+      "bonus": "+{{percent}}% বোনাস",
+      "save": "{{percent}}% সাশ্রয়",
+      "unavailable": "কয়েন প্যাক এই মুহূর্তে পাওয়া যাচ্ছে না। পরে আবার চেষ্টা করুন।",
+      "purchaseComplete": "{{coins}} কয়েন যোগ হয়েছে!",
+      "disclosure": "কয়েন হলো শুধু Pokebattler রেইড পার্টির ভেতরে ব্যবহারের জন্য একটি খরচযোগ্য ভার্চুয়াল মুদ্রা। এর কোনো আর্থিক মূল্য নেই, এটি ফেরতযোগ্য নয় এবং নগদ অর্থের বিনিময়ে বদলানো যায় না।"
+    }
+  },
+  "account": {
+    "title": "আপনার অ্যাকাউন্ট",
+    "email": "ইমেল",
+    "noEmail": "কোনো ইমেল সংরক্ষিত নেই",
+    "linkedAccounts": "যুক্ত অ্যাকাউন্ট",
+    "linked": "যুক্ত",
+    "notLinked": "যুক্ত নয়",
+    "noneLinked": "এই অ্যাকাউন্টে এখনও কোনো লগইন যুক্ত নেই। ডিভাইস বদলালে যাতে আপনার Pokebox হারিয়ে না যায়, নিচে একটি যুক্ত করুন।",
+    "providers": {
+      "google": "Google",
+      "apple": "Apple",
+      "facebook": "Facebook",
+      "discord": "Discord",
+      "patreon": "Patreon",
+      "device": "শুধু এই ডিভাইস"
+    }
+  },
+  "mcp": {
+    "title": "Claude MCP অ্যাক্সেস",
+    "subtitle": "আপনার নিজের Claude-এর ভেতরেই Pokebattler সিমুলেশন ব্যবহার করুন",
+    "description": "সাবস্ক্রাইবাররা Claude (Claude Code বা Claude Desktop) সরাসরি Pokebattler-এর ব্যাটল সিমুলেটরের সঙ্গে যুক্ত করতে পারেন। Claude-এর কাছে রেইড কাউন্টার, লড়াই সিমুলেশন, মুভসেট ও ধরন ম্যাচআপ জিজ্ঞেস করুন — এই সাইটের একই ইঞ্জিনে চালিত।",
+    "generateButton": "MCP টোকেন তৈরি করুন",
+    "tokenLabel": "আপনার MCP টোকেন",
+    "commandLabel": "Claude Code সেটআপ কমান্ড",
+    "geminiCommandLabel": "Gemini CLI সেটআপ কমান্ড",
+    "codexConfigLabel": "OpenAI Codex সেটআপ — ~/.codex/config.toml-এ যোগ করুন",
+    "expires": "এই টোকেনটি বৈধ থাকবে যত দিন পর্যন্ত:",
+    "keepSecret": "এটিকে পাসওয়ার্ডের মতো রাখুন — এই টোকেন যার কাছে থাকবে সে আপনার সাবস্ক্রিপশন ব্যবহার করতে পারবে। এটি বদলাতে একটি নতুন টোকেন তৈরি করুন।",
+    "subscribePrompt": "MCP অ্যাক্সেস স্ট্যান্ডার্ড ও তার ওপরের সাবস্ক্রিপশনে অন্তর্ভুক্ত।",
+    "error": "টোকেন তৈরি করা যায়নি। আবার চেষ্টা করুন বা সাপোর্টে যোগাযোগ করুন।"
+  },
+  "lostAccess": {
+    "title": "অ্যাকাউন্টে ঢুকতে পারছেন না, বা টাকা দিচ্ছেন কিন্তু কোনো সাবস্ক্রিপশন দেখছেন না?",
+    "description": "আপনি আগে সাবস্ক্রাইব করেছিলেন কিন্তু এখানে কিছু দেখাচ্ছে না, অথবা যে ইমেল বা অ্যাকাউন্ট দিয়ে সাবস্ক্রাইব করেছিলেন তাতে আর লগ ইন করতে পারছেন না? আমরা তা খুঁজে দিতে পারি — ব্যাংকে বিরোধ (dispute) দায়ের করার আগে অনুগ্রহ করে আমাদের ইমেল করুন। আপনার রসিদের যেকোনো তথ্য (রসিদ নম্বর, ইনভয়েস নম্বর বা আপনার কার্ডের শেষ ৪টি সংখ্যা) দিন, আমরা আপনার সাবস্ক্রিপশন খুঁজে বের করে তা আপনার বর্তমান অ্যাকাউন্টে সরিয়ে দেব, বাতিল করব বা অর্থ ফেরত দেব। আমরা সাধারণত ২৪ ঘণ্টার মধ্যে উত্তর দিই।",
+    "emailSubject": "আমার Pokebattler অ্যাকাউন্ট বা সাবস্ক্রিপশন খুঁজে পেতে সাহায্য করুন"
   }
 }

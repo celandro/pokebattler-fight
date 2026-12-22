@@ -1,136 +1,136 @@
 {
   "title": "Pokebox",
   "meta": {
-    "description": "Store your Pokemon Go Pokemon for custom raid results and more!"
+    "description": "เก็บโปเกมอน Pokemon Go ของคุณเพื่อผลเรดแบบกำหนดเองและอีกมากมาย!"
   },
-  "blurb": "Add your Pokemon for custom results!  You can add your Pokemon one at a time using the blue circle to the right. You also have the option of using the bulk import functionality to add Pokemon from other apps. There is a sort button in the top right to help you find your Pokemon",
+  "blurb": "เพิ่มโปเกมอนของคุณเพื่อผลลัพธ์แบบกำหนดเอง!  คุณเพิ่มทีละตัวได้ด้วยวงกลมสีน้ำเงินทางขวา หรือใช้การนำเข้าแบบกลุ่มเพื่อเพิ่มโปเกมอนจากแอปอื่น มีปุ่มเรียงที่มุมขวาบนช่วยให้หาโปเกมอนของคุณได้",
   "pokemonList": {
-    "title": "Your Custom Pokebox",
+    "title": "Pokebox ของคุณ",
     "meta": {
-      "description": "Store your Pokemon Go Pokemon for custom raid results and more!"
+      "description": "เก็บโปเกมอน Pokemon Go ของคุณเพื่อผลเรดแบบกำหนดเองและอีกมากมาย!"
     },
-    "zero": "Add your Pokemon by clicking the box to the left.",
-    "zeroDescription": "If you already added Pokemon in the past, you may have logged in with a different account. Your accounts will automatically be linked if they use the same email address.",
-    "zeroHelp": "If they do not have the same email address, {{link}} with the userIds of the accounts you need to link",
-    "email": "email Pokebattler",
-    "showMore": "Show More",
+    "zero": "เพิ่มโปเกมอนของคุณโดยคลิกกล่องทางซ้าย",
+    "zeroDescription": "ถ้าคุณเคยเพิ่มโปเกมอนไว้แล้ว คุณอาจเข้าสู่ระบบด้วยคนละบัญชี บัญชีของคุณจะเชื่อมกันอัตโนมัติถ้าใช้อีเมลเดียวกัน",
+    "zeroHelp": "ถ้าใช้คนละอีเมล {{link}} พร้อม userId ของบัญชีที่ต้องการเชื่อม",
+    "email": "ส่งอีเมลถึง Pokebattler",
+    "showMore": "แสดงเพิ่ม",
     "filter": {
-      "label": "Filter pokemon",
-      "hint": "Enter comma separated Pokemon or Types"
+      "label": "กรองโปเกมอน",
+      "hint": "ใส่ชื่อโปเกมอนหรือประเภท คั่นด้วยจุลภาค"
     }
   },
   "add": {
     "title": "Pokebox",
     "meta": {
-      "description": "Add a Pokemon to your Pokebox"
+      "description": "เพิ่มโปเกมอนลงใน Pokebox ของคุณ"
     },
-    "description": "Add Pokemon",
-    "pokemon": "Choose Pokemon",
-    "pokemonSelect": "Choose Pokemon"
+    "description": "เพิ่มโปเกมอน",
+    "pokemon": "เลือกโปเกมอน",
+    "pokemonSelect": "เลือกโปเกมอน"
   },
   "deleteAll": {
-    "button": "Delete All",
-    "title": "Delete All",
+    "button": "ลบทั้งหมด",
+    "title": "ลบทั้งหมด",
     "meta": {
-      "description": "Remove a Pokemon from your Pokebox."
+      "description": "นำโปเกมอนออกจาก Pokebox ของคุณ"
     },
-    "confirmation": "This will delete all Pokemon in your Pokebox, are you sure?",
-    "irreversible": "This cannot be undone!"
+    "confirmation": "การดำเนินการนี้จะลบโปเกมอนทั้งหมดใน Pokebox ของคุณ แน่ใจไหม",
+    "irreversible": "ย้อนกลับไม่ได้!"
   },
   "export": {
-    "button": "Bulk Export"
+    "button": "ส่งออกแบบกลุ่ม"
   },
   "import": {
-    "button": "Bulk Import",
-    "title": "Pokebox Import",
+    "button": "นำเข้าแบบกลุ่ม",
+    "title": "นำเข้า Pokebox",
     "meta": {
-      "description": "Add Pokemon to your Pokebox from 3rd party programs."
+      "description": "เพิ่มโปเกมอนลงใน Pokebox จากโปรแกรมของบุคคลที่สาม"
     },
-    "description": "Import Pokemon",
-    "parse": "Begin Import",
-    "hintText": "Many formats are supported. Make sure to include a header row.",
-    "floatingLabel": "Copy and paste your Pokemon here",
-    "reverseSort": "Reverse Sort",
+    "description": "นำเข้าโปเกมอน",
+    "parse": "เริ่มนำเข้า",
+    "hintText": "รองรับหลายรูปแบบ อย่าลืมใส่แถวหัวตาราง",
+    "floatingLabel": "คัดลอกและวางโปเกมอนของคุณที่นี่",
+    "reverseSort": "เรียงกลับลำดับ",
     "table": {
-      "header": "Select the Pokemon you wish to import below",
-      "selectAll": "Select All"
+      "header": "เลือกโปเกมอนที่ต้องการนำเข้าด้านล่าง",
+      "selectAll": "เลือกทั้งหมด"
     },
     "urlUpload": {
-      "title": "Upload from URL",
-      "description": "Import Pokemon from a URL such as Dropbox",
+      "title": "อัปโหลดจาก URL",
+      "description": "นำเข้าโปเกมอนจาก URL เช่น Dropbox",
       "hintText": "https://www.dropbox.com/s/###############/scan_data.json?dl=0"
     },
     "fileUpload": {
-      "title": "Upload from File",
-      "description": "Import Pokemon from a file download such as csv"
+      "title": "อัปโหลดจากไฟล์",
+      "description": "นำเข้าโปเกมอนจากไฟล์ดาวน์โหลด เช่น csv"
     },
     "advanced": {
-      "title": "Advanced Settings",
-      "description": "Custom support for 3rd party apps"
+      "title": "ตั้งค่าขั้นสูง",
+      "description": "รองรับแอปของบุคคลที่สามแบบกำหนดเอง"
     },
     "pasteUpload": {
-      "title": "Upload from Copy/Paste",
+      "title": "อัปโหลดด้วยการคัดลอก/วาง",
       "hintText": "$t(pokebox:import.hintText)",
       "description": "$t(pokebox:import.floatingLabel)"
     }
   },
   "pokeGenieImport": {
-    "button": "Poke Genie Import",
-    "title": "Poke Genie Dropbox Import",
+    "button": "นำเข้าจาก Poke Genie",
+    "title": "นำเข้า Poke Genie จาก Dropbox",
     "meta": {
-      "description": "Add Pokemon to your Pokebox from a Poke Genie Dropbox backup."
+      "description": "เพิ่มโปเกมอนลงใน Pokebox จากข้อมูลสำรอง Poke Genie บน Dropbox"
     },
-    "description": "Import Pokemon from Poke Genie Dropbox backup",
+    "description": "นำเข้าโปเกมอนจากข้อมูลสำรอง Poke Genie บน Dropbox",
     "hintText": "https://www.dropbox.com/s/###############/scan_data.json?dl=0",
-    "floatingLabel": "Paste dropbox shared link to scan_data.json",
-    "shinyStartLabel": "Shiny Pokemon Star (Poke Genie)",
+    "floatingLabel": "วางลิงก์แชร์ dropbox ของ scan_data.json",
+    "shinyStartLabel": "ดาวโปเกมอนสีแตกต่าง (Poke Genie)",
     "stars": {
-      "none": "No star for shiny Pokemon",
-      "yellow": "Yellow",
-      "blue": "Blue",
-      "green": "Green",
-      "orange": "Orange",
-      "purple": "Purple"
+      "none": "ไม่มีดาวสำหรับโปเกมอนสีแตกต่าง",
+      "yellow": "เหลือง",
+      "blue": "น้ำเงิน",
+      "green": "เขียว",
+      "orange": "ส้ม",
+      "purple": "ม่วง"
     }
   },
   "update": {
     "title": "Pokebox",
     "meta": {
-      "description": "Update your Pokemon in your Pokebox"
+      "description": "อัปเดตโปเกมอนใน Pokebox ของคุณ"
     },
-    "description": "Modify {{name}}"
+    "description": "แก้ไข {{name}}"
   },
-  "loading": "Loading your Pokemon",
-  "backPokebox": "Back to Pokebox",
-  "powerUp": "Power Up",
-  "powerDown": "Power Down",
+  "loading": "กำลังโหลดโปเกมอนของคุณ",
+  "backPokebox": "กลับไป Pokebox",
+  "powerUp": "เพิ่มพลัง",
+  "powerDown": "ลดพลัง",
   "full": {
-    "title": "Pokebox Full",
-    "subtitle": "Out of Space",
-    "explanation": "You have reached the maximum number of Pokemon for your Pokebox at your current membership level. This puts you in the top 5% of Pokebattler accounts and top 0.1% of Pokebattler users! Pokebattler depends on the support of heavy users like yourself to serve high quality simulations to everyone. You can increase your Pokemon storage by subscribing to a higher level plan."
+    "title": "Pokebox เต็ม",
+    "subtitle": "พื้นที่หมด",
+    "explanation": "คุณมีโปเกมอนใน Pokebox ครบจำนวนสูงสุดตามระดับสมาชิกปัจจุบันแล้ว ซึ่งทำให้คุณอยู่ใน 5% แรกของบัญชี Pokebattler และ 0.1% แรกของผู้ใช้ Pokebattler! Pokebattler อาศัยการสนับสนุนจากผู้ใช้ตัวยงอย่างคุณเพื่อให้บริการจำลองคุณภาพสูงแก่ทุกคน คุณเพิ่มพื้นที่เก็บโปเกมอนได้โดยสมัครแพ็กเกจระดับสูงขึ้น"
   },
   "upgrade": {
     "title": "$t(common:upgrade)",
-    "subtitle": "This feature requires a higher subscription level",
-    "explanation": "Pokebattler is kept alive by just 0.1% of site visitors like yourself. Upgrade your account to keep Pokebattler going and to get more out of Pokebattler! Exclusive features, enhanced analysis, a larger Pokebox and more await!"
+    "subtitle": "ฟีเจอร์นี้ต้องใช้ระดับสมาชิกที่สูงกว่า",
+    "explanation": "Pokebattler อยู่ได้ด้วยผู้เข้าชมเว็บเพียง 0.1% อย่างคุณ อัปเกรดบัญชีเพื่อให้ Pokebattler ดำเนินต่อไปและใช้ประโยชน์จาก Pokebattler ได้มากขึ้น! ฟีเจอร์เฉพาะ การวิเคราะห์ที่ละเอียดขึ้น Pokebox ที่ใหญ่ขึ้น และอีกมากมายรออยู่!"
   },
-  "explanation": "Pokebattler Pokebox is an exciting new feature that lets you customize your Pokebattler experience based on the Pokemon you actually own! The Pokemon you add to your Pokebox can be used throughout the site. Be on the lookout for the box icon. A green icon means you are using the Pokebox, a black icon means you are not.",
+  "explanation": "Pokebox ของ Pokebattler คือฟีเจอร์ใหม่ที่น่าตื่นเต้น ให้คุณปรับประสบการณ์ Pokebattler ตามโปเกมอนที่คุณมีจริง! โปเกมอนที่คุณเพิ่มลงใน Pokebox ใช้ได้ทั่วทั้งเว็บ คอยดูไอคอนกล่อง ไอคอนสีเขียวแปลว่ากำลังใช้ Pokebox ไอคอนสีดำแปลว่าไม่ได้ใช้",
   "delete": {
-    "title": "Delete",
+    "title": "ลบ",
     "meta": {
-      "description": "Delete a Pokemon from your Pokebox"
+      "description": "ลบโปเกมอนออกจาก Pokebox ของคุณ"
     },
-    "blurb": "You can quickly delete multiple pokemon at a time here. You can quickly clear out more space in your pokebox. Just select each pokemon you want to delete. When you are done, scroll to the bottom to find the Delete button.",
-    "button": "Bulk Delete",
+    "blurb": "คุณลบโปเกมอนหลายตัวพร้อมกันได้อย่างรวดเร็วที่นี่ เพื่อเคลียร์พื้นที่ใน Pokebox ได้ไว เพียงเลือกโปเกมอนแต่ละตัวที่ต้องการลบ เสร็จแล้วเลื่อนลงล่างสุดเพื่อหาปุ่มลบ",
+    "button": "ลบแบบกลุ่ม",
     "bulk": {
-      "title": "Delete",
+      "title": "ลบ",
       "meta": {
-        "description": "Bulk Delete Pokemon from your Pokebox."
+        "description": "ลบโปเกมอนแบบกลุ่มออกจาก Pokebox ของคุณ"
       },
-      "toolbarTitle": "Bulk Delete",
-      "confirmation": "This will delete {{num}} Pokemon from your Pokebox, are you sure?"
+      "toolbarTitle": "ลบแบบกลุ่ม",
+      "confirmation": "การดำเนินการนี้จะลบโปเกมอน {{num}} ตัวออกจาก Pokebox ของคุณ แน่ใจไหม"
     },
-    "confirmation": "Are you sure you want to delete?",
-    "irreversible": "This cannot be undone!"
+    "confirmation": "แน่ใจไหมว่าต้องการลบ",
+    "irreversible": "ย้อนกลับไม่ได้!"
   }
 }

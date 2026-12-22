@@ -1,51 +1,51 @@
 {
   "title": "Pokebox",
-  "addPokemon": "Add Pokemon",
+  "addPokemon": "পোকেমন যোগ করুন",
   "errors": {
-    "failed": "Couldn't load Pokebox"
+    "failed": "Pokebox লোড করা যায়নি"
   },
   "add": {
-    "title": "New Pokemon",
-    "failed": "Could not add this pokemon",
-    "full": "Your pokebox is full. Subscribe for more server storage",
-    "autocomplete": "Enter Pokemon Name Or Type"
+    "title": "নতুন পোকেমন",
+    "failed": "এই পোকেমন যোগ করা যায়নি",
+    "full": "আপনার pokebox পূর্ণ। সার্ভারে আরও জায়গার জন্য সাবস্ক্রাইব করুন",
+    "autocomplete": "পোকেমনের নাম বা ধরন লিখুন"
   },
   "edit": {
-    "title": "Edit Pokemon",
-    "full": "Your pokebox is overflowing. Resubscribe or delete excess Pokemon",
-    "failed": "Sadly editing this pokemon failed"
+    "title": "পোকেমন সম্পাদনা",
+    "full": "আপনার pokebox উপচে পড়ছে। আবার সাবস্ক্রাইব করুন বা বাড়তি পোকেমন মুছুন",
+    "failed": "দুঃখিত, এই পোকেমন সম্পাদনা করা যায়নি"
   },
   "delete": {
-    "title": "Delete Pokemon",
-    "failed": "Sadly deleting this pokemon failed"
+    "title": "পোকেমন মুছুন",
+    "failed": "দুঃখিত, এই পোকেমন মোছা যায়নি"
   },
   "bulkImport": {
-    "title": "Bulk Import Pokemon",
-    "failed": "Sadly bulk importing pokemon failed",
-    "selectAll": "Select All",
-    "clearSelection": "Clear Selection",
-    "importNPokemon": "Import {{count}}/{{total}}",
-    "beginImport": "Begin Import",
-    "paste": "Paste",
+    "title": "বাল্ক ইমপোর্ট পোকেমন",
+    "failed": "দুঃখিত, পোকেমন বাল্ক ইমপোর্ট করা যায়নি",
+    "selectAll": "সব বাছুন",
+    "clearSelection": "বাছাই মুছুন",
+    "importNPokemon": "ইমপোর্ট {{count}}/{{total}}",
+    "beginImport": "ইমপোর্ট শুরু করুন",
+    "paste": "পেস্ট",
     "errors": {
-      "parse": "Pasted data was not a supported format. Please make sure to include a header row.",
-      "pokemonId": "$t(common:pokemon) is not valid.",
-      "quickMove": "$t(pokeform.quickMove.label) is not valid.",
-      "cinematicMove": "$t(pokeform.cinematicMove.label) is not valid.",
-      "cinematicMove2": "$t(pokeform.cinematicMove2.label) is not valid.",
-      "level": "$t(pokeform.level.label) is not  is not a number between 1 and 41",
-      "individualAttack": "$t(pokeform.individualAttack.label) is not a number between 0 and 15.",
-      "individualDefense": "$t(pokeform.individualDefense.label) is not a number between 0 and 15",
-      "individualStamina": "$t(pokeform.individualStamina.label) is not a number between 0 and 15",
-      "cp": "$t(pokeform.cp.label) is not a number"
+      "parse": "পেস্ট করা ডেটা সমর্থিত ফরম্যাটে ছিল না। দয়া করে একটি হেডার সারি অবশ্যই রাখুন।",
+      "pokemonId": "$t(common:pokemon) বৈধ নয়।",
+      "quickMove": "$t(pokeform.quickMove.label) বৈধ নয়।",
+      "cinematicMove": "$t(pokeform.cinematicMove.label) বৈধ নয়।",
+      "cinematicMove2": "$t(pokeform.cinematicMove2.label) বৈধ নয়।",
+      "level": "$t(pokeform.level.label) ১ থেকে ৪১-এর মধ্যে কোনো সংখ্যা নয়",
+      "individualAttack": "$t(pokeform.individualAttack.label) ০ থেকে ১৫-এর মধ্যে কোনো সংখ্যা নয়।",
+      "individualDefense": "$t(pokeform.individualDefense.label) ০ থেকে ১৫-এর মধ্যে কোনো সংখ্যা নয়",
+      "individualStamina": "$t(pokeform.individualStamina.label) ০ থেকে ১৫-এর মধ্যে কোনো সংখ্যা নয়",
+      "cp": "$t(pokeform.cp.label) কোনো সংখ্যা নয়"
     }
   },
   "bulkDelete": {
-    "title": "Bulk Delete Pokemon",
-    "failed": "Sadly bulk deleting pokemon failed",
-    "selectAll": "Select All",
-    "clearSelection": "Clear Selection",
-    "deleteNPokemon": "Delete {{count}} pokemon"
+    "title": "বাল্ক ডিলিট পোকেমন",
+    "failed": "দুঃখিত, পোকেমন বাল্ক ডিলিট করা যায়নি",
+    "selectAll": "সব বাছুন",
+    "clearSelection": "বাছাই মুছুন",
+    "deleteNPokemon": "{{count}}টি পোকেমন মুছুন"
   },
   "pokeform": {
     "cp": {
@@ -53,35 +53,35 @@
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "nickname": {
-      "label": "Nickname",
+      "label": "ডাকনাম",
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "quickMove": {
-      "label": "Quick Move",
+      "label": "ফাস্ট অ্যাটাক",
       "placeholder": "$t(common:placeholders.dropdown.required)"
     },
     "cinematicMove": {
-      "label": "Charge Move",
+      "label": "চার্জড অ্যাটাক",
       "placeholder": "$t(common:placeholders.dropdown.required)"
     },
     "cinematicMove2": {
-      "label": "Second Charge Move",
+      "label": "দ্বিতীয় চার্জড অ্যাটাক",
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "individualAttack": {
-      "label": "Attack",
+      "label": "অ্যাটাক",
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "individualDefense": {
-      "label": "Defense",
+      "label": "ডিফেন্স",
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "individualStamina": {
-      "label": "Stamina",
+      "label": "স্ট্যামিনা",
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "level": {
-      "label": "Level",
+      "label": "লেভেল",
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "submit": {
@@ -91,17 +91,36 @@
       "label": "$t(common:save)"
     },
     "megaLevel": {
-      "placeholder": "$t(common:placeholders.dropdown.optional)"
+      "placeholder": "$t(common:placeholders.dropdown.optional)",
+      "label": "মেগা লেভেল"
+    },
+    "megaFormLevel": {
+      "label": "{{form}} লেভেল"
     }
   },
   "poketile": {
     "cp": "$t(cp)",
-    "temporary": "Saving to server"
+    "temporary": "সার্ভারে সংরক্ষণ হচ্ছে"
   },
   "noPokemon": {
-    "title": "No Pokemon Found",
-    "clearFilter": "Clear Search Filter",
-    "description": "Pokebattler Raid Party requires you to add your best Pokemon in order to find the best counters! The more you add, the more accurate the raid party suggestions will be!",
-    "addPokemon": "The fastest way to add Pokemon is by clicking the plus button on the boss counters page. You can also add Pokemon one by one or by using the bulk import functionality."
+    "title": "কোনো পোকেমন পাওয়া যায়নি",
+    "clearFilter": "সার্চ ফিল্টার মুছুন",
+    "description": "সেরা কাউন্টার খুঁজতে Pokebattler রেইড পার্টিতে আপনার সেরা পোকেমনগুলো যোগ করতে হয়! যত বেশি যোগ করবেন, রেইড পার্টির পরামর্শ তত নির্ভুল হবে!",
+    "addPokemon": "পোকেমন যোগ করার দ্রুততম উপায় হলো বস কাউন্টার পেজের প্লাস বোতামে ক্লিক করা। একটি একটি করে বা বাল্ক ইমপোর্ট সুবিধা দিয়েও পোকেমন যোগ করতে পারেন।"
+  },
+  "verify": {
+    "title": "যাচাই",
+    "helpBody": "যাচাই করতে পোকেমন বাছুন, সার্চ স্ট্রিং কপি করুন, পোকেমন গো-র বক্স সার্চে পেস্ট করুন, ফলাফলের স্ক্রিনশট নিন, তারপর এখানে আপলোড করুন। যাচাইয়ের খরচ {{coins}} কয়েন এবং তা {{days}} দিন থাকে — সক্রিয় থাকাকালে আবার স্ক্যান বিনামূল্যে।",
+    "helpBodyVerified": "আপনার অ্যাকাউন্ট যাচাই করা হয়েছে। পোকেমন বাছুন, সার্চ স্ট্রিং কপি করুন, পোকেমন গো-তে ফিল্টার করা বক্সের স্ক্রিনশট নিন ও আপলোড করুন — যাচাই সক্রিয় থাকাকালে আবার স্ক্যান বিনামূল্যে।",
+    "copySearchString": "সার্চ কপি করুন",
+    "searchStringCopied": "সার্চ স্ট্রিং কপি হয়েছে — পোকেমন গো-র বক্স সার্চে পেস্ট করুন, তারপর স্ক্রিনশট নিন।",
+    "numSelected": "{{count}}টি বাছা হয়েছে",
+    "clearSelection": "মুছুন",
+    "uploadButton": "স্ক্রিনশট আপলোড ও যাচাই ({{count}})",
+    "noPermission": "আপনার স্ক্রিনশট আপলোড করতে ফটো লাইব্রেরির অনুমতি দরকার।",
+    "success": "{{count}}টি পোকেমন যাচাই হয়েছে! ✓",
+    "noneMatched": "সার্ভার ওই স্ক্রিনশটে বাছা কোনো পোকেমন মেলাতে পারেনি। ডাকনাম সরান, CP দেখা যাচ্ছে নিশ্চিত করুন এবং আবার চেষ্টা করুন।",
+    "notEnoughCoins": "যাচাইয়ের জন্য যথেষ্ট কয়েন নেই।",
+    "failed": "যাচাই ব্যর্থ হয়েছে। আবার চেষ্টা করুন।"
   }
 }
