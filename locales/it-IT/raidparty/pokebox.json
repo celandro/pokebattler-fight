@@ -5,40 +5,122 @@
             "placeholder": "$t(common:placeholders.dropdown.optional)"
         },
         "nickname": {
-            "placeholder": "$t(common:placeholders.dropdown.optional)"
+            "placeholder": "$t(common:placeholders.dropdown.optional)",
+            "label": "Soprannome"
         },
         "quickMove": {
-            "placeholder": "$t(common:placeholders.dropdown.required)"
+            "placeholder": "$t(common:placeholders.dropdown.required)",
+            "label": "Attacco Veloce"
         },
         "cinematicMove": {
-            "placeholder": "$t(common:placeholders.dropdown.required)"
+            "placeholder": "$t(common:placeholders.dropdown.required)",
+            "label": "Attacco Caricato"
         },
         "cinematicMove2": {
-            "placeholder": "$t(common:placeholders.dropdown.optional)"
+            "placeholder": "$t(common:placeholders.dropdown.optional)",
+            "label": "Secondo Attacco Caricato"
         },
         "individualAttack": {
-            "placeholder": "$t(common:placeholders.dropdown.optional)"
+            "placeholder": "$t(common:placeholders.dropdown.optional)",
+            "label": "Attacco"
         },
         "individualDefense": {
-            "placeholder": "$t(common:placeholders.dropdown.optional)"
+            "placeholder": "$t(common:placeholders.dropdown.optional)",
+            "label": "Difesa"
         },
         "individualStamina": {
-            "placeholder": "$t(common:placeholders.dropdown.optional)"
+            "placeholder": "$t(common:placeholders.dropdown.optional)",
+            "label": "Resistenza"
         },
         "level": {
-            "placeholder": "$t(common:placeholders.dropdown.optional)"
+            "placeholder": "$t(common:placeholders.dropdown.optional)",
+            "label": "Livello"
         },
         "megaLevel": {
-            "placeholder": "$t(common:placeholders.dropdown.optional)"
+            "placeholder": "$t(common:placeholders.dropdown.optional)",
+            "label": "Livello Mega"
         },
         "submit": {
             "label": "$t(common:buttons.create)"
         },
         "edit": {
             "label": "$t(common:save)"
+        },
+        "megaFormLevel": {
+            "label": "Livello {{form}}"
         }
     },
     "poketile": {
-        "cp": "$t(cp)"
+        "cp": "$t(cp)",
+        "temporary": "Salvataggio sul server"
+    },
+    "title": "Pokebox",
+    "addPokemon": "Aggiungi Pokémon",
+    "errors": {
+        "failed": "Impossibile caricare il Pokebox"
+    },
+    "add": {
+        "title": "Nuovo Pokémon",
+        "failed": "Impossibile aggiungere questo Pokémon",
+        "full": "Il tuo Pokebox è pieno. Abbonati per avere più spazio sul server",
+        "autocomplete": "Inserisci nome o tipo di Pokémon"
+    },
+    "edit": {
+        "title": "Modifica Pokémon",
+        "full": "Il tuo Pokebox è troppo pieno. Riabbonati o elimina i Pokémon in eccesso",
+        "failed": "Purtroppo la modifica di questo Pokémon non è riuscita"
+    },
+    "delete": {
+        "title": "Elimina Pokémon",
+        "failed": "Purtroppo l'eliminazione di questo Pokémon non è riuscita"
+    },
+    "bulkImport": {
+        "title": "Importa più Pokémon",
+        "failed": "Purtroppo l'importazione dei Pokémon non è riuscita",
+        "selectAll": "Seleziona tutto",
+        "clearSelection": "Deseleziona tutto",
+        "importNPokemon": "Importa {{count}}/{{total}}",
+        "beginImport": "Avvia importazione",
+        "paste": "Incolla",
+        "errors": {
+            "parse": "I dati incollati non sono in un formato supportato. Assicurati di includere una riga di intestazione.",
+            "pokemonId": "$t(common:pokemon) non è valido.",
+            "quickMove": "$t(pokeform.quickMove.label) non è valido.",
+            "cinematicMove": "$t(pokeform.cinematicMove.label) non è valido.",
+            "cinematicMove2": "$t(pokeform.cinematicMove2.label) non è valido.",
+            "level": "$t(pokeform.level.label) non è un numero tra 1 e 41",
+            "individualAttack": "$t(pokeform.individualAttack.label) non è un numero tra 0 e 15.",
+            "individualDefense": "$t(pokeform.individualDefense.label) non è un numero tra 0 e 15",
+            "individualStamina": "$t(pokeform.individualStamina.label) non è un numero tra 0 e 15",
+            "cp": "$t(pokeform.cp.label) non è un numero"
+        }
+    },
+    "bulkDelete": {
+        "title": "Elimina più Pokémon",
+        "failed": "Purtroppo l'eliminazione dei Pokémon non è riuscita",
+        "selectAll": "Seleziona tutto",
+        "clearSelection": "Deseleziona tutto",
+        "deleteNPokemon": "Elimina {{count}} Pokémon"
+    },
+    "verify": {
+        "title": "Verifica",
+        "helpBody": "Seleziona il Pokémon da verificare, copia la stringa di ricerca, incollala nella ricerca del box di Pokémon GO, fai uno screenshot del risultato e caricalo qui. La verifica costa {{coins}} monete e dura {{days}} giorni; le nuove scansioni sono gratis finché è attiva.",
+        "helpBodyVerified": "Il tuo account è verificato. Seleziona i Pokémon, copia la stringa di ricerca, fai uno screenshot del box filtrato in Pokémon GO e caricalo: le nuove scansioni sono gratis finché la verifica è attiva.",
+        "copySearchString": "Copia ricerca",
+        "searchStringCopied": "Stringa di ricerca copiata: incollala nella ricerca del box di Pokémon GO, poi fai uno screenshot.",
+        "numSelected": "{{count}} selezionati",
+        "clearSelection": "Cancella",
+        "uploadButton": "Carica screenshot e verifica ({{count}})",
+        "noPermission": "Per caricare lo screenshot serve l'autorizzazione ad accedere alla libreria foto.",
+        "success": "{{count}} Pokémon verificati! ✓",
+        "noneMatched": "Il server non è riuscito ad abbinare nessuno dei Pokémon selezionati in questo screenshot. Rimuovi i soprannomi, assicurati che i CP siano visibili e riprova.",
+        "notEnoughCoins": "Monete insufficienti per la verifica.",
+        "failed": "Verifica non riuscita. Riprova."
+    },
+    "noPokemon": {
+        "title": "Nessun Pokémon trovato",
+        "clearFilter": "Cancella filtro di ricerca",
+        "description": "Pokebattler Raid Party richiede che tu aggiunga i tuoi migliori Pokémon per trovare i counter migliori! Più ne aggiungi, più precisi saranno i suggerimenti per il gruppo raid!",
+        "addPokemon": "Il modo più veloce per aggiungere Pokémon è toccare il pulsante più nella pagina dei counter del boss. Puoi anche aggiungerli uno alla volta o con l'importazione multipla."
     }
 }

@@ -4,7 +4,9 @@
         "counters": {
             "title": "counter",
             "moveSetOrderingDescription": "I moveset sono ordinati dal più difficile da affrontare al più facile, assicurati di controllare più volte. i risultati possono variare molto!",
-            "chooseMovesetLabel": "Scegli Moveset"
+            "chooseMovesetLabel": "Scegli Moveset",
+            "subtitle": "Migliori attaccanti potenziati per",
+            "description": "La seguente analisi mostra i Pokémon che possono diventare i più forti nei raid in termini di {{sort}} contro {{pokemon}}."
         },
         "hardestMovesets": {
             "title": "Raid più Difficili",
@@ -17,22 +19,50 @@
             "attackers": {
                 "byLevel": "livello {{attackerLevel}} attaccanti",
                 "pokebox": "il Pokemon personalizzato dalla pokebox dell'utente #{{userId}}"
-            }
+            },
+            "description": "Questi consigli raid si basano sulla simulazione di un combattimento contro {{defender.pokemon}} in difesa con {{defender.cp}} CP e {{attackers}}. La simulazione è stata eseguita con la strategia di attacco {{attackStrategy}} in base al tipo di simulazione {{defenseStrategy}}. Sono state eseguite {{numSims}} simulazioni con ogni possibile set di mosse di {{defender.pokemon}} contro ogni singolo Pokémon con ogni possibile set di mosse. I 20 migliori attaccanti, con il loro set di mosse migliore in base a {{sort}}, sono stati conservati e sono mostrati qui. Puoi cliccare su uno qualsiasi degli attaccanti per vedere la simulazione eseguita e provare set di mosse diversi."
         },
         "meta": {
-            "image": "https://static.pokebattler.com/images/og_raid_advice.jpg"
-        }
+            "image": "https://static.pokebattler.com/images/og_raid_advice.jpg",
+            "description": "I risultati dei Consigli Raid di Pokémon GO per {{attacker}} contro {{defender}} trovano i migliori Pokémon da potenziare per sconfiggere ogni boss dei raid."
+        },
+        "title": "Consigli Raid per {{attacker}} contro {{defender}}",
+        "calculating": "Calcolo dei Consigli Raid",
+        "description": "Benvenuto nei consigli raid di Pokebattler per {{pokemon}}. Qui trovi i migliori counter potenziali in base al set di mosse di ogni boss. Questa guida è personalizzabile in diversi modi. Puoi scegliere il livello e la strategia di attacco che preferisci, oltre a varie opzioni di ordinamento. Puoi anche scegliere quanta polvere di stelle e quante caramelle hai a disposizione."
     },
     "meta": {
-        "image": "https://static.pokebattler.com/images/og_raid_advice.jpg"
+        "image": "https://static.pokebattler.com/images/og_raid_advice.jpg",
+        "description": "I Consigli Raid di Pokémon GO ti aiutano a scoprire quali Pokémon potenziare per battere i boss dei raid e spendere caramelle e polvere di stelle nel modo più efficace"
     },
     "result": {
         "meta": {
-            "image": "https://static.pokebattler.com/images/og_raid_advice_details.jpg"
+            "image": "https://static.pokebattler.com/images/og_raid_advice_details.jpg",
+            "description": "I dettagli dei Consigli Raid di Pokémon GO per {{attacker}} contro {{defender}} mostrano breakpoint ed efficienza della polvere di stelle"
         },
         "subTitle": "{{attacker}} vs. {{defender}}",
         "powerUpDialog": {
-            "cancel": "No"
-        }
-    }
+            "cancel": "No",
+            "title": "Potenzia",
+            "description": "Vuoi potenziare {{pokemon}} {{powerUps}} volte fino a {{cp}}?",
+            "submit": "Sì"
+        },
+        "title": "Dettagli dei Consigli Raid per {{attacker}} contro {{defender}}",
+        "description": "Di seguito è mostrato il risultato di ogni potenziamento di {{attacker}} contro il boss raid {{defender}}. I risultati variano in base alle mosse di {{defender}}.",
+        "summaryStart": "Risultati iniziali",
+        "summaryEnd": "Risultati potenziati",
+        "graphTitle": "{{yAxis}} rispetto a {{xAxis}}",
+        "detail": "Risultati dettagliati per ogni potenziamento",
+        "back": "Torna alle impostazioni consigli"
+    },
+    "title": "Consigli Raid",
+    "pokeboxRequired": "Per funzionare correttamente, i Consigli di Pokebattler richiedono che tu inserisca i tuoi Pokémon nel Pokebox. Accedi e aggiungi i tuoi Pokémon più forti al Pokebox per trovare i migliori Pokémon da potenziare.",
+    "intro": "I Consigli di Pokebattler sono una funzione pensata per aiutarti a ottimizzare il tuo Pokebox per raid specifici. Seleziona il boss del raid contro cui vuoi trovare i migliori Pokémon potenziali e inserisci la polvere di stelle e le caramelle che hai a disposizione per vedere come saranno i tuoi Pokémon dopo il potenziamento. Questo strumento ti aiuta a decidere quali Pokémon trarranno più vantaggio da quella polvere di stelle e da quelle caramelle, così sai come spenderle con la massima efficienza.",
+    "intro2": "Dopo aver eseguito una simulazione, clicca su un Pokémon qualsiasi per vedere quanto migliora dopo ogni potenziamento. Spesso ci sono dei breakpoint raggiunti i quali puoi smettere di potenziare il Pokémon, risparmiando polvere di stelle e caramelle! A differenza di altri strumenti per i breakpoint che hai visto, questo li trova in modo empirico, anche quelli meno ovvi.",
+    "inputs": {
+        "title": "Impostazioni consigli",
+        "subtitle": "Per cosa ti serve un consiglio?"
+    },
+    "buttonLabel": "Potenzia Pokémon",
+    "raidLink": "Vedi questo risultato senza i potenziamenti",
+    "helpLink": "Guarda il video tutorial dei Consigli Raid"
 }

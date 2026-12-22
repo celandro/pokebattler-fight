@@ -17,16 +17,16 @@
     "attack": "Attaque",
     "defense": "Défense",
     "stamina": "Endurance",
-    "hp": "Hit Points",
+    "hp": "Points de Vie",
     "individualAttack": "$t(common:stats.attack)",
     "individualDefense": "$t(common:stats.defense)",
     "individualStamina": "$t(common:stats.stamina)"
   },
   "statsAbbr": {
     "attack": "Att",
-    "defense": "Def",
+    "defense": "Déf",
     "hp": "PV",
-    "stamina": "Sta"
+    "stamina": "End"
   },
   "level": "Niveau",
   "basic": "Basique",
@@ -54,27 +54,39 @@
     "id": "Id",
     "tdo": "Dégâts (totaux)",
     "estimator": "Estimator",
-    "recent": "Recent",
+    "recent": "Récent",
     "dpe": "DPE",
     "eps": "EPS",
     "cp": "$t(common:cp)",
     "pokemon": "$t(common:pokemon)",
     "name": "$t(common:name)",
     "type": "$t(common:type)",
-    "xlcandy": "XL Candy",
-    "maxCP": "Max $t(common:cp)",
+    "xlcandy": "Bonbons L",
+    "maxCP": "$t(common:cp) max",
     "level": "$t(common:level)",
-    "rank": "Rank",
+    "rank": "Rang",
     "points": "Points",
-    "matchups": "Matchups",
-    "avg_estimator": "Avg. Estimator",
-    "dynamaxEnergy": "Max Energy"
+    "matchups": "Duels",
+    "avg_estimator": "Estimator moy.",
+    "dynamaxEnergy": "Énergie Max",
+    "total_heal": "Soin total",
+    "total_shield": "Bouclier total",
+    "heal_rating": "Note de soin",
+    "shield_rating": "Note de protecteur",
+    "tank_rating": "Note de protecteur",
+    "survival": "Survie",
+    "attack_rating": "Note d'attaque",
+    "tank": "Note de protecteur",
+    "charger": "Note de défenseur",
+    "meter_charge": "Note de chargeur",
+    "spread_survival": "Survit à 2 attaques de zone",
+    "survives_to_enrage": "Survit jusqu'à la rage",
+    "survival_time": "Temps de survie"
   },
   "sectionLinks": {
     "help": "Rubrique d'aide",
     "about": "Rubrique à propos"
   },
-  "simulation": "une simulation était",
   "simulation_plural": "{{count,commas}} simulations étaient",
   "hd": {
     "attackers": "Attaquants",
@@ -103,14 +115,14 @@
     "success": "Succès",
     "error": "Erreur",
     "newVersion": "Nouvelle version",
-    "edit": "Editing",
-    "update": "Updating",
-    "delete": "Deleting",
-    "loading": "Loading",
-    "bulk": "Importing",
-    "subscription": "Subscription",
-    "calculating": "Calculating",
-    "share": "Share"
+    "edit": "Modification",
+    "update": "Mise à jour",
+    "delete": "Suppression",
+    "loading": "Chargement",
+    "bulk": "Importation",
+    "subscription": "Abonnement",
+    "calculating": "Calcul",
+    "share": "Partage"
   },
   "message": {
     "bulk": "Importation de masse de {{num}} pokémon, cela peut prendre un peu de temps",
@@ -120,31 +132,33 @@
     "error": "Oups, quelque chose s'est mal passé. Réessayez dans quelques secondes",
     "deleteAll": "Retrait de tous les Pokémon de votre Pokébox",
     "newVersion": "Une nouvelle version est disponible, rechargez la page",
-    "network": "Network error. Network connection is required for this app.",
-    "serverDown": "Pokebattler servers are down. They will be back shortly",
-    "appUpdate": "Minor app update failed. Will try again next time you open the app",
-    "newAppVersion": "New update is downloaded, updating in 15s...",
-    "updateNow": "Update Now",
-    "subscriptionStripe": "Verifying credentials",
-    "subscriptionPokebattler": "Purchasing subscription",
-    "subscriptionSuccess": "Successfully purchased subscription",
-    "subscriptionStripeFailure": "Stripe rejected your credentials",
-    "subscriptionPokebattlerFailure": "Could not purchase subscription",
-    "subscriptionCancel": "Canceling subscription",
-    "subscriptionRenew": "Renewing subscription",
-    "subscriptionCardUpdate": "Updating payment information",
-    "subscriptionCardUpdateSuccess": "Successfully updated payment information",
-    "subscriptionCardUpdateFailure": "Could not update payment information",
-    "calculating": "Still calculating. {{elapsed}} seconds so far.",
-    "clipboard": "Copied! Ready For Paste",
-    "share": "Share With Your Friends"
+    "network": "Erreur réseau. Une connexion réseau est nécessaire pour cette application.",
+    "serverDown": "Les serveurs de Pokebattler sont hors ligne. Ils seront bientôt de retour",
+    "appUpdate": "Une petite mise à jour de l'application a échoué. Nouvel essai à la prochaine ouverture de l'application",
+    "newAppVersion": "Nouvelle mise à jour téléchargée, installation dans 15 s...",
+    "updateNow": "Mettre à jour",
+    "subscriptionStripe": "Vérification des informations",
+    "subscriptionPokebattler": "Achat de l'abonnement",
+    "subscriptionSuccess": "Abonnement acheté avec succès",
+    "subscriptionStripeFailure": "Stripe a refusé vos informations",
+    "subscriptionPokebattlerFailure": "Impossible d'acheter l'abonnement",
+    "subscriptionCancel": "Résiliation de l'abonnement",
+    "subscriptionRenew": "Renouvellement de l'abonnement",
+    "subscriptionCardUpdate": "Mise à jour des informations de paiement",
+    "subscriptionCardUpdateSuccess": "Informations de paiement mises à jour avec succès",
+    "subscriptionCardUpdateFailure": "Impossible de mettre à jour les informations de paiement",
+    "calculating": "Calcul toujours en cours. {{elapsed}} secondes pour l'instant.",
+    "clipboard": "Copié ! Prêt à coller",
+    "share": "Partagez avec vos amis",
+    "simulationTimeout": "La simulation prend plus de temps que prévu. Réessayez dans une minute, elle sera peut-être prête.",
+    "simulationFailed": "La simulation a échoué. Réessayez dans une minute."
   },
   "site": {
     "www": "Site principal",
     "beta": "Site en version Bêta",
-    "alpha": "Alpha Site",
-    "admin": "Admin Site",
-    "store": "Official Apparel"
+    "alpha": "Site Alpha",
+    "admin": "Site admin",
+    "store": "Vêtements officiels"
   },
   "candy": {
     "title": "Bonbons disponibles"
@@ -164,7 +178,15 @@
   "seconds": "Secondes",
   "rejoin": {
     "default": "Jamais",
-    "label": "Rejoin Time"
+    "label": "Temps de retour",
+    "never": "Jamais",
+    "defaultSuffix": "(par défaut)",
+    "techniques": "Techniques de raid en solo",
+    "techniqueOptions": {
+      "REJOIN": "Retour (7 secondes)",
+      "ADVANCED_REJOIN": "Retour avancé (5,5 secondes)",
+      "DOUBLE_BATTLE_PARTY": "Double équipe (un retour sur deux 40 % plus rapide)"
+    }
   },
   "chooseMovesetLabel": "Choisissez les Attaques",
   "advice": "Conseils de Raid",
@@ -180,8 +202,8 @@
   "spinner": {
     "battle": "Simulation des résultats de combat. Cela ne devrait pas être long",
     "raid": "Recherche du meilleur contre parmi tous les attaquants possibles. Cela ne devrait pas être long.",
-    "pokedex": "Finding best attack matchups and counters. This might take a second.",
-    "rankings": "Finding the best Pokemon by simulating combat between every single Pokemon matchup available. This will take a bit."
+    "pokedex": "Recherche des meilleurs duels et contres. Cela peut prendre un instant.",
+    "rankings": "Recherche des meilleurs Pokémon en simulant des combats entre tous les duels de Pokémon possibles. Cela prendra un peu de temps."
   },
   "patreon": {
     "ad1": "Pokebattler fonctionne sans pub. Merci de nous soutenir sur Patreon pour que cela continue. Vous aurez un plus grand espace dans votre Pokébox, des simulations plus précises et d'autres fonctionnalités !",
@@ -190,7 +212,7 @@
     "ad4": "Vous aimez Pokebattler ? Aidez-nous à rester sans pub. Créez votre compte Patreon et obtenez plus d'espace, de meilleurs résultats, des outils exclusifs et plus encore.",
     "ad5": "Pokebattler existe grâce à nos supporteurs Patreon. Créez gratuitement votre compte dès à présent pour 25 places supplémentaires dans votre Pokébox.",
     "ad6": "Améliorez votre niveau de jeu avec un compte Pokebattler Patreon. Inscrivez-vous !",
-    "shortAd": "Dislike ads? Subscribe today"
+    "shortAd": "Vous n'aimez pas les pubs ? Abonnez-vous"
   },
   "menu": {
     "follow": "Suivez-nous !",
@@ -216,21 +238,23 @@
       "more": "Plus",
       "privacy": "Confidentialité",
       "news": "Actualités",
-      "home": "Home",
+      "home": "Accueil",
       "gym": "$t(gym)",
-      "terms": "Terms",
+      "terms": "Conditions",
       "rocket": "Team GO Rocket",
-      "tutorials": "Tutorials",
+      "tutorials": "Tutoriels",
       "battleParties": "$t(common:battleParties)",
       "pvp": "$t(pvp)",
       "pvprankings": "$t(pvp)",
       "pvppokedex": "$t(pvp)",
-      "profiles": "Public Profiles",
-      "matrix": "Matrix",
-      "subscription": "Subscription",
-      "attackers": "Attackers",
-      "raidNetworkDiscords": "Raid Network",
-      "infographics": "Infographics"
+      "profiles": "Profils publics",
+      "matrix": "Matrice",
+      "subscription": "Abonnement",
+      "attackers": "Attaquants",
+      "raidNetworkDiscords": "Réseau de raid",
+      "infographics": "Infographies",
+      "guides": "Guides",
+      "max": "Combats Max"
     },
     "description": {
       "gym": "Simulations de Combats d'Arènes, Pokédex et Classements",
@@ -239,12 +263,13 @@
       "help": "Didacticiels, Lexique et Définitions",
       "account": "Personnalisez Pokebattler avec vos propres Pokémon et Équipes de Combat",
       "more": "Actualités, Articles, Traductions, Comment Nous Contacter, et Plus",
-      "rocket": "Accurate Team Rocket Counters",
-      "pvppokedex": "$t(pvp) Counters and Matchups  for every Pokemon",
-      "pvprankings": "Top Counters and Matchups for $t(pvp) Leagues and Silph Cup",
-      "pvpsimulator": "Battle Party $t(pvp) Simulator",
-      "pvpmatrix": "Custom Results Of Your Pokemon Vs. Their Pokemon",
-      "profiles": "Find what Pokemon your friends have in their Pokebox"
+      "rocket": "Des contres précis contre la Team Rocket",
+      "pvppokedex": "Contres et duels $t(pvp) pour chaque Pokémon",
+      "pvprankings": "Meilleurs contres et duels pour les Ligues $t(pvp) et la Coupe Silph",
+      "pvpsimulator": "Simulateur $t(pvp) avec équipe de combat",
+      "pvpmatrix": "Résultats personnalisés : vos Pokémon contre les leurs",
+      "profiles": "Découvrez quels Pokémon vos amis ont dans leur Pokébox",
+      "max": "Meilleurs contres et simulations pour les combats Dynamax et Gigamax"
     },
     "tooltip": {
       "gym": "Simulations de combats d'Arènes, Pokédex, classements d'attaquants et défenseurs et plus pour Pokémon Go",
@@ -256,8 +281,8 @@
     },
     "menu": "Menu",
     "index": "Pokebattler.com",
-    "patreon": "Support Us On Patreon",
-    "subscription": "Support Pokebattler By Subscribing",
+    "patreon": "Soutenez-nous sur Patreon",
+    "subscription": "Soutenez Pokebattler en vous abonnant",
     "social": {
       "reddit": "Reddit",
       "facebook": "Facebook",
@@ -276,110 +301,156 @@
     "description": "Le nombre de dresseurs aléatoires supplémentaires nécessaire pour vous aider à vaincre le boss. Vous avez choisi les équipes de chacun d'entre eux. Leur niveau d'amitié doit être le niveau maximum qu'ils ont avec les autres joueurs du raid, pas le niveau d'amitié que vous avez avec eux."
   },
   "languageSupport": {
-    "self": "English",
+    "self": "Français",
     "bn": "Bengali",
-    "bg": "Bulgarian",
-    "en": "English",
-    "es": "Spanish",
-    "de": "German",
-    "hu": "Hungarian",
-    "jp": "Japanese",
-    "fr": "French",
-    "it": "Italian",
-    "ja": "Japanese",
-    "ko": "Korean",
-    "nl": "Dutch",
-    "pl": "Polish",
-    "pt": "Portuguese",
-    "ru": "Russian",
-    "zh": "Chinese"
+    "bg": "Bulgare",
+    "en": "Anglais",
+    "es": "Espagnol",
+    "de": "Allemand",
+    "hu": "Hongrois",
+    "jp": "Japonais",
+    "fr": "Français",
+    "it": "Italien",
+    "ja": "Japonais",
+    "ko": "Coréen",
+    "nl": "Néerlandais",
+    "pl": "Polonais",
+    "pt": "Portugais",
+    "ru": "Russe",
+    "zh": "Chinois"
   },
   "buttons": {
-    "okay": "Okay",
-    "create": "Create"
+    "okay": "OK",
+    "create": "Créer"
   },
   "placeholders": {
     "dropdown": {
-      "required": "Please Choose",
-      "optional": "Optional"
+      "required": "Choisissez",
+      "optional": "Facultatif"
     }
   },
-  "select": "Select",
-  "submit": "Submit",
-  "search": "Search",
-  "filter": "Filter",
-  "update": "Update",
-  "clear": "Clear",
-  "specialMove2": "Charge Move 2",
-  "friendCode": "Friend Code",
-  "shieldStrategy": "Shield Strategy",
+  "select": "Choisir",
+  "submit": "Envoyer",
+  "search": "Rechercher",
+  "filter": "Filtrer",
+  "update": "Actualiser",
+  "clear": "Effacer",
+  "specialMove2": "Attaque chargée 2",
+  "friendCode": "Code ami",
+  "shieldStrategy": "Stratégie de bouclier",
   "id": "Id",
-  "find": "Find",
-  "weakness": "Weakness",
-  "difficulty": "Difficulty",
+  "find": "Trouver",
+  "weakness": "Faiblesse",
+  "difficulty": "Difficulté",
   "version": "Version {{version}}",
   "dynamax": "Dynamax",
-  "gigantamax": "Gigantamax",
-  "unavailable": "Unavailable",
+  "gigantamax": "Gigamax",
+  "unavailable": "Indisponible",
   "auto": "Auto",
-  "includeShadow": "Show Shadow Pokemon",
-  "includeLegendary": "Show Legendary Pokemon",
-  "includeMegas": "Show Mega Pokemon",
-  "includeTypes": "Choose Type",
-  "primalAssistants": "Active Primal Boosts",
-  "choosePokemonLabel": "Choose Pokemon",
-  "harmony": "Harmony",
-  "ivs": "IVs",
-  "discordName": "Discord Username",
-  "upgrade": "Upgrade Your Account",
-  "mega": "Mega",
-  "megas": "Megas",
-  "battlePartyType": "Battle Party Type",
-  "profiles": "Profiles",
+  "includeShadow": "Afficher les Pokémon Obscurs",
+  "includeLegendary": "Afficher les Pokémon Légendaires",
+  "includeMegas": "Afficher les Méga-Pokémon",
+  "includeTypes": "Choisir le type",
+  "primalAssistants": "Bonus Primo actifs",
+  "choosePokemonLabel": "Choisir un Pokémon",
+  "harmony": "Harmonie",
+  "ivs": "IV",
+  "discordName": "Nom d'utilisateur Discord",
+  "upgrade": "Améliorez votre compte",
+  "megas": "Méga",
+  "battlePartyType": "Type d'équipe de combat",
+  "profiles": "Profils",
   "share": {
-    "title": "Check this Pokebattler page out! ",
-    "url": "Share this page"
+    "title": "Regardez cette page Pokebattler ! ",
+    "url": "Partager cette page"
   },
   "genericError": {
     "title": "$t(common:status.error)",
     "description": "$t(common:message.error)"
   },
   "xlcandy": {
-    "title": "XL Candy Available"
+    "title": "Bonbons L disponibles"
   },
   "numParty": {
     "title": "Party Power",
-    "description": "The number of players in your party who are in the raid with you."
+    "description": "Le nombre de joueurs de votre groupe qui sont dans le raid avec vous."
   },
   "numMegas": {
-    "title": "Additional Megas",
-    "description": "The number of additional megas brought by other players. Megas will be staggered to increase the uptime of the mega buff."
+    "title": "Méga supplémentaires",
+    "description": "Le nombre de Méga supplémentaires apportés par d'autres joueurs. Les Méga seront échelonnés pour prolonger la durée du bonus Méga."
   },
   "monteCarlo": {
-    "title": "Simulation Type",
-    "description": "Choose between running a single random simulation, or the average of multiple simulations"
+    "title": "Type de simulation",
+    "description": "Choisissez entre lancer une seule simulation aléatoire ou faire la moyenne de plusieurs simulations"
   },
   "errors": {
-    "title": "Uhoh! You found a bug",
-    "description": "Pokebattler.com tries it's best to be as bug free as possible and can use your help! There are a virtually infinite number of possible URLs on the site and we can't test them all. We rely on your reports to find and fix problems.",
-    "fix": "Usually this error will go away if you click on Pokebattler in the top left and then click reload.",
-    "autoReport": "The following information regarding this error has been reported automatically.",
-    "contactUs": "If you wish to contact us regarding the error, please send the following information to ",
-    "small": "Usually this error will go away if you click on Pokebattler in the top left and then click reload. Information regarding this error has been reported to us",
+    "title": "Oups ! Vous avez trouvé un bug",
+    "description": "Pokebattler.com fait de son mieux pour avoir le moins de bugs possible et a besoin de votre aide ! Il y a un nombre pratiquement infini d'URL possibles sur le site et nous ne pouvons pas toutes les tester. Nous comptons sur vos signalements pour trouver et corriger les problèmes.",
+    "fix": "En général, cette erreur disparaît si vous cliquez sur Pokebattler en haut à gauche puis sur recharger.",
+    "autoReport": "Les informations suivantes sur cette erreur ont été signalées automatiquement.",
+    "contactUs": "Si vous souhaitez nous contacter à propos de cette erreur, veuillez envoyer les informations suivantes à ",
+    "small": "En général, cette erreur disparaît si vous cliquez sur Pokebattler en haut à gauche puis sur recharger. Les informations sur cette erreur nous ont été signalées",
     "url": "URL",
-    "error": "Error",
+    "error": "Erreur",
     "info": "Info",
     "message": "Message",
-    "stack": "Stack"
+    "stack": "Pile"
   },
   "loading": {
-    "wait": "Loading...",
-    "timeout": "Taking a long time...",
-    "error": "Sorry, there was a problem loading the page. Check your connection",
-    "retry": "Retry"
+    "wait": "Chargement...",
+    "timeout": "C'est un peu long...",
+    "error": "Désolé, un problème est survenu lors du chargement de la page. Vérifiez votre connexion",
+    "retry": "Réessayer"
   },
   "legacyDate": "{{legacyDate,shortDate}}",
-  "from": "From",
-  "until": "Until",
-  "localTime": "Local Time"
+  "from": "De",
+  "until": "Jusqu'à",
+  "localTime": "Heure locale",
+  "adventureEffects": {
+    "title": "Effets d'aventure",
+    "description": "Effets d'aventure actifs. Gladius Maximus (Zacian) : +10 % de dégâts infligés en raid, +5 % en Combat Max. Aegis Maxima (Zamazenta) : +10 % de défense en raid, +5 % en Combat Max."
+  },
+  "simulation": {
+    "starting": "Démarrage de la simulation…",
+    "running": "Simulation…",
+    "eta": "Simulation… ~{{eta}} s",
+    "busy": "Occupé, nouvel essai…"
+  },
+  "mega": {
+    "title": "Votre Méga",
+    "description": "Lequel de vos Méga mène l'équipe de combat construite à partir de votre Pokébox. Auto garde le Méga le mieux classé. Activez les bonbons bonus pour lister d'abord les Méga qui partagent un type avec le boss : méga-évoluer l'un d'eux rapporte des bonbons supplémentaires quand vous le capturez.",
+    "auto": "Auto (mieux classé)",
+    "candyFirst": "🍬 Bonbons bonus d'abord"
+  },
+  "megaLevel": {
+    "title": "Niveau Méga",
+    "description": "Le Niveau Méga des Méga présents dans le combat. Les Niveaux Méga 2 à 4 renforcent l'attaque chargée exclusive « + » d'un Méga. Le niveau maximal 4 est utilisé par défaut.",
+    "options": {
+      "1": "Niveau Méga 1",
+      "2": "Niveau Méga 2",
+      "3": "Niveau Méga 3",
+      "4": "Niveau Méga 4 (par défaut)"
+    }
+  },
+  "partyGrid": {
+    "title": "Choisir un Pokémon",
+    "addPokemon": "Ajouter un Pokémon",
+    "pokebox": "Ma Pokébox",
+    "generic": "Pokémon personnalisé",
+    "choosePokemon": "Choisir un Pokémon",
+    "use": "Utiliser ce Pokémon",
+    "edit": "Modifier",
+    "remove": "Retirer",
+    "moveLeft": "Vers la gauche",
+    "moveRight": "Vers la droite",
+    "saveToPokebox": "Ajouter à la Pokébox",
+    "savedToPokebox": "Ajouté à la Pokébox !",
+    "loginPrompt": "Connectez-vous pour choisir des Pokémon de votre Pokébox. Vous pouvez quand même composer une équipe avec des Pokémon personnalisés.",
+    "pokeboxEmpty": "Aucun Pokémon Dynamax trouvé dans votre Pokébox.",
+    "savePartyName": "Nom de l'équipe de combat",
+    "saveParty": "Enregistrer en équipe",
+    "savePartyLogin": "Connectez-vous pour enregistrer cette équipe",
+    "savePartyPokeboxOnly": "Ajoutez chaque Pokémon personnalisé à votre Pokébox avant d'enregistrer l'équipe.",
+    "customParty": "Ou composez une équipe personnalisée, sans connexion :"
+  }
 }

@@ -3,56 +3,305 @@
         "meta": {
             "description": "$t(pvp:news.description)",
             "image": "https://static.pokebattler.com/images/og_news_rankings.PNG"
-        }
+        },
+        "title": "Notizie PvP della Lega Lotte GO di Pokémon GO",
+        "description": "Cosa sta succedendo ora nel PvP di Pokémon GO. La Lega Lotte GO e le Silph Cup sono i modi più popolari di fare PvP. Pokebattler offre analisi dei migliori Allenatori PvP di Pokémon GO per il PvP competitivo. Impara dai migliori come battere i tuoi amici testa a testa!",
+        "join": "Appello a tutti gli influencer e aspiranti influencer del PvP della Lega Lotte GO di Pokémon GO: fatti sentire pubblicando i tuoi video, articoli e infografiche su Pokebattler.com.",
+        "joinCTA": "Contattaci per i dettagli"
     },
     "matrix": {
         "meta": {
             "description": "$t(pvp:matrix.description)",
             "image": "https://static.pokebattler.com/images/og_pvp_matrix.PNG"
+        },
+        "title": "Simulatore Matrice PvP",
+        "description": "Guarda i risultati della tua squadra di Pokémon contro una squadra avversaria",
+        "loggedOut": "Per motivi di prestazioni, questa funzione è solo per gli utenti che hanno effettuato l'accesso. Ti permette di esaminare ogni possibile combinazione di risultati tra due gruppi di Pokémon. Crea un account gratuito in pochi secondi per provare questa nuova funzione!",
+        "benefits": "Tra gli altri vantaggi, gli abbonati possono eseguire simulazioni matrice con un numero maggiore di Pokémon e combinazioni di mosse.",
+        "zeroTypes": "Il tuo livello di abbonamento non consente simulazioni Matrice per tipo. Fai l'upgrade oggi!",
+        "submit": "Calcola",
+        "swap": "Inverti",
+        "copy": "Copia",
+        "results": {
+            "description": "Gli attaccanti scelti sono mostrati a sinistra in ordine di {{sort}}. Seguono i matchup di ciascun attaccante, dai migliori ai peggiori.  I numeri negli ovali sono il valore {{sort}} del matchup: blu è favorevole, rosso sfavorevole e bianco un matchup equilibrato",
+            "error": {
+                "title": "Nessun risultato",
+                "description": "Nessun Pokémon corrisponde al risultato. Questo strumento copre solo i Pokémon rilevanti. Probabilmente devi cambiare il tipo di Lega o scegliere Pokémon più vicini ai CP massimi di questa lega."
+            },
+            "shared": {
+                "title": "Risultato matrice personalizzata",
+                "subtitle": "Creato il {{date}}",
+                "description": "Questo risultato è stato creato dall'utente #{{userId}}. Puoi scoprire altri matchup eseguendo gratis le tue simulazioni matrice!",
+                "params": "Di seguito i parametri usati per creare questo risultato. Puoi creare il tuo risultato accedendo ed eseguendo una simulazione matrice"
+            },
+            "share": {
+                "title": "Il tuo risultato matrice personalizzata",
+                "subtitle": "Creato il {{date}}",
+                "description": "Questo risultato è stato creato da te. Puoi condividerlo con i tuoi amici che non hanno un account Pokebattler!",
+                "params": "Modifica le impostazioni della simulazione qui sotto per vedere altri matchup"
+            }
+        },
+        "params": {
+            "addPokemon": "Aggiungi Pokémon",
+            "showMoveTypes": "Mostra tipi di mosse",
+            "showPokemonTypes": "Mostra tipi di Pokémon",
+            "chooseParty": "Scegli squadra lotta",
+            "requiresSubscription": {
+                "title": "Dimensione massima matrice raggiunta",
+                "description": "Sostieni Pokebattler per limiti più alti"
+            },
+            "attackerLeague": {
+                "title": "Scegli attaccanti",
+                "subtitle": "I limiti della matrice dipendono dal tuo abbonamento",
+                "pokemonCategory": {
+                    "title": "Scegli i tuoi Pokémon",
+                    "subtitle": "{{numPokemon}}/{{maxPokemon}} Pokémon",
+                    "description": "Tocca un Pokémon per personalizzare le mosse o le statistiche."
+                },
+                "pokemonType": {
+                    "title": "Scegli i tuoi tipi",
+                    "subtitle": "{{numTypes}}/{{maxTypes}} tipi",
+                    "description": "Aggiungi ai tuoi attaccanti tutti i Pokémon di questi tipi."
+                }
+            },
+            "defenderLeague": {
+                "title": "Scegli difensori",
+                "subtitle": "Upgrade per matrici più grandi",
+                "pokemonCategory": {
+                    "title": "Scegli i loro Pokémon",
+                    "subtitle": "{{numPokemon}}/{{maxPokemon}} Pokémon",
+                    "description": "Tocca un Pokémon per personalizzare le mosse o le statistiche."
+                },
+                "pokemonType": {
+                    "title": "Scegli i loro tipi",
+                    "subtitle": "{{numTypes}}/{{maxTypes}} tipi",
+                    "description": "Aggiungi ai tuoi difensori tutti i Pokémon di questi tipi."
+                }
+            }
         }
     },
     "rankings": {
         "meta": {
-            "image": "https://static.pokebattler.com/images/og_pvp_rankings.PNG"
+            "image": "https://static.pokebattler.com/images/og_pvp_rankings.PNG",
+            "description": "Le classifiche PvP di Pokebattler per la Lega Lotte GO di Pokémon GO trovano i migliori Pokémon PvP! Scopri chi è il più forte nella Lega Mega, nella Lega Master, nella Lega Ultra e in tutte le Silph Cup!"
         },
         "list": {
             "meta": {
-                "image": "https://static.pokebattler.com/images/og_pvp_rankings.png"
+                "image": "https://static.pokebattler.com/images/og_pvp_rankings.png",
+                "description": "Guarda i {{typeSelection}} di Pokémon GO per il PvP {{league}} con le classifiche PvP di Pokebattler basate su simulazioni personalizzate!"
             },
             "typeSelection": {
                 "attackers": "$t(pvp:rankings.list.typeSelection.attacker)",
-                "defenders": "$t(pvp:rankings.list.typeSelection.defender)"
+                "defenders": "$t(pvp:rankings.list.typeSelection.defender)",
+                "label": "Tipo di classifica",
+                "attacker": "Counter",
+                "defender": "Completi"
+            },
+            "title": "Classifiche PvP {{league}} - {{typeSelection}}",
+            "titleBar": "Classifiche PvP {{league}}",
+            "subtitle": "Top 30 {{typeSelection}}",
+            "descriptions": {
+                "title": "Informazioni su queste classifiche",
+                "text": "Questa classifica PvP {{type}} si basa sulla simulazione del combattimento con Pokémon della {{league}}. La simulazione è stata eseguita con la strategia di attacco {{strategies.attack}}. $t(common:simulation, {'count': {{numSims}}}) eseguite con {{details}}.",
+                "help1": "Puoi cliccare su uno qualsiasi dei Pokémon qui sotto per vedere i risultati con set di mosse diversi, oppure cliccare sull'icona di raggruppamento, la seconda da destra in alto a destra, per vederli non raggruppati. Puoi cambiare l'ordinamento cliccando sull'icona in alto a destra e scegliendo il tipo che preferisci.",
+                "helpAlert": "Non hai tutte queste mosse? Cambia il Meta delle mosse qui sopra per vedere le classifiche senza doppie caricate e senza MT!",
+                "attackers": "counter",
+                "defenders": "completi",
+                "details": {
+                    "attackers": "ogni Pokémon attualmente disponibile con ogni possibile set di mosse simulato contro i 30 Pokémon più completi con ogni possibile set di mosse. I 30 migliori counter, con il loro set di mosse migliore in base a {{sort}} e con tutti i Pokémon che {{shieldStrategy}}, sono stati conservati e sono mostrati qui.",
+                    "defenders": "ogni possibile set di mosse simulato contro Pokémon con ogni possibile set di mosse. I risultati di tutti i combattimenti possibili sono stati mediati e i 30 Pokémon più completi, con il loro set di mosse migliore in base a {{sort}} e con tutti i Pokémon che {{shieldStrategy}}, sono stati conservati e sono mostrati qui."
+                }
+            },
+            "loading": "Generazione dei risultati della classifica {{type}}. Per questa analisi sono state necessarie molti milioni di simulazioni, ma i risultati arriveranno presto. Non ricaricare il browser.",
+            "settings": {
+                "level": "Livelli Pokémon"
             }
+        },
+        "title": "Classifiche PvP",
+        "description": "Le classifiche PvP della Lega Lotte GO di Pokémon GO: quali Pokémon sono i più forti.",
+        "welcome": {
+            "title": "Il PvP della Lega Lotte GO di Pokémon GO è arrivato!",
+            "paragraph1": "Pokebattler supporta sia la Lega Lotte GO sia le coppe della Silph Arena. Le impostazioni con scudi casuali sono un ottimo modo per capire rapidamente quali Pokémon sono in vantaggio sugli altri. Ma approfondisci per vedere tutti i diversi scenari con gli scudi. ",
+            "paragraph2": "Le classifiche Top 30 ti danno un'idea di cosa vince contro il campo in generale. Le classifiche Counter ti mostrano quali Pokémon battono i Top 30.  Infine, i link alle matrici del meta attuale e di quello previsto ti permettono di vedere come se la cavano i 24 Pokémon più popolari contro un elenco ristretto di Pokémon del meta.  Il PvP della Lega Lotte GO di Pokémon GO è molto complesso, ma queste classifiche dovrebbero aiutarti a partire!",
+            "closing": "Speriamo che ti entusiasmi quanto entusiasma noi ciò che il PvP porta in Pokémon GO. Speriamo che queste liste ti aiutino a costruire una squadra forte. Pokebattler continuerà a lavorare per offrire liste sempre più raffinate e altre funzioni PvP col passare del tempo.",
+            "link": "Classifiche Silph Cup precedenti"
+        },
+        "old": {
+            "title": "Vecchie Silph Cup!",
+            "paragraph1": "Le Leghe Silph sono tornei PvP di Pokémon GO dal vivo con regole che cambiano a ogni stagione. Ogni mese hanno regole diverse e i Pokémon migliori cambiano parecchio di mese in mese!",
+            "paragraph2": "Di seguito le vecchie Leghe Silph che Pokebattler supporta ancora",
+            "closing": "Le Leghe Silph sono molto divertenti! Speriamo che queste vecchie classifiche Silph Cup ti aiutino a capire quali tipi di Pokémon possono essere i migliori con regole diverse",
+            "link": "Classifiche PvP attuali di Pokémon GO"
+        },
+        "buttons": {
+            "attacker": "Completi",
+            "defender": "Counter",
+            "gotoRankings": "Vai alla classifica",
+            "predicted": {
+                "label": "Meta previsto",
+                "description": "Analisi a matrice dei Pokémon di fascia alta "
+            },
+            "current": {
+                "label": "Meta attuale",
+                "description": "Analisi a matrice dei Pokémon di fascia alta "
+            },
+            "defenders": {
+                "label": "Top 30",
+                "description": "I Pokémon più difficili da battere in assoluto"
+            },
+            "attackers": {
+                "label": "Counter",
+                "description": "Migliori counter dei Top 30"
+            },
+            "pokedex": {
+                "label": "Pokédex",
+                "description": "Matchup e counter di ogni Pokémon"
+            }
+        },
+        "featured": {
+            "title": {
+                "attacker": "Statistiche medie contro i 30 Pokémon più completi",
+                "defender": "Statistiche medie contro tutti i Pokémon possibili"
+            },
+            "deepLink": "Vedi più dettagli su {{pokemon}}"
         }
     },
     "pokedex": {
         "meta": {
-            "image": "https://static.pokebattler.com/images/og_pvp_pokedex.jpg"
+            "image": "https://static.pokebattler.com/images/og_pvp_pokedex.jpg",
+            "description": "Il Pokédex {{league}} della Lega Lotte GO di Pokémon GO è una guida personalizzabile ai Pokémon che fanno da counter a {{defender}} e a quelli contro cui {{defender}} ha i migliori matchup in attacco nel PvP."
         },
         "bestAttack": {
-            "subtitle": "By {{sort}}"
+            "subtitle": "By {{sort}}",
+            "title": "Migliori set di mosse generali",
+            "rankingTitle": "Statistiche medie contro difensori completi"
         },
         "bestDefense": {
-            "subtitle": "By {{sort}}"
+            "subtitle": "By {{sort}}",
+            "title": "Migliori set di mosse difensivi",
+            "rankingTitle": "Statistiche medie dei 6 migliori counter contro {{defender}} "
         },
         "attackMatchups": {
-            "subtitle": "By {{sort}}"
+            "subtitle": "By {{sort}}",
+            "title": "Matchup generali",
+            "text": "Di seguito trovi i matchup di {{defender}} contro gli avversari più completi della {{league}}. Questa classifica mostra per primi i migliori matchup in termini di {{sort}}."
         },
         "bestCounters": {
-            "subtitle": "By {{sort}}"
+            "subtitle": "By {{sort}}",
+            "title": "Counter di {{defender}}",
+            "text": "Di seguito i migliori counter di {{defender}} nella {{league}}. In cima alla lista trovi i migliori counter in termini di {{sort}}. Questi Pokémon magari non sono eccezionali in generale, ma sono i migliori per battere {{defender}} "
+        },
+        "title": "Pokédex {{league}}",
+        "intro": "Benvenuto nel Pokédex PvP di Pokebattler per la Lega Lotte GO di Pokémon GO dedicato a {{defender}}. Qui trovi i migliori set di mosse PvP di {{defender}} e i suoi matchup contro i difensori più comuni nella {{league}}. Trovi anche i migliori counter di {{defender}} e le mosse che aiutano a difendersi meglio contro di essi. Sentiti libero di cambiare le opzioni qui sotto per vedere l'effetto di diverse situazioni di combattimento o per cambiare l'ordinamento a piacere. Come sempre, i risultati di questa pagina sono generati dal Simulatore PvP di Pokémon GO di Pokebattler. Puoi approfondire ogni singola simulazione cliccando sull'immagine del Pokémon avversario",
+        "loading": "Generazione dell'analisi PvP dettagliata di {{defender}}. Per generare questa pagina servono più di un milione di simulazioni. Non ci vorrà molto, però.",
+        "invalid": "Pokebattler non considera {{defender}} parte della {{league}}. O i suoi CP sono troppo bassi per essere utile, o non è possibile ottenerne uno con CP abbastanza bassi per partecipare, oppure è nella lista dei vietati. I risultati qui sotto sono solo a scopo di intrattenimento.",
+        "about": {
+            "title": "Informazioni su questa analisi PvP {{league}} della Lega Lotte GO di Pokémon GO",
+            "text1": "Questa analisi di {{pokemon}} si basa sulla simulazione del combattimento PvP {{league}}. La simulazione della classifica è stata eseguita usando {{shieldStrategy}} in base al tipo di simulazione Monte Carlo. È stato considerato ogni possibile Pokémon con ogni possibile set di mosse per trovare i migliori counter contro {{defender}}. Sono state eseguite fino a 10 simulazioni contro ciascuno dei migliori set di mosse per quei counter/matchup, per un totale di {{simulationCount}} simulazioni. Qui sono mostrati, in base a {{sort}}, i 30 migliori counter e i risultati dei matchup contro i difensori più completi della {{league}}.",
+            "text2": "Puoi cliccare su uno qualsiasi degli attaccanti per vedere i risultati con altri set di mosse. Puoi cambiare l'ordinamento cliccando sull'icona in alto a destra di ogni risultato e scegliendo il tipo che preferisci",
+            "text3": {
+                "text": "TBD Altre informazioni si trovano nella {{link}}",
+                "link": "sezione di aiuto"
+            }
         }
     },
     "navigation": {
         "leagues": {
             "COMBAT_LEAGUE_SILPH_SUNRISE_CUP": {
-                "title": "{{title}}"
+                "title": "{{title}}",
+                "intro": "La coppa di ottobre della Stagione 3 della Silph Arena, con Pokémon di tipo Volante, Erba, Fuoco, Terra o Normale che non siano di tipo Roccia né Mega. La Silph Arena è una serie mensile di tornei della community con regole diverse ogni mese.  Per maggiori informazioni, visita https://silph.gg/."
             },
             "COMBAT_LEAGUE_SILPH_MARSH_CUP": {
-                "title": "{{title}}"
+                "title": "{{title}}",
+                "intro": "La coppa di novembre della Stagione 3 della Silph Arena, con Pokémon di tipo Veleno, Spettro, Coleottero, Erba o Acqua, esclusi Tropius, Abomasnow e le Mega. La Silph Arena è una serie mensile di tornei della community con regole diverse ogni mese.  Per maggiori informazioni, visita https://silph.gg/."
             },
             "COMBAT_LEAGUE_SILPH_LABYRINTH_CUP": {
-                "title": "{{title}}"
+                "title": "{{title}}",
+                "intro": "La coppa di febbraio della Stagione 3 della Silph Arena, che richiede che tutti i Pokémon siano di tipi diversi e vieta i Pokémon più forti. La Silph Arena è una serie mensile di tornei della community con regole diverse ogni mese.  Per maggiori informazioni, visita https://silph.gg/."
+            },
+            "COMBAT_LEAGUE_DEFAULT_GREAT": {
+                "title": "Lega Mega",
+                "intro": "La Lega Lotte GO di Pokémon GO inizia ogni stagione con la Lega Mega. È quasi priva di leggendari e offre una grande varietà di Pokémon. È dominata da Pokémon difensivi a basso attacco come Stunfisk di Galar e Azumarill."
+            },
+            "COMBAT_LEAGUE_DEFAULT_ULTRA": {
+                "title": "Lega Ultra",
+                "intro": "La Lega Lotte GO di Pokémon GO continua con la Lega Ultra come seconda di ogni stagione. La Lega Ultra è un formato PvP di Pokémon GO che favorisce i pesi massimi difensivi come Giratina e Cresselia. La maggior parte dei Pokémon competitivi è costosa da potenziare, ma ci sono alcune opzioni che richiedono meno polvere di stelle."
+            },
+            "COMBAT_LEAGUE_DEFAULT_MASTER": {
+                "title": "Lega Master",
+                "intro": "La Lega Lotte GO di Pokémon GO prosegue poi con la Lega Master come terza di ogni stagione. La Lega Master è un formato PvP di Pokémon GO senza limiti ed è dominata da leggendari difensivi di livello 40 e da tipi Drago con doppio attacco caricato. È una lega molto costosa in cui essere competitivi e non è consigliata ai principianti."
+            },
+            "COMBAT_LEAGUE_PREMIER_CUP": {
+                "title": "Coppa Premier",
+                "intro": "La Lega Lotte GO di Pokémon GO ha aggiunto la Coppa Premier in contemporanea con la Lega Master. La Coppa Premier è come la Lega Master, ma non ammette Pokémon misteriosi o leggendari. È dominata da pseudo-leggendari di livello 40 con doppio attacco caricato. È una lega un po' più accessibile della Lega Master, ma anch'essa non è consigliata ai principianti."
+            },
+            "COMBAT_LEAGUE_ULTRA_PREMIER_CUP": {
+                "title": "Coppa Premier Ultra",
+                "intro": "La Lega Lotte GO di Pokémon GO ha aggiunto una versione Lega Ultra della Coppa Premier in contemporanea con la Lega Ultra. La Coppa Premier Ultra è come la Lega Ultra, ma non ammette Pokémon misteriosi o leggendari. È dominata da Pokémon del Community Day con potenti mosse esclusive che non si ottengono senza le MT Elite."
+            },
+            "COMBAT_LEAGUE_VS_SEEKER_MASTER_PREMIER_CLASSIC": {
+                "title": "Coppa Premier Classica",
+                "intro": "La Lega Lotte GO di Pokémon GO ha aggiunto la Coppa Premier in contemporanea con la Lega Master. La Coppa Premier è come la Lega Master, ma non ammette Pokémon misteriosi o leggendari. È dominata da pseudo-leggendari di livello 40 con doppio attacco caricato. È una lega un po' più accessibile della Lega Master, ma anch'essa non è consigliata ai principianti."
+            },
+            "COMBAT_LEAGUE_VS_SEEKER_ULTRA_PREMIER_CLASSIC": {
+                "title": "Coppa Premier Ultra Classica",
+                "intro": "La Lega Lotte GO di Pokémon GO ha aggiunto una versione Lega Ultra della Coppa Premier in contemporanea con la Lega Ultra. La Coppa Premier Ultra è come la Lega Ultra, ma non ammette Pokémon misteriosi o leggendari. È dominata da Pokémon del Community Day con potenti mosse esclusive che non si ottengono senza le MT Elite."
+            },
+            "COMBAT_LEAGUE_VS_SEEKER_GREAT_REMIX": {
+                "title": "Lega Mega Remix",
+                "intro": "Una versione speciale della Lega Mega in cui i 10 Pokémon più popolari della Lega Lotte GO di Pokémon GO sono vietati"
+            },
+            "COMBAT_LEAGUE_VS_SEEKER_GREAT_ELEMENT": {
+                "title": "Lega Mega Elementi",
+                "intro": "Una coppa con restrizioni e un massimo di 500 CP."
+            },
+            "COMBAT_LEAGUE_VS_SEEKER_GREAT_BIDOOF": {
+                "title": "Lega Mega Bidoof",
+                "intro": "Bidoof? Bidoof!"
+            },
+            "COMBAT_LEAGUE_VS_SEEKER_GREAT_HALLOWEEN": {
+                "title": "Coppa Halloween",
+                "intro": "La Coppa Halloween della Lega Mega è la prima coppa a tipi ufficiale di Niantic. Sono ammessi solo Pokémon di tipo Veleno, Coleottero, Spettro, Buio o Folletto. Si terrà dal 26 ottobre al 3 novembre dalle 18 a mezzanotte."
+            },
+            "COMBAT_LEAGUE_VS_SEEKER_GREAT_FLYING": {
+                "title": "Coppa Volante",
+                "intro": "La Coppa Volante della Lega Mega è la seconda coppa a tipi ufficiale di Niantic. Sono ammessi solo Pokémon che possono volare. Si terrà il 5 novembre dalle 18 a mezzanotte."
+            },
+            "COMBAT_LEAGUE_VS_SEEKER_GREAT_KANTO": {
+                "title": "Coppa Kanto",
+                "intro": "La Coppa Kanto della Lega Mega è una coppa a tipi ufficiale di Niantic dal 16 al 23 novembre. Possono partecipare solo Pokémon della regione di Kanto con numeri del Pokédex tra 1 e 151."
+            },
+            "COMBAT_LEAGUE_VS_SEEKER_GREAT_HOLIDAY": {
+                "title": "Coppa Feste",
+                "intro": "La Coppa Feste della Lega Mega è una coppa a tipi ufficiale di Niantic dal 28 dicembre al 4 gennaio. Possono partecipare solo Pokémon di tipo Normale, Erba, Elettro, Ghiaccio, Volante e Spettro."
             }
+        },
+        "pokemonCondition": {
+            "WITH_POKEMON_CP_LIMIT": "CP massimi",
+            "WITH_POKEMON_TYPE": "Tipi Pokémon",
+            "WITH_POKEMON_CATEGORY": "Categoria",
+            "WITH_POKEDEX_GENERATION": "Generazioni",
+            "NONE": "Senza limiti"
         }
+    },
+    "maintenance": {
+        "title": "PvP in manutenzione durante il GO Fest",
+        "body": "Durante il GO Fest concentriamo i server sui raid, quindi le classifiche PvP e il simulatore di lotta sono temporaneamente non disponibili. Nel frattempo, per le classifiche PvP consigliamo pvpoke.com.",
+        "cta": "Vai a pvpoke.com"
+    },
+    "rankingTypes": {
+        "label": "Tipo di classifica",
+        "attackers": {
+            "label": "Counter",
+            "description": "I migliori counter contro i 30 Pokémon più completi"
+        },
+        "defenders": {
+            "label": "Completi",
+            "description": "I 30 Pokémon più completi contro ogni possibile avversario e set di mosse"
+        }
+    },
+    "articles": {
+        "title": "Ultime notizie PvP!",
+        "subtitle": "Articoli e video dei migliori giocatori PvP"
     }
 }

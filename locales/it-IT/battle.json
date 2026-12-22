@@ -18,10 +18,13 @@
     },
     "results": {
         "pvp": {
-            "descriptionShields": "User {{attacker.userId}} with battle party {{attacker.battlePartyId}} {{result}} user {{defender.userId}} with battle party {{defender.battlePartyId}} in this battle simulation.  The combat simulation was run with the {{strategies.attack}} attack strategy using {{strategies.shield}} versus the {{strategies.defense}} attack strategy using {{strategies.defenseShield}}. $t(common:simulation, {'count': {{numSims}}}) performed to generate this battle result.",
+            "descriptionShields": "L'utente {{attacker.userId}} con la squadra lotta {{attacker.battlePartyId}} {{result}} l'utente {{defender.userId}} con la squadra lotta {{defender.battlePartyId}} in questa simulazione di lotta.  La simulazione del combattimento è stata eseguita con la strategia di attacco {{strategies.attack}} usando {{strategies.shield}} contro la strategia di attacco {{strategies.defense}} usando {{strategies.defenseShield}}. Per ottenere questo risultato sono state eseguite $t(common:simulation, {'count': {{numSims}}}).",
             "meta": {
-                "image": "https://static.pokebattler.com/images/og_pvp_simulator.jpg"
-            }
+                "image": "https://static.pokebattler.com/images/og_pvp_simulator.jpg",
+                "description": "Risultati del simulatore PvP per {{attacker.name}} contro {{defender.name}}"
+            },
+            "title": "Simulazione PvP {{attacker.name}} contro {{defender.name}}",
+            "description": "L'utente {{attacker.userId}} con la squadra lotta {{attacker.battlePartyId}} {{result}} l'utente {{defender.userId}} con la squadra lotta {{defender.battlePartyId}} in questa simulazione di lotta.  La simulazione del combattimento è stata eseguita con la strategia di attacco {{strategies.attack}} usando {{strategies.dodge}} contro la strategia di attacco {{strategies.defense}} usando {{strategies.defenseDodge}} con meteo {{weatherCondition}}. Per ottenere questo risultato sono state eseguite $t(common:simulation, {'count': {{numSims}}})."
         },
         "title": {
             "base": "Risultati della battaglia: Tu",
@@ -31,7 +34,7 @@
         "about": "Riguardo questa battaglia",
         "description": "Un {{attacker.name}} di livello {{attacker.level}} con {{attacker.cp}} PL {{result}} un {{defender.name}} di livello {{defender.level}} con {{defender.cp}} PL in questa simulazione di battaglia. L'attaccante {{attacker.name}} ha usato {{attacker.quickMove}} come mossa veloce e {{attacker.specialMove}} come mossa caricata. Il difensore {{defender.name}} ha usato {{defender.quickMove}} come mossa veloce e {{defender.specialMove}} come mossa caricata. La simulazione del combattimento è stata effettuata con la strategia d'attacco {{strategies.attack}} usando {{strategies.dodge}} basata sul tipo di simulazione {{strategies.defense}} con meteo {{weatherCondition}}. $t(common:simulation, {'count': {{numSims}}}) effettuate per generare questi risultati.",
         "help": {
-            "text": "Puoi scoprire di più su come queste simulazioni sono calcolate guardando il {{helpLink}}. I riferimenti alle ricerche sui combattimenti in Pokemon Go possono essere trovati nel {{aboutLink}}. Pokebattler è un progetto open source, puoi mandare ogni errore riscontrato o problema generico a {{repoLink}}.",
+            "text": "Puoi scoprire di più su come vengono calcolate queste simulazioni consultando {{helpLink}}. I riferimenti alle ricerche sul combattimento di Pokémon GO si trovano in {{aboutLink}}.",
             "links": {
                 "repo": "progetto del sito"
             }
@@ -43,18 +46,70 @@
         "logTitle": "Diario del combattimento",
         "gym": {
             "meta": {
-                "image": "https://static.pokebattler.com/gym/{{attacker.id}}/{{defender.id}}.png"
-            }
+                "image": "https://static.pokebattler.com/gym/{{attacker.id}}/{{defender.id}}.png",
+                "description": "Risultati della lotta in palestra per {{attacker.name}} con {{attacker.quickMove}} e {{attacker.specialMove}} contro {{defender.name}} con {{defender.quickMove}} e {{defender.specialMove}}"
+            },
+            "title": "Simulazione di lotta {{attacker.name}} contro {{defender.name}}"
         },
         "explore": {
             "columns": {
-                "attackerId": "Id"
+                "attackerId": "Id",
+                "attackerGroup": "Gruppo",
+                "attackerOrder": "Ordine",
+                "battlePartyUserId": "Utente",
+                "battlePartyTrainer": "Allenatore",
+                "combatTime": "Tempo di lotta",
+                "currentTime": "Tempo attuale",
+                "damageDealt": "Danni inflitti",
+                "damageReceived": "Danni subiti",
+                "energy": "Energia",
+                "move": "Mossa",
+                "moveType": "Tipo mossa",
+                "attacker": "Attaccante",
+                "defender": "Difensore",
+                "actor": "Attore"
+            },
+            "title": "Esplora questo risultato",
+            "subtitle": "Clicca per caricare il dettaglio",
+            "select": "Tipo di grafico",
+            "pivotTypes": {
+                "damageByTrainer": {
+                    "title": "Danni per Allenatore",
+                    "description": "Qui sono mostrati i danni inflitti da ogni Allenatore."
+                },
+                "damageByPokemon": {
+                    "title": "Danni per Pokémon",
+                    "description": "Qui sono mostrati i danni inflitti da ciascuno dei tuoi Pokémon."
+                },
+                "dpsByPokemon": {
+                    "title": "DPS per Pokémon",
+                    "description": "Qui sono mostrati i DPS di ciascuno dei tuoi Pokémon."
+                },
+                "damageByGroup": {
+                    "title": "Danni per gruppo",
+                    "description": "Sono mostrati i danni inflitti da ogni gruppo, per Pokémon."
+                },
+                "custom": {
+                    "title": "Analisi personalizzata",
+                    "description": "Qui puoi fare analisi avanzate! Funziona meglio su computer o in modalità orizzontale."
+                }
             }
         },
         "battleParty": {
             "meta": {
-                "image": "https://static.pokebattler.com/images/og_raid_simulator.jpg"
-            }
+                "image": "https://static.pokebattler.com/images/og_raid_simulator.jpg",
+                "description": "Risultati del simulatore raid per {{attacker.name}} contro {{defender.name}} con {{defender.quickMove}} e {{defender.specialMove}}"
+            },
+            "title": "Simulazione raid {{attacker.name}} contro {{defender.name}}",
+            "description": "L'utente {{attacker.userId}} con la squadra lotta {{attacker.battlePartyId}} {{result}} {{defender.name}} {{defender.tier}} con {{defender.cp}} CP in questa simulazione di lotta.  La simulazione del combattimento è stata eseguita con la strategia di attacco {{strategies.attack}} usando {{strategies.dodge}}, in base al tipo di simulazione {{strategies.defense}} con meteo {{weatherCondition}}. Per ottenere questo risultato sono state eseguite $t(common:simulation, {'count': {{numSims}}})."
+        },
+        "assistants": {
+            "title": "Funzione Allenatori extra",
+            "both": "I risultati qui sotto includono {{numExplicit}} Allenatori aggiuntivi e {{numRandom}} squadre lotta aggiuntive casuali di livello 30-40.  Lo scopo è simulare un esito realistico di un combattimento raid con più Allenatori. La % di vittoria qui sopra indica la probabilità di vincere prima che la tua squadra lotta vada KO, se hai l'aiuto di queste persone. In questo scenario, rientrare spesso ti permetterà di vincere. Potenza, tempo per vincere, pozioni e valutazione complessiva si basano su ciò che può fare la tua squadra lotta di 6 e non includono le altre squadre. In futuro questa pagina mostrerà molte più informazioni: al momento è completo solo il registro di combattimento. Ci sarà anche un'interfaccia migliore per scegliere quanti Allenatori e squadre lotta aggiuntive ti aiutano nella ",
+            "explicit": "I risultati qui sotto includono {{numExplicit}} Allenatori aggiuntivi.  Lo scopo è simulare uno scenario di combattimento realistico.  La % di vittoria qui sopra indica la probabilità di vincere prima che la tua squadra lotta vada KO, se hai l'aiuto di queste persone. In questo scenario, rientrare spesso ti farà vincere. Potenza, tempo per vincere, pozioni e valutazione complessiva si basano su ciò che può fare la tua intera squadra lotta di 6. In futuro questa pagina mostrerà molte più informazioni: al momento è completo solo il registro di combattimento. Ci sarà anche un'interfaccia migliore per scegliere quante e quali squadre lotta ti aiutano nella",
+            "random": "I risultati qui sotto includono {{numRandom}} squadre lotta aggiuntive casuali di livello tra 30 e 40. Lo scopo è simulare un esito realistico di un combattimento raid con più Allenatori. La % di vittoria qui sopra indica la probabilità di vincere prima che la tua squadra lotta vada KO, se hai l'aiuto di queste persone. In questo scenario, rientrare spesso ti permetterà di vincere. Potenza, tempo per vincere, pozioni e valutazione complessiva si basano su ciò che può fare la tua squadra lotta di 6 e non includono le altre squadre. In futuro questa pagina mostrerà molte più informazioni: al momento è completo solo il registro di combattimento. ",
+            "link": "pagina di simulazione raid.",
+            "name": "Assistente"
         }
     },
     "runAgain": "Esegui questa simulazione casuale di nuovo",
@@ -66,28 +121,187 @@
     "raid": {
         "title": "Simulatore di raid",
         "meta": {
-            "image": "https://static.pokebattler.com/images/og_raid_simulator.jpg"
+            "image": "https://static.pokebattler.com/images/og_raid_simulator.jpg",
+            "description": "Il Simulatore Raid di Pokebattler è il più preciso al mondo. Ottieni risultati per un massimo di 20 squadre lotta, con bonus amicizia e bonus meteo."
         }
     },
     "pvp": {
         "meta": {
-            "image": "https://static.pokebattler.com/images/og_pvp_simulator.jpg"
-        }
+            "image": "https://static.pokebattler.com/images/og_pvp_simulator.jpg",
+            "description": "Il Simulatore PvP di Pokebattler ti permette di lottare contro i Pokémon dei tuoi amici per vedere chi ha la meglio, con il simulatore più preciso al mondo."
+        },
+        "title": "Simulatore PvP"
     },
     "maxSim": {
         "meta": {
-            "image": "https://static.pokebattler.com/images/og_raid_counters.jpg"
+            "image": "https://static.pokebattler.com/images/og_raid_counters.jpg",
+            "description": "Simula le Lotte Max di Pokémon GO con la tua squadra lotta, statistiche del boss personalizzate, curatori e scudieri."
         },
         "slotRole": {
-            "none": "-"
-        }
+            "none": "-",
+            "title": "Ruolo"
+        },
+        "title": "Simulatore Lotte Max",
+        "description": "Simula una Lotta Max completa. Scegli un boss Dynamax o Gigamax (o imposta statistiche del boss del tutto personalizzate), scegli la tua squadra lotta e guarda il registro completo della lotta, comprese le cure e gli scudi della Fase Max. Condividi l'URL della pagina dei risultati per condividere la tua simulazione esatta.",
+        "boss": {
+            "title": "Boss Max",
+            "custom": "Statistiche boss personalizzate",
+            "customHp": "PS boss personalizzati",
+            "customCpm": "CPM boss personalizzato",
+            "customAtkMult": "Moltiplicatore attacco personalizzato",
+            "customEnergyGainMult": "Moltiplicatore energia personalizzato"
+        },
+        "players": "Giocatori",
+        "healers": "Assistenti curatori",
+        "shielders": "Assistenti scudieri",
+        "maxStrategy": {
+            "title": "Strategia Mosse Max",
+            "POWER_ONLY": "Solo Attacco Dynamax",
+            "HEAL_ONLY": "Solo Spirito Dynamax",
+            "SHIELD_ONLY": "Solo Difesa Dynamax",
+            "MAX_POWER_NONE": "Nessuna Mossa Max"
+        },
+        "picker": {
+            "role": "Ruolo per questo posto",
+            "sortedBy": "Prima i migliori per il ruolo {{role}} contro questo boss, poi per CP",
+            "sortedByCp": "Ordinati per CP (classifica non disponibile)",
+            "loadingRanking": "Caricamento della classifica... (nel frattempo ordinati per CP)",
+            "notDynamax": "Non può diventare Dynamax: non ammesso nelle Lotte Max",
+            "unavailable": "Non disponibile"
+        },
+        "party": {
+            "title": "La tua squadra lotta"
+        },
+        "results": {
+            "description": "Questa simulazione di Lotta Max contro {{defender.name}} è stata calcolata con {{numSims}} simulazioni di lotta complete del simulatore Pokebattler, comprese le mosse di potenza, cura e scudo della Fase Max."
+        },
+        "edit": "Modifica simulazione",
+        "error": "Impossibile completare la simulazione. Controlla i dati inseriti e riprova."
     },
     "soloAttempts": {
         "attempts": {
-            "unknownSpare": "-"
+            "unknownSpare": "-",
+            "seed": "Seed",
+            "result": "Risultato",
+            "margin": "Margine",
+            "deaths": "KO",
+            "win": "Vittoria",
+            "loss": "Sconfitta",
+            "spare": "{{seconds}}s avanzati",
+            "hpLeft": "{{percent}} PS rimasti",
+            "showing": "Mostrati i primi {{shown}} di {{total}} tentativi"
+        },
+        "title": "Tentativi in solitaria",
+        "description": "La stessa lotta ripetuta molte volte. Ogni tentativo è un raid a sé: il grafico mostra quanto ci è andato vicino ciascuno, e ognuno può essere aperto come registro di lotta completo.",
+        "attemptsLabel": "Tentativi",
+        "loading": "Esecuzione dei tentativi...",
+        "failed": "Al momento non è stato possibile eseguire i tentativi. Cambia il numero di tentativi o riprova.",
+        "clickHint": "Clicca su una barra o una riga per aprire quel tentativo come lotta singola con il registro di combattimento completo.",
+        "notSolo": "I tentativi in solitaria sono mostrati per un raid in solitaria: un solo Allenatore, senza altri giocatori che aiutano. In questa lotta ci sono altri Allenatori.",
+        "runSolo": "Simula in solitaria",
+        "headline": {
+            "winRatio": "Probabilità di vincere un tentativo",
+            "withinFive": "Probabilità di vincere entro 5 tentativi",
+            "winsLosses": "Vittorie / sconfitte",
+            "attempts": "Tentativi simulati"
+        },
+        "chart": {
+            "axis": "Sconfitte: PS rimasti al boss allo scadere del tempo. Vittorie: secondi avanzati.",
+            "axisNoSpare": "Sconfitte: PS rimasti al boss allo scadere del tempo. Le vittorie sono mostrate come un'unica barra: questo risultato non riporta il timer del raid.",
+            "lossBin": "{{from}}-{{to}}% PS rimasti",
+            "winBin": "{{from}}-{{to}}s avanzati",
+            "winsAll": "Vittorie",
+            "tooltip": "{{attempts}} tentativi - seed {{seeds}}",
+            "moreSeeds": "{{seeds}} +{{extra}} altri",
+            "empty": "Nessun tentativo"
+        },
+        "slots": {
+            "slot": "Posto",
+            "pokemon": "Pokémon",
+            "damage": "Danni totali",
+            "alive": "Secondi in campo",
+            "chargeMoves": "Attacchi Caricati",
+            "deaths": "KO"
         }
     },
     "soloTechniques": {
-        "summaryOn": "{{count}} on"
-    }
+        "summaryOn": "{{count}} on",
+        "title": "Tecniche avanzate per raid in solitaria",
+        "description": "Tecniche manuali dal glossario del Solo Raid Archive. Spunta quelle che eseguirai davvero e la lotta verrà simulata di nuovo con esse; il link conserva le tue scelte, così puoi condividerlo. Di default sono tutte disattivate.",
+        "subscribersOnly": "Le tecniche per raid in solitaria sono una funzione per abbonati. Abbonati per attivarle.",
+        "archiveLink": "Solo Raid Archive",
+        "archiveDescription": "spiega ogni tecnica, con video di esempio.",
+        "learnMore": "Scopri di più",
+        "clearAll": "Disattiva tutto",
+        "summaryOff": "Tutto disattivato: la simulazione standard",
+        "notSimulated": {
+            "title": "Presenti nell'archivio, non ancora simulate",
+            "description": "Il simulatore non riproduce ancora queste tecniche, quindi non si possono attivare."
+        },
+        "types": {
+            "CATCH_TANK": {
+                "label": "Catch Tank",
+                "description": "Inserisci un tank per assorbire un potente attacco caricato del boss, poi rispondi con un attacco caricato rapido grazie all'energia ottenuta."
+            },
+            "CLEAN_EXIT": {
+                "label": "Uscita pulita",
+                "description": "Esci e rientra nella lobby durante l'animazione di un attacco caricato del boss, senza sprecare energia né tempo."
+            },
+            "HOT_SWAP": {
+                "label": "Cambio rapido",
+                "description": "Passa all'attaccante successivo non appena quello attuale non può più arrivare a un altro attacco caricato."
+            },
+            "HOTSWAP_CHAIN": {
+                "label": "Catena di cambi rapidi",
+                "description": "Fai catch tank passando da un attaccante direttamente al successivo quando il boss lancia attacchi caricati uno dietro l'altro."
+            },
+            "CHARGE_MOVE_BUFFER": {
+                "label": "Buffer attacco caricato",
+                "description": "Prenota un attacco caricato mentre cambi, così l'attaccante in entrata lo lancia subito."
+            },
+            "TRAILING_CATCH_TANK": {
+                "label": "Catch Tank finale",
+                "description": "Un sesto Pokémon con mosse a basso costo, tenuto per assorbire gli ultimi attacchi caricati poco prima di rientrare."
+            },
+            "DOUBLE_CATCH_TANK": {
+                "label": "Doppio Catch Tank",
+                "description": "Un solo catch tank assorbe due attacchi caricati con due cambi separati, poi lancia un attacco caricato potente."
+            },
+            "SUBSTITUTE": {
+                "label": "Sostituto",
+                "description": "Dal secondo ciclo, il tuo attaccante principale sta al posto 2, così non rientri mai davanti a un attacco caricato letale."
+            },
+            "TICK_PERFECT_CAST": {
+                "label": "Lancio al tick perfetto",
+                "description": "Calcola l'ultimo tocco dell'attacco veloce appena prima del lancio, così l'attacco caricato evita il ritardo di calcolo dell'energia."
+            },
+            "REJOIN": {
+                "label": "Rientro",
+                "description": "Un rientro in 6,5-7 secondi che usa solo pozioni per tornare rapidamente in lotta."
+            },
+            "EXECUTE": {
+                "label": "Colpo finale",
+                "description": "Finisci il boss con un attacco caricato dall'animazione breve o dal costo basso."
+            },
+            "COMBO_CHARGE_MOVE": {
+                "label": "Attacco caricato combo",
+                "description": "Lancia un piccolo attacco caricato quando quello in arrivo dal boss farebbe traboccare la tua energia."
+            },
+            "ADVANCED_REJOIN": {
+                "label": "Rientro avanzato",
+                "description": "Un rientro in 5,5 secondi: scorri alla squadra e concatena l'animazione toccando la borsa cure mentre esci."
+            },
+            "CHARGE_MOVE_DELAY": {
+                "label": "Ritardo attacco caricato",
+                "description": "Contro i boss a 1 barra, trattieni l'attacco caricato per costringere il boss a usare attacchi veloci."
+            },
+            "DOUBLE_BATTLE_PARTY": {
+                "label": "Doppia squadra lotta",
+                "description": "Due squadre lotta identiche: un rientro su due è circa il 40% più breve."
+            }
+        }
+    },
+    "recommended": "Consigliato",
+    "runSolo": "Prova in solitaria",
+    "addBattleParty": "Salva questa squadra lotta"
 }

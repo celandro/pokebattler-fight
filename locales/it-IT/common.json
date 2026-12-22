@@ -21,7 +21,7 @@
         "attack": "Att",
         "defense": "Dif",
         "hp": "PS",
-        "stamina": "Sta"
+        "stamina": "Res"
     },
     "level": "Livello",
     "move": "Mossa",
@@ -57,9 +57,25 @@
         "eps": "EPS",
         "recent": "Recente",
         "rank": "Classifica",
-        "points": "Punti"
+        "points": "Punti",
+        "xlcandy": "Caramelle XL",
+        "matchups": "Matchup",
+        "avg_estimator": "Estimator medio",
+        "dynamaxEnergy": "Energia Max",
+        "total_heal": "Cura totale",
+        "total_shield": "Scudo totale",
+        "heal_rating": "Voto cura",
+        "shield_rating": "Voto scudiero",
+        "tank_rating": "Voto scudiero",
+        "survival": "Sopravvivenza",
+        "attack_rating": "Voto attacco",
+        "tank": "Voto scudiero",
+        "charger": "Voto difensore",
+        "meter_charge": "Voto caricatore",
+        "spread_survival": "Regge 2 colpi ad area",
+        "survives_to_enrage": "Regge fino all'Enrage",
+        "survival_time": "Tempo di sopravvivenza"
     },
-    "simulation": "una simulazione era",
     "simulation_plural": "{{count, commas}} simulazioni erano",
     "chooseMovesetLabel": "Scegli Moveset",
     "hd": {
@@ -90,7 +106,8 @@
         "bulk": "Importa",
         "newVersion": "Nuova uscita",
         "subscription": "Abbonamento",
-        "share": "Condividi"
+        "share": "Condividi",
+        "calculating": "Calcolo in corso"
     },
     "message": {
         "error": "Ops, qualcosa è andato storto. Prova di nuovo fra qualche secondo",
@@ -115,16 +132,21 @@
         "serverDown": "I server di Pokebattler sono fuori uso. Torneranno presto",
         "appUpdate": "Aggiornamento minore dell'applicazione non riuscito. Riprova la prossima volta che apri l'applicazione",
         "newAppVersion": "Il nuovo aggiornamento viene scaricato, aggiornando in 15s...",
-        "updateNow": "Aggiorna Ora"
+        "updateNow": "Aggiorna Ora",
+        "subscriptionStripeFailure": "Stripe ha rifiutato le tue credenziali",
+        "calculating": "Calcolo ancora in corso. {{elapsed}} secondi finora.",
+        "simulationTimeout": "La simulazione sta impiegando più del previsto. Riprova tra un minuto: potrebbe essere pronta.",
+        "simulationFailed": "Simulazione non riuscita. Riprova tra un minuto."
     },
     "site": {
         "beta": "Sito Beta",
         "www": "Sito Principale",
         "admin": "Admin Sito",
-        "store": "Abbigliamento ufficiale"
+        "store": "Abbigliamento ufficiale",
+        "alpha": "Sito Alpha"
     },
     "reset": "Reimposta",
-    "note": "Note",
+    "note": "Nota",
     "win": "Vittoria",
     "loss": "Sconfitta",
     "dodgeStrategy": "Strategia di schivata",
@@ -143,7 +165,7 @@
     "instinct": "Istinto",
     "trainerName": "Nome allenatore",
     "advice": "Suggerimenti per i raid",
-    "login": "Login",
+    "login": "Accedi",
     "more": "Altro",
     "candy": {
         "title": "Caramelle disponibili"
@@ -167,7 +189,7 @@
             "battle": "Battaglia",
             "simulator": "Simulatore",
             "rankings": "Classifiche",
-            "pokedex": "Pokedex",
+            "pokedex": "Pokédex",
             "raids": "Raid",
             "personal": "Personale",
             "pokebox": "Pokebox",
@@ -185,15 +207,19 @@
             "home": "Home",
             "terms": "Termini",
             "rocket": "Team Rocket",
-            "misc": "Misc.",
+            "misc": "Varie",
             "about": "Informazioni su",
             "pvprankings": "$t(pvp)",
             "pvppokedex": "$t(pvp)",
             "profiles": "Profili pubblici",
-            "matrix": "Matrix",
+            "matrix": "Matrice",
             "subscription": "Abbonamento",
             "attackers": "Attaccanti",
-            "tutorials": "Tutorials"
+            "tutorials": "Tutorial",
+            "raidNetworkDiscords": "Rete Raid",
+            "infographics": "Infografiche",
+            "guides": "Guide",
+            "max": "Lotte Max"
         },
         "follow": "Seguici!",
         "description": {
@@ -204,7 +230,12 @@
             "account": "Personalizza Pokebattler Aggiungendo Pokemon Al Tuo Pokebox e Gruppi di Battaglia",
             "more": "Novità, Articoli, Traduzioni, Come Contattarci e Altro",
             "rocket": "Counter accurati del Team Rocket",
-            "profiles": "Trova quali Pokemon i tuoi amici hanno nella loro Pokebox"
+            "profiles": "Trova quali Pokemon i tuoi amici hanno nella loro Pokebox",
+            "pvppokedex": "Counter e matchup $t(pvp) per ogni Pokémon",
+            "pvprankings": "Migliori counter e matchup per le Leghe $t(pvp) e la Silph Cup",
+            "pvpsimulator": "Simulatore $t(pvp) per squadre lotta",
+            "pvpmatrix": "Risultati personalizzati dei tuoi Pokémon contro i loro",
+            "max": "Migliori counter e simulazioni per le Lotte Dynamax e Gigamax"
         },
         "tooltip": {
             "gym": "Simulazioni di Battaglie di Palestre, Pokedex, classifiche di attaccanti e difensori e altro per Pokemon GO",
@@ -265,7 +296,15 @@
     "find": "Trova",
     "rejoin": {
         "label": "Tempo per Riunirsi",
-        "default": "Mai"
+        "default": "Mai",
+        "never": "Mai",
+        "defaultSuffix": "(predefinito)",
+        "techniques": "Tecniche per raid in solitaria",
+        "techniqueOptions": {
+            "REJOIN": "Rientro (7 secondi)",
+            "ADVANCED_REJOIN": "Rientro avanzato (5,5 secondi)",
+            "DOUBLE_BATTLE_PARTY": "Doppia squadra lotta (un rientro su due il 40% più rapido)"
+        }
     },
     "languageSupport": {
         "self": "Inglese",
@@ -324,7 +363,8 @@
         "url": "URL",
         "error": "Errore",
         "info": "Informazioni",
-        "message": "Messaggi"
+        "message": "Messaggi",
+        "stack": "Stack"
     },
     "loading": {
         "wait": "Caricamento...",
@@ -339,10 +379,78 @@
     "auto": "Auto",
     "includeMegas": "Mostra Pokemon Mega",
     "harmony": "Armonia",
-    "mega": "Mega",
     "numMegas": {
-        "description": "Il numero di mega aggiuntivi portati da altri giocatori. I mega saranno scaglionati per aumentare l'uptime del mega buff."
+        "description": "Il numero di mega aggiuntivi portati da altri giocatori. I mega saranno scaglionati per aumentare l'uptime del mega buff.",
+        "title": "Mega aggiuntive"
     },
     "friendCode": "Codice Amico",
-    "choosePokemonLabel": "Scegliere Pokemon"
+    "choosePokemonLabel": "Scegliere Pokemon",
+    "select": "Seleziona",
+    "submit": "Invia",
+    "filter": "Filtra",
+    "weakness": "Debolezza",
+    "difficulty": "Difficoltà",
+    "dynamax": "Dynamax",
+    "gigantamax": "Gigamax",
+    "unavailable": "Non disponibile",
+    "primalAssistants": "Bonus Archeo attivi",
+    "adventureEffects": {
+        "title": "Effetti Avventura",
+        "description": "Effetti Avventura attivi. Taglio Maestoso (Zacian): +10% di danni inflitti nei raid, +5% nelle Lotte Max. Colpo Maestoso (Zamazenta): +10% di difesa nei raid, +5% nelle Lotte Max."
+    },
+    "simulation": {
+        "starting": "Avvio della simulazione…",
+        "running": "Simulazione in corso…",
+        "eta": "Simulazione in corso… ~{{eta}} s",
+        "busy": "Occupato, nuovo tentativo…"
+    },
+    "mega": {
+        "title": "La tua Mega",
+        "description": "Quale delle tue Mega guida la squadra lotta creata dal tuo Pokebox. Auto usa la Mega meglio classificata. Attiva le caramelle bonus per elencare per prime le Mega che condividono un tipo con il boss: megaevolverne una ti dà caramelle extra quando lo catturi.",
+        "auto": "Auto (migliore)",
+        "candyFirst": "🍬 Prima caramelle bonus"
+    },
+    "megas": "Mega",
+    "battlePartyType": "Tipo di squadra lotta",
+    "xlcandy": {
+        "title": "Caramelle XL disponibili"
+    },
+    "numParty": {
+        "title": "Party Power",
+        "description": "Il numero di giocatori del tuo gruppo che partecipano al raid con te."
+    },
+    "megaLevel": {
+        "title": "Livello Mega",
+        "description": "Il Livello Mega delle Mega nella lotta. I Livelli Mega 2-4 potenziano l'Attacco Caricato esclusivo \"+\" di una Mega. Di default si usa il livello massimo, il 4.",
+        "options": {
+            "1": "Livello Mega 1",
+            "2": "Livello Mega 2",
+            "3": "Livello Mega 3",
+            "4": "Livello Mega 4 (predefinito)"
+        }
+    },
+    "from": "Dal",
+    "until": "Fino al",
+    "localTime": "Ora locale",
+    "partyGrid": {
+        "title": "Scegli Pokémon",
+        "addPokemon": "Aggiungi Pokémon",
+        "pokebox": "Il mio Pokebox",
+        "generic": "Pokémon personalizzato",
+        "choosePokemon": "Scegli Pokémon",
+        "use": "Usa Pokémon",
+        "edit": "Modifica",
+        "remove": "Rimuovi",
+        "moveLeft": "Sposta a sinistra",
+        "moveRight": "Sposta a destra",
+        "saveToPokebox": "Salva nel Pokebox",
+        "savedToPokebox": "Salvato nel Pokebox!",
+        "loginPrompt": "Accedi per scegliere i Pokémon dal tuo Pokebox. Puoi comunque creare una squadra con Pokémon personalizzati.",
+        "pokeboxEmpty": "Nessun Pokémon Dynamax trovato nel tuo Pokebox.",
+        "savePartyName": "Nome squadra lotta",
+        "saveParty": "Salva come squadra lotta",
+        "savePartyLogin": "Accedi per salvare questa squadra",
+        "savePartyPokeboxOnly": "Salva ogni Pokémon personalizzato nel Pokebox prima di salvare la squadra.",
+        "customParty": "Oppure crea una squadra personalizzata, senza accedere:"
+    }
 }

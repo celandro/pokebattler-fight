@@ -5,7 +5,8 @@
     "tierList": {
         "common": {
             "boss": "Boss",
-            "raidTier": "Livello Raid"
+            "raidTier": "Livello Raid",
+            "difficulty": "Difficoltà"
         },
         "RAID_LEVEL_1": {
             "title": "Livello 1",
@@ -78,7 +79,7 @@
             "intro": "Questi raid hanno hp bonus rispetto ai raid del Livello 5. Non si sa se questo è un cambiamento permanente per tutti i Livelli 5.  Sono spesso fatti con gruppi di 6-10 giocatori di livello 30-40. Alcuni intrepidi esperti hanno fatto alcuni di questi raid con soli 3-5 giocatori."
         },
         "RAID_LEVEL_4_5": {
-            "title": "Tier 4.5",
+            "title": "Livello 4.5",
             "subtitle": "Raid Leggendario facile\n",
             "intro": "I raid di livello 4.5 sono versioni più facili dei boss leggendari destinati a gruppi di 2-4 giocatori di livello 30-40. Sono tipicamente visti durante eventi di breve durata."
         },
@@ -121,6 +122,278 @@
             "title": "Futuro Livello Mega",
             "subtitle": "Futuro Mega Raid",
             "intro": "Questi mega raid non sono ancora nel gioco."
+        },
+        "raidTier": "Livello Raid",
+        "guessTier": "Livello stimato",
+        "RAID_LEVEL_NEWS": {
+            "title": "Notizie",
+            "subtitle": "Raid programmati",
+            "intro": "Raid di Pokémon GO attualmente in programma."
+        },
+        "RAID_LEVEL_BREAKING_NEWS": {
+            "title": "Notizie",
+            "subtitle": "Raid programmati",
+            "intro": "Raid di Pokémon GO attualmente in programma."
+        },
+        "RAID_LEVEL_REMOTE": {
+            "title": "A distanza",
+            "subtitle": "Raid di gruppo",
+            "intro": "Raid difficili di Pokémon GO, pensati per 2 o più giocatori."
+        },
+        "RAID_LEVEL_MAX": {
+            "title": "Max",
+            "subtitle": "Raid Dynamax e Gigamax in presenza",
+            "intro": "Lotte Max molto difficili che puoi affrontare solo con Pokémon Max e che premiano con Pokémon Max"
+        },
+        "RAID_LEVEL_SHADOW": {
+            "title": "Ombra",
+            "subtitle": "Raid Ombra in presenza",
+            "intro": "Raid più difficili che premiano con Pokémon Ombra"
+        },
+        "RAID_LEVEL_LOCAL": {
+            "title": "Locali",
+            "subtitle": "Raid locali",
+            "intro": "Raid facili di Pokémon GO, pensati per essere vinti da un solo giocatore."
+        },
+        "RAID_LEVEL_ALL_RAIDS": {
+            "title": "Raid",
+            "subtitle": "Raid standard",
+            "intro": "I raid originali di Pokémon GO: usano un biglietto raid normale o a distanza."
+        },
+        "RAID_LEVEL_MEGA_5": {
+            "title": "Livello Mega leggendari",
+            "subtitle": "Raid Mega leggendari",
+            "intro": "I raid Mega attuali sono il modo migliore per ottenere megaenergia per potenziare i Pokémon più forti! Si fanno spesso in gruppi di 6-10 giocatori di livello 30-40. Alcuni esperti intrepidi ne hanno completati con appena 2-5 giocatori."
+        },
+        "RAID_LEVEL_PRIMAL": {
+            "title": "Livello Archeo",
+            "subtitle": "Raid Archeo",
+            "intro": "I raid Archeo hanno Pokémon in Archeorisveglio e sono tra i più difficili disponibili. Si fanno di solito in gruppi di 6-10 giocatori di livello 30-40."
+        },
+        "RAID_LEVEL_MEGA_ENHANCED_4": {
+            "title": "Livello Super Mega",
+            "subtitle": "Raid Super Mega",
+            "intro": "I raid Super Mega sono raid di livello 7. Le loro meccaniche sono ancora in fase di studio e le ipotesi potrebbero cambiare man mano che si verificano altri dati."
+        },
+        "RAID_LEVEL_MEGA_ENHANCED_5": {
+            "title": "Livello Super Mega leggendari",
+            "subtitle": "Raid Super Mega leggendari",
+            "intro": "I raid Super Mega leggendari (livello 7) hanno 12 scudi e il boss è invulnerabile finché ha gli scudi. Solo i Pokémon Mega possono rompere gli scudi e infliggere danni, quindi serve una Mega: gli Archeo non possono rompere gli scudi e sono esclusi da tutti i risultati raid."
+        },
+        "RAID_LEVEL_ULTRA_BEAST": {
+            "title": "Livello Ultracreature",
+            "subtitle": "Raid Ultracreature",
+            "intro": "I raid Ultracreature sono equivalenti per difficoltà al livello leggendario"
+        },
+        "RAID_LEVEL_ELITE": {
+            "title": "Livello Élite",
+            "subtitle": "Raid Élite - PS bonus",
+            "intro": "Questi raid hanno PS e statistiche bonus rispetto ai raid di livello 5.   Sono raid in presenza che di solito si fanno in gruppi di 6-12 giocatori."
+        },
+        "RAID_LEVEL_1_SHADOW": {
+            "title": "Ombra livello 1",
+            "subtitle": "Raid Ombra facile",
+            "intro": "I raid Ombra di livello 1 sono abbastanza facili da vincere da soli. Un giocatore di livello 20 con Pokémon imperfetti dovrebbe riuscirci da solo. Sono un buon modo per raccogliere caramelle di Pokémon poco comuni nella tua zona."
+        },
+        "RAID_LEVEL_3_SHADOW": {
+            "title": "Ombra livello 3",
+            "subtitle": "Raid Ombra di gruppo facile",
+            "intro": "I raid Ombra di livello 3 sono pensati per gruppi di 2 giocatori di livello 30-40. Un giocatore di livello 40+ può vincerli da solo con un po' di fortuna, un gioco perfetto e Pokémon fantastici."
+        },
+        "RAID_LEVEL_5_SHADOW": {
+            "title": "Ombra livello 5",
+            "subtitle": "Raid Ombra leggendario",
+            "intro": "I raid Ombra leggendari sono estremamente difficili, ma sono il modo migliore per ottenere Pokémon forti! Sono raid solo in presenza, spesso fatti in gruppi di 5-10 giocatori di livello 30-50. Alcuni esperti intrepidi ne hanno completati con appena 2-3 giocatori. La funzione Campfire è un ottimo modo per trovare altri giocatori per questi raid molto difficili"
+        },
+        "RAID_LEVEL_1_MAX": {
+            "title": "Max livello 1",
+            "subtitle": "Lotta Max Dynamax facile",
+            "intro": "I raid Dynamax Max di livello 1 sono abbastanza facili da vincere da soli, ma puoi usare solo Pokémon Dynamax. Un giocatore di livello 20 con Pokémon imperfetti dovrebbe riuscirci da solo. Sono un buon modo per iniziare la tua collezione di Pokémon Dynamax."
+        },
+        "RAID_LEVEL_2_MAX": {
+            "title": "Max livello 2",
+            "subtitle": "Lotta Max Dynamax difficile",
+            "intro": "I raid Dynamax Max di livello 2 si possono vincere da soli, ma puoi usare solo Pokémon Dynamax. Un giocatore di livello 20 con Pokémon evoluti imperfetti dovrebbe riuscirci da solo. Sono un buon modo per iniziare la tua collezione di Pokémon Dynamax."
+        },
+        "RAID_LEVEL_3_MAX": {
+            "title": "Max livello 3",
+            "subtitle": "Lotta Max Dynamax di gruppo facile",
+            "intro": "I raid Dynamax Max di livello 3 sono pensati per gruppi di 2-4 giocatori in presenza di livello 30-40 con 3 Pokémon Dynamax potenziati al livello 30-40. Di solito un giocatore di livello 40+ può vincerli da solo schivando e con Pokémon fantastici."
+        },
+        "RAID_LEVEL_4_MAX": {
+            "title": "Evento Max livello 4",
+            "subtitle": "Lotta Max Dynamax di gruppo (evento)",
+            "intro": "Le Lotte Dynamax evento di livello 4 si trovano durante eventi speciali! Sono raid solo in presenza, spesso fatti in gruppi di 2-4 giocatori di livello 30-50. La funzione Campfire è un ottimo modo per trovare altri giocatori per questi raid molto difficili"
+        },
+        "RAID_LEVEL_5_MAX": {
+            "title": "Leggendari Max livello 5",
+            "subtitle": "Lotta Max leggendaria di gruppo",
+            "intro": "Le lotte leggendarie Max di livello 5 sono difficili, ma sono il modo migliore per ottenere Pokémon Dynamax forti! Sono raid solo in presenza, spesso fatti in gruppi di 2-8 giocatori di livello 30-50. La funzione Campfire è un ottimo modo per trovare altri giocatori per questi raid molto difficili"
+        },
+        "RAID_LEVEL_6_MAX": {
+            "title": "Gigamax livello 6",
+            "subtitle": "Lotta Max Gigamax di gruppo",
+            "intro": "Le lotte Gigamax Max di livello 6 sono difficili, ma sono la fonte dei Pokémon Gigamax! Sono raid solo in presenza, spesso fatti in gruppi di 5-20 giocatori di livello 30-40. La funzione Campfire è un ottimo modo per trovare altri giocatori per questi raid molto difficili"
+        },
+        "RAID_LEVEL_6_5_MAX": {
+            "title": "Gigamax livello 6.5",
+            "subtitle": "Lotta Max Gigamax di gruppo difficile",
+            "intro": "Le lotte Gigamax Max di livello 6.5 sono ancora più difficili! Sono raid solo in presenza, spesso fatti in gruppi di 10-30 giocatori di livello 30-40. La funzione Campfire è un ottimo modo per trovare altri giocatori per questi raid molto difficili"
+        },
+        "RAID_LEVEL_MEGA_5_LEGACY": {
+            "title": "Livello Mega leggendari Legacy",
+            "subtitle": "Raid Mega",
+            "intro": "Questi raid Mega leggendari non sono più disponibili nei raid."
+        },
+        "RAID_LEVEL_MEGA_ENHANCED_4_LEGACY": {
+            "title": "Livello Super Mega Legacy",
+            "subtitle": "Raid Super Mega",
+            "intro": "Questi raid Super Mega non sono più disponibili nei raid."
+        },
+        "RAID_LEVEL_MEGA_ENHANCED_5_LEGACY": {
+            "title": "Livello Super Mega leggendari Legacy",
+            "subtitle": "Raid Super Mega leggendari",
+            "intro": "Questi raid Super Mega leggendari non sono più disponibili nei raid."
+        },
+        "RAID_LEVEL_ULTRA_BEAST_LEGACY": {
+            "title": "Livello Ultracreature Legacy",
+            "subtitle": "Raid Ultracreature",
+            "intro": "I raid Ultracreature sono stati scoperti tramite datamining, ma al momento non ci sono informazioni disponibili. Per ora si presume che siano equivalenti per difficoltà al livello Mega leggendari"
+        },
+        "RAID_LEVEL_ELITE_LEGACY": {
+            "title": "Livello Élite Legacy",
+            "subtitle": "Raid Élite - PS bonus",
+            "intro": "Questi raid Élite sono stati disponibili in passato ma non sono nell'attuale rotazione raid. Potrebbero tornare in futuro per eventi speciali."
+        },
+        "RAID_LEVEL_1_SHADOW_LEGACY": {
+            "title": "Ombra livello 1 Legacy",
+            "subtitle": "Raid Ombra facile",
+            "intro": "Questi raid Ombra di livello 1  erano disponibili in passato ma non sono nell'attuale rotazione raid. Potrebbero tornare in futuro per eventi speciali."
+        },
+        "RAID_LEVEL_3_SHADOW_LEGACY": {
+            "title": "Ombra livello 3 Legacy",
+            "subtitle": "Raid Ombra di gruppo facile",
+            "intro": "Questi raid Ombra di livello 3 erano disponibili in passato ma non sono nell'attuale rotazione raid. Potrebbero tornare in futuro per eventi speciali."
+        },
+        "RAID_LEVEL_5_SHADOW_LEGACY": {
+            "title": "Ombra livello 5 Legacy",
+            "subtitle": "Raid Ombra leggendario",
+            "intro": "Questi raid Ombra leggendari  erano disponibili in passato ma non sono nell'attuale rotazione raid. Potrebbero tornare in futuro per eventi speciali."
+        },
+        "RAID_LEVEL_1_MAX_LEGACY": {
+            "title": "Max livello 1 Legacy",
+            "subtitle": "Lotta Max Dynamax facile",
+            "intro": "Queste lotte Dynamax Max di livello 1  erano disponibili in passato ma non sono nell'attuale rotazione raid. Potrebbero tornare in futuro per eventi speciali."
+        },
+        "RAID_LEVEL_2_MAX_LEGACY": {
+            "title": "Max livello 2 Legacy",
+            "subtitle": "Lotta Max Dynamax difficile",
+            "intro": "Queste lotte Dynamax Max di livello 2  erano disponibili in passato ma non sono nell'attuale rotazione raid. Potrebbero tornare in futuro per eventi speciali."
+        },
+        "RAID_LEVEL_3_MAX_LEGACY": {
+            "title": "Max livello 3 Legacy",
+            "subtitle": "Lotta Max Dynamax di gruppo facile",
+            "intro": "Queste lotte Dynamax Max di livello 3 erano disponibili in passato ma non sono nell'attuale rotazione raid. Potrebbero tornare in futuro per eventi speciali."
+        },
+        "RAID_LEVEL_4_MAX_LEGACY": {
+            "title": "Evento Max livello 4 Legacy",
+            "subtitle": "Lotta Max Dynamax di gruppo (evento)",
+            "intro": "Le Lotte Dynamax evento di livello 4 si trovano durante eventi speciali! Sono raid solo in presenza, spesso fatti in gruppi di 4-8 giocatori di livello 30-50. La funzione Campfire è un ottimo modo per trovare altri giocatori per questi raid molto difficili"
+        },
+        "RAID_LEVEL_5_MAX_LEGACY": {
+            "title": "Max livello 5 Legacy",
+            "subtitle": "Lotta Max Dynamax leggendaria di gruppo",
+            "intro": "Queste lotte Dynamax leggendarie Max di livello 5 erano disponibili in passato ma non sono nell'attuale rotazione raid. Potrebbero tornare in futuro per eventi speciali."
+        },
+        "RAID_LEVEL_6_MAX_LEGACY": {
+            "title": "Gigamax livello 6 Legacy",
+            "subtitle": "Lotta Max Gigamax di gruppo",
+            "intro": "Queste lotte Gigamax di livello 6 erano disponibili in passato ma non sono nell'attuale rotazione raid. Potrebbero tornare in futuro per eventi speciali."
+        },
+        "RAID_LEVEL_6_5_MAX_LEGACY": {
+            "title": "Gigamax difficile livello 6.5 Legacy",
+            "subtitle": "Lotta Max Gigamax di gruppo difficile",
+            "intro": "Queste lotte Gigamax di livello 6.5 erano disponibili in passato ma non sono nell'attuale rotazione raid. Potrebbero tornare in futuro per eventi speciali."
+        },
+        "RAID_LEVEL_6_FUTURE": {
+            "title": "Futuro livello 6",
+            "subtitle": "Raid leggendario - PS bonus",
+            "intro": "Questi raid leggendari con PS bonus non sono ancora nel gioco! Le loro statistiche e mosse potrebbero ancora cambiare."
+        },
+        "RAID_LEVEL_ELITE_FUTURE": {
+            "title": "Futuro livello Élite",
+            "subtitle": "Raid Élite - PS bonus",
+            "intro": "Questi raid Élite non sono ancora nel gioco! Le loro statistiche e mosse potrebbero ancora cambiare."
+        },
+        "RAID_LEVEL_MEGA_5_FUTURE": {
+            "title": "Futuro livello Mega leggendari",
+            "subtitle": "Raid Mega leggendari",
+            "intro": "Questi raid Mega leggendari non sono ancora nel gioco."
+        },
+        "RAID_LEVEL_MEGA_ENHANCED_4_FUTURE": {
+            "title": "Futuro livello Super Mega",
+            "subtitle": "Raid Super Mega",
+            "intro": "Questi raid Super Mega non sono ancora nel gioco."
+        },
+        "RAID_LEVEL_MEGA_ENHANCED_5_FUTURE": {
+            "title": "Futuro livello Super Mega leggendari",
+            "subtitle": "Raid Super Mega leggendari",
+            "intro": "Questi raid Super Mega leggendari non sono ancora nel gioco."
+        },
+        "RAID_LEVEL_ULTRA_BEAST_FUTURE": {
+            "title": "Futuro livello Ultracreature",
+            "subtitle": "Raid Ultracreature",
+            "intro": "I raid Ultracreature sono stati scoperti tramite datamining, ma al momento non ci sono informazioni disponibili. Sono equivalenti per difficoltà al livello Mega leggendari"
+        },
+        "RAID_LEVEL_1_SHADOW_FUTURE": {
+            "title": "Futuro Ombra livello 1",
+            "subtitle": "Raid Ombra facile",
+            "intro": "Questi raid Ombra di livello 1 non sono ancora nel gioco. Potrebbero comparire in futuro per eventi speciali."
+        },
+        "RAID_LEVEL_3_SHADOW_FUTURE": {
+            "title": "Futuro Ombra livello 3",
+            "subtitle": "Raid Ombra di gruppo facile",
+            "intro": "Questi raid Ombra di livello 3 non sono ancora nel gioco. Potrebbero comparire in futuro per eventi speciali."
+        },
+        "RAID_LEVEL_5_SHADOW_FUTURE": {
+            "title": "Futuro Ombra livello 5",
+            "subtitle": "Raid Ombra leggendario",
+            "intro": "Questi raid Ombra di livello 5 non sono ancora nel gioco. Potrebbero comparire in futuro per eventi speciali."
+        },
+        "RAID_LEVEL_1_MAX_FUTURE": {
+            "title": "Futuro Max livello 1",
+            "subtitle": "Lotta Max Dynamax facile",
+            "intro": "Queste lotte Dynamax Max di livello 1 non sono ancora nel gioco. Potrebbero comparire in futuro per eventi speciali."
+        },
+        "RAID_LEVEL_2_MAX_FUTURE": {
+            "title": "Futuro Max livello 2",
+            "subtitle": "Lotta Max Dynamax difficile",
+            "intro": "Queste lotte Dynamax Max di livello 2 non sono ancora nel gioco. Potrebbero comparire in futuro per eventi speciali."
+        },
+        "RAID_LEVEL_3_MAX_FUTURE": {
+            "title": "Futuro Max livello 3",
+            "subtitle": "Lotta Max Dynamax di gruppo facile",
+            "intro": "Queste lotte Dynamax Max di livello 3 non sono ancora nel gioco. Potrebbero comparire in futuro per eventi speciali."
+        },
+        "RAID_LEVEL_4_MAX_FUTURE": {
+            "title": "Futuro evento Max livello 4",
+            "subtitle": "Lotta Max Dynamax di gruppo (evento)",
+            "intro": "Queste lotte Dynamax Max di livello 4 si trovano durante eventi speciali! Sono raid solo in presenza, spesso fatti in gruppi di 2-8 giocatori di livello 30-50. La funzione Campfire è un ottimo modo per trovare altri giocatori per questi raid molto difficili"
+        },
+        "RAID_LEVEL_5_MAX_FUTURE": {
+            "title": "Futuri leggendari Max livello 5",
+            "subtitle": "Lotta Max leggendaria di gruppo difficile",
+            "intro": "Queste lotte leggendarie Max di livello 5 non sono ancora nel gioco. Potrebbero comparire in futuro per eventi speciali."
+        },
+        "RAID_LEVEL_6_MAX_FUTURE": {
+            "title": "Futuro Gigamax livello 6",
+            "subtitle": "Lotta Max Gigamax di gruppo difficile",
+            "intro": "Queste lotte Gigamax Max di livello 6 non sono ancora nel gioco. Potrebbero comparire in futuro per eventi speciali."
+        },
+        "RAID_LEVEL_6_5_MAX_FUTURE": {
+            "title": "Futuro Gigamax livello 6.5",
+            "subtitle": "Lotta Max Gigamax di gruppo difficile",
+            "intro": "Queste lotte Gigamax Max di livello 6 non sono ancora nel gioco. Potrebbero comparire in futuro per eventi speciali."
         }
     },
     "custom": {
@@ -130,7 +403,7 @@
         "attackersLabel": "Attaccanti"
     },
     "results": {
-        "title": "{{defender}} Counters",
+        "title": "Counter di {{defender}}",
         "calculating": "Calcolando Risultati Raid",
         "counters": {
             "title": "counter",
@@ -148,15 +421,17 @@
         },
         "analysis": {
             "title": "Riguardo questa Analisi",
-            "description": "Questa analisi del raid si è basata sulla simulazione di un combattimento con un {{difensore.pokemon}} in difesa con {{difensore.cp}} CP e {{attaccanti}}. La simulazione è stata eseguita con la strategia di attacco {{attackStrategy}} basata sul tipo di simulazione {{defenseStrategy}}. Le simulazioni di {{numSims}} sono state eseguite con ogni possibile moveset di {{defender.pokemon}} simulato contro ogni singolo Pokemon con ogni possibile moveset. I migliori 30 attaccanti con i loro migliori moveset basati su {{sort}} sono stati tenuti e sono visualizzati qui. Puoi cliccare su qualsiasi attaccante per vedere la simulazione che è stata eseguita e per provare diversi moveset.",
+            "description": "Questa analisi raid si basa sulla simulazione di un combattimento contro {{defender.pokemon}} in difesa con {{defender.cp}} CP e {{attackers}}. La simulazione è stata eseguita con la strategia di attacco {{attackStrategy}} in base al tipo di simulazione {{defenseStrategy}}. Sono state eseguite {{numSims}} simulazioni con ogni possibile set di mosse di {{defender.pokemon}} contro ogni singolo Pokémon con ogni possibile set di mosse. I 30 migliori attaccanti, con il loro set di mosse migliore in base a {{sort}}, sono stati conservati e sono mostrati qui. Puoi cliccare su uno qualsiasi degli attaccanti per vedere la simulazione eseguita e provare set di mosse diversi.",
             "attackers": {
                 "byLevel": "livello {{attackerLevel}} attaccanti",
                 "pokebox": "il Pokemon personalizzato dalla pokebox dell'utente #{{userId}}"
-            }
+            },
+            "numParty": "Il Party Power è complicato da simulare: i risultati qui sotto sono stime."
         },
         "patreon": {
             "link": "Guarda tutti i benefici che avrai registrandoti",
-            "thanks": "Grazie per il tuo supporto!"
+            "thanks": "Grazie per il tuo supporto!",
+            "description": "Risultati più precisi per i set di mosse sconosciuti grazie al sostegno degli abbonati. Gli abbonati ricevono più spazio nel Pokebox, risultati ancora più precisi per tutti i set di mosse e altro."
         },
         "meta": {
             "description": "I migliori Counter di Pokemon Go {{defender}} sono {{counter1}}, {{counter2}}, {{counter3}}, {{counter4}}, {{counter5}} & {{counter6}}. Accedi per vedere i tuoi risultati personalizzati!",
@@ -164,6 +439,15 @@
         },
         "related": {
             "title": "Counters collegati"
+        },
+        "description": "La guida di Pokebattler ai counter raid di {{pokemon}} è pensata per aiutarti a battere {{pokemon}} con i tuoi counter migliori. Trovi i migliori counter in assoluto per sconfiggere {{pokemon}} nell'infografica e nell'articolo, e con il nostro strumento personalizzabile puoi vedere i risultati di milioni di simulazioni di Pokémon, o usare il tuo Pokebox pieno di Pokémon per un'esperienza davvero personalizzata. ",
+        "superMegaWarning": {
+            "title": "Avviso raid Super Mega",
+            "invulnerable": "Durante la fase di Enrage il boss è INVULNERABILE finché ha degli scudi: nessun Pokémon può danneggiarlo finché tutti gli scudi non sono rotti.",
+            "shieldBreaking": "Solo l'attacco caricato di una vera Megaevoluzione può rompere uno scudo, e ogni giocatore può rompere al massimo uno scudo per Enrage. NON puoi usare gli Archeo: ArcheoGroudon e ArcheoKyogre non possono rompere gli scudi, quindi sono esclusi dai counter suggeriti.",
+            "playersNeeded": "Dall'11 luglio, i raid di MegaMewtwo richiedono 10 giocatori con una Mega per rompere lo scudo.",
+            "megaMewtwoX": "Eccezione: MegaMewtwo X con Dinamipugno rompe DUE scudi invece di uno.",
+            "research": "Condividi i registri dei raid e le tue scoperte nel canale di ricerca del Discord Pokebattler Raid Party:"
         }
     },
     "meta": {
@@ -172,7 +456,9 @@
     },
     "breakingNews": {
         "title": "Ultime notizie",
-        "subtitle": "Raid Popolari in Pokemon Go"
+        "subtitle": "Raid Popolari in Pokemon Go",
+        "header": "Counter di $t(constants:pokemon.{{pokemonId}})",
+        "maxLink": "Lotte Max attuali"
     },
     "articles": {
         "title": "Ultime notizie sui Raid!",
@@ -181,63 +467,325 @@
     "guide": {
         "subtitle": "Come sconfiggere $t(constants:pokemon.{{pokemonId}}) in Pokemon Go",
         "infographicDownload": "Scarica $t(constants:pokemon.{{pokemonId}}) Infografica",
-        "article": "Leggi la guida completa di $t(constants:pokemon.{{pokemonId}}) dei Counter Raid qui sotto"
+        "article": "Leggi la guida completa di $t(constants:pokemon.{{pokemonId}}) dei Counter Raid qui sotto",
+        "title": "Guide ai counter raid di $t(constants:pokemon.{{pokemonId}}) di Pokebattler",
+        "infographicDownloadButton": "Scarica infografica ad alta risoluzione"
     },
     "raidAttackerDetails": {
-        "subtitle": "{{move1Name}} {{move2Name}}"
+        "subtitle": "{{move1Name}} {{move2Name}}",
+        "title": "{{attackerName}} {{move1Name}} {{move2Name}} - Attaccante raid Pokémon GO | Pokebattler",
+        "meta": {
+            "title": "{{attackerName}} {{move1Name}} {{move2Name}} - Attaccante raid Pokémon GO | Pokebattler",
+            "description": "{{attackerName}} con {{move1Name}} / {{move2Name}} è uno dei migliori attaccanti raid di Pokémon GO: batte {{counter1}}, {{counter2}}, {{counter3}}, {{counter4}}, {{counter5}} e {{counter6}} nei raid. Trova su Pokebattler tutti i boss dei raid contro cui {{attackerName}} è un counter!"
+        },
+        "availableMoves": "Mosse disponibili",
+        "counters": "Counter"
     },
     "raidParty": {
         "meta": {
-            "image": "https://static.pokebattler.com/images/pokebattler_raid_party.png"
+            "image": "https://static.pokebattler.com/images/pokebattler_raid_party.png",
+            "description": "Pokebattler Raid Party v1.0 è qui!  È pensata per aiutarti a fare raid con sicurezza e con il minimo sforzo, sconfiggendo i boss al primo tentativo. L'app Pokebattler Raid Party è stata creata da Pokebattler.com per aiutare a organizzare e promuovere i raid di Pokémon GO offrendo funzioni chiave che il gioco non fornisce."
+        },
+        "title": "Pokebattler Raid Party",
+        "result": {
+            "title": "Gruppo raid Pokebattler #{{raidPartyId}}",
+            "info": "Pokebattler Raid Party è al momento disponibile solo come app. La versione web arriverà presto! Per vedere questo gruppo raid, scarica l'app, accedi e ricarica questa pagina.",
+            "deepLink": "Se hai installato l'app, questa pagina dovrebbe aprirla automaticamente. Su iOS potresti dover aprire questo link in Safari e trascinare la pagina verso il basso perché compaia l'opzione per aprirlo in Pokebattler Raid Party.",
+            "deepLink2": "Se hai problemi, puoi entrare manualmente nel gruppo raid #{{raidPartyId}}."
+        },
+        "download": {
+            "installation": "Scarica l'app Pokebattler Raid Party per il tuo dispositivo",
+            "android": {
+                "title": "Android",
+                "subtitle": "Scarica dal Play Store"
+            },
+            "ios": {
+                "title": "iOS",
+                "subtitle": "Scarica dall'App Store di Apple"
+            }
+        },
+        "screenshots": {
+            "title": "Preparati ai raid a distanza con gli amici",
+            "description": "Ecco solo alcune delle funzioni dell'app Pokebattler Raid Party. Stiamo aggiungendo rapidamente nuove funzionalità: scarica l'app per vedere le ultime novità"
         }
     },
     "raidPartyResult": {
         "meta": {
-            "image": "https://static.pokebattler.com/images/pokebattler_raid_party.png"
-        }
+            "image": "https://static.pokebattler.com/images/pokebattler_raid_party.png",
+            "description": "Entra nel gruppo raid Pokebattler #{{raidPartyId}} per vedere se il tuo gruppo vincerà. Scarica l'app e fai raid con sicurezza con un solo clic!"
+        },
+        "title": "Gruppo raid Pokebattler #{{raidPartyId}}",
+        "info": "Pokebattler Raid Party è al momento disponibile solo come app. La versione web arriverà presto! Per vedere questo gruppo raid, scarica l'app, accedi e ricarica questa pagina.",
+        "deepLink": "Se hai installato l'app, questa pagina dovrebbe aprirla automaticamente. Su iOS potresti dover aprire questo link in Safari e trascinare la pagina verso il basso perché compaia l'opzione per aprirlo in Pokebattler Raid Party.",
+        "deepLink2": "Se hai problemi, puoi entrare manualmente nel gruppo raid #{{raidPartyId}}.",
+        "deepLink3": "Utenti Discord: dovrete modificare le impostazioni di Discord perché il browser si apra in Safari o Chrome",
+        "customLink": "Apri nell'app"
     },
     "raidNetworkDiscords": {
         "properties": {
-            "name": "$t(common:name)"
-        }
+            "name": "$t(common:name)",
+            "activeRaidersCount": "Raider medi",
+            "raidsCreated": "N. raid",
+            "yesterday": "Ieri",
+            "lastWeek": "Ultima settimana",
+            "lastMonth": "Ultimo mese",
+            "lastYear": "Ultimo anno",
+            "country": "Paese",
+            "language": "Lingua"
+        },
+        "title": "Rete Raid",
+        "info": "I server Discord della Pokebattler Raid Network sono disponibili nell'app Pokebattler Raid Party finché non si riempiono. Puoi entrare direttamente nei loro server per completare prima i raid!",
+        "join": "Hai un Discord di raid e vuoi entrare nella Pokebattler Raid Network? Entra nel Discord Pokebattler Raid App e menziona un admin",
+        "discordLink": "Vai al server Discord {{guildName}}"
     },
     "infographics": {
         "meta": {
-            "image": "https://static.pokebattler.com/images/og_raid_counters.jpg"
+            "image": "https://static.pokebattler.com/images/og_raid_counters.jpg",
+            "description": "Scarica le infografiche raid di Pokémon GO di CaptGoldfish e JaceMakings. Sono pensate per i nuovi giocatori e non includono Mega né Ombra. Questi counter raid ti aiuteranno a battere il boss con il minor numero di Allenatori!"
         },
         "authors": {
             "captgoldfish": {
                 "link": "https://twitter.com/CaptGoldfish",
                 "meta": {
-                    "image": "https://static.pokebattler.com/CaptGoldfish/icon.png"
+                    "image": "https://static.pokebattler.com/CaptGoldfish/icon.png",
+                    "description": "Infografiche raid di Pokémon GO di CaptGoldfish! Sono pensate per i nuovi giocatori e non includono Mega né Ombra. Questi counter raid ti aiuteranno a battere il boss con il minor numero di Allenatori!"
+                },
+                "name": "CaptGoldfish",
+                "title": "Infografiche dei counter raid di CaptGoldfish",
+                "button": {
+                    "title": "CaptGoldfish",
+                    "subtitle": "Infografiche disegnate a mano dei boss raid di Pokémon GO, pensate per la modalità verticale"
                 }
             },
             "jace": {
                 "link": "https://twitter.com/JaceMakings",
                 "meta": {
-                    "image": "https://static.pokebattler.com/graphics/Jace.jpg"
+                    "image": "https://static.pokebattler.com/graphics/Jace.jpg",
+                    "description": "Infografiche raid di Pokémon GO di Jace! Sono pensate per i nuovi giocatori e non includono Mega né Ombra. Questi counter raid ti aiuteranno a battere il boss con il minor numero di Allenatori!"
+                },
+                "name": "Jace",
+                "title": "Infografiche dei counter raid di Jace",
+                "button": {
+                    "title": "Jace",
+                    "subtitle": "Infografiche di alta qualità dei boss raid di Pokémon GO, pensate per la modalità orizzontale"
                 }
             }
+        },
+        "title": "Infografiche",
+        "subTitle": "Infografiche dei counter raid di Pokémon GO",
+        "articles": {
+            "title": "Infografiche raid di Pokémon GO",
+            "subtitle": "Counter di alta qualità con grafiche disegnate a mano"
         }
     },
     "guides": {
         "meta": {
-            "image": "https://static.pokebattler.com/images/professor_geekbeek_generic.jpg"
+            "image": "https://static.pokebattler.com/images/professor_geekbeek_generic.jpg",
+            "description": "Scarica le guide raid di Pokémon GO del Professor Geekbeak. Queste guide visive ti aiutano a prepararti ai boss dei raid con i migliori counter e le migliori strategie!"
         },
         "author": {
             "meta": {
-                "image": "https://static.pokebattler.com/images/professor_geekbeek_generic.jpg"
-            }
+                "image": "https://static.pokebattler.com/images/professor_geekbeek_generic.jpg",
+                "description": "Guide raid di Pokémon GO del Professor Geekbeak! Queste guide visive ti aiutano a prepararti ai boss dei raid con i migliori counter e le migliori strategie!"
+            },
+            "name": "Professor Geekbeak",
+            "title": "Guide raid del Professor Geekbeak"
+        },
+        "title": "Guide",
+        "subTitle": "Guide raid di Pokémon GO del Professor Geekbeak",
+        "articles": {
+            "title": "Guide raid di Pokémon GO",
+            "subtitle": "Guide raid visive del Professor Geekbeak"
         }
     },
     "max": {
         "meta": {
-            "image": "https://static.pokebattler.com/images/og_raid_counters.jpg"
+            "image": "https://static.pokebattler.com/images/og_raid_counters.jpg",
+            "description": "Trova i counter delle Lotte Dynamax e Gigamax di Pokémon GO. Scopri i migliori attaccanti, curatori e scudieri con la guida personalizzata alle Lotte Max n. 1 al mondo."
         },
         "boss": {
             "meta": {
-                "image": "https://static.pokebattler.com/images/og_raid_counters.jpg"
-            }
+                "image": "https://static.pokebattler.com/images/og_raid_counters.jpg",
+                "description": "Trova i migliori counter, curatori e scudieri per la Lotta Max di {{pokemon}} in Pokémon GO con la guida personalizzata alle Lotte Max n. 1 al mondo."
+            },
+            "title": "Counter Lotta Max di {{pokemon}} ({{tier}})",
+            "intro": "Ecco i migliori counter per la Lotta Max di {{pokemon}}. Scegli qui sotto il ruolo di attaccante, difensore, caricatore, curatore o scudiero per vedere i migliori Pokémon per la tua squadra, poi tocca per la lista completa dei counter personalizzati.",
+            "rankings": {
+                "attack": {
+                    "label": "Attaccanti",
+                    "description": "Grandi danni nella Fase Max"
+                },
+                "charge": {
+                    "label": "Difensori",
+                    "description": "Carica la barra, incassa colpi"
+                },
+                "meterCharge": {
+                    "label": "Caricatori",
+                    "description": "Barra rapida, regge i colpi ad area"
+                },
+                "heal": {
+                    "label": "Curatori",
+                    "description": "Cura la squadra"
+                },
+                "shield": {
+                    "label": "Scudieri",
+                    "description": "Scudi e provocazioni"
+                },
+                "party": {
+                    "label": "Lobby",
+                    "description": "Crea una lobby di 4 Allenatori e simulala in lotta."
+                }
+            },
+            "counters": {
+                "attack": "Migliori attaccanti contro {{pokemon}}",
+                "charge": "Migliori difensori contro {{pokemon}}",
+                "meterCharge": "Migliori caricatori contro {{pokemon}}",
+                "heal": "Migliori curatori contro {{pokemon}}",
+                "shield": "Migliori scudieri contro {{pokemon}}"
+            },
+            "party": {
+                "title": "Lobby Lotta Max di {{pokemon}}",
+                "description": "Una lobby di Lotta Max ha fino a 4 Allenatori che portano 3 Pokémon ciascuno: un Attaccante porta 2 Caricatori e 1 Attaccante, un Allenatore difensivo porta 2 Difensori e 1 Attaccante, un Curatore porta 1 Curatore e 2 Difensori, uno Scudiero porta 3 Scudieri. Scegli il tuo ruolo e quelli degli altri Allenatori (o imposta un posto su Nessuno per una lobby più piccola), poi guarda come se la cava l'intera lobby contro {{pokemon}}.",
+                "roles": {
+                    "attack": "Attaccante",
+                    "defensive": "Difensivo",
+                    "heal": "Curatore",
+                    "shield": "Scudiero",
+                    "none": "Nessuno"
+                },
+                "slotRoles": {
+                    "attack": "Attaccante",
+                    "charge": "Difensore",
+                    "meter_charge": "Caricatore",
+                    "shield": "Scudiero",
+                    "heal": "Curatore"
+                },
+                "slotHints": {
+                    "attack": "Solo Fase Max",
+                    "charge": "Carica la barra Max",
+                    "meter_charge": "Riempie in fretta la barra Max",
+                    "shield": "Protegge la squadra",
+                    "heal": "Cura la squadra"
+                },
+                "you": "Tu",
+                "trainer": "Allenatore {{number}}",
+                "yourRole": "Il tuo ruolo",
+                "theirRole": "Il suo ruolo",
+                "lobbyNote": "Gli altri Allenatori sono simulati come squadre generiche per il ruolo che hai assegnato.",
+                "swapNote": "I Caricatori riempiono in fretta la barra Max e reggono due attacchi ad area; i Difensori la caricano più lentamente ma restano in campo più a lungo. L'Attaccante entra solo per la Fase Max, poi torna fuori.",
+                "teamUnavailable": "Al momento non siamo riusciti a scegliere una squadra {{role}} per questo boss.",
+                "teamFailed": "Impossibile caricare la squadra {{role}}. Riprova.",
+                "error": "Impossibile simulare questa lobby. Riprova più tardi.",
+                "openSimulator": "Personalizza nel Simulatore Lotte Max",
+                "viewLog": "Vedi il registro di lotta",
+                "emptySeat": "Nessuno in questo posto.",
+                "genericFallback": "Scelta generica",
+                "alternatives": "Cambia",
+                "unavailable": "Al momento non siamo riusciti a creare la tua squadra per questo boss. Riprova tra poco.",
+                "retry": "Riprova",
+                "tankUptime": "Tempo in campo scudiero"
+            },
+            "pokeboxToggle": "Usa il mio Pokebox",
+            "fullCounters": "Vedi la lista completa dei counter di {{pokemon}}"
+        },
+        "title": "Counter Lotte Max",
+        "linkLabel": "Counter Lotte Max",
+        "raidsLink": "Raid attuali",
+        "breakingNews": {
+            "title": "Notizie Lotte Max",
+            "subtitle": "Lotte Max in corso ora o in partenza entro una settimana"
+        },
+        "intro": "Le Lotte Max sono arrivate! Scopri quali Pokémon contrastano meglio i boss Dynamax e Gigamax con la guida personalizzata alle Lotte Max di Pokémon GO più precisa al mondo. Seleziona un boss qui sotto per vedere i migliori counter per ogni set di mosse!",
+        "current": {
+            "title": "Lotte Max attuali",
+            "description": "Boss Dynamax e Gigamax attualmente presenti nei Punti Forza."
+        },
+        "upcoming": {
+            "title": "Prossime Lotte Max",
+            "description": "Boss Dynamax e Gigamax che presto compariranno nei Punti Forza."
+        },
+        "legacy": {
+            "title": "Lotte Max Legacy",
+            "description": "Boss Dynamax e Gigamax comparsi in passato nei Punti Forza."
         }
+    },
+    "raidAttackers": {
+        "title": "Migliori attaccanti raid di Pokémon GO - {{type}} {{move}} | Pokebattler",
+        "meta": {
+            "description": "I migliori attaccanti raid {{type}} {{move}} di Pokémon GO sono {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}} e {{top6}}. Trova i migliori attaccanti contro tutti i boss dei raid con Pokebattler!"
+        },
+        "pokemonTypeFilterLabel": "Tipo Pokémon",
+        "moveTypeFilterLabel": "Tipo mossa",
+        "filterHints": {
+            "pokemonType": "Uno dei due tipi deve corrispondere",
+            "moveType": "L'attacco veloce o caricato deve essere di questo tipo"
+        },
+        "pageTitles": {
+            "all": "Migliori attaccanti raid in Pokémon GO",
+            "pokemon": "Migliori attaccanti raid di tipo {{typeNamePokemon}} in Pokémon GO",
+            "move": "Migliori attaccanti raid con mosse di tipo {{typeNameMove}}",
+            "both": "Migliori attaccanti raid di tipo {{typeNamePokemon}} con mosse di tipo {{typeNameMove}}"
+        },
+        "intros": {
+            "all": "I migliori attaccanti raid di Pokémon GO, aggregati su tutti i boss, sono {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}} e {{top6}}.",
+            "pokemon": "I migliori attaccanti raid di tipo {{typeNamePokemon}} di Pokémon GO sono {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}} e {{top6}}.",
+            "move": "I migliori attaccanti raid di Pokémon GO con una mossa di tipo {{typeNameMove}} sono {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}} e {{top6}}.",
+            "both": "I migliori attaccanti raid di tipo {{typeNamePokemon}} di Pokémon GO con una mossa di tipo {{typeNameMove}} sono {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}} e {{top6}}."
+        },
+        "seo": {
+            "titles": {
+                "all": "Migliori attaccanti raid in Pokémon GO (tutti i tipi) | Pokebattler",
+                "pokemon": "Migliori attaccanti raid di tipo {{typeNamePokemon}} in Pokémon GO | Pokebattler",
+                "move": "Migliori attaccanti raid con mosse di tipo {{typeNameMove}} | Pokémon GO | Pokebattler",
+                "both": "Migliori attaccanti raid di tipo {{typeNamePokemon}} con mosse di tipo {{typeNameMove}} | Pokebattler"
+            },
+            "descriptions": {
+                "all": "Classifica degli attaccanti raid di Pokémon GO senza filtro per tipo. Le scelte migliori includono {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}} e {{top6}}. Confronta per punti, matchup o Estimator su Pokebattler.",
+                "pokemon": "Attaccanti raid di Pokémon GO filtrati per specie di tipo {{typeNamePokemon}} (uno dei due tipi). In evidenza: {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}}, {{top6}}. Pagina unica: non è la stessa cosa delle classifiche per tipo di mossa.",
+                "move": "Attaccanti raid di Pokémon GO con almeno un attacco veloce o caricato di tipo {{typeNameMove}}. In evidenza: {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}}, {{top6}}. Pagina unica: non è la stessa cosa delle classifiche per tipo di Pokémon.",
+                "both": "Attaccanti raid di Pokémon GO di tipo {{typeNamePokemon}} con mosse di tipo {{typeNameMove}}. In evidenza: {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}}, {{top6}}. Filtrati sia per tipo della specie sia per tipo di mossa."
+            }
+        },
+        "details": "Gli attaccanti sono aggregati con un algoritmo di classifica che assegna punti in base alle prestazioni, al livello 40, senza bonus amicizia né meteo, ordinati per Estimator. Si assegnano 5 punti per un primo posto, 4 punti per un secondo, 3 punti per un quarto, 2 punti per un 8° posto, 1 punto per un 16° posto. I punti sono poi pesati in base al livello (10x per livello 5/Mega, 4x per livello 3 e 0x per livello 1)",
+        "superMega": {
+            "helpTitle": "Come battere i raid Super Mega",
+            "helpBody": "I boss Super Mega vanno in Enrage a metà battaglia e alzano degli scudi. Finché gli scudi sono attivi il boss è invulnerabile e può essere danneggiato SOLO dall'attacco caricato di una vera Megaevoluzione (per esempio MegaRayquaza: gli Archeo come ArcheoGroudon e ArcheoKyogre NON contano). Porta una Mega nell'ultimo posto della squadra, così entra automaticamente quando il boss va in Enrage e rompe uno scudo con il suo attacco caricato. Gli Archeo e i Pokémon non Mega infliggono comunque grandi danni, ma non possono rompere gli scudi: per un boss Super Mega misterioso con circa 12 scudi serve una lobby piena di circa 12 o più giocatori, tutti con le Mega.",
+            "primalNote": "Nota: l'elenco dei counter suggeriti esclude gli Archeo. Gli Archeo infliggono grandi danni ma non possono rompere gli scudi di un boss Super Mega: possono farlo solo le vere Megaevoluzioni."
+        }
+    },
+    "pokebox": {
+        "login": "I counter raid di Pokebattler si possono personalizzare per mostrarti esattamente i Pokémon che possiedi, usando il tuo Pokebox personale. Accedi, aggiungi i tuoi migliori Pokémon al Pokebox e scopri quali dei tuoi sono i migliori!",
+        "enabled": "Risultati personalizzati per il tuo Pokebox. Di seguito i 30 migliori counter che possiedi.",
+        "disabled": "Risultati per attaccanti di livello {{level}}. Di seguito i 30 migliori counter a quel livello.",
+        "friend": "Risultati per l'utente {{userId}}. Di seguito i suoi 30 migliori counter.",
+        "switchLevel": "Passa a $t(common:attackerTypes.level)",
+        "switchPokebox": "Passa a $t(common:attackerTypes.pokebox)"
+    },
+    "emptyResults": {
+        "LEVEL": "Il calcolo non ha restituito risultati. Il server potrebbe avere dei problemi.",
+        "POKEBOX": "Il calcolo non ha restituito risultati. Forse non hai ancora inserito nessun Pokémon nel tuo Pokebox?",
+        "FRIEND": "Il calcolo non ha restituito risultati. Forse il tuo amico non ha ancora inserito nessun Pokémon nel suo Pokebox? Prova con un altro Allenatore."
+    },
+    "people": {
+        "title": "Estimator di Pokebattler",
+        "difficultyRating": "Valutazione difficoltà: {{rating}}",
+        "adviceLink": "Guarda cosa succede se potenzi",
+        "estimate": {
+            "close": "Per battere {{pokemon}} dovrebbero servire {{numPeople}} Allenatori con Pokémon di questa forza. Sarà una lotta molto combattuta. Se puoi, porta un Allenatore in più per sicurezza.",
+            "almost": "Per battere {{pokemon}} dovrebbero servire {{numPeople}} Allenatori con Pokémon di questa forza. Se sei molto fortunato, potresti riuscirci con un Allenatore in meno.",
+            "trivial": "Per battere {{pokemon}} dovrebbe bastare {{numPeople}} Allenatore con Pokémon di questa forza. La lotta finirà prima ancora di cominciare. È così facile che potresti usare i suggerimenti del gioco e vincere.",
+            "normal": "Per battere {{pokemon}} dovrebbero servire {{numPeople}} Allenatori con Pokémon di questa forza. Assicurati che il tuo gruppo sia pronto prima della lotta.",
+            "difficult": "Per battere {{pokemon}} dovrebbero servire {{numPeople}} Allenatori con Pokémon di questa forza. Sarà una lotta difficile: assicuratevi che tutti usino i loro Pokémon migliori."
+        }
+    },
+    "battle": {
+        "resultLink": "Vedi questo risultato come squadra lotta",
+        "soloAttemptsLink": "Simula tentativi in solitaria con il miglior counter",
+        "soloTechniquesLink": "Tecniche avanzate per raid in solitaria"
+    },
+    "helpLink": "Guarda il video tutorial sui raid",
+    "silph": {
+        "text": "Elenco attuale dei boss raid fornito da",
+        "link": "The Silph Road"
     }
 }

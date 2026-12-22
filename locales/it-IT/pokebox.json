@@ -6,10 +6,14 @@
         "title": "Il tuo Pokebox personale",
         "zeroDescription": "Se in passato hai già aggiunto dei Pokemon, potresti aver effettuato il login con un altro account. I tuoi account saranno automaticamente collegati se usano lo stesso indirizzo email.",
         "zeroHelp": "Se non hanno lo stesso indirizzo email, {{link}} con l'userIds degli account che vuoi collegare",
-        "email": "email Pokebattler",
+        "email": "scrivi a Pokebattler",
         "showMore": "Mostra altro",
         "meta": {
             "description": "Salva i tuoi Pokemon per avere risultati su misura dei Raid e molto altro!"
+        },
+        "filter": {
+            "label": "Filtra Pokémon",
+            "hint": "Inserisci Pokémon o tipi separati da virgole"
         }
     },
     "add": {
@@ -45,11 +49,23 @@
             "description": "Aggiungi Pokemon al tuo Pokebox da altre APP."
         },
         "urlUpload": {
-            "hintText": "https://www.dropbox.com/s/###############/scan_data.json?dl=0"
+            "hintText": "https://www.dropbox.com/s/###############/scan_data.json?dl=0",
+            "title": "Carica da URL",
+            "description": "Importa Pokémon da un URL, per esempio Dropbox"
         },
         "pasteUpload": {
             "hintText": "$t(pokebox:import.hintText)",
-            "description": "$t(pokebox:import.floatingLabel)"
+            "description": "$t(pokebox:import.floatingLabel)",
+            "title": "Carica con copia/incolla"
+        },
+        "reverseSort": "Ordine inverso",
+        "fileUpload": {
+            "title": "Carica da file",
+            "description": "Importa Pokémon da un file scaricato, per esempio csv"
+        },
+        "advanced": {
+            "title": "Impostazioni avanzate",
+            "description": "Supporto personalizzato per app di terze parti"
         }
     },
     "update": {
@@ -64,7 +80,8 @@
     "powerUp": "Potenzia",
     "full": {
         "title": "Pokebox - Spazio esaurito",
-        "explanation": "Hai raggiunto il numero massimo di Pokemon nel Pokebox che puoi permetterti col tuo livello di supporto attuale. Questo ti pone nel 5% dei maggiori fruitori di Pokebattler! Pokebattler dipende dal supporto di grandi utenti come te per offrire simulazione di alta qualità a tutti. Puoi incrementare lo spazio per i tuoi Pokemon contribuendo sul Patreon di Pokebattler o semplicemente autenticandoti con l'opzione Patreon."
+        "explanation": "Hai raggiunto il numero massimo di Pokemon nel Pokebox che puoi permetterti col tuo livello di supporto attuale. Questo ti pone nel 5% dei maggiori fruitori di Pokebattler! Pokebattler dipende dal supporto di grandi utenti come te per offrire simulazione di alta qualità a tutti. Puoi incrementare lo spazio per i tuoi Pokemon contribuendo sul Patreon di Pokebattler o semplicemente autenticandoti con l'opzione Patreon.",
+        "subtitle": "Spazio esaurito"
     },
     "explanation": "Il Pokebox di Pokebattler è un'eccitante nuova caratteristica che ti permette di personalizzare la tua esperienza su Pokebattler e basarla sui Pokemon che possiedi! I Pokemon che aggiungi al tuo Pokebox possono essere usati in tutto il sito. Presta attenzione all'icona del box. Un'icona verde significa che stai usando il Pokebox, una nera significa che non lo stai usando.",
     "delete": {
@@ -92,9 +109,28 @@
         "button": "Export di massa"
     },
     "pokeGenieImport": {
-        "hintText": "https://www.dropbox.com/s/###############/scan_data.json?dl=0"
+        "hintText": "https://www.dropbox.com/s/###############/scan_data.json?dl=0",
+        "button": "Importa da Poke Genie",
+        "title": "Importa Poke Genie da Dropbox",
+        "meta": {
+            "description": "Aggiungi Pokémon al tuo Pokebox da un backup Dropbox di Poke Genie."
+        },
+        "description": "Importa Pokémon dal backup Dropbox di Poke Genie",
+        "floatingLabel": "Incolla il link condiviso di Dropbox a scan_data.json",
+        "shinyStartLabel": "Stella Pokémon cromatico (Poke Genie)",
+        "stars": {
+            "none": "Nessuna stella per i cromatici",
+            "yellow": "Gialla",
+            "blue": "Blu",
+            "green": "Verde",
+            "orange": "Arancione",
+            "purple": "Viola"
+        }
     },
     "upgrade": {
-        "title": "$t(common:upgrade)"
-    }
+        "title": "$t(common:upgrade)",
+        "subtitle": "Questa funzione richiede un livello di abbonamento superiore",
+        "explanation": "Pokebattler va avanti grazie ad appena lo 0,1% dei visitatori del sito, come te. Passa a un account superiore per far continuare Pokebattler e ottenere di più! Ti aspettano funzioni esclusive, analisi migliorate, un Pokebox più grande e altro!"
+    },
+    "powerDown": "Depotenzia"
 }

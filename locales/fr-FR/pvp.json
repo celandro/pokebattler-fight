@@ -1,302 +1,307 @@
 {
   "news": {
-    "title": "Pokemon GO Battle League PvP News",
-    "description": "What's happening in Pokemon Go PvP right now. GO Battle League and Silph Cups are the most popular way to pvp. Pokebattler has analysis from top Pokemon Go PvP Trainers for competitive PvP. Learn from the best on how to beat your friends in head to head combat!",
+    "title": "Actualités JcJ de la Ligue de Combat GO",
+    "description": "Ce qui se passe en ce moment dans le JcJ de Pokémon Go. La Ligue de Combat GO et les Coupes Silph sont les façons les plus populaires de jouer en JcJ. Pokebattler propose des analyses des meilleurs joueurs JcJ de Pokémon Go pour le JcJ compétitif. Apprenez des meilleurs comment battre vos amis en combat en face à face !",
     "meta": {
       "description": "$t(pvp:news.description)",
       "image": "https://static.pokebattler.com/images/og_news_rankings.PNG"
     },
-    "join": "Calling all Pokemon GO Battle League PvP influencers and aspiring influencers: Get your voice heard by featuring your videos, articles, and infographics on Pokebattler.com.",
-    "joinCTA": "Contact us for details"
+    "join": "Avis aux influenceurs JcJ de la Ligue de Combat GO, confirmés ou en devenir : faites entendre votre voix en publiant vos vidéos, articles et infographies sur Pokebattler.com.",
+    "joinCTA": "Contactez-nous pour en savoir plus"
   },
   "matrix": {
-    "title": "PvP Matrix Simulator",
-    "description": "See the results of your team of Pokemon battling an opposing team of Pokemon",
-    "loggedOut": "This feature is for logged in users only for performance reasons. It allows you to investigate every possible combination of results of two sets of pokemon. Create a free account in seconds to try this exciting new feature!",
-    "benefits": "Subscribers are able to run matrix simulations on a larger number of Pokemon and combinations of moves among other benefits.",
-    "zeroTypes": "Your subscription level does not allow for Matrix simulations by type. Upgrade today!",
+    "title": "Simulateur matriciel JcJ",
+    "description": "Voyez les résultats de votre équipe de Pokémon contre une équipe adverse",
+    "loggedOut": "Pour des raisons de performances, cette fonctionnalité est réservée aux utilisateurs connectés. Elle vous permet d'étudier toutes les combinaisons de résultats possibles entre deux ensembles de Pokémon. Créez un compte gratuit en quelques secondes pour essayer cette nouvelle fonctionnalité !",
+    "benefits": "Les abonnés peuvent notamment lancer des simulations matricielles avec un plus grand nombre de Pokémon et de combinaisons d'attaques.",
+    "zeroTypes": "Votre niveau d'abonnement ne permet pas les simulations matricielles par type. Passez à la formule supérieure dès aujourd'hui !",
     "meta": {
       "description": "$t(pvp:matrix.description)",
       "image": "https://static.pokebattler.com/images/og_pvp_matrix.PNG"
     },
-    "submit": "Calculate",
-    "swap": "Swap",
-    "copy": "Copy",
+    "submit": "Calculer",
+    "swap": "Inverser",
+    "copy": "Copier",
     "results": {
-      "description": "The attackers that were chosen are shown on the left in order of {{sort}}. The matchups for each of the attackers then follow, with the best matchups first and the worst matchups last.  The numbers in the ovals are the {{sort}} for the matchup, with blue being favorable, red being unfavorable and white being an even matchup",
+      "description": "Les attaquants choisis sont affichés à gauche, classés par {{sort}}. Viennent ensuite les duels de chaque attaquant, les meilleurs en premier et les pires en dernier.  Les nombres dans les ovales correspondent au {{sort}} du duel : bleu favorable, rouge défavorable et blanc équilibré",
       "error": {
-        "title": "No Results Returned",
-        "description": "No pokemon matched your result. Only relavant Pokemon are covered by this tool. You likely need to change your League type or pick Pokemon closer to the maximum CP for this league."
+        "title": "Aucun résultat",
+        "description": "Aucun Pokémon ne correspond à votre recherche. Seuls les Pokémon pertinents sont couverts par cet outil. Vous devez probablement changer de ligue ou choisir des Pokémon plus proches du PC maximal de cette ligue."
       },
       "shared": {
-        "title": "Custom Matrix Result",
-        "subtitle": "Created on {{date}}",
-        "description": "This result was created by user #{{userId}}. You can check out different matchups by running your own free matrix simulations!",
-        "params": "Below were the parameters used to create this result. You can create your own result by logging in and running a matrix simulation"
+        "title": "Résultat de matrice personnalisée",
+        "subtitle": "Créé le {{date}}",
+        "description": "Ce résultat a été créé par l'utilisateur #{{userId}}. Vous pouvez découvrir d'autres duels en lançant gratuitement vos propres simulations matricielles !",
+        "params": "Voici les paramètres utilisés pour créer ce résultat. Vous pouvez créer le vôtre en vous connectant et en lançant une simulation matricielle"
       },
       "share": {
-        "title": "Your Custom Matrix Result",
-        "subtitle": "Created on {{date}}",
-        "description": "This result was created by you. You can share this result with your friends who don't have Pokebattler accounts!",
-        "params": "Modify your simulation settings below to see other matchups"
+        "title": "Votre résultat de matrice personnalisée",
+        "subtitle": "Créé le {{date}}",
+        "description": "Ce résultat a été créé par vous. Vous pouvez le partager avec vos amis qui n'ont pas de compte Pokebattler !",
+        "params": "Modifiez les réglages de la simulation ci-dessous pour voir d'autres duels"
       }
     },
     "params": {
-      "addPokemon": "Add Pokemon",
-      "showMoveTypes": "Show Move Types",
-      "showPokemonTypes": "Show Pokemon Types",
-      "chooseParty": "Choose Battle Party",
+      "addPokemon": "Ajouter un Pokémon",
+      "showMoveTypes": "Afficher les types d'attaques",
+      "showPokemonTypes": "Afficher les types de Pokémon",
+      "chooseParty": "Choisir l'équipe de combat",
       "requiresSubscription": {
-        "title": "Maximum Matrix Size Reached",
-        "description": "Support Pokebattler for higher limits"
+        "title": "Taille maximale de matrice atteinte",
+        "description": "Soutenez Pokebattler pour des limites plus élevées"
       },
       "attackerLeague": {
-        "title": "Choose Attackers",
-        "subtitle": "Matrix limits are based on your subscription",
+        "title": "Choisir les attaquants",
+        "subtitle": "Les limites de la matrice dépendent de votre abonnement",
         "pokemonCategory": {
-          "title": "Choose Your Pokemon",
-          "subtitle": "{{numPokemon}}/{{maxPokemon}} Pokemon",
-          "description": "Touch a Pokemon to customize the moves or stats."
+          "title": "Choisissez vos Pokémon",
+          "subtitle": "{{numPokemon}}/{{maxPokemon}} Pokémon",
+          "description": "Touchez un Pokémon pour personnaliser ses attaques ou ses stats."
         },
         "pokemonType": {
-          "title": "Choose Your Types",
-          "subtitle": "{{numTypes}}/{{maxTypes}} Types",
-          "description": "Add all Pokemon of these types to your attackers."
+          "title": "Choisissez vos types",
+          "subtitle": "{{numTypes}}/{{maxTypes}} types",
+          "description": "Ajoutez tous les Pokémon de ces types à vos attaquants."
         }
       },
       "defenderLeague": {
-        "title": "Choose Defenders",
-        "subtitle": "Upgrade for larger matrix sims",
+        "title": "Choisir les défenseurs",
+        "subtitle": "Améliorez pour de plus grandes matrices",
         "pokemonCategory": {
-          "title": "Choose Their Pokemon",
-          "subtitle": "{{numPokemon}}/{{maxPokemon}} Pokemon",
-          "description": "Touch a Pokemon to customize the moves or stats."
+          "title": "Choisissez leurs Pokémon",
+          "subtitle": "{{numPokemon}}/{{maxPokemon}} Pokémon",
+          "description": "Touchez un Pokémon pour personnaliser ses attaques ou ses stats."
         },
         "pokemonType": {
-          "title": "Choose Their Types",
-          "subtitle": "{{numTypes}}/{{maxTypes}} Types",
-          "description": "Add all Pokemon of these types to your defenders."
+          "title": "Choisissez leurs types",
+          "subtitle": "{{numTypes}}/{{maxTypes}} types",
+          "description": "Ajoutez tous les Pokémon de ces types à vos défenseurs."
         }
       }
     }
   },
   "rankings": {
-    "title": "PvP Rankings",
-    "description": "Pokemon GO Battle League PvP Rankings of which Pokemon are the strongest.",
+    "title": "Classements JcJ",
+    "description": "Classements JcJ de la Ligue de Combat GO : découvrez les Pokémon les plus forts.",
     "meta": {
-      "description": "Pokebattler's Pokemon GO Battle League PvP rankings finds the best PvP Pokemon in Pvp! Find out who is strongest in Great League, Master League, Ultra League and all the Silph Cups!",
+      "description": "Les classements JcJ de la Ligue de Combat GO par Pokebattler trouvent les meilleurs Pokémon en JcJ ! Découvrez les plus forts en Super Ligue, Ligue Master, Hyper Ligue et dans toutes les Coupes Silph !",
       "image": "https://static.pokebattler.com/images/og_pvp_rankings.PNG"
     },
     "welcome": {
-      "title": "Pokemon GO Battle League PvP is upon us!",
-      "paragraph1": "Pokebattler supports both GO Battle League and Silph Arena Cups. Our Random Shield settings are a great way to quickly analyze which Pokemon have the advantage over others. But dive in to see all the different shield scenarios. ",
-      "paragraph2": "The Top 30 rankings give you an idea of what wins against the general field. The Counters rankings lets you know which Pokemon beat the Top 30 mons.  Finally, current meta and predicted meta matrix links allow you to see how the top 24 most popular Pokemon fair against a short list of meta Pokemon.  Pokemon GO Battle League PVP is very complex but these rankings should get you started!",
-      "closing": "We hope you are as excited as we are about what PvP brings to Pokemon Go. We hope these lists help guide you to building a strong team. Pokebattler will continue working on providing more refined lists and additional PvP features as time goes on.",
-      "link": "Older Silph Cup Rankings"
+      "title": "La Ligue de Combat GO est là !",
+      "paragraph1": "Pokebattler prend en charge la Ligue de Combat GO et les Coupes Silph Arena. Nos réglages de boucliers aléatoires sont un excellent moyen d'analyser rapidement quels Pokémon ont l'avantage sur les autres. Mais plongez dans le détail pour voir tous les scénarios de boucliers. ",
+      "paragraph2": "Le classement Top 30 vous donne une idée de ce qui gagne contre l'ensemble du terrain. Le classement des contres vous indique quels Pokémon battent les 30 meilleurs.  Enfin, les liens vers les matrices de la méta actuelle et prévue montrent comment les 24 Pokémon les plus populaires s'en sortent face à une sélection de Pokémon de la méta.  Le JcJ de la Ligue de Combat GO est très complexe, mais ces classements devraient vous aider à démarrer !",
+      "closing": "Nous espérons que vous êtes aussi enthousiastes que nous à l'idée de ce que le JcJ apporte à Pokémon Go. Nous espérons que ces listes vous aideront à bâtir une équipe solide. Pokebattler continuera à fournir des listes plus précises et de nouvelles fonctionnalités JcJ avec le temps.",
+      "link": "Anciens classements de la Coupe Silph"
     },
     "old": {
-      "title": "Old Silph Cups!",
-      "paragraph1": "Silph Leagues are in person Pokemon Go PvP tournaments with rules that rotate each season. They have different rules each month and the Pokemon that are the best changes quite a bit month to month!",
-      "paragraph2": "Below are the older Silph Leagues that Pokebattler still supports",
-      "closing": "Silph Leagues are a lot of fun! Hope these old Silph Cup rankings help you see what types of Pokemon can be the best given different rules",
-      "link": "Current Pokemon GO Pvp Rankings"
+      "title": "Anciennes Coupes Silph !",
+      "paragraph1": "Les Ligues Silph sont des tournois JcJ Pokémon Go en personne, avec des règles qui changent à chaque saison. Les règles diffèrent chaque mois, et les meilleurs Pokémon changent beaucoup d'un mois à l'autre !",
+      "paragraph2": "Voici les anciennes Ligues Silph que Pokebattler prend encore en charge",
+      "closing": "Les Ligues Silph sont très amusantes ! Nous espérons que ces anciens classements vous aideront à voir quels types de Pokémon peuvent être les meilleurs selon les règles",
+      "link": "Classements JcJ actuels de Pokémon GO"
     },
     "buttons": {
-      "attacker": "Well Rounded",
-      "defender": "Counters",
-      "gotoRankings": "Go to Ranking",
+      "attacker": "Polyvalents",
+      "defender": "Contres",
+      "gotoRankings": "Voir le classement",
       "predicted": {
-        "label": "Predicted Meta",
-        "description": "Matrix Analysis of the Top Tier Pokemon "
+        "label": "Méta prévue",
+        "description": "Analyse matricielle des Pokémon de premier plan "
       },
       "current": {
-        "label": "Current Meta",
-        "description": "Matrix Analysis of the Top Tier Pokemon "
+        "label": "Méta actuelle",
+        "description": "Analyse matricielle des Pokémon de premier plan "
       },
       "defenders": {
         "label": "Top 30",
-        "description": "Toughest Pokemon To Beat Overall"
+        "description": "Les Pokémon les plus durs à battre au global"
       },
       "attackers": {
-        "label": "Counters",
-        "description": "Best Counters to the Top 30"
+        "label": "Contres",
+        "description": "Meilleurs contres du Top 30"
       },
       "pokedex": {
-        "label": "Pokedex",
-        "description": "Matchups and Counters to every Pokemon"
+        "label": "Pokédex",
+        "description": "Duels et contres de chaque Pokémon"
       }
     },
     "featured": {
       "title": {
-        "attacker": "Avg Combat Stats Vs. Top 30 Well Rounded Pokemon",
-        "defender": "Avg Combat Stats Vs. All Possible Pokemon"
+        "attacker": "Stats moy. de combat contre les 30 Pokémon les plus polyvalents",
+        "defender": "Stats moy. de combat contre tous les Pokémon possibles"
       },
-      "deepLink": "See more details for {{pokemon}}"
+      "deepLink": "Plus de détails sur {{pokemon}}"
     },
     "list": {
-      "title": "PvP {{league}} Rankings - {{typeSelection}}",
-      "titleBar": "PvP {{league}} Rankings",
+      "title": "Classements JcJ {{league}} - {{typeSelection}}",
+      "titleBar": "Classements JcJ {{league}}",
       "subtitle": "Top 30 {{typeSelection}}",
       "meta": {
-        "description": "See The Pokemon GO {{typeSelection}} For {{league}} PvP With Pokebattler's Custom Simulation Based PvP Rankings!",
+        "description": "Voyez les {{typeSelection}} de Pokémon GO en JcJ {{league}} avec les classements JcJ personnalisés de Pokebattler, basés sur la simulation !",
         "image": "https://static.pokebattler.com/images/og_pvp_rankings.png"
       },
       "descriptions": {
-        "title": "About these Rankings",
-        "text": "This PvP {{type}} ranking is based off simulating combat with {{league}} Pokemon. The ranking simulation was run with the {{strategies.attack}} attack strategy. $t(common:simulation, {'count': {{numSims}}}) performed with {{details}}.",
-        "help1": "You can click on any of the Pokemon below to see the results for different movesets or click the grouping icon second from the right in the top right to see them ungrouped. Sort order can be changed by clicking the top right sort icon and selecting the type of sort you prefer.",
-        "helpAlert": "Don't have all these moves? Change the Move Meta above to see non-dual and non-tm rankings!",
-        "attackers": "counters",
-        "defenders": "well rounded",
+        "title": "À propos de ces classements",
+        "text": "Ce classement JcJ {{type}} repose sur la simulation de combats avec des Pokémon de la {{league}}. La simulation du classement a été exécutée avec la stratégie d'attaque {{strategies.attack}}. $t(common:simulation, {'count': {{numSims}}}) effectuées avec {{details}}.",
+        "help1": "Vous pouvez cliquer sur n'importe quel Pokémon ci-dessous pour voir les résultats avec d'autres combinaisons d'attaques, ou sur l'icône de regroupement, la deuxième en partant de la droite en haut à droite, pour les voir dégroupés. L'ordre de tri peut être modifié en cliquant sur l'icône de tri en haut à droite et en choisissant le type de tri voulu.",
+        "helpAlert": "Vous n'avez pas toutes ces attaques ? Changez la méta des attaques ci-dessus pour voir des classements sans double attaque ni CT !",
+        "attackers": "contres",
+        "defenders": "polyvalents",
         "details": {
-          "attackers": "every currently available Pokemon with every possible moveset simulated against the top 30 well rounded Pokemon with every possible moveset. The best 30 counters with their best moveset based on {{sort}} with all Pokemon who each {{shieldStrategy}} were kept and are displayed here.",
-          "defenders": "each possible moveset simulated against Pokemon with every possible moveset. The results of all possible combats were averaged and the best 30 well rounded Pokemon with their best moveset based on {{sort}} with all Pokemon who each {{shieldStrategy}} were kept and are displayed here."
+          "attackers": "chaque Pokémon actuellement disponible avec chaque combinaison d'attaques possible, simulé contre les 30 Pokémon les plus polyvalents avec chaque combinaison possible. Les 30 meilleurs contres avec leur meilleure combinaison selon {{sort}}, tous les Pokémon suivant la stratégie {{shieldStrategy}}, ont été conservés et sont affichés ici.",
+          "defenders": "chaque combinaison d'attaques possible, simulée contre des Pokémon avec chaque combinaison possible. La moyenne des résultats de tous les combats possibles a été calculée, et les 30 Pokémon les plus polyvalents avec leur meilleure combinaison selon {{sort}}, tous les Pokémon suivant la stratégie {{shieldStrategy}}, ont été conservés et sont affichés ici."
         }
       },
-      "loading": "Generating {{type}} ranking results. Many millions of simulations were required to perform this analysis but the results will be soon. Please do not reload your browser.",
+      "loading": "Génération des résultats du classement {{type}}. Des millions de simulations ont été nécessaires pour cette analyse, mais les résultats arrivent bientôt. Merci de ne pas recharger votre navigateur.",
       "typeSelection": {
-        "label": "Ranking Type",
-        "attacker": "Counters",
-        "defender": "Well Rounded",
+        "label": "Type de classement",
+        "attacker": "Contres",
+        "defender": "Polyvalents",
         "attackers": "$t(pvp:rankings.list.typeSelection.attacker)",
         "defenders": "$t(pvp:rankings.list.typeSelection.defender)"
       },
       "settings": {
-        "level": "Pokemon Levels"
+        "level": "Niveaux des Pokémon"
       }
     }
   },
   "pokedex": {
-    "title": "{{league}} Pokedex",
+    "title": "Pokédex {{league}}",
     "meta": {
-      "description": "Pokemon GO Battle League {{league}} Pokedex is a customizable guide to what Pokemon counter {{defender}} and what Pokemon {{defender}} has the best attack matchups against in PVP.",
+      "description": "Le Pokédex {{league}} de la Ligue de Combat GO est un guide personnalisable des Pokémon qui contrent {{defender}} et de ceux contre qui {{defender}} a les meilleurs duels en attaque en JcJ.",
       "image": "https://static.pokebattler.com/images/og_pvp_pokedex.jpg"
     },
-    "intro": "Welcome to the Pokebattler Pokemon Go Battle League PvP Pokedex for {{defender}}. You can find {{defender}}'s best PvP movesets as well as their matchups against the most common defenders in {{league}}. You can also find the best counters to {{defender}} as well as the moves that help defend best against those counters. Feel free to change the options below to see the effect of different combat situations or to change the ordering to your liking. As always, the results on this page are generated by the Pokebattler Pokemon Go PvP Simulator. You can drill down to any individual simulation by simply clicking on the image of the pokemon opponent",
-    "loading": "Generating detailed PvP analysis for {{defender}}. More than a million simulations are required to generate this page. It won't take long though.",
-    "invalid": "{{defender}} is not considered part of {{league}} by Pokebattler. Either its CP is too low to be useful or it is not possible to obtain one that has a low enough CP to qualify or it is in the ban list. The results below are for entertainment value only.",
+    "intro": "Bienvenue dans le Pokédex JcJ Pokebattler de la Ligue de Combat GO pour {{defender}}. Vous y trouverez les meilleures combinaisons d'attaques JcJ de {{defender}} ainsi que ses duels contre les défenseurs les plus courants en {{league}}. Vous y trouverez aussi les meilleurs contres de {{defender}} et les attaques qui aident à mieux se défendre contre eux. N'hésitez pas à changer les options ci-dessous pour voir l'effet de différentes situations de combat ou pour changer l'ordre à votre guise. Comme toujours, les résultats de cette page sont générés par le simulateur JcJ Pokémon Go de Pokebattler. Vous pouvez explorer chaque simulation en cliquant simplement sur l'image du Pokémon adverse",
+    "loading": "Génération de l'analyse JcJ détaillée de {{defender}}. Plus d'un million de simulations sont nécessaires pour générer cette page. Mais ce ne sera pas long.",
+    "invalid": "Pokebattler ne considère pas {{defender}} comme faisant partie de la {{league}}. Soit ses PC sont trop bas pour être utile, soit il est impossible d'en obtenir un avec des PC assez bas pour y participer, soit il figure sur la liste des bannis. Les résultats ci-dessous n'ont qu'une valeur de divertissement.",
     "about": {
-      "title": "About this Pokemon GO Battle League PvP {{league}} Analysis",
-      "text1": "This analysis for {{pokemon}} is based off simulating {{league}} PvP combat. The ranking simulation was run using {{shieldStrategy}} based on the Monte Carlo simulation type. Every possible Pokemon with every possible moveset was considered to find the best counters to beat {{defender}}. Up to 10 simulations were performed against each of the best movesets for those counters/matchups for a total of {{simulationCount}} simulations. The best 30 counters as well as the results of the matchups against the {{league}} well rounded defenders is shown here based on {{sort}} are displayed here.",
-      "text2": "You can click on any of the attackers to see the results of additional movesets. Sort order can be changed by clicking the sort icon in the top right of each result and selecting the type of sort you prefer",
+      "title": "À propos de cette analyse JcJ {{league}} de la Ligue de Combat GO",
+      "text1": "Cette analyse de {{pokemon}} repose sur la simulation de combats JcJ en {{league}}. La simulation du classement a été exécutée avec {{shieldStrategy}}, selon le type de simulation Monte Carlo. Chaque Pokémon possible avec chaque combinaison d'attaques possible a été pris en compte pour trouver les meilleurs contres permettant de battre {{defender}}. Jusqu'à 10 simulations ont été effectuées sur chacune des meilleures combinaisons de ces contres/duels, pour un total de {{simulationCount}} simulations. Les 30 meilleurs contres ainsi que les résultats des duels contre les défenseurs polyvalents de la {{league}}, selon {{sort}}, sont affichés ici.",
+      "text2": "Vous pouvez cliquer sur n'importe quel attaquant pour voir les résultats d'autres combinaisons d'attaques. L'ordre de tri peut être modifié en cliquant sur l'icône de tri en haut à droite de chaque résultat et en choisissant le type de tri voulu",
       "text3": {
-        "text": "TBD Additional information can be found in the {{link}}",
-        "link": "help section"
+        "text": "À venir : vous trouverez des informations supplémentaires dans la {{link}}",
+        "link": "section d'aide"
       }
     },
     "bestAttack": {
-      "title": "Best General Movesets",
+      "title": "Meilleures combinaisons générales",
       "subtitle": "By {{sort}}",
-      "rankingTitle": "Avg Combat Stats Vs. Well Rounded Defenders"
+      "rankingTitle": "Stats moy. de combat contre les défenseurs polyvalents"
     },
     "bestDefense": {
-      "title": "Best Defensive Movesets",
+      "title": "Meilleures combinaisons défensives",
       "subtitle": "By {{sort}}",
-      "rankingTitle": "Avg Combat Stats of Top 6 Counters Vs {{defender}} "
+      "rankingTitle": "Stats moy. de combat des 6 meilleurs contres contre {{defender}} "
     },
     "attackMatchups": {
-      "title": "General Matchups",
+      "title": "Duels généraux",
       "subtitle": "By {{sort}}",
-      "text": "Below you can find the matchups for {{defender}} versus the most well rounded {{league}} opponents. This ranking show the best matchups in terms of {{sort}} first."
+      "text": "Voici les duels de {{defender}} contre les adversaires les plus polyvalents de la {{league}}. Ce classement affiche d'abord les meilleurs duels selon {{sort}}."
     },
     "bestCounters": {
-      "title": "{{defender}} Counters",
+      "title": "Contres de {{defender}}",
       "subtitle": "By {{sort}}",
-      "text": "The best counters for {{defender}} in {{league}} are below. You will find the best counters in terms of {{sort}} at the top of this list. These Pokemon might not be great in general but they are the best for defeating {{defender}} "
+      "text": "Voici les meilleurs contres de {{defender}} en {{league}}. Vous trouverez les meilleurs contres selon {{sort}} en haut de cette liste. Ces Pokémon ne sont pas forcément excellents en général, mais ce sont les meilleurs pour vaincre {{defender}} "
     }
   },
   "rankingTypes": {
-    "label": "Ranking Type",
+    "label": "Type de classement",
     "attackers": {
-      "label": "Counters",
-      "description": "The best counters against the top 30 well rounded Pokemon"
+      "label": "Contres",
+      "description": "Les meilleurs contres face aux 30 Pokémon les plus polyvalents"
     },
     "defenders": {
-      "label": "Well Rounded",
-      "description": "The top 30 well rounded Pokemon against every possible opponent and moveset"
+      "label": "Polyvalents",
+      "description": "Les 30 Pokémon les plus polyvalents contre chaque adversaire et combinaison d'attaques possibles"
     }
   },
   "articles": {
-    "title": "Latest PvP News!",
-    "subtitle": "Articles and Videos From Top PvP Players"
+    "title": "Dernières actualités JcJ !",
+    "subtitle": "Articles et vidéos des meilleurs joueurs JcJ"
   },
   "navigation": {
     "leagues": {
       "COMBAT_LEAGUE_DEFAULT_GREAT": {
-        "title": "Great League",
-        "intro": "Pokemon GO Battle League begins each season with Great League. It is mostly free of legendaries and has a wide array of possible Pokemon. It is dominated by low attack defensive Pokemon like Galarian Stunfisk and Azumarill."
+        "title": "Super Ligue",
+        "intro": "La Ligue de Combat GO commence chaque saison par la Super Ligue. Elle est quasiment sans légendaires et offre un large choix de Pokémon. Elle est dominée par des Pokémon défensifs à faible attaque comme Limonde de Galar et Azumarill."
       },
       "COMBAT_LEAGUE_DEFAULT_ULTRA": {
-        "title": "Ultra League",
-        "intro": "Pokemon GO Battle League continues with Ultra League second in each season. Ultra league is a Pokemon Go PvP format that favors defensive heavy hitters such as Giratina and Cresselia. Most competitive Pokemon are expensive to power up but there are some lower stardust options."
+        "title": "Hyper Ligue",
+        "intro": "La Ligue de Combat GO se poursuit avec l'Hyper Ligue, deuxième de chaque saison. L'Hyper Ligue est un format JcJ de Pokémon Go qui favorise les gros attaquants défensifs comme Giratina et Cresselia. La plupart des Pokémon compétitifs coûtent cher à recharger, mais il existe des options moins gourmandes en poussières étoiles."
       },
       "COMBAT_LEAGUE_DEFAULT_MASTER": {
-        "title": "Master League",
-        "intro": "Pokemon GO Battle League will then have Master League third in each season. Master League is a Pokemon Go PvP format without any limits and is dominated by level 40 defensive Legendaries and dragon types with dual charge moves. This is a very expensive league to be competitive in and is not recommended for beginners."
+        "title": "Ligue Master",
+        "intro": "La Ligue de Combat GO propose ensuite la Ligue Master, troisième de chaque saison. La Ligue Master est un format JcJ de Pokémon Go sans aucune limite, dominé par des légendaires défensifs de niveau 40 et des types Dragon avec double attaque chargée. C'est une ligue très coûteuse pour être compétitif et elle n'est pas recommandée aux débutants."
       },
       "COMBAT_LEAGUE_PREMIER_CUP": {
-        "title": "Premier Cup",
-        "intro": "Pokemon GO Battle League has added Premier Cup to run at the same time as Master League. Premier Cup is like Master League but does not allow Mythical or Legendary Pokemon. It  is dominated by level 40 pseudo-legendaries with dual charge moves. This is a slightly more affordable league than Master league but is also not recommended for beginners."
+        "title": "Coupe Premier",
+        "intro": "La Ligue de Combat GO a ajouté la Coupe Premier, disputée en même temps que la Ligue Master. La Coupe Premier ressemble à la Ligue Master mais interdit les Pokémon fabuleux ou légendaires. Elle est dominée par des pseudo-légendaires de niveau 40 avec double attaque chargée. C'est une ligue un peu plus abordable que la Ligue Master, mais elle n'est pas non plus recommandée aux débutants."
       },
       "COMBAT_LEAGUE_ULTRA_PREMIER_CUP": {
-        "title": "Ultra Premier Cup",
-        "intro": "Pokemon GO Battle League has added an Ultra League version of Premier Cup to run at the same time as Ultra League. Ultra Premier Cup is like Ultra League but does not allow Mythical or Legendary Pokemon.  It is dominated by community day Pokemon with powerful legacy moves that are not available without elite TMs."
+        "title": "Coupe Premier Hyper",
+        "intro": "La Ligue de Combat GO a ajouté une version Hyper Ligue de la Coupe Premier, disputée en même temps que l'Hyper Ligue. La Coupe Premier Hyper ressemble à l'Hyper Ligue mais interdit les Pokémon fabuleux ou légendaires.  Elle est dominée par des Pokémon de Journée Communauté avec de puissantes attaques d'héritage, impossibles à obtenir sans CT de luxe."
       },
       "COMBAT_LEAGUE_VS_SEEKER_MASTER_PREMIER_CLASSIC": {
-        "title": "Premier Cup Classic",
-        "intro": "Pokemon GO Battle League has added Premier Cup to run at the same time as Master League. Premier Cup is like Master League but does not allow Mythical or Legendary Pokemon. It  is dominated by level 40 pseudo-legendaries with dual charge moves. This is a slightly more affordable league than Master league but is also not recommended for beginners."
+        "title": "Coupe Premier Classique",
+        "intro": "La Ligue de Combat GO a ajouté la Coupe Premier, disputée en même temps que la Ligue Master. La Coupe Premier ressemble à la Ligue Master mais interdit les Pokémon fabuleux ou légendaires. Elle est dominée par des pseudo-légendaires de niveau 40 avec double attaque chargée. C'est une ligue un peu plus abordable que la Ligue Master, mais elle n'est pas non plus recommandée aux débutants."
       },
       "COMBAT_LEAGUE_VS_SEEKER_ULTRA_PREMIER_CLASSIC": {
-        "title": "Ultra Premier Cup Classic",
-        "intro": "Pokemon GO Battle League has added an Ultra League version of Premier Cup to run at the same time as Ultra League. Ultra Premier Cup is like Ultra League but does not allow Mythical or Legendary Pokemon.  It is dominated by community day Pokemon with powerful legacy moves that are not available without elite TMs."
+        "title": "Coupe Premier Hyper Classique",
+        "intro": "La Ligue de Combat GO a ajouté une version Hyper Ligue de la Coupe Premier, disputée en même temps que l'Hyper Ligue. La Coupe Premier Hyper ressemble à l'Hyper Ligue mais interdit les Pokémon fabuleux ou légendaires.  Elle est dominée par des Pokémon de Journée Communauté avec de puissantes attaques d'héritage, impossibles à obtenir sans CT de luxe."
       },
       "COMBAT_LEAGUE_VS_SEEKER_GREAT_REMIX": {
-        "title": "Great League Remix",
-        "intro": "A special form of Great League with the 10 most popular Pokemon for Pokemon GO Battle League have been banned"
+        "title": "Super Ligue Remix",
+        "intro": "Une version spéciale de la Super Ligue où les 10 Pokémon les plus populaires de la Ligue de Combat GO sont bannis"
       },
       "COMBAT_LEAGUE_VS_SEEKER_GREAT_ELEMENT": {
-        "title": "Great League Element",
-        "intro": "A restricted cup with a maximum cp of 500."
+        "title": "Super Ligue Éléments",
+        "intro": "Une coupe restreinte avec un maximum de 500 PC."
       },
       "COMBAT_LEAGUE_VS_SEEKER_GREAT_BIDOOF": {
-        "title": "Great League Bidoof",
-        "intro": "Bidoof? Bidoof!"
+        "title": "Super Ligue Keunotor",
+        "intro": "Keunotor ? Keunotor !"
       },
       "COMBAT_LEAGUE_SILPH_SUNRISE_CUP": {
         "title": "{{title}}",
-        "intro": "The Silph Arena Season 3 cup for October featuring Pokemon that are Flying, Grass, Fire, Ground or Normal types that are not Rock types, or Megas. The Silph Arena is a monthly set of community tournaments that has different rules each month.  For more information, visit https://silph.gg/."
+        "intro": "La coupe d'octobre de la Silph Arena, saison 3, avec des Pokémon de type Vol, Plante, Feu, Sol ou Normal qui ne sont ni de type Roche ni des Méga. La Silph Arena est un ensemble mensuel de tournois communautaires dont les règles changent chaque mois.  Pour en savoir plus, rendez-vous sur https://silph.gg/."
       },
       "COMBAT_LEAGUE_SILPH_MARSH_CUP": {
         "title": "{{title}}",
-        "intro": "The Silph Arena Season 3 cup for November featuring Pokemon that are Poison, Ghost, Bug, Grass or Water types except for Tropius, Abomasnow and Megas. The Silph Arena is a monthly set of community tournaments that has different rules each month.  For more information, visit https://silph.gg/."
+        "intro": "La coupe de novembre de la Silph Arena, saison 3, avec des Pokémon de type Poison, Spectre, Insecte, Plante ou Eau, sauf Tropius, Blizzaroi et les Méga. La Silph Arena est un ensemble mensuel de tournois communautaires dont les règles changent chaque mois.  Pour en savoir plus, rendez-vous sur https://silph.gg/."
       },
       "COMBAT_LEAGUE_SILPH_LABYRINTH_CUP": {
         "title": "{{title}}",
-        "intro": "The Silph Arena Season 3 cup for February requiring all Pokemon be of different types, and banning the strongest Pokemon. The Silph Arena is a monthly set of community tournaments that has different rules each month.  For more information, visit https://silph.gg/."
+        "intro": "La coupe de février de la Silph Arena, saison 3, où tous les Pokémon doivent être de types différents et les plus puissants sont bannis. La Silph Arena est un ensemble mensuel de tournois communautaires dont les règles changent chaque mois.  Pour en savoir plus, rendez-vous sur https://silph.gg/."
       },
       "COMBAT_LEAGUE_VS_SEEKER_GREAT_HALLOWEEN": {
-        "title": "Halloween Cup",
-        "intro": "The Great League Halloween Cup is the first official typed cup from Niantic. Only Pokemon that are Poison, Bug, Ghost, Dark or Fairy type are allowed. It will be held from October 26th to November 3rd from 6pm til midnight."
+        "title": "Coupe Halloween",
+        "intro": "La Coupe Halloween de la Super Ligue est la première coupe officielle par type de Niantic. Seuls les Pokémon de type Poison, Insecte, Spectre, Ténèbres ou Fée sont autorisés. Elle se tient du 26 octobre au 3 novembre, de 18 h à minuit."
       },
       "COMBAT_LEAGUE_VS_SEEKER_GREAT_FLYING": {
-        "title": "Flying Cup",
-        "intro": "The Great League Flying Cup is the second official typed cup from Niantic. Only Pokemon that can fly are allowed It will be held on November 5th from 6pm til midnight."
+        "title": "Coupe Vol",
+        "intro": "La Coupe Vol de la Super Ligue est la deuxième coupe officielle par type de Niantic. Seuls les Pokémon capables de voler sont autorisés. Elle se tient le 5 novembre, de 18 h à minuit."
       },
       "COMBAT_LEAGUE_VS_SEEKER_GREAT_KANTO": {
-        "title": "Kanto Cup",
-        "intro": "The Great League Kanto Cup is an official typed cup from Niantic from November 16 to November 23. Only Kanto region Pokemon with pokedex numbers between 1 and 151 are eligible."
+        "title": "Coupe Kanto",
+        "intro": "La Coupe Kanto de la Super Ligue est une coupe officielle par type de Niantic, du 16 au 23 novembre. Seuls les Pokémon de la région de Kanto, dont le numéro de Pokédex est compris entre 1 et 151, sont éligibles."
       },
       "COMBAT_LEAGUE_VS_SEEKER_GREAT_HOLIDAY": {
-        "title": "Holiday Cup",
-        "intro": "The Great League Holiday Cup is an official typed cup from Niantic from December 28 to January 4. Only Pokemon that are Normal, Grass, Electric, Ice, Flying, and Ghost types are eligible."
+        "title": "Coupe des Fêtes",
+        "intro": "La Coupe des Fêtes de la Super Ligue est une coupe officielle par type de Niantic, du 28 décembre au 4 janvier. Seuls les Pokémon de type Normal, Plante, Électrik, Glace, Vol et Spectre sont éligibles."
       }
     },
     "pokemonCondition": {
-      "WITH_POKEMON_CP_LIMIT": "Max CP",
-      "WITH_POKEMON_TYPE": "Pokemon Types",
-      "WITH_POKEMON_CATEGORY": "Category",
-      "WITH_POKEDEX_GENERATION": "Generations",
-      "NONE": "No Limits"
+      "WITH_POKEMON_CP_LIMIT": "PC max",
+      "WITH_POKEMON_TYPE": "Types de Pokémon",
+      "WITH_POKEMON_CATEGORY": "Catégorie",
+      "WITH_POKEDEX_GENERATION": "Générations",
+      "NONE": "Aucune limite"
     }
+  },
+  "maintenance": {
+    "title": "JcJ en maintenance pendant le GO Fest",
+    "body": "Nous concentrons nos serveurs sur les raids pendant le GO Fest, les classements JcJ et le simulateur de combat sont donc temporairement indisponibles. En attendant, pour les classements JcJ, nous recommandons pvpoke.com.",
+    "cta": "Aller sur pvpoke.com"
   }
 }

@@ -22,7 +22,7 @@
         "pokebox": "le Pokémon personnalisé de la Pokébox de l'utilisateur #{{userId}}"
       },
       "description": "Cette analyse de raid est basée sur une simulation de combat avec un {{defender.pokemon}} en défense avec {{defender.cp}} PC, et {{attackers}}. Cette simulation a été effectuée avec la stratégie d'attaque {{attackStrategy}}et la stratégie de défense {{defenseStrategy}}. {{numSims}} simulations ont été effectuées avec chaque combinaison d'attaques de {{defender.pokemon}} contre toutes les combinaisons d'attaques de tous les Pokémon. Les 20 meilleurs attaquants et leur meilleure combinaison d'attaques en termes de {{sort}} ont été sélectionnés et sont affichés ci-dessous. Vous pouvez cliquer sur un attaquant pour voir le déroulement de la simulation et comparer ses différentes combinaisons d'attaques.",
-      "numParty": "Party power is complicated to simulate, the results below are estimates."
+      "numParty": "Le Party Power est compliqué à simuler, les résultats ci-dessous sont des estimations."
     },
     "title": "Guide des Raids",
     "calculating": "Calcul des Résultats du Raid",
@@ -33,11 +33,19 @@
       "thanks": "Merci pour votre soutien !"
     },
     "meta": {
-      "description": "The best Pokemon Go {{defender}} counters are {{counter1}}, {{counter2}}, {{counter3}}, {{counter4}}, {{counter5}} & {{counter6}}. Login to see your custom results!",
+      "description": "Les meilleurs contres Pokémon Go contre {{defender}} sont {{counter1}}, {{counter2}}, {{counter3}}, {{counter4}}, {{counter5}} et {{counter6}}. Connectez-vous pour voir vos résultats personnalisés !",
       "image": "{{infographicShareURL}}"
     },
     "related": {
-      "title": "Related Counters"
+      "title": "Contres associés"
+    },
+    "superMegaWarning": {
+      "title": "Avertissement raid Super Méga",
+      "invulnerable": "Pendant la phase de rage, le boss est INVULNÉRABLE tant qu'il lui reste des boucliers : aucun Pokémon ne peut l'endommager avant que tous les boucliers soient brisés.",
+      "shieldBreaking": "Seule l'attaque chargée d'une vraie Méga-Évolution peut briser un bouclier, et chaque joueur ne peut en briser qu'un au maximum par rage. Vous ne pouvez PAS utiliser les Primo : Primo-Groudon et Primo-Kyogre ne peuvent pas briser les boucliers, ils sont donc exclus des contres suggérés.",
+      "playersNeeded": "Depuis le 11 juillet, les raids Méga-Mewtwo nécessitent 10 joueurs utilisant un Méga pour briser le bouclier.",
+      "megaMewtwoX": "Exception : Méga-Mewtwo X avec Dynamopoing brise DEUX boucliers au lieu d'un.",
+      "research": "Partagez vos journaux de raid et vos découvertes dans le salon de recherche du Discord Pokebattler Raid Party :"
     }
   },
   "title": "Guide de Raid",
@@ -45,7 +53,7 @@
     "common": {
       "boss": "Boss",
       "raidTier": "Niveau du Raid",
-      "difficulty": "Difficulty"
+      "difficulty": "Difficulté"
     },
     "RAID_LEVEL_1": {
       "title": "Niveau 1",
@@ -112,42 +120,42 @@
       "subtitle": "Raid Légendaire",
       "intro": "Ces raids ont été disponibles par le passé, mais ne sont pas actuellement présents dans le jeu. Il est possible qu'ils soient à nouveau disponibles à l'avenir pour des événements, etc."
     },
-    "raidTier": "Raid Tier",
-    "guessTier": "Guess Tier",
+    "raidTier": "Niveau du raid",
+    "guessTier": "Niveau estimé",
     "RAID_LEVEL_NEWS": {
-      "title": "News",
-      "subtitle": "Scheduled Raids",
-      "intro": "Currently scheduled Pokemon Go raids."
+      "title": "Actualités",
+      "subtitle": "Raids programmés",
+      "intro": "Raids Pokémon Go actuellement programmés."
     },
     "RAID_LEVEL_BREAKING_NEWS": {
-      "title": "News",
-      "subtitle": "Scheduled Raids",
-      "intro": "Currently scheduled Pokemon Go raids."
+      "title": "Actualités",
+      "subtitle": "Raids programmés",
+      "intro": "Raids Pokémon Go actuellement programmés."
     },
     "RAID_LEVEL_REMOTE": {
-      "title": "Remote",
-      "subtitle": "Multi-person raids",
-      "intro": "Difficult Pokemon Go raids, designed for 2 or more players."
+      "title": "À distance",
+      "subtitle": "Raids à plusieurs",
+      "intro": "Raids Pokémon Go difficiles, conçus pour 2 joueurs ou plus."
     },
     "RAID_LEVEL_MAX": {
       "title": "Max",
-      "subtitle": "In person Dynamax and Gigantamax Raids raids",
-      "intro": "Very difficult max battles you can only fight with Max Pokemon that reward Max Pokemon"
+      "subtitle": "Raids Dynamax et Gigamax sur place",
+      "intro": "Des Combats Max très difficiles, réservés aux Pokémon Max, qui récompensent avec des Pokémon Max"
     },
     "RAID_LEVEL_SHADOW": {
-      "title": "Shadow",
-      "subtitle": "In person shadow raids",
-      "intro": "More difficult raids that reward Shadow Pokemon"
+      "title": "Obscur",
+      "subtitle": "Raids Obscurs sur place",
+      "intro": "Des raids plus difficiles qui récompensent avec des Pokémon Obscurs"
     },
     "RAID_LEVEL_LOCAL": {
-      "title": "Local",
-      "subtitle": "Local raids",
-      "intro": "Easy Pokemon Go raids, designed to be defeated by a single player."
+      "title": "Sur place",
+      "subtitle": "Raids sur place",
+      "intro": "Raids Pokémon Go faciles, conçus pour être remportés par un seul joueur."
     },
     "RAID_LEVEL_ALL_RAIDS": {
       "title": "Raids",
-      "subtitle": "Standard raids",
-      "intro": "The original Pokemon Go raids, uses a standard raid pass or remote raid pass."
+      "subtitle": "Raids standards",
+      "intro": "Les raids Pokémon Go d'origine, qui utilisent un Passe de Raid standard ou à distance."
     },
     "RAID_LEVEL_MEGAS": {
       "title": "Mégas",
@@ -160,249 +168,279 @@
       "intro": "Tous les raids standard sauf les Méga."
     },
     "RAID_LEVEL_4_5": {
-      "title": "Tier 4.5",
-      "subtitle": "Easy Legendary Raid",
-      "intro": "Tier 4.5 raids are easier versions of legendary bosses intended at groups of 2-4 level 30-40 players. They are typically seen during short duration events."
+      "title": "Niveau 4.5",
+      "subtitle": "Raid légendaire facile",
+      "intro": "Les raids de niveau 4.5 sont des versions plus faciles de boss légendaires, destinées à des groupes de 2 à 4 joueurs de niveau 30-40. On les voit généralement lors d'évènements de courte durée."
     },
     "RAID_LEVEL_MEGA": {
-      "title": "Mega Tier",
-      "subtitle": "Easy Mega Raid",
-      "intro": "The current mega raids are the best way to obtain mega energy to power up the strongest pokemon! They are often done with groups of 2-3 level 30-40 players. "
+      "title": "Niveau Méga",
+      "subtitle": "Raid Méga facile",
+      "intro": "Les raids Méga actuels sont le meilleur moyen d'obtenir de la Méga-Énergie pour faire évoluer les Pokémon les plus forts ! On les fait souvent en groupes de 2 à 3 joueurs de niveau 30-40. "
     },
     "RAID_LEVEL_MEGA_5": {
-      "title": "Mega Legendary Tier",
-      "subtitle": "Mega Legendary Raid",
-      "intro": "The current mega raids are the best way to obtain mega energy to power up the strongest pokemon! They are often done with groups of 6-10 level 30-40 players. Some intrepid experts have done some of these raids with as few as 2-5 players."
+      "title": "Niveau Méga légendaire",
+      "subtitle": "Raid Méga légendaire",
+      "intro": "Les raids Méga actuels sont le meilleur moyen d'obtenir de la Méga-Énergie pour faire évoluer les Pokémon les plus forts ! On les fait souvent en groupes de 6 à 10 joueurs de niveau 30-40. Certains experts intrépides ont réussi certains de ces raids à seulement 2 à 5 joueurs."
     },
     "RAID_LEVEL_PRIMAL": {
-      "title": "Primal Tier",
-      "subtitle": "Primal Raid",
-      "intro": "Primal raids feature Primal Reversion pokemon and are among the most difficult raids available. They are typically done with groups of 6-10 level 30-40 players."
+      "title": "Niveau Primo",
+      "subtitle": "Raid Primo",
+      "intro": "Les raids Primo mettent en scène des Pokémon en Primo-Résurgence et comptent parmi les plus difficiles. On les fait généralement en groupes de 6 à 10 joueurs de niveau 30-40."
     },
     "RAID_LEVEL_ULTRA_BEAST": {
-      "title": "Ultra Beast Tier",
-      "subtitle": "Ultra Beast Raid",
-      "intro": "Ultra Beast raids are equivalent to the legendary tier in difficulty"
+      "title": "Niveau Ultra-Chimère",
+      "subtitle": "Raid Ultra-Chimère",
+      "intro": "Les raids Ultra-Chimère sont aussi difficiles que le niveau légendaire"
     },
     "RAID_LEVEL_6": {
-      "title": "Tier 6",
-      "subtitle": "Legendary Raid - Bonus Hp",
-      "intro": "These raids have bonus hp compared to Tier 5 raids.  These are in person raids typically done with groups of 5-10 players."
+      "title": "Niveau 6",
+      "subtitle": "Raid légendaire - PV bonus",
+      "intro": "Ces raids ont des PV bonus par rapport aux raids de niveau 5.  Ce sont des raids sur place, généralement faits en groupes de 5 à 10 joueurs."
     },
     "RAID_LEVEL_ELITE": {
-      "title": "Elite Tier",
-      "subtitle": "Elite Raid - Bonus Hp",
-      "intro": "These raids have bonus hp and stats compared to Tier 5 raids.   These are in person raids typically done with groups of 6-12 players."
+      "title": "Niveau Élite",
+      "subtitle": "Raid Élite - PV bonus",
+      "intro": "Ces raids ont des PV et des stats bonus par rapport aux raids de niveau 5.   Ce sont des raids sur place, généralement faits en groupes de 6 à 12 joueurs."
     },
     "RAID_LEVEL_1_SHADOW": {
-      "title": "Shadow Tier 1",
-      "subtitle": "Easy Shadow Raid",
-      "intro": "Shadow Tier 1 raids are fairly easy to defeat by yourself. A level 20 player with imperfect pokemon should be able to beat this by themselves. These raids are a good way to collect candy for pokemon that are not common in your area."
+      "title": "Obscur niveau 1",
+      "subtitle": "Raid Obscur facile",
+      "intro": "Les raids Obscurs de niveau 1 sont assez faciles à vaincre seul. Un joueur de niveau 20 avec des Pokémon imparfaits devrait pouvoir en venir à bout seul. Ces raids sont un bon moyen de récupérer des bonbons pour des Pokémon peu courants dans votre région."
     },
     "RAID_LEVEL_3_SHADOW": {
-      "title": "Shadow Tier 3",
-      "subtitle": "Easy Group Shadow Raid",
-      "intro": "Shadow Tier 3 raids are targeted at groups of 2 level 30-40 players. They can be soloed by a level 40+ player with a little luck and perfect play with awesome Pokemon."
+      "title": "Obscur niveau 3",
+      "subtitle": "Raid Obscur en groupe facile",
+      "intro": "Les raids Obscurs de niveau 3 visent des groupes de 2 joueurs de niveau 30-40. Ils peuvent être réalisés en solo par un joueur de niveau 40+ avec un peu de chance, un jeu parfait et des Pokémon exceptionnels."
     },
     "RAID_LEVEL_5_SHADOW": {
-      "title": "Shadow Tier 5",
-      "subtitle": "Shadow Legendary Raid",
-      "intro": "Shadow Legendary raids are extremely difficult but are the best way to obtain strong pokemon! They are in person only raids that are often done with groups of 5-10 level 30-50 players. Some intrepid experts have done some of these raids with as few as 2-3 players. The Campfire feature is a great way to find other players for these very difficult raids"
+      "title": "Obscur niveau 5",
+      "subtitle": "Raid légendaire Obscur",
+      "intro": "Les raids légendaires Obscurs sont extrêmement difficiles, mais c'est le meilleur moyen d'obtenir de puissants Pokémon ! Ce sont des raids uniquement sur place, souvent faits en groupes de 5 à 10 joueurs de niveau 30-50. Certains experts intrépides ont réussi certains de ces raids à seulement 2 à 3 joueurs. La fonction Campfire est un excellent moyen de trouver d'autres joueurs pour ces raids très difficiles"
     },
     "RAID_LEVEL_1_MAX": {
-      "title": "Max Tier 1",
-      "subtitle": "Easy Dynamax Max Battle",
-      "intro": "Max Tier 1 Dynamax raids are fairly easy to defeat by yourself but you can only use Dynamax pokemon. A level 20 player with imperfect pokemon should be able to beat this by themselves. These raids are a good way to begin your dynamax pokemon collection."
+      "title": "Max niveau 1",
+      "subtitle": "Combat Max Dynamax facile",
+      "intro": "Les raids Dynamax Max de niveau 1 sont assez faciles à vaincre seul, mais vous ne pouvez utiliser que des Pokémon Dynamax. Un joueur de niveau 20 avec des Pokémon imparfaits devrait pouvoir en venir à bout seul. Ces raids sont un bon moyen de commencer votre collection de Pokémon Dynamax."
     },
     "RAID_LEVEL_2_MAX": {
-      "title": "Max Tier 2",
-      "subtitle": "Difficult Dynamax Max Battle",
-      "intro": "Max Tier 2 Dynamax raids are possible to defeat by yourself but you can only use Dynamax pokemon. A level 20 player with imperfect evolved pokemon should be able to beat this by themselves. These raids are a good way to begin your dynamax pokemon collection."
+      "title": "Max niveau 2",
+      "subtitle": "Combat Max Dynamax difficile",
+      "intro": "Les raids Dynamax Max de niveau 2 peuvent être vaincus seul, mais vous ne pouvez utiliser que des Pokémon Dynamax. Un joueur de niveau 20 avec des Pokémon évolués imparfaits devrait pouvoir en venir à bout seul. Ces raids sont un bon moyen de commencer votre collection de Pokémon Dynamax."
     },
     "RAID_LEVEL_3_MAX": {
-      "title": "Max Tier 3",
-      "subtitle": "Easy Group Dynamax Max Battle",
-      "intro": "Max Tier 3 Dynamax raids are targeted at groups of 2-4 in person level 30-40 players with 3x lvl 30-40 powered up Dynamax Pokemon. They can typically be soloed by a level 40+ player with dodging and awesome Pokemon."
+      "title": "Max niveau 3",
+      "subtitle": "Combat Max Dynamax en groupe facile",
+      "intro": "Les raids Dynamax Max de niveau 3 visent des groupes de 2 à 4 joueurs de niveau 30-40 présents sur place, avec 3 Pokémon Dynamax rechargés au niveau 30-40. Ils peuvent généralement être réalisés en solo par un joueur de niveau 40+ avec des esquives et des Pokémon exceptionnels."
     },
     "RAID_LEVEL_4_MAX": {
-      "title": "Max Event Tier 4",
-      "subtitle": "Event Dynamax Group Max Battle",
-      "intro": "Max Tier 4 Event Dynamax battles are found in special events! They are in person only raids that are often done with groups of 2-4 level 30-50 players. The Campfire feature is a great way to find other players for these very difficult raids"
+      "title": "Max évènement niveau 4",
+      "subtitle": "Combat Max Dynamax en groupe d'évènement",
+      "intro": "Les Combats Dynamax Max de niveau 4 apparaissent lors d'évènements spéciaux ! Ce sont des raids uniquement sur place, souvent faits en groupes de 2 à 4 joueurs de niveau 30-50. La fonction Campfire est un excellent moyen de trouver d'autres joueurs pour ces raids très difficiles"
     },
     "RAID_LEVEL_5_MAX": {
-      "title": "Legendary Max Tier 5",
-      "subtitle": "Group Legendary Max Battle",
-      "intro": "Max Tier 5 Legendary battles are difficult but are the best way to obtain strong Dynamax Pokemon! They are in person only raids that are often done with groups of 2-8 level 30-50 players. The Campfire feature is a great way to find other players for these very difficult raids"
+      "title": "Max légendaire niveau 5",
+      "subtitle": "Combat Max légendaire en groupe",
+      "intro": "Les combats légendaires Max de niveau 5 sont difficiles, mais c'est le meilleur moyen d'obtenir de puissants Pokémon Dynamax ! Ce sont des raids uniquement sur place, souvent faits en groupes de 2 à 8 joueurs de niveau 30-50. La fonction Campfire est un excellent moyen de trouver d'autres joueurs pour ces raids très difficiles"
     },
     "RAID_LEVEL_6_MAX": {
-      "title": "G-Max Tier 6",
-      "subtitle": "Group Gigantamax Max Battle",
-      "intro": "Max Tier 6 Gigantamax battles are difficult but are the source of  Gigantamax Pokemon! They are in person only raids that are often done with groups of 5-20 level 30-40 players. The Campfire feature is a great way to find other players for these very difficult raids"
+      "title": "G-Max niveau 6",
+      "subtitle": "Combat Max Gigamax en groupe",
+      "intro": "Les combats Gigamax Max de niveau 6 sont difficiles, mais c'est la source des Pokémon Gigamax ! Ce sont des raids uniquement sur place, souvent faits en groupes de 5 à 20 joueurs de niveau 30-40. La fonction Campfire est un excellent moyen de trouver d'autres joueurs pour ces raids très difficiles"
     },
     "RAID_LEVEL_6_5_MAX": {
-      "title": "G-Max Tier 6.5",
-      "subtitle": "Difficult Group Gigantamax Max Battle",
-      "intro": "Max Tier 6.5 Gigantamax battles are even more difficult! They are in person only raids that are often done with groups of 10-30 level 30-40 players. The Campfire feature is a great way to find other players for these very difficult raids"
+      "title": "G-Max niveau 6.5",
+      "subtitle": "Combat Max Gigamax en groupe difficile",
+      "intro": "Les combats Gigamax Max de niveau 6.5 sont encore plus difficiles ! Ce sont des raids uniquement sur place, souvent faits en groupes de 10 à 30 joueurs de niveau 30-40. La fonction Campfire est un excellent moyen de trouver d'autres joueurs pour ces raids très difficiles"
     },
     "RAID_LEVEL_4_5_LEGACY": {
-      "title": "Legacy Tier 4.5",
-      "subtitle": "Easy Legendary Raid",
-      "intro": "These are previously seen easy legendary raid bosses."
+      "title": "Ancien niveau 4.5",
+      "subtitle": "Raid légendaire facile",
+      "intro": "Voici d'anciens boss de raid légendaires faciles."
     },
     "RAID_LEVEL_MEGA_LEGACY": {
-      "title": "Legacy Mega Tier",
-      "subtitle": "Easy Mega Raid",
-      "intro": "These mega raids are no longer available in raids."
+      "title": "Ancien niveau Méga",
+      "subtitle": "Raid Méga facile",
+      "intro": "Ces raids Méga ne sont plus disponibles."
     },
     "RAID_LEVEL_MEGA_5_LEGACY": {
-      "title": "Legacy Legendary Mega Tier",
-      "subtitle": "Mega Raid",
-      "intro": "These legendary mega raids are no longer available in raids."
+      "title": "Ancien niveau Méga légendaire",
+      "subtitle": "Raid Méga",
+      "intro": "Ces raids Méga légendaires ne sont plus disponibles."
     },
     "RAID_LEVEL_ULTRA_BEAST_LEGACY": {
-      "title": "Legacy Ultra Beast Tier",
-      "subtitle": "Ultra Beast Raid",
-      "intro": "Ultra Beast raids have been datamined but information is not currently available. Current assumption is they are equivalent to the mega legendary tier in difficulty"
+      "title": "Ancien niveau Ultra-Chimère",
+      "subtitle": "Raid Ultra-Chimère",
+      "intro": "Les raids Ultra-Chimère ont été trouvés dans les fichiers du jeu, mais les informations ne sont pas encore disponibles. L'hypothèse actuelle est qu'ils sont aussi difficiles que le niveau Méga légendaire"
     },
     "RAID_LEVEL_6_LEGACY": {
-      "title": "Legacy Tier 6",
-      "subtitle": "Legendary Raid - Bonus Hp",
-      "intro": "These legendary raids with bonus hp have been available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "Ancien niveau 6",
+      "subtitle": "Raid légendaire - PV bonus",
+      "intro": "Ces raids légendaires avec PV bonus ont été disponibles par le passé mais ne sont plus dans la rotation des raids. Ils pourraient revenir lors d'évènements spéciaux."
     },
     "RAID_LEVEL_ELITE_LEGACY": {
-      "title": "Legacy Elite Tier",
-      "subtitle": "Elite Raid - Bonus Hp",
-      "intro": "These elite raids have been available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "Ancien niveau Élite",
+      "subtitle": "Raid Élite - PV bonus",
+      "intro": "Ces raids Élite ont été disponibles par le passé mais ne sont plus dans la rotation des raids. Ils pourraient revenir lors d'évènements spéciaux."
     },
     "RAID_LEVEL_1_SHADOW_LEGACY": {
-      "title": "Legacy Shadow Tier 1",
-      "subtitle": "Easy Shadow Raid",
-      "intro": "These Shadow Tier 1 raids  were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "Ancien Obscur niveau 1",
+      "subtitle": "Raid Obscur facile",
+      "intro": "Ces raids Obscurs de niveau 1 ont été disponibles par le passé mais ne sont plus dans la rotation des raids. Ils pourraient revenir lors d'évènements spéciaux."
     },
     "RAID_LEVEL_3_SHADOW_LEGACY": {
-      "title": "Legacy Shadow Tier 3",
-      "subtitle": "Easy Group Shadow Raid",
-      "intro": "These Shadow Tier 3 raids were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "Ancien Obscur niveau 3",
+      "subtitle": "Raid Obscur en groupe facile",
+      "intro": "Ces raids Obscurs de niveau 3 ont été disponibles par le passé mais ne sont plus dans la rotation des raids. Ils pourraient revenir lors d'évènements spéciaux."
     },
     "RAID_LEVEL_5_SHADOW_LEGACY": {
-      "title": "Legacy Shadow Tier 5",
-      "subtitle": "Shadow Legendary Raid",
-      "intro": "These Shadow Legendary raids  were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "Ancien Obscur niveau 5",
+      "subtitle": "Raid légendaire Obscur",
+      "intro": "Ces raids légendaires Obscurs ont été disponibles par le passé mais ne sont plus dans la rotation des raids. Ils pourraient revenir lors d'évènements spéciaux."
     },
     "RAID_LEVEL_1_MAX_LEGACY": {
-      "title": "Legacy Max Tier 1",
-      "subtitle": "Easy Max Dynamax Battle",
-      "intro": "These Max Tier 1 Dynamax battles  were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "Ancien Max niveau 1",
+      "subtitle": "Combat Max Dynamax facile",
+      "intro": "Ces combats Dynamax Max de niveau 1 ont été disponibles par le passé mais ne sont plus dans la rotation des raids. Ils pourraient revenir lors d'évènements spéciaux."
     },
     "RAID_LEVEL_2_MAX_LEGACY": {
-      "title": "Legacy Max Tier 2",
-      "subtitle": "Difficult Dynamax Max Battle",
-      "intro": "These Max Tier 2 Dynamax battles  were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "Ancien Max niveau 2",
+      "subtitle": "Combat Max Dynamax difficile",
+      "intro": "Ces combats Dynamax Max de niveau 2 ont été disponibles par le passé mais ne sont plus dans la rotation des raids. Ils pourraient revenir lors d'évènements spéciaux."
     },
     "RAID_LEVEL_3_MAX_LEGACY": {
-      "title": "Legacy Max Tier 3",
-      "subtitle": "Easy Group Dynamax Max Battle",
-      "intro": "These Max Tier 3 Dynamax battles were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "Ancien Max niveau 3",
+      "subtitle": "Combat Max Dynamax en groupe facile",
+      "intro": "Ces combats Dynamax Max de niveau 3 ont été disponibles par le passé mais ne sont plus dans la rotation des raids. Ils pourraient revenir lors d'évènements spéciaux."
     },
     "RAID_LEVEL_4_MAX_LEGACY": {
-      "title": "Legacy Max Event Tier 4",
-      "subtitle": "Event Dynamax Group Max Battle",
-      "intro": "Max Tier 4 Event Dynamax battles are found in special events! They are in person only raids that are often done with groups of 4-8 level 30-50 players. The Campfire feature is a great way to find other players for these very difficult raids"
+      "title": "Ancien Max évènement niveau 4",
+      "subtitle": "Combat Max Dynamax en groupe d'évènement",
+      "intro": "Les Combats Dynamax Max de niveau 4 apparaissent lors d'évènements spéciaux ! Ce sont des raids uniquement sur place, souvent faits en groupes de 4 à 8 joueurs de niveau 30-50. La fonction Campfire est un excellent moyen de trouver d'autres joueurs pour ces raids très difficiles"
     },
     "RAID_LEVEL_5_MAX_LEGACY": {
-      "title": "Legacy Max Tier 5",
-      "subtitle": "Legendary Group Dynamax Max Battle",
-      "intro": "These Legendaary Max Tier 5 Dynamax battles were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "Ancien Max niveau 5",
+      "subtitle": "Combat Max Dynamax légendaire en groupe",
+      "intro": "Ces combats Dynamax Max légendaires de niveau 5 ont été disponibles par le passé mais ne sont plus dans la rotation des raids. Ils pourraient revenir lors d'évènements spéciaux."
     },
     "RAID_LEVEL_6_MAX_LEGACY": {
-      "title": "Legacy G-Max Tier 6",
-      "subtitle": "Group Gigantamax Max Battle",
-      "intro": "These Tier 6 Gigantamax battles were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "Ancien G-Max niveau 6",
+      "subtitle": "Combat Max Gigamax en groupe",
+      "intro": "Ces combats Gigamax de niveau 6 ont été disponibles par le passé mais ne sont plus dans la rotation des raids. Ils pourraient revenir lors d'évènements spéciaux."
     },
     "RAID_LEVEL_6_5_MAX_LEGACY": {
-      "title": "Legacy Difficult G-Max Tier 6.5",
-      "subtitle": "Difficult Group Gigantamax Max Battle",
-      "intro": "These Tier 6.5 Gigantamax battles were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "Ancien G-Max difficile niveau 6.5",
+      "subtitle": "Combat Max Gigamax en groupe difficile",
+      "intro": "Ces combats Gigamax de niveau 6.5 ont été disponibles par le passé mais ne sont plus dans la rotation des raids. Ils pourraient revenir lors d'évènements spéciaux."
     },
     "RAID_LEVEL_4_5_FUTURE": {
-      "title": "Future Tier 4.5",
-      "subtitle": "Easy Legendary Raid",
-      "intro": "These are  easy legendary raid bosses that are not in the game yet. Their stats and moves are still subject to change"
+      "title": "Futur niveau 4.5",
+      "subtitle": "Raid légendaire facile",
+      "intro": "Voici des boss de raid légendaires faciles qui ne sont pas encore dans le jeu. Leurs stats et attaques peuvent encore changer"
     },
     "RAID_LEVEL_6_FUTURE": {
-      "title": "Future Tier 6",
-      "subtitle": "Legendary Raid - Bonus Hp",
-      "intro": "These legendary raids with bonus hp are not in the game yet! Their stats and moves are still subject to change."
+      "title": "Futur niveau 6",
+      "subtitle": "Raid légendaire - PV bonus",
+      "intro": "Ces raids légendaires avec PV bonus ne sont pas encore dans le jeu ! Leurs stats et attaques peuvent encore changer."
     },
     "RAID_LEVEL_ELITE_FUTURE": {
-      "title": "Future Elite Tier",
-      "subtitle": "Elite Raid - Bonus Hp",
-      "intro": "These elite raids are not in the game yet! Their stats and moves are still subject to change."
+      "title": "Futur niveau Élite",
+      "subtitle": "Raid Élite - PV bonus",
+      "intro": "Ces raids Élite ne sont pas encore dans le jeu ! Leurs stats et attaques peuvent encore changer."
     },
     "RAID_LEVEL_MEGA_FUTURE": {
-      "title": "Future Mega Tier",
-      "subtitle": "Mega Raid",
-      "intro": "These mega raids are not in the game yet."
+      "title": "Futur niveau Méga",
+      "subtitle": "Raid Méga",
+      "intro": "Ces raids Méga ne sont pas encore dans le jeu."
     },
     "RAID_LEVEL_MEGA_5_FUTURE": {
-      "title": "Future Mega Legendary Tier",
-      "subtitle": "Mega Legendary Raid",
-      "intro": "These mega legendary raids are not in the game yet."
+      "title": "Futur niveau Méga légendaire",
+      "subtitle": "Raid Méga légendaire",
+      "intro": "Ces raids Méga légendaires ne sont pas encore dans le jeu."
     },
     "RAID_LEVEL_ULTRA_BEAST_FUTURE": {
-      "title": "Future Ultra Beast Tier",
-      "subtitle": "Ultra Beast Raid",
-      "intro": "Ultra Beast raids have been datamined but information is not currently available. They are equivalent to the mega legendary tier in difficulty"
+      "title": "Futur niveau Ultra-Chimère",
+      "subtitle": "Raid Ultra-Chimère",
+      "intro": "Les raids Ultra-Chimère ont été trouvés dans les fichiers du jeu, mais les informations ne sont pas encore disponibles. Ils sont aussi difficiles que le niveau Méga légendaire"
     },
     "RAID_LEVEL_1_SHADOW_FUTURE": {
-      "title": "Future Shadow Tier 1",
-      "subtitle": "Easy Shadow Raid",
-      "intro": "These Shadow Tier 1 raids are not in the game yet. They may appear in the future for special events."
+      "title": "Futur Obscur niveau 1",
+      "subtitle": "Raid Obscur facile",
+      "intro": "Ces raids Obscurs de niveau 1 ne sont pas encore dans le jeu. Ils pourraient apparaître lors d'évènements spéciaux."
     },
     "RAID_LEVEL_3_SHADOW_FUTURE": {
-      "title": "Future Shadow Tier 3",
-      "subtitle": "Easy Group Shadow Raid",
-      "intro": "These Shadow Tier 3 raids are not in the game yet. They may appear in the future for special events."
+      "title": "Futur Obscur niveau 3",
+      "subtitle": "Raid Obscur en groupe facile",
+      "intro": "Ces raids Obscurs de niveau 3 ne sont pas encore dans le jeu. Ils pourraient apparaître lors d'évènements spéciaux."
     },
     "RAID_LEVEL_5_SHADOW_FUTURE": {
-      "title": "Future Shadow Tier 5",
-      "subtitle": "Shadow Legendary Raid",
-      "intro": "These Shadow Tier 5 raids are not in the game yet. They may appear in the future for special events."
+      "title": "Futur Obscur niveau 5",
+      "subtitle": "Raid légendaire Obscur",
+      "intro": "Ces raids Obscurs de niveau 5 ne sont pas encore dans le jeu. Ils pourraient apparaître lors d'évènements spéciaux."
     },
     "RAID_LEVEL_1_MAX_FUTURE": {
-      "title": "Future Max Tier 1",
-      "subtitle": "Easy Dynamax Max Battle",
-      "intro": "These Max Tier 1 Dynamax battles are not in the game yet. They may appear in the future for special events."
+      "title": "Futur Max niveau 1",
+      "subtitle": "Combat Max Dynamax facile",
+      "intro": "Ces combats Dynamax Max de niveau 1 ne sont pas encore dans le jeu. Ils pourraient apparaître lors d'évènements spéciaux."
     },
     "RAID_LEVEL_2_MAX_FUTURE": {
-      "title": "Future Max Tier 2",
-      "subtitle": "Difficult Dynamax Max Battle",
-      "intro": "These Max Tier 2 Dynamax battles are not in the game yet. They may appear in the future for special events."
+      "title": "Futur Max niveau 2",
+      "subtitle": "Combat Max Dynamax difficile",
+      "intro": "Ces combats Dynamax Max de niveau 2 ne sont pas encore dans le jeu. Ils pourraient apparaître lors d'évènements spéciaux."
     },
     "RAID_LEVEL_3_MAX_FUTURE": {
-      "title": "Future Max Tier 3",
-      "subtitle": "Easy Dynamax Group Max Battle",
-      "intro": "These Max Tier 3 Dynamax battles are not in the game yet. They may appear in the future for special events."
+      "title": "Futur Max niveau 3",
+      "subtitle": "Combat Max Dynamax en groupe facile",
+      "intro": "Ces combats Dynamax Max de niveau 3 ne sont pas encore dans le jeu. Ils pourraient apparaître lors d'évènements spéciaux."
     },
     "RAID_LEVEL_4_MAX_FUTURE": {
-      "title": "Future Max Event Tier 4",
-      "subtitle": "Event Dynamax Group Max Battle",
-      "intro": "These Max Tier 4 Dynamax battles that are found in special events! They are in person only raids that are often done with groups of 2-8 level 30-50 players. The Campfire feature is a great way to find other players for these very difficult raids"
+      "title": "Futur Max évènement niveau 4",
+      "subtitle": "Combat Max Dynamax en groupe d'évènement",
+      "intro": "Voici des combats Dynamax Max de niveau 4 que l'on trouve lors d'évènements spéciaux ! Ce sont des raids uniquement sur place, souvent faits en groupes de 2 à 8 joueurs de niveau 30-50. La fonction Campfire est un excellent moyen de trouver d'autres joueurs pour ces raids très difficiles"
     },
     "RAID_LEVEL_5_MAX_FUTURE": {
-      "title": "Future Legendary Max Tier 5",
-      "subtitle": "Difficult Group Legendary Max Battle",
-      "intro": "These Max Tier 5 Legendary battles are not in the game yet. They may appear in the future for special events."
+      "title": "Futur Max légendaire niveau 5",
+      "subtitle": "Combat Max légendaire en groupe difficile",
+      "intro": "Ces combats légendaires Max de niveau 5 ne sont pas encore dans le jeu. Ils pourraient apparaître lors d'évènements spéciaux."
     },
     "RAID_LEVEL_6_MAX_FUTURE": {
-      "title": "Future G-Max Tier 6",
-      "subtitle": "Difficult Group Gigantamax Max Battle",
-      "intro": "These Max Tier 6 Gigantamax battles are not in the game yet. They may appear in the future for special events."
+      "title": "Futur G-Max niveau 6",
+      "subtitle": "Combat Max Gigamax en groupe difficile",
+      "intro": "Ces combats Gigamax Max de niveau 6 ne sont pas encore dans le jeu. Ils pourraient apparaître lors d'évènements spéciaux."
     },
     "RAID_LEVEL_6_5_MAX_FUTURE": {
-      "title": "Future G-Max Tier 6.5",
-      "subtitle": "Difficult Group Gigantamax Max Battle",
-      "intro": "These Max Tier 6 Gigantamax battles are not in the game yet. They may appear in the future for special events."
+      "title": "Futur G-Max niveau 6.5",
+      "subtitle": "Combat Max Gigamax en groupe difficile",
+      "intro": "Ces combats Gigamax Max de niveau 6 ne sont pas encore dans le jeu. Ils pourraient apparaître lors d'évènements spéciaux."
+    },
+    "RAID_LEVEL_MEGA_ENHANCED_4": {
+      "title": "Niveau Super Méga",
+      "subtitle": "Raid Super Méga",
+      "intro": "Les raids Super Méga sont des raids de niveau 7. Leurs mécaniques sont encore à l'étude et les hypothèses peuvent changer à mesure que de nouvelles données sont vérifiées."
+    },
+    "RAID_LEVEL_MEGA_ENHANCED_5": {
+      "title": "Niveau Super Méga légendaire",
+      "subtitle": "Raid Super Méga légendaire",
+      "intro": "Les raids Super Méga légendaires (niveau 7) ont 12 boucliers et le boss est invulnérable tant qu'il en a. Seuls les Méga-Pokémon peuvent briser les boucliers et infliger des dégâts, un Méga est donc obligatoire ; les Primo ne peuvent pas briser les boucliers et sont exclus de tous les résultats de raid."
+    },
+    "RAID_LEVEL_MEGA_ENHANCED_4_LEGACY": {
+      "title": "Ancien niveau Super Méga",
+      "subtitle": "Raid Super Méga",
+      "intro": "Ces raids Super Méga ne sont plus disponibles."
+    },
+    "RAID_LEVEL_MEGA_ENHANCED_5_LEGACY": {
+      "title": "Ancien niveau Super Méga légendaire",
+      "subtitle": "Raid Super Méga légendaire",
+      "intro": "Ces raids Super Méga légendaires ne sont plus disponibles."
+    },
+    "RAID_LEVEL_MEGA_ENHANCED_4_FUTURE": {
+      "title": "Futur niveau Super Méga",
+      "subtitle": "Raid Super Méga",
+      "intro": "Ces raids Super Méga ne sont pas encore dans le jeu."
+    },
+    "RAID_LEVEL_MEGA_ENHANCED_5_FUTURE": {
+      "title": "Futur niveau Super Méga légendaire",
+      "subtitle": "Raid Super Méga légendaire",
+      "intro": "Ces raids Super Méga légendaires ne sont pas encore dans le jeu."
     }
   },
   "intro": "Les raids de Pokémon Go sont là ! Trouvez les meilleurs Pokémon pour vaincre le boss du raid avec le guide de raid le plus précis du monde. Sélectionnez simplement ci dessous le raid pour voir les meilleurs contres pour chacune des capacités du boss !",
@@ -417,8 +455,8 @@
     "enabled": "Résultats personnalisés pour votre Pokébox. Les 30 meilleurs contres que vous possédez sont affichés ci-dessous.",
     "disabled": "Résultats pour des attaquants de niveau {{level}}. Les 30 meilleurs contres à ce niveau sont affichés ci-dessous.",
     "friend": "Résultats pour l'utilisateur #{{userId}}. Leurs 30 meilleurs contres sont affichés ci-dessous.",
-    "switchLevel": "Switch To $t(common:attackerTypes.level)",
-    "switchPokebox": "Switch To $t(common:attackerTypes.pokebox)"
+    "switchLevel": "Passer à : $t(common:attackerTypes.level)",
+    "switchPokebox": "Passer à : $t(common:attackerTypes.pokebox)"
   },
   "emptyResults": {
     "LEVEL": "Aucun résultat n'a été renvoyé pour ce calcul. Il est possible que le serveur ait rencontré un problème.",
@@ -438,35 +476,75 @@
     }
   },
   "battle": {
-    "resultLink": "Voir ce résultat en tant qu'équipe de combat"
+    "resultLink": "Voir ce résultat en tant qu'équipe de combat",
+    "soloAttemptsLink": "Simuler des essais en solo avec le meilleur contre",
+    "soloTechniquesLink": "Techniques avancées de raid en solo"
   },
   "helpLink": "Regarder la vidéo de tutoriel sur les raids",
   "meta": {
-    "description": "Find Pokemon Go raid counters with weather, friendship and even your own Pokebox. Get the 30 best counters with the world's #1 custom raid guide.",
+    "description": "Trouvez les contres de raid Pokémon Go selon la météo, l'amitié et même votre propre Pokébox. Obtenez les 30 meilleurs contres avec le guide de raid personnalisé n° 1 au monde.",
     "image": "https://static.pokebattler.com/images/og_raid_counters.jpg"
   },
   "breakingNews": {
-    "title": "Breaking News",
-    "subtitle": "Popular Raids In Pokemon Go",
-    "header": "$t(constants:pokemon.{{pokemonId}}) Counters"
+    "title": "Dernière minute",
+    "subtitle": "Raids populaires dans Pokémon Go",
+    "header": "Contres de $t(constants:pokemon.{{pokemonId}})",
+    "maxLink": "Combats Max actuels"
   },
   "articles": {
-    "title": "Latest Raid News!",
-    "subtitle": "Articles and Videos About Pokemon Go Raids From Top Players And Researchers"
+    "title": "Dernières actus des raids !",
+    "subtitle": "Articles et vidéos sur les raids Pokémon Go par les meilleurs joueurs et chercheurs"
   },
   "guide": {
-    "title": "Pokebattler $t(constants:pokemon.{{pokemonId}}) Raid Counter Guides",
-    "subtitle": "How To Defeat $t(constants:pokemon.{{pokemonId}}) in Pokemon Go",
-    "infographicDownload": "Download $t(constants:pokemon.{{pokemonId}}) Infographic",
-    "infographicDownloadButton": "Download High Resolution Infographic",
-    "article": "Read The Full $t(constants:pokemon.{{pokemonId}}) Raid Counter Guide Below"
+    "title": "Guides des contres de raid Pokebattler : $t(constants:pokemon.{{pokemonId}})",
+    "subtitle": "Comment vaincre $t(constants:pokemon.{{pokemonId}}) dans Pokémon Go",
+    "infographicDownload": "Télécharger l'infographie de $t(constants:pokemon.{{pokemonId}})",
+    "infographicDownloadButton": "Télécharger l'infographie haute résolution",
+    "article": "Lisez ci-dessous le guide complet des contres de raid de $t(constants:pokemon.{{pokemonId}})"
   },
   "raidAttackers": {
-    "title": "Best Raid Attackers Pokemon GO - {{type}} {{move}} | Pokebattler",
+    "title": "Meilleurs attaquants de raid Pokémon GO - {{type}} {{move}} | Pokebattler",
     "meta": {
       "description": "The best Pokemon Go {{type}} {{move}} raid attackers are {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}} & {{top6}}. Find the best attackers for all raid bosses with Pokebattler!"
     },
-    "details": "Attackers are aggregated using a ranking algorithm that gives points based on performance, at level 40 with no friend or weather boost ordered by estimator. 5 points are given for a first place showing, 4 points for a second place, 3 points for a fourth place, 2 points for an 8th place, 1 point for a 16th place. Points are then weighted by the tier, (10x for tier 5/mega, 4x for tier 3 and 0x for tier 1)"
+    "details": "Les attaquants sont agrégés avec un algorithme de classement qui attribue des points selon les performances, au niveau 40 sans bonus d'amitié ni de météo, classés par Estimator. 5 points pour une première place, 4 points pour une deuxième place, 3 points pour une quatrième place, 2 points pour une 8e place, 1 point pour une 16e place. Les points sont ensuite pondérés par le niveau (x10 pour le niveau 5/Méga, x4 pour le niveau 3 et x0 pour le niveau 1)",
+    "pokemonTypeFilterLabel": "Type de Pokémon",
+    "moveTypeFilterLabel": "Type d'attaque",
+    "filterHints": {
+      "pokemonType": "L'un des deux types doit correspondre",
+      "moveType": "L'attaque immédiate ou chargée doit être de ce type"
+    },
+    "pageTitles": {
+      "all": "Meilleurs attaquants de raid dans Pokémon GO",
+      "pokemon": "Meilleurs attaquants de raid {{typeNamePokemon}} dans Pokémon GO",
+      "move": "Meilleurs attaquants de raid avec des attaques {{typeNameMove}}",
+      "both": "Meilleurs attaquants de raid {{typeNamePokemon}} avec des attaques {{typeNameMove}}"
+    },
+    "intros": {
+      "all": "Les meilleurs attaquants de raid Pokémon Go, tous boss confondus, sont {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}} et {{top6}}.",
+      "pokemon": "Les meilleurs attaquants de raid {{typeNamePokemon}} de Pokémon Go sont {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}} et {{top6}}.",
+      "move": "Les meilleurs attaquants de raid Pokémon Go avec une attaque {{typeNameMove}} sont {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}} et {{top6}}.",
+      "both": "Les meilleurs attaquants de raid {{typeNamePokemon}} de Pokémon Go avec une attaque {{typeNameMove}} sont {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}} et {{top6}}."
+    },
+    "seo": {
+      "titles": {
+        "all": "Meilleurs attaquants de raid dans Pokémon GO (tous types) | Pokebattler",
+        "pokemon": "Meilleurs attaquants de raid {{typeNamePokemon}} dans Pokémon GO | Pokebattler",
+        "move": "Meilleurs attaquants de raid avec des attaques {{typeNameMove}} | Pokémon GO | Pokebattler",
+        "both": "Meilleurs attaquants de raid {{typeNamePokemon}} avec des attaques {{typeNameMove}} | Pokebattler"
+      },
+      "descriptions": {
+        "all": "Classements des attaquants de raid Pokémon GO sans filtre de type. Les meilleurs choix sont {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}} et {{top6}}. Comparez par points, duels ou Estimator sur Pokebattler.",
+        "pokemon": "Attaquants de raid Pokémon GO filtrés sur les espèces {{typeNamePokemon}} (l'un ou l'autre type). À retenir : {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}}, {{top6}}. Page unique, différente des classements par type d'attaque.",
+        "move": "Attaquants de raid Pokémon GO avec au moins une attaque immédiate ou chargée de type {{typeNameMove}}. À retenir : {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}}, {{top6}}. Page unique, différente des classements par type de Pokémon.",
+        "both": "Attaquants de raid {{typeNamePokemon}} de Pokémon GO avec des attaques de type {{typeNameMove}}. À retenir : {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}}, {{top6}}. Filtrés par type d'espèce et type d'attaque."
+      }
+    },
+    "superMega": {
+      "helpTitle": "Comment battre les raids Super Méga",
+      "helpBody": "Les boss Super Méga s'enragent en cours de combat et dressent des boucliers. Tant que les boucliers sont levés, le boss est invulnérable et ne peut être endommagé QUE par l'attaque chargée d'une vraie Méga-Évolution (par exemple Méga-Rayquaza ; les Primo comme Primo-Groudon et Primo-Kyogre ne comptent PAS). Amenez un Méga dans la dernière place de votre équipe pour qu'il entre automatiquement quand le boss s'enrage et brise un bouclier avec son attaque chargée. Les Primo et les non-Méga infligent toujours de gros dégâts mais ne peuvent pas briser les boucliers : un boss Super Méga fabuleux avec environ 12 boucliers nécessite donc un salon complet d'au moins 12 joueurs qui amènent tous des Méga.",
+      "primalNote": "Remarque : la liste des contres suggérés exclut les Primo. Les Primo infligent de gros dégâts mais ne peuvent pas briser les boucliers d'un boss Super Méga ; seules les vraies Méga-Évolutions le peuvent."
+    }
   },
   "raidAttackerDetails": {
     "title": "{{attackerName}} Raid Attacker Analysis",
@@ -475,128 +553,239 @@
       "title": "Raid Attacker - {{attackerName}} {{move1Name}} {{move2Name}}",
       "description": "The best raid bosses for {{attackerName}} to defeat in Pokemon Go using {{move1Name}} and {{move2Name}} are {{counter1}}, {{counter2}}, {{counter3}}, {{counter4}}, {{counter5}} & {{counter6}}. Find the best raid bosses for {{attackerName}} to defeat in Pokemon Go using {{move1Name}} and {{move2Name}}. Find out exactly how useful {{attackerName}} is in Pokemon Go raids!"
     },
-    "availableMoves": "Available Moves",
-    "counters": "Counters"
+    "availableMoves": "Attaques disponibles",
+    "counters": "Contres"
   },
   "raidParty": {
     "title": "Pokebattler Raid Party",
     "meta": {
-      "description": "Pokebattler Raid Party v1.0 is here!  Designed to help you raid with confidence and minimal effort to defeat those raid bosses the first try. Pokebattler Raid Party App was created by Pokebattler.com to help organize and promote Pokemon Go raids by providing key features that are not provided by the game.",
+      "description": "Pokebattler Raid Party v1.0 est là !  Elle est conçue pour vous aider à faire des raids en toute confiance et avec un minimum d'effort pour vaincre les boss de raid du premier coup. L'application Pokebattler Raid Party a été créée par Pokebattler.com pour aider à organiser et à promouvoir les raids Pokémon Go en proposant des fonctionnalités clés que le jeu n'offre pas.",
       "image": "https://static.pokebattler.com/images/pokebattler_raid_party.png"
     },
     "result": {
       "title": "Pokebattler Raid Party #{{raidPartyId}}",
-      "info": "Pokebattler Raid Party is currently only available in app form. Website version coming soon! To see this raid party, simply download the app, login and reload this page.",
-      "deepLink": "If you have the app installed, this page should automatically open the app. On IOS, you may need to open this link in Safari and pull down the page for the open in Pokebattler Raid Party to appear.",
-      "deepLink2": "If you are having trouble, you can manually join raid party #{{raidPartyId}}."
+      "info": "Pokebattler Raid Party n'est pour l'instant disponible qu'en application. La version web arrive bientôt ! Pour voir ce groupe de raid, téléchargez simplement l'application, connectez-vous et rechargez cette page.",
+      "deepLink": "Si l'application est installée, cette page devrait l'ouvrir automatiquement. Sur iOS, vous devrez peut-être ouvrir ce lien dans Safari et tirer la page vers le bas pour que l'option d'ouverture dans Pokebattler Raid Party apparaisse.",
+      "deepLink2": "Si vous rencontrez des difficultés, vous pouvez rejoindre manuellement le groupe de raid #{{raidPartyId}}."
     },
     "download": {
-      "installation": "Download the Pokebattler Raid Party App for your device",
+      "installation": "Téléchargez l'application Pokebattler Raid Party pour votre appareil",
       "android": {
         "title": "Android",
-        "subtitle": "Download from the Play Store"
+        "subtitle": "Télécharger sur le Play Store"
       },
       "ios": {
         "title": "iOS",
-        "subtitle": "Download from the Apple App Store"
+        "subtitle": "Télécharger sur l'App Store d'Apple"
       }
     },
     "screenshots": {
-      "title": "Prepare for remote raids with friends",
-      "description": "Here are just a few of the features in the Pokebattler Raid Party App. Additional functionality is being added rapidly, download the app to see the newest features"
+      "title": "Préparez vos raids à distance avec vos amis",
+      "description": "Voici quelques-unes des fonctionnalités de l'application Pokebattler Raid Party. De nouvelles fonctions sont ajoutées rapidement, téléchargez l'application pour découvrir les dernières nouveautés"
     }
   },
   "raidPartyResult": {
     "title": "Pokebattler Raid Party #{{raidPartyId}}",
     "meta": {
-      "description": "Join the Pokebattler Raid Party #{{raidPartyId}} to see if your group will win. Download the app and raid with confidence with just one click!",
+      "description": "Rejoignez le Pokebattler Raid Party #{{raidPartyId}} pour voir si votre groupe gagnera. Téléchargez l'application et faites des raids en toute confiance en un seul clic !",
       "image": "https://static.pokebattler.com/images/pokebattler_raid_party.png"
     },
-    "info": "Pokebattler Raid Party is currently only available in app form. Website version coming soon! To see this raid party, simply download the app, login and reload this page.",
-    "deepLink": "If you have the app installed, this page should automatically open the app. On IOS, you may need to open this link in Safari and pull down the page for the open in Pokebattler Raid Party to appear.",
-    "deepLink2": "If you are having trouble, you can manually join raid party #{{raidPartyId}}.",
-    "deepLink3": "Discord users: You will need to change your Discord settings for Browser to open in Safari or Chrome",
-    "customLink": "Open in App"
+    "info": "Pokebattler Raid Party n'est pour l'instant disponible qu'en application. La version web arrive bientôt ! Pour voir ce groupe de raid, téléchargez simplement l'application, connectez-vous et rechargez cette page.",
+    "deepLink": "Si l'application est installée, cette page devrait l'ouvrir automatiquement. Sur iOS, vous devrez peut-être ouvrir ce lien dans Safari et tirer la page vers le bas pour que l'option d'ouverture dans Pokebattler Raid Party apparaisse.",
+    "deepLink2": "Si vous rencontrez des difficultés, vous pouvez rejoindre manuellement le groupe de raid #{{raidPartyId}}.",
+    "deepLink3": "Utilisateurs de Discord : vous devrez modifier vos réglages Discord pour que le navigateur s'ouvre dans Safari ou Chrome",
+    "customLink": "Ouvrir dans l'appli"
   },
   "raidNetworkDiscords": {
-    "title": "Raid Network",
-    "info": "Discord servers in the Pokebattler Raid Network are available to join in the Pokebattler Raid Party app if they do not fill up. You can join their servers directly to fill raids sooner!",
-    "join": "Have a raiding discord and interested in joining the Pokebattler Raid Network? Join the Pokebattler Raid App discord and ping an admin",
-    "discordLink": "Go to {{guildName}} Discord server",
+    "title": "Réseau de raid",
+    "info": "Les serveurs Discord du Pokebattler Raid Network sont accessibles dans l'application Pokebattler Raid Party tant qu'ils ne sont pas pleins. Vous pouvez rejoindre leurs serveurs directement pour remplir les raids plus tôt !",
+    "join": "Vous avez un Discord de raid et souhaitez rejoindre le Pokebattler Raid Network ? Rejoignez le Discord de Pokebattler Raid App et mentionnez un admin",
+    "discordLink": "Aller sur le serveur Discord {{guildName}}",
     "properties": {
-      "activeRaidersCount": "Avg Raiders",
-      "raidsCreated": "# Raids",
-      "yesterday": "Yesterday",
-      "lastWeek": "Last Week",
-      "lastMonth": "Last Month",
-      "lastYear": "Last Year",
-      "country": "Country",
-      "language": "Language",
+      "activeRaidersCount": "Raideurs moy.",
+      "raidsCreated": "Nb de raids",
+      "yesterday": "Hier",
+      "lastWeek": "Semaine dernière",
+      "lastMonth": "Mois dernier",
+      "lastYear": "Année dernière",
+      "country": "Pays",
+      "language": "Langue",
       "name": "$t(common:name)"
     }
   },
   "infographics": {
-    "title": "Infographics",
-    "subTitle": "Pokemon Go Raid Counter Infographics",
+    "title": "Infographies",
+    "subTitle": "Infographies des contres de raid Pokémon Go",
     "meta": {
-      "description": "Get your Pokemon Go Raid Infographics from CaptGoldfish and JaceMakings. These infographics are intended for new players and do not include megas or shadow. These raid counters will help you beat the raid boss with the fewest number of trainers!",
+      "description": "Découvrez les infographies de raid Pokémon Go de CaptGoldfish et JaceMakings. Elles sont destinées aux nouveaux joueurs et n'incluent ni Méga ni Obscurs. Ces contres de raid vous aideront à vaincre le boss avec le moins de Dresseurs possible !",
       "image": "https://static.pokebattler.com/images/og_raid_counters.jpg"
     },
     "articles": {
-      "title": "Pokemon Go Raid Infographics",
-      "subtitle": "High quality counters with hand drawn graphics"
+      "title": "Infographies de raid Pokémon Go",
+      "subtitle": "Des contres de qualité avec des illustrations dessinées à la main"
     },
     "authors": {
       "captgoldfish": {
         "name": "CaptGoldfish",
         "link": "https://twitter.com/CaptGoldfish",
-        "title": "CaptGoldfish's Raid Counter Infographics",
+        "title": "Infographies des contres de raid de CaptGoldfish",
         "button": {
           "title": "CaptGoldfish",
-          "subtitle": "Hand drawn Pokemon Go raid boss infographics designed for portrait mode"
+          "subtitle": "Infographies de boss de raid Pokémon Go dessinées à la main, conçues pour le mode portrait"
         },
         "meta": {
-          "description": "Pokemon Go Raid Infographics from CaptGoldfish! These infographics are intended for new players and do not include megas or shadow. These raid counters will help you beat the raid boss with the fewest number of trainers!",
+          "description": "Infographies de raid Pokémon Go de CaptGoldfish ! Elles sont destinées aux nouveaux joueurs et n'incluent ni Méga ni Obscurs. Ces contres de raid vous aideront à vaincre le boss avec le moins de Dresseurs possible !",
           "image": "https://static.pokebattler.com/CaptGoldfish/icon.png"
         }
       },
       "jace": {
         "name": "Jace",
         "link": "https://twitter.com/JaceMakings",
-        "title": "Jace's Raid Counter Infographics",
+        "title": "Infographies des contres de raid de Jace",
         "button": {
           "title": "Jace",
-          "subtitle": "High quality Pokemon Go raid boss infographics designed for landscape mode"
+          "subtitle": "Infographies de boss de raid Pokémon Go de grande qualité, conçues pour le mode paysage"
         },
         "meta": {
-          "description": "Pokemon Go Raid Infographics from Jace! These infographics are intended for new players and do not include megas or shadow. These raid counters will help you beat the raid boss with the fewest number of trainers!",
+          "description": "Infographies de raid Pokémon Go de Jace ! Elles sont destinées aux nouveaux joueurs et n'incluent ni Méga ni Obscurs. Ces contres de raid vous aideront à vaincre le boss avec le moins de Dresseurs possible !",
           "image": "https://static.pokebattler.com/graphics/Jace.jpg"
         }
       }
     }
   },
   "silph": {
-    "text": "Current raid boss list provided by",
+    "text": "Liste actuelle des boss de raid fournie par",
     "link": "The Silph Road"
   },
   "guides": {
     "meta": {
-      "image": "https://static.pokebattler.com/images/professor_geekbeek_generic.jpg"
+      "image": "https://static.pokebattler.com/images/professor_geekbeek_generic.jpg",
+      "description": "Découvrez les guides de raid Pokémon Go du Professeur Geekbeak. Ces guides visuels vous aident à vous préparer contre les boss de raid avec les meilleurs contres et stratégies !"
     },
     "author": {
       "meta": {
-        "image": "https://static.pokebattler.com/images/professor_geekbeek_generic.jpg"
-      }
+        "image": "https://static.pokebattler.com/images/professor_geekbeek_generic.jpg",
+        "description": "Guides de raid Pokémon Go du Professeur Geekbeak ! Ces guides visuels vous aident à vous préparer contre les boss de raid avec les meilleurs contres et stratégies !"
+      },
+      "name": "Professeur Geekbeak",
+      "title": "Guides de raid du Professeur Geekbeak"
+    },
+    "title": "Guides",
+    "subTitle": "Guides de raid Pokémon Go par le Professeur Geekbeak",
+    "articles": {
+      "title": "Guides de raid Pokémon Go",
+      "subtitle": "Guides de raid visuels par le Professeur Geekbeak"
     }
   },
   "max": {
     "meta": {
-      "image": "https://static.pokebattler.com/images/og_raid_counters.jpg"
+      "image": "https://static.pokebattler.com/images/og_raid_counters.jpg",
+      "description": "Trouvez les contres des Combats Max Dynamax et Gigamax de Pokémon Go. Obtenez les meilleurs attaquants, soigneurs et protecteurs avec le guide de Combat Max personnalisé n° 1 au monde."
     },
     "boss": {
       "meta": {
-        "image": "https://static.pokebattler.com/images/og_raid_counters.jpg"
-      }
+        "image": "https://static.pokebattler.com/images/og_raid_counters.jpg",
+        "description": "Trouvez les meilleurs contres, soigneurs et protecteurs pour le Combat Max de {{pokemon}} dans Pokémon Go avec le guide de Combat Max personnalisé n° 1 au monde."
+      },
+      "title": "Contres du Combat Max de {{pokemon}} ({{tier}})",
+      "intro": "Voici les meilleurs contres pour le Combat Max de {{pokemon}}. Choisissez ci-dessous un rôle (attaquant, défenseur, chargeur, soigneur ou protecteur) pour voir les meilleurs Pokémon de votre équipe, puis touchez pour la liste complète des contres personnalisés.",
+      "rankings": {
+        "attack": {
+          "label": "Attaquants",
+          "description": "Gros dégâts en Phase Max"
+        },
+        "charge": {
+          "label": "Défenseurs",
+          "description": "Charge la jauge, encaisse"
+        },
+        "meterCharge": {
+          "label": "Chargeurs",
+          "description": "Jauge rapide, tient aux zones"
+        },
+        "heal": {
+          "label": "Soigneurs",
+          "description": "Soigne l'équipe"
+        },
+        "shield": {
+          "label": "Protecteurs",
+          "description": "Protège et provoque"
+        },
+        "party": {
+          "label": "Salon",
+          "description": "Composez un salon de 4 Dresseurs et simulez son combat."
+        }
+      },
+      "counters": {
+        "attack": "Meilleurs attaquants contre {{pokemon}}",
+        "charge": "Meilleurs défenseurs contre {{pokemon}}",
+        "meterCharge": "Meilleurs chargeurs contre {{pokemon}}",
+        "heal": "Meilleurs soigneurs contre {{pokemon}}",
+        "shield": "Meilleurs protecteurs contre {{pokemon}}"
+      },
+      "party": {
+        "title": "Salon de Combat Max de {{pokemon}}",
+        "description": "Un salon de Combat Max compte jusqu'à 4 Dresseurs amenant 3 Pokémon chacun : un attaquant amène 2 chargeurs et 1 attaquant, un Dresseur défensif amène 2 défenseurs et 1 attaquant, un soigneur amène 1 soigneur et 2 défenseurs, un protecteur amène 3 protecteurs. Choisissez votre rôle et ceux des autres Dresseurs (ou mettez une place sur Aucun pour un salon plus petit), puis voyez comment s'en sort tout le salon contre {{pokemon}}.",
+        "roles": {
+          "attack": "Attaquant",
+          "defensive": "Défensif",
+          "heal": "Soigneur",
+          "shield": "Protecteur",
+          "none": "Aucun"
+        },
+        "slotRoles": {
+          "attack": "Attaquant",
+          "charge": "Défenseur",
+          "meter_charge": "Chargeur",
+          "shield": "Protecteur",
+          "heal": "Soigneur"
+        },
+        "slotHints": {
+          "attack": "Phase Max uniquement",
+          "charge": "Charge la Jauge Max",
+          "meter_charge": "Remplit vite la Jauge Max",
+          "shield": "Protège l'équipe",
+          "heal": "Soigne l'équipe"
+        },
+        "you": "Vous",
+        "trainer": "Dresseur {{number}}",
+        "yourRole": "Votre rôle",
+        "theirRole": "Son rôle",
+        "lobbyNote": "Les autres Dresseurs sont simulés comme des équipes génériques selon le rôle que vous leur avez donné.",
+        "swapNote": "Les chargeurs remplissent vite la Jauge Max et survivent à deux attaques de zone ; les défenseurs la chargent plus lentement mais tiennent le terrain plus longtemps. L'attaquant entre uniquement pendant la Phase Max, puis ressort.",
+        "teamUnavailable": "Nous n'avons pas pu choisir une équipe {{role}} contre ce boss pour le moment.",
+        "teamFailed": "Impossible de charger l'équipe {{role}}. Veuillez réessayer.",
+        "error": "Impossible de simuler ce salon. Veuillez réessayer plus tard.",
+        "openSimulator": "Personnaliser dans le simulateur de Combat Max",
+        "viewLog": "Voir le journal de combat",
+        "emptySeat": "Personne à cette place.",
+        "genericFallback": "Choix générique",
+        "alternatives": "Changer",
+        "unavailable": "Nous n'avons pas pu composer votre équipe contre ce boss pour le moment. Réessayez dans un instant.",
+        "retry": "Réessayer",
+        "tankUptime": "Présence des protecteurs"
+      },
+      "pokeboxToggle": "Utiliser ma Pokébox",
+      "fullCounters": "Voir tous les contres de {{pokemon}}"
+    },
+    "title": "Contres de Combat Max",
+    "linkLabel": "Contres de Combat Max",
+    "raidsLink": "Raids actuels",
+    "breakingNews": {
+      "title": "Actus des Combats Max",
+      "subtitle": "Combats Max en cours ou débutant d'ici une semaine"
+    },
+    "intro": "Les Combats Max sont là ! Découvrez quels Pokémon contrent le mieux les boss Dynamax et Gigamax avec le guide de Combat Max Pokémon Go personnalisé le plus précis du monde. Sélectionnez simplement un boss de Combat Max ci-dessous pour voir les meilleurs contres pour chaque combinaison d'attaques !",
+    "current": {
+      "title": "Combats Max actuels",
+      "description": "Boss Dynamax et Gigamax actuellement présents sur les Stations."
+    },
+    "upcoming": {
+      "title": "Combats Max à venir",
+      "description": "Boss Dynamax et Gigamax qui apparaîtront bientôt sur les Stations."
+    },
+    "legacy": {
+      "title": "Anciens Combats Max",
+      "description": "Boss Dynamax et Gigamax apparus sur les Stations par le passé."
     }
   }
 }

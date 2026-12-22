@@ -27,7 +27,7 @@
       "gotoRankings": "Redirection vers le Classement"
     },
     "meta": {
-      "description": "Pokebattler's Pokemon Go Gym Rankings are the world's #1 most accurate, showing the top attackers and defenders for gyms based on your preferences.",
+      "description": "Les classements d'arène Pokémon Go de Pokebattler sont les plus précis au monde et affichent les meilleurs attaquants et défenseurs d'arène selon vos préférences.",
       "image": "https://static.pokebattler.com/images/og_gym_rankings.jpg"
     }
   },
@@ -38,12 +38,12 @@
       "help2": "Des informations supplémentaires concernant ces simulations avancées de classement peuvent être trouvées in the {{link}}.",
       "attackers": "attaquants",
       "defenders": "défenseurs",
-      "textPokeboxAttackers": "This {{type}} ranking is based off simulating combat with trainer {{userId}}'s attackers battling level {{levels.defender}} defenders. The ranking simulation was run with the {{strategies.attack}} attack strategy using {{strategies.dodge}} based on the $t(constants:strategies.defense.DEFENSE_RANDOM_MC.label) simulation type. $t(common:simulation, {'count': {{numSims}}}) performed with {{details}}.",
-      "textPokeboxDefenders": "This {{type}} ranking is based off simulating combat with level {{levels.attacker}} attackers battling trainer {{userId}}'s defenders. The ranking simulation was run with the {{strategies.attack}} attack strategy using {{strategies.dodge}} based on the $t(constants:strategies.defense.DEFENSE_RANDOM_MC.label) simulation type. $t(common:simulation, {'count': {{numSims}}}) performed with {{details}}.",
-      "help1": "You can click on any of the {{type}} to see the results for different movesets or click the grouping icon second from the right in the top right to see them ungrouped. Sort order can be changed by clicking the top right sort icon and selecting the type of sort you prefer.",
+      "textPokeboxAttackers": "Ce classement {{type}} repose sur la simulation de combats entre les attaquants du Dresseur {{userId}} et des défenseurs de niveau {{levels.defender}}. La simulation du classement a été exécutée avec la stratégie d'attaque {{strategies.attack}} et {{strategies.dodge}}, selon le type de simulation $t(constants:strategies.defense.DEFENSE_RANDOM_MC.label). $t(common:simulation, {'count': {{numSims}}}) effectuées avec {{details}}.",
+      "textPokeboxDefenders": "Ce classement {{type}} repose sur la simulation de combats entre des attaquants de niveau {{levels.attacker}} et les défenseurs du Dresseur {{userId}}. La simulation du classement a été exécutée avec la stratégie d'attaque {{strategies.attack}} et {{strategies.dodge}}, selon le type de simulation $t(constants:strategies.defense.DEFENSE_RANDOM_MC.label). $t(common:simulation, {'count': {{numSims}}}) effectuées avec {{details}}.",
+      "help1": "Vous pouvez cliquer sur n'importe quel {{type}} pour voir les résultats avec d'autres combinaisons d'attaques, ou sur l'icône de regroupement, la deuxième en partant de la droite en haut à droite, pour les voir dégroupés. L'ordre de tri peut être modifié en cliquant sur l'icône de tri en haut à droite et en choisissant le type de tri voulu.",
       "details": {
-        "attackers": "each fully evolved pokemon attacker with every possible moveset simulated against the best 30 defenders with every possible moveset with the Expected strategy. The best 30 attackers with their best moveset based on {{sort}} were kept and are displayed here.",
-        "defenders": "each possible moveset simulated against attackers with every possible moveset with the expected strategy. The worst 6 counters for each pokemon were found and used to determine the best 30 defenders with their best moveset based on {{sort}} were kept and are displayed here."
+        "attackers": "chaque Pokémon attaquant entièrement évolué avec chaque combinaison d'attaques possible, simulé contre les 30 meilleurs défenseurs avec chaque combinaison possible avec la stratégie attendue. Les 30 meilleurs attaquants avec leur meilleure combinaison selon {{sort}} ont été conservés et sont affichés ici.",
+        "defenders": "chaque combinaison d'attaques possible, simulée contre des attaquants avec chaque combinaison possible avec la stratégie attendue. Les 6 pires contres de chaque Pokémon ont été trouvés et utilisés pour déterminer les 30 meilleurs défenseurs avec leur meilleure combinaison selon {{sort}}, qui ont été conservés et sont affichés ici."
       }
     },
     "typeSelection": {
@@ -55,22 +55,22 @@
     "settings": {
       "level": "Niveaux des Pokemons"
     },
-    "title": "Gym {{typeSelection}}",
+    "title": "{{typeSelection}} d'arène",
     "meta": {
-      "description": "Pokebattler's Pokemon Go {{typeSelection}} are customizable based on level of attacker, level of defender, dodging ability and more!",
+      "description": "Les {{typeSelection}} Pokémon Go de Pokebattler sont personnalisables selon le niveau de l'attaquant, le niveau du défenseur, la capacité d'esquive et plus encore !",
       "image": "https://static.pokebattler.com/images/og_pvp_rankings.jpg"
     },
-    "loading": "Generating {{type}} ranking results. Many millions of simulations were required to perform this analysis but the results will be soon",
+    "loading": "Génération des résultats du classement {{type}}. Des millions de simulations ont été nécessaires pour cette analyse, mais les résultats arrivent bientôt",
     "featured": {
-      "title": "Rank {{rank}}"
+      "title": "Rang {{rank}}"
     }
   },
   "featured": {
     "deepLink": "Voir plus de détails pour {{pokemon}}",
     "title": {
-      "attacker": "Avg Combat Stats Vs. Best 30 Defenders",
-      "defender": "Avg Combat Stats Vs. Worst 6 Matchups",
-      "raid": "Avg Combat Stats Vs. {{pokemon}}"
+      "attacker": "Stats moy. de combat contre les 30 meilleurs défenseurs",
+      "defender": "Stats moy. de combat contre les 6 pires duels",
+      "raid": "Stats moy. de combat contre {{pokemon}}"
     }
   }
 }

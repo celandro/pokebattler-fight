@@ -3,11 +3,18 @@
         "title": "Classifiche",
         "recommendations": {
             "paragraph1": {
-                "link1": "classifica attaccanti predefinita"
+                "link1": "classifica attaccanti predefinita",
+                "text": "Un buon punto di partenza per la maggior parte dei giocatori è la {{link1}}. Presume un attaccante di livello 25 e simula l'attacco a una palestra difficile di livello 30. A me piace usare i miei attacchi il prima possibile e provare a schivare quelli speciali. I risultati potrebbero sorprenderti. Puoi anche provare cose divertenti come {{link2}} o {{link3}}.",
+                "link2": "attaccante di basso livello che schiva",
+                "link3": "lotte di livello 40"
             },
             "paragraph2": {
-                "link1": "classifica difensori predefinita"
-            }
+                "link1": "classifica difensori predefinita",
+                "text": "Se vuoi scoprire quali difensori sono difficili da battere con un difensore di livello troppo basso, prova la {{link1}}. Presume un attaccante di livello 25 e simula la difesa con un Pokémon di livello 30. Puoi anche provare a rendere le cose un po' più eque con {{link2}} o {{link3}}.",
+                "link2": "classifiche difensori di livello 30 con Schiva Tutto",
+                "link3": "combattimento di alto livello"
+            },
+            "title": "Impostazioni consigliate"
         },
         "buttons": {
             "attacker": "Attaccante",
@@ -15,16 +22,55 @@
             "gotoRankings": "Vai a Classifica"
         },
         "meta": {
-            "image": "https://static.pokebattler.com/images/og_gym_rankings.jpg"
+            "image": "https://static.pokebattler.com/images/og_gym_rankings.jpg",
+            "description": "Le classifiche palestra di Pokémon GO di Pokebattler sono le più precise al mondo e mostrano i migliori attaccanti e difensori per le palestre in base alle tue preferenze."
+        },
+        "welcome": {
+            "title": "Benvenuto in Pokebattler Rankings 2.0!",
+            "paragraph1": "Benvenuto nella nuova sezione di classifiche personalizzate all'avanguardia di Pokebattler. A differenza di altri siti, qui scegli esattamente la combinazione di impostazioni con cui creare le tue classifiche personalizzate! Il sito è estremamente configurabile: puoi scegliere il livello dell'attaccante, il livello del difensore, la strategia di attacco, la strategia di schivata, l'ordinamento e il raggruppamento.",
+            "paragraph2": "Questa pagina esegue oltre 30.000.000 di simulazioni di combattimento per ogni impostazione di classifica. Coprono ogni possibile combinazione di attaccante, mossa dell'attaccante, difensore e mosse del difensore per l'impostazione scelta. Ci sono centinaia di migliaia di combinazioni di impostazioni tra cui scegliere, sia per le classifiche attaccanti sia per quelle difensori! Sentiti libero di provarne diverse finché non trovi quella che ti piace."
         }
     },
     "list": {
         "meta": {
-            "image": "https://static.pokebattler.com/images/og_pvp_rankings.jpg"
+            "image": "https://static.pokebattler.com/images/og_pvp_rankings.jpg",
+            "description": "Le {{typeSelection}} di Pokémon GO di Pokebattler sono personalizzabili in base al livello dell'attaccante, al livello del difensore, alla capacità di schivata e altro!"
         },
         "typeSelection": {
             "attackers": "$t(rankings:list.typeSelection.attacker)",
-            "defenders": "$t(rankings:list.typeSelection.defender)"
+            "defenders": "$t(rankings:list.typeSelection.defender)",
+            "attacker": "Classifiche attaccanti",
+            "defender": "Classifiche difensori"
+        },
+        "title": "{{typeSelection}} palestra",
+        "descriptions": {
+            "title": "Informazioni su queste classifiche",
+            "text": "Questa classifica {{type}} si basa sulla simulazione di un combattimento di attaccanti di livello {{levels.attacker}} contro difensori di livello {{levels.defender}}. La simulazione è stata eseguita con la strategia di attacco {{strategies.attack}} usando {{strategies.dodge}} in base al tipo di simulazione $t(constants:strategies.defense.DEFENSE_RANDOM_MC.label). $t(common:simulation, {'count': {{numSims}}}) eseguite con {{details}}.",
+            "textPokeboxAttackers": "Questa classifica {{type}} si basa sulla simulazione di un combattimento degli attaccanti dell'Allenatore {{userId}} contro difensori di livello {{levels.defender}}. La simulazione è stata eseguita con la strategia di attacco {{strategies.attack}} usando {{strategies.dodge}} in base al tipo di simulazione $t(constants:strategies.defense.DEFENSE_RANDOM_MC.label). $t(common:simulation, {'count': {{numSims}}}) eseguite con {{details}}.",
+            "textPokeboxDefenders": "Questa classifica {{type}} si basa sulla simulazione di un combattimento di attaccanti di livello {{levels.attacker}} contro i difensori dell'Allenatore {{userId}}. La simulazione è stata eseguita con la strategia di attacco {{strategies.attack}} usando {{strategies.dodge}} in base al tipo di simulazione $t(constants:strategies.defense.DEFENSE_RANDOM_MC.label). $t(common:simulation, {'count': {{numSims}}}) eseguite con {{details}}.",
+            "help1": "Puoi cliccare su uno qualsiasi dei {{type}} per vedere i risultati con set di mosse diversi, oppure cliccare sull'icona di raggruppamento, la seconda da destra in alto a destra, per vederli non raggruppati. Puoi cambiare l'ordinamento cliccando sull'icona in alto a destra e scegliendo il tipo che preferisci.",
+            "help2": "Altre informazioni su queste simulazioni di classifica avanzate si trovano nella {{link}}.",
+            "attackers": "attaccanti",
+            "defenders": "difensori",
+            "details": {
+                "attackers": "ogni Pokémon attaccante completamente evoluto con ogni possibile set di mosse simulato contro i 30 migliori difensori con ogni possibile set di mosse con la strategia Aspettata. I 30 migliori attaccanti, con il loro set di mosse migliore in base a {{sort}}, sono stati conservati e sono mostrati qui.",
+                "defenders": "ogni possibile set di mosse simulato contro attaccanti con ogni possibile set di mosse con la strategia aspettata. Sono stati trovati i 6 peggiori counter di ogni Pokémon e usati per determinare i 30 migliori difensori; quelli con il loro set di mosse migliore in base a {{sort}} sono stati conservati e sono mostrati qui."
+            }
+        },
+        "loading": "Generazione dei risultati della classifica {{type}}. Per questa analisi sono state necessarie molti milioni di simulazioni, ma i risultati arriveranno presto",
+        "settings": {
+            "level": "Livelli Pokémon"
+        },
+        "featured": {
+            "title": "Posizione {{rank}}"
         }
+    },
+    "featured": {
+        "title": {
+            "attacker": "Statistiche medie contro i 30 migliori difensori",
+            "defender": "Statistiche medie contro i 6 peggiori matchup",
+            "raid": "Statistiche medie contro {{pokemon}}"
+        },
+        "deepLink": "Vedi più dettagli su {{pokemon}}"
     }
 }

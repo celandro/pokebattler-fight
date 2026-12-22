@@ -1,67 +1,68 @@
 {
-  "title": "Raid Bosses",
-  "selectWeather": "Pick weather",
-  "countersTitle": "Your Counters",
-  "createParty": "Host Party",
-  "loadParty": "View Raid Party #{{id}}",
+  "title": "Boss de raid",
+  "selectWeather": "Choisir la météo",
+  "countersTitle": "Vos contres",
+  "createParty": "Créer un groupe",
+  "loadParty": "Voir le groupe de raid #{{id}}",
   "raidParties": "$t(raidParties:title)",
-  "joinParty": "Join Party",
-  "joinPrivate": "Join Private Party",
-  "leaveParty": "Leave Party",
-  "finishParty": "Finish Raid",
-  "copyTrainers": "Copy Trainers",
-  "confirmFriend": "Confirm Friend",
-  "viewParty": "View Party",
-  "remote": "Remote",
-  "ready": "Local",
-  "remoteReady": "Remote ✅",
-  "needsFriend": "Friend Invite Sent",
-  "customBoss": "Customize",
-  "actionButtonsDescription": "Simulate your raid party group",
+  "joinParty": "Rejoindre",
+  "joinPrivate": "Rejoindre un groupe privé",
+  "leaveParty": "Quitter le groupe",
+  "finishParty": "Terminer le raid",
+  "copyTrainers": "Copier les Dresseurs",
+  "confirmFriend": "Confirmer l'ami",
+  "viewParty": "Voir le groupe",
+  "remote": "À distance",
+  "ready": "Sur place",
+  "remoteReady": "Distance ✅",
+  "needsFriend": "Demande d'ami envoyée",
+  "customBoss": "Personnaliser",
+  "actionButtonsDescription": "Simulez votre groupe de raid",
   "quickSettings": {
-    "title": "Quick Settings"
+    "title": "Réglages rapides"
   },
   "summary": {
-    "title": "{{defender}} Raid Simulation",
-    "tab": "Summary",
+    "title": "Simulation de raid {{defender}}",
+    "tab": "Résumé",
     "tabIcon": "poll",
-    "description": "These are your top 6 counters to defeat a {{tier}} {{defender}} raid boss. Click Create RaidParty or Join Raid Party to get help vs. this boss!",
-    "rejoin": "Rejoined in {{rejoinSeconds}}s",
+    "description": "Voici vos 6 meilleurs contres pour vaincre un boss de raid {{defender}} {{tier}}. Touchez Créer un RaidParty ou Rejoindre un Raid Party pour obtenir de l'aide contre ce boss !",
+    "rejoin": "Retour en {{rejoinSeconds}} s",
     "settings": {
-      "suggestPokebox": "Once you get a hang of things, you should tweak your settings to use your Pokebox which you can quickly fill on the alternative tab",
-      "BATTLE_PARTY_LEVEL_20": "Using best level 20 counters. This is a great default setting to get started.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_25": "Using best level 25 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_30": "Using best level 30 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_35": "Using best level 35 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_40": "Using best level 40 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_45": "Using best level 45 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_50": "Using best level 50 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_POKEBOX": "Using your best counters. Don't see what you have here? Add Pokemon in your Pokebox which you can quickly fill on the counters tab"
+      "suggestPokebox": "Une fois que vous aurez pris le coup de main, ajustez vos réglages pour utiliser votre Pokébox, que vous pouvez remplir rapidement dans l'autre onglet",
+      "BATTLE_PARTY_LEVEL_20": "Utilisation des meilleurs contres de niveau 20. C'est un excellent réglage par défaut pour commencer.  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_25": "Utilisation des meilleurs contres de niveau 25.  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_30": "Utilisation des meilleurs contres de niveau 30.  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_35": "Utilisation des meilleurs contres de niveau 35.  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_40": "Utilisation des meilleurs contres de niveau 40.  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_45": "Utilisation des meilleurs contres de niveau 45.  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_50": "Utilisation des meilleurs contres de niveau 50.  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_POKEBOX": "Utilisation de vos meilleurs contres. Vous ne voyez pas ici ce que vous possédez ? Ajoutez des Pokémon à votre Pokébox, que vous pouvez remplir rapidement dans l'onglet des contres"
     },
-    "emptyPokebox": "Custom results will be here after you add Pokemon to your Pokebox. Try adding pokemon that you have on the 3rd tab."
+    "emptyPokebox": "Des résultats personnalisés apparaîtront ici après avoir ajouté des Pokémon à votre Pokébox. Essayez d'ajouter vos Pokémon depuis le 3e onglet."
   },
   "counters": {
     "settings": {
       "suggestPokebox": "Pokebox fournit des recommandations de raid personnalisées"
     },
-    "title": "{{defender}} Counters",
-    "tab": "Counters",
-    "description": "These are your top 6 counters to defeat a {{tier}} {{defender}} raid boss. Add alternative Pokemon to your party below!"
+    "title": "Contres de {{defender}}",
+    "tab": "Contres",
+    "description": "Voici vos 6 meilleurs contres pour vaincre un boss de raid {{defender}} {{tier}}. Ajoutez d'autres Pokémon à votre équipe ci-dessous !"
   },
   "combatants": {
-    "title": "{{defender}} Raid Party",
-    "tab": "Party",
-    "description": "Pokebattler performed 200 simulations of the raid battle for each possible counter to choose which Pokemon to use. The top 6 were then run in 200 simulations as a party. The following is the combatant details from a typical result."
+    "title": "Groupe de raid {{defender}}",
+    "tab": "Groupe",
+    "description": "Pokebattler a effectué 200 simulations du raid pour chaque contre possible afin de choisir les Pokémon à utiliser. Les 6 meilleurs ont ensuite été simulés 200 fois en équipe. Voici le détail des combattants d'un résultat type."
   },
   "joinPartyDialog": {
-    "title": "Join Party",
-    "description": "Enter your friend's party id to see your raid party results",
-    "partyIdPlaceholder": "Pokebattler Raid Party #",
-    "join": "Join",
-    "cancel": "Cancel",
-    "fetch": "Fetch",
+    "title": "Rejoindre un groupe",
+    "description": "Saisissez l'identifiant du groupe de votre ami pour voir les résultats de votre groupe de raid",
+    "partyIdPlaceholder": "N° de groupe de raid Pokebattler",
+    "join": "Rejoindre",
+    "cancel": "Annuler",
+    "fetch": "Récupérer",
     "errors": {
-      "pokemonMismatch": "Raid Party {{id}} is for {{raidPartyPokemon}} not {{pokemon}}."
+      "pokemonMismatch": "Le groupe de raid {{id}} est pour {{raidPartyPokemon}}, pas pour {{pokemon}}.",
+      "notFound": "Le groupe de raid #{{id}} est introuvable. Vérifiez le code du groupe et réessayez."
     }
   },
   "multiParty": {
@@ -70,39 +71,89 @@
   "raidPartyCard": {
     "title": "{{defender}}",
     "id": "$t(raidBosses:joinParty) #{{id}}",
-    "summary": "{{numReadyPlayers}} out of {{players}} players are ready. {{ownerName}}'s party was created at {{createdAt}}",
-    "emptyPokebox": "Empty Pokebox, Using Defaults",
-    "egg": "Egg"
+    "summary": "{{numReadyPlayers}} joueurs sur {{players}} sont prêts. Le groupe de {{ownerName}} a été créé à {{createdAt}}",
+    "emptyPokebox": "Pokébox vide, réglages par défaut",
+    "egg": "Œuf",
+    "maxComposition": {
+      "DPS": "{{num}} ATT",
+      "TANK": "{{num}} BOU",
+      "HEALER": "{{num}} SOIN"
+    }
   },
   "raidPartyPlayer": {
     "title": "{{name}}",
     "id": "#{{id}}",
-    "addFriendCode": "Add Friend Code",
-    "userLevel": "Level {{level}}"
+    "addFriendCode": "Ajouter le code ami",
+    "userLevel": "Niveau {{level}}"
   },
   "errors": {
-    "failed": "Failed to get raid bosses!",
-    "party": "Failed to find optimal party",
-    "rankings": "Failed to retrieve attacker rankings"
+    "failed": "Impossible de récupérer les boss de raid !",
+    "party": "Impossible de trouver l'équipe optimale",
+    "rankings": "Impossible de récupérer les classements d'attaquants"
   },
   "chips": {
     "estimator": "Players Needed",
-    "power": "Group Damage",
-    "deaths": "Pokemon Faints",
-    "tdo": "Damage Dealt",
-    "win": "Chance To Win",
-    "time": "Combat Time"
+    "power": "Dégâts du groupe",
+    "deaths": "Pokémon K.O.",
+    "tdo": "Dégâts infligés",
+    "win": "Chances de gagner",
+    "time": "Temps de combat"
   },
   "breakingNews": {
-    "from": "From",
-    "until": "Until",
-    "localTime": "Local Time"
+    "from": "De",
+    "until": "Jusqu'à",
+    "localTime": "Heure locale"
   },
-  "autocomplete": "Choose Custom Raid Boss",
+  "autocomplete": "Choisir un boss de raid personnalisé",
   "advice": {
     "colImprove": "Δ",
     "colLevel": "Lv",
     "colXl": "XL",
-    "vs": "vs."
+    "vs": "vs.",
+    "analyzeCta": "Analyser les raids actuels",
+    "analyzeHint": "Comparez votre Pokébox aux {{count}} raids actuels.",
+    "analyzing": "Analyse de votre Pokébox…",
+    "apply": "Appliquer",
+    "biggestTop6": "Plus grande amélioration des 6 meilleurs Pokémon : {{pct}} % d'Estimator",
+    "budgetHint": "Les conseils sont recalculés avec ce budget.",
+    "budgetTitle": "Ressources disponibles pour recharger",
+    "candy": "Bonbons",
+    "colCandy": "Bonbons",
+    "colDust": "Pouss.",
+    "colEstimator": "Est",
+    "colNow": "actuel",
+    "current": "Actuel",
+    "detailError": "Impossible de charger les conseils de rechargement pour ce Pokémon.",
+    "detailFootnote2": "Touchez une ligne pour choisir un niveau cible, puis Appliquer. Δ = variation de l'Estimator par rapport à l'actuel ; les coûts sont cumulés.",
+    "detailNone": "Aucune étape de rechargement disponible.",
+    "detailTitle": "Conseils de rechargement",
+    "excludeFuture": "Exclure les futurs raids",
+    "filterHint": "S'applique aux onglets Raids actuels et Mes Pokémon.",
+    "filterTitle": "Filtrer les raids",
+    "ifMaxed": "si rechargé",
+    "ifPoweredUp": "Si rechargé",
+    "noBox": "Ajoutez des Pokémon à votre Pokébox pour obtenir des conseils personnalisés.",
+    "noRaids": "Aucun raid actuel à conseiller pour le moment.",
+    "none": "Aucun contre utilisable dans votre Pokébox contre ce boss.",
+    "perMonHint": "Vos Pokémon classés selon le nombre de raids actuels où ils sont parmi les meilleurs contres. Touchez pour voir les positions et les rechargements.",
+    "processing": "Calcul des améliorations par rechargement {{done}}/{{total}}…",
+    "progress": "Analyse de {{done}} raids sur {{total}}…",
+    "progressImprove": "Calcul des améliorations par rechargement {{done}}/{{total}}…",
+    "rankN": "rang #{{n}}",
+    "stardust": "Poussières Étoiles",
+    "tabPerBoss": "Raids actuels",
+    "tabPerMon": "Mes Pokémon",
+    "tabPickBoss": "Analyser",
+    "title": "Conseils de raid",
+    "topFor": "Meilleur contre pour {{n}} raids sur {{total}}",
+    "xlCandy": "Bonbons L"
+  },
+  "roleBadge": {
+    "ATTACK": "Attaquant",
+    "DPS": "Attaquant",
+    "TANK": "Protecteur",
+    "SHIELD": "Protecteur",
+    "HEAL": "Soigneur",
+    "HEALER": "Soigneur"
   }
 }

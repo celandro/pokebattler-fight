@@ -1,45 +1,212 @@
 {
     "pages": {
         "raids": {
-            "link": "/help/raid-counter"
+            "link": "/help/raid-counter",
+            "title": "Raid",
+            "description": "Scegli i migliori counter per ogni boss con la nostra guida ai raid personalizzabile"
         },
         "battleSimulator": {
-            "link": "/help/battle-simulator"
+            "link": "/help/battle-simulator",
+            "title": "Simulatore di lotta",
+            "description": "Simula qualsiasi scontro con il simulatore di Pokémon GO più preciso al mondo"
         },
         "pokebox": {
-            "link": "/help/pokebox"
+            "link": "/help/pokebox",
+            "title": "Pokebox",
+            "description": "Salva i tuoi Pokémon sui nostri server e usali in tutto il sito"
         },
         "pokedex": {
-            "link": "/help/pokedex"
+            "link": "/help/pokedex",
+            "title": "Pokédex",
+            "description": "Trova i migliori counter e i migliori matchup per ogni Pokémon"
         },
         "rankings": {
-            "link": "/help/rankings"
+            "link": "/help/rankings",
+            "title": "Classifiche",
+            "description": "Scopri quali Pokémon sono i migliori attaccanti e difensori in assoluto"
         },
         "simulations": {
-            "link": "/help/simulations"
+            "link": "/help/simulations",
+            "title": "Simulazioni",
+            "description": "Definizioni di tutti i tipi di simulazione di Pokebattler"
         },
         "attackStrategies": {
-            "link": "/help/attack-strategies"
+            "link": "/help/attack-strategies",
+            "title": "Strategie di Attacco",
+            "description": "Definizioni delle strategie di attacco"
         },
         "dodgeStrategies": {
-            "link": "/help/dodge-strategies"
+            "link": "/help/dodge-strategies",
+            "title": "Strategie di schivata",
+            "description": "Definizioni delle strategie di schivata"
         },
         "patreon": {
-            "link": "/help/patreon"
+            "link": "/help/patreon",
+            "title": "Patreon",
+            "description": "Scopri come e perché sostenerci tramite Patreon"
         },
         "glossary": {
-            "link": "/help/glossary"
+            "link": "/help/glossary",
+            "title": "Glossario",
+            "description": "Un dizionario di Pokémon GO"
         },
         "faqs": {
-            "link": "/help/faqs"
+            "link": "/help/faqs",
+            "title": "FAQ",
+            "description": "Riceviamo molte domande, e a volte molte domande uguali. Qui trovi quelle domande con le risposte"
         },
         "raidAdvice": {
-            "link": "/help/raid-advice"
+            "link": "/help/raid-advice",
+            "title": "Consigli Raid",
+            "description": "Scopri quali Pokémon potenziare per battere un boss dei raid"
         },
         "pvpMatrix": {
-            "link": "/help/pvp-matrix-help-guide"
+            "link": "/help/pvp-matrix-help-guide",
+            "title": "Matrice PvP",
+            "description": "Scopri come creare classifiche personalizzate per il PvP"
         }
     },
     "title": "Come usare Pokebattler",
-    "intro": "Benvenuto in Pokebattler.com! Il MIGLIORE e più sofisticato simulatore di palestre di Pokemon GO mai inventato. []. Prova ogni singolo Pokemon per vedere come questi si batteranno contro gli altri pokemon nella palestra. Troverai una relazione dettagliata secondo per secondo di ogni singola battaglia."
+    "intro": "Benvenuto in Pokebattler.com! Il MIGLIORE e più sofisticato simulatore di palestre di Pokemon GO mai inventato. []. Prova ogni singolo Pokemon per vedere come questi si batteranno contro gli altri pokemon nella palestra. Troverai una relazione dettagliata secondo per secondo di ogni singola battaglia.",
+    "outro": "E torna a trovarci per le funzioni in arrivo, come gli accessi per salvare i tuoi migliori lottatori da palestra e altro.",
+    "now-battle": "Ora fai lottare quei Pokémon!",
+    "backlink": "Torna all'aiuto",
+    "pageNotFound": {
+        "title": "Questa pagina non esiste",
+        "text": "Spiacenti, non abbiamo trovato la pagina che cercavi"
+    },
+    "sections": {
+        "battle": {
+            "title": "Lotta",
+            "intro": {
+                "title": "Prepara una lotta",
+                "text": "Il simulatore di lotta di Pokebattler è molto preciso e ti permette di personalizzare il combattimento in molti modi. Le opzioni includono:"
+            },
+            "outro": {
+                "title": "Lotta!",
+                "text": "Vedrai i risultati completi del combattimento. Sentiti libero di chiudere e provare altre combinazioni."
+            },
+            "steps[0]": {
+                "label": "Scrivi nella barra di ricerca",
+                "description": "Scegli gli attaccanti e i difensori da far lottare"
+            },
+            "steps[1]": {
+                "label": "Modalità base",
+                "description": "Inserisci i CP e non preoccuparti delle statistiche nascoste: le ricaveremo noi al meglio."
+            },
+            "steps[2]": {
+                "label": "Modalità avanzata",
+                "description": "Inserisci il livello esatto e le statistiche nascoste del tuo Pokémon per la simulazione più precisa"
+            },
+            "steps[3]": {
+                "label": "Scegli le mosse",
+                "description": "Prova tutte le combinazioni di attacchi veloci e caricati"
+            },
+            "steps[4]": {
+                "label": "Scegli le strategie",
+                "description": "Personalizza il modo in cui i Pokémon attaccano e difendono. Vedi la sezione delle definizioni qui sotto."
+            }
+        },
+        "rankings": {
+            "title": "Classifiche",
+            "intro": {
+                "title": "Personalizza le classifiche",
+                "text": "Le classifiche di Pokebattler sono le più avanzate in circolazione! Nessun altro sito ti permette di cambiare le impostazioni e confrontare tutti i Pokémon con vincoli diversi. Le opzioni di personalizzazione includono:"
+            },
+            "outro": {
+                "title": "Approfondisci!",
+                "text": "Sono mostrate le migliori combinazioni di mosse per ogni Pokémon. Cliccando su un Pokémon vedrai informazioni dettagliate su tutte le combinazioni di mosse."
+            },
+            "steps[0]": {
+                "label": "Attaccante/Difensore",
+                "description": "Scegli se stai attaccando o difendendo. Attaccante mostra i risultati contro tutti i possibili difensori. Difensore mostra i risultati contro i 6 migliori attaccanti possibili"
+            },
+            "steps[1]": {
+                "label": "Ordina",
+                "description": "Scegli il tipo di classifica che vuoi (vedi sotto)"
+            },
+            "steps[2]": {
+                "label": "Livello",
+                "description": "Scegli il livello dei Pokémon attaccante e difensore"
+            },
+            "steps[3]": {
+                "label": "Singolo/Gruppo",
+                "description": "Scegli se vedere tutte le combinazioni di mosse o solo la migliore per ogni Pokémon"
+            },
+            "steps[4]": {
+                "label": "Scegli le strategie",
+                "description": "Personalizza secondo le tue preferenze (vedi sotto)."
+            }
+        },
+        "pokedex": {
+            "title": "Pokédex",
+            "intro": {
+                "title": "Personalizza Pokémon",
+                "text": "La pagina del Pokédex è il posto ideale per analizzare a fondo i Pokémon. Le opzioni di personalizzazione includono:"
+            },
+            "outro": {
+                "title": "Analizza",
+                "text": "Cerca qualsiasi Pokémon ti interessi. Scopri quali sono i suoi migliori set di mosse in attacco e in difesa. Scopri quali Pokémon evitare e come batterlo in attacco."
+            },
+            "steps[0]": {
+                "label": "Ordina",
+                "description": "Scegli il tipo di classifica che vuoi (vedi sotto)"
+            },
+            "steps[1]": {
+                "label": "Livello",
+                "description": "Scegli il livello dei Pokémon attaccante e difensore"
+            },
+            "steps[2]": {
+                "label": "Scegli le strategie",
+                "description": "Personalizza secondo le tue preferenze (vedi sotto)."
+            }
+        },
+        "articles": {
+            "title": "Articoli",
+            "text": "La sezione articoli raccoglie i migliori post di ricerca di un gruppo selezionato di autori, oltre ad alcuni articoli su eventi attuali e temi di discussione. Se vuoi che i tuoi articoli siano pubblicati qui, ",
+            "contact-link": "contattaci"
+        }
+    },
+    "definitions": {
+        "title": "Definizioni",
+        "attack": {
+            "title": "Strategie di Attacco"
+        },
+        "dodge": {
+            "title": "Strategie di schivata",
+            "intro": {
+                "text": "Le strategie di schivata servono a perfezionare l'algoritmo della strategia di attacco per dare risultati più realistici. Tengono conto di errori umani, bug e altro."
+            }
+        },
+        "defense": {
+            "title": "Simulazioni di difesa"
+        },
+        "sort": {
+            "title": "Opzioni di ordinamento",
+            "options[0]": {
+                "label": "Complessivo",
+                "description": "Una valutazione che dà un punteggio complessivo a un determinato Pokémon. La valutazione assegna un peso del 50% alla potenza, del 30% al tempo per vincere e del 20% alle pozioni"
+            },
+            "options[1]": {
+                "label": "Potenza",
+                "description": "Una percentuale che rappresenta quante volte un Pokémon ne manderebbe KO un altro. 250% significa che lo manderebbe KO 2 volte e poi andrebbe KO a metà del 3° tentativo. 75% significa che è andato KO dopo aver tolto solo il 75% dei PS del bersaglio."
+            },
+            "options[2]": {
+                "label": "Tempo per vincere",
+                "description": "Mostra quanto tempo ci vorrebbe perché il Pokémon vinca. Si aggiungono 2 secondi ogni volta che il Pokémon va KO."
+            },
+            "options[3]": {
+                "label": "% vittoria",
+                "description": "Classifica in base alla probabilità percentuale di vincere"
+            },
+            "options[4]": {
+                "label": "DPS",
+                "description": "Classifica in base ai danni al secondo"
+            },
+            "options[5]": {
+                "label": "Pozioni",
+                "description": "Classifica in base al numero di pozioni base necessarie per curare, più 5 per ogni volta che il Pokémon è andato KO e richiederebbe un revitalizzante."
+            }
+        }
+    }
 }

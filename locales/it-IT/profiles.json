@@ -1,12 +1,28 @@
 {
     "search": {
         "meta": {
-            "image": "https://static.pokebattler.com/images/og_home.png"
+            "image": "https://static.pokebattler.com/images/og_home.png",
+            "description": "Guarda il profilo pubblico degli altri utenti di Pokebattler."
+        },
+        "title": "Profili pubblici di Pokebattler",
+        "description": "Trova i tuoi amici! Puoi cercare per nome Allenatore o per ID utente Pokebattler.  Questa funzione ti permette di condividere rapidamente con i tuoi amici il contenuto del tuo Pokebox!",
+        "input": {
+            "title": "Trova il tuo amico",
+            "subtitle": "L'ID utente si trova nell'angolo in alto a destra",
+            "label": "Numero utente Pokebattler o nome Allenatore"
+        },
+        "results": {
+            "empty": "Nessun Allenatore corrisponde a questa ricerca",
+            "title": "{{totalElements}} Allenatori trovati",
+            "subtitle": "Pagina {{currentPage}}/ {{totalPages}}"
         }
     },
     "profile": {
         "meta": {
-            "image": "https://static.pokebattler.com/images/og_home.png"
-        }
+            "image": "https://static.pokebattler.com/images/og_home.png",
+            "description": "Guarda il profilo pubblico dell'utente #{{profileId}}. Scopri quali Pokémon usa {{name}}"
+        },
+        "title": "Profilo pubblico dell'utente #{{profileId}}",
+        "description": "Ora i profili di Pokebattler si possono condividere. Per adesso puoi solo mostrare ai tuoi amici i Pokémon che hai, ma arriverà altro! "
     }
 }

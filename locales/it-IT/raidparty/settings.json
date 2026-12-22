@@ -1,14 +1,15 @@
 {
-    "title": "Settings",
+    "title": "Impostazioni",
     "form": {
-        "playerName": "Trainer Name",
-        "playerLevel": "Level",
-        "playerFaction": "Faction",
+        "playerName": "Nome Allenatore",
+        "playerLevel": "Livello",
+        "playerFaction": "Squadra",
         "autoRaidParty": "Auto Raid Party",
-        "discordUsername": "Discord Username",
-        "language": "Language",
+        "discordUsername": "Nome utente Discord",
+        "language": "Lingua",
         "artStyleWarnings": {
-            "default": ""
+            "default": "",
+            "goldfish": "Grafica stilizzata disponibile per alcuni Pokémon"
         },
         "pushNotificationSettings": "Impostazioni delle notifiche push",
         "friendCode": "Codice Amico",
@@ -16,8 +17,42 @@
         "correctness": "Il nome corretto dell'allenatore e il codice amico sono necessari per un buon coordinamento del Raid",
         "themeWarnings": {
             "light": "",
-            "dark": ""
-        }
+            "dark": "",
+            "system": "Richiede il riavvio dell'app"
+        },
+        "title": "Configurazione raid globali",
+        "subtitle": "Informazioni richieste sul giocatore",
+        "basics": "Base",
+        "includeShadow": "Ombra",
+        "includeLegendary": "Leggendari",
+        "includeMegas": "Mega",
+        "weather": "Meteo",
+        "sort": "Ordina",
+        "karma": "Karma",
+        "coins": "Monete",
+        "numRemoteInvites": "Inviti a distanza",
+        "randomAssistants": "Giocatori aggiuntivi",
+        "maxBattleRole": "Ruolo Lotta Max",
+        "megaPokemon": "La tua Mega",
+        "megaAuto": "Auto (migliore)",
+        "megaLevel": "Livello Mega",
+        "friendLevel": "Amicizia",
+        "theme": "Tema",
+        "themeOptions": {
+            "system": "Predefinito di sistema",
+            "light": "Chiaro",
+            "dark": "Scuro"
+        },
+        "artStyle": "Grafica Pokémon",
+        "artStyleOptions": {
+            "default": "Classica",
+            "goldfish": "CaptGoldfish"
+        },
+        "disclaimerText": "Problemi nel collegamento? Invia ad admin@pokebattler.com i tuoi due ID utente Pokebattler",
+        "raidCounterSettings": "Impostazioni counter raid",
+        "friendCodeHint": "Incolla qui il tuo codice amico. Deve avere 12 cifre, senza spazi",
+        "hostNeedsFriendCode": "Per ospitare servono il nome Allenatore e il codice amico: chi entra ti invia una richiesta di amicizia.",
+        "backToHosting": "Torna a ospitare"
     },
     "autoRaidPartyOptions": {
         "BATTLE_PARTY_POKEBOX": "Pokebox",
@@ -33,19 +68,65 @@
         "success": "Impostazioni utente aggiornate correttamente",
         "errors": {
             "updateSettingGeneral": "C'è stato un errore nell'aggiornamento delle tue impostazioni",
-            "friendCodeLength": "Il codice amico deve essere esattamente di 12 numeri"
-        }
+            "friendCodeLength": "Il codice amico deve essere esattamente di 12 numeri",
+            "themeSaveFailed": "Impossibile salvare la preferenza del tema"
+        },
+        "autoBattleParty": "Passaggio dei counter al tuo Pokebox"
     },
     "notifications": {
         "groups": {
             "raidParty": {
-                "description": "Ti informiamo sui raid a cui sei interessato"
+                "description": "Ti informiamo sui raid a cui sei interessato",
+                "name": "Gruppo raid"
             }
         },
         "liveStatus": {
             "name": "Stato del raid in diretta",
             "description": "Mostra l'avanzamento del tuo gruppo raid sulla schermata di blocco e nella Dynamic Island."
-        }
+        },
+        "channels": {
+            "createParty": {
+                "name": "Creazione gruppo raid",
+                "description": "Creazione di gruppi raid da parte dei tuoi amici."
+            },
+            "updateParty": {
+                "name": "Aggiornamento gruppo raid",
+                "description": "Modifiche alle impostazioni dei tuoi gruppi raid."
+            },
+            "deleteParty": {
+                "name": "Annullamento gruppo raid",
+                "description": "Gruppo raid annullato."
+            },
+            "addUser": {
+                "name": "Utente entrato",
+                "description": "Un utente è entrato  nel tuo gruppo raid."
+            },
+            "removeUser": {
+                "name": "Utente uscito",
+                "description": "Un utente ha lasciato il tuo gruppo raid."
+            },
+            "updateUser": {
+                "name": "Utente aggiornato",
+                "description": "Un utente del tuo gruppo ha aggiornato le sue impostazioni."
+            },
+            "kickedUser": {
+                "name": "Utente espulso",
+                "description": "Un utente è stato espulso dal gruppo."
+            },
+            "raidInvitingNow": {
+                "name": "Inviti raid",
+                "description": "Gli inviti al raid stanno partendo ora"
+            },
+            "raidStartingNow": {
+                "name": "Inizio raid",
+                "description": "Il raid inizia ora"
+            },
+            "raidMarket": {
+                "name": "Domanda e offerta raid",
+                "description": "Boss che cercano host, raid per cui hai chiesto di essere avvisato e altri aggiornamenti sul mercato dei raid."
+            }
+        },
+        "pausedOffline": "In pausa mentre sei Offline nella pagina Raid: riattiva l'interruttore lì per ricevere di nuovo le notifiche raid."
     },
     "simulationSettings": {
         "title": "Impostazioni simulazione",
@@ -154,5 +235,45 @@
             "partySize": "gruppo di {{count}}",
             "soloTechniques": "{{count}} tecniche in solitaria"
         }
+    },
+    "megaLevelOptions": {
+        "1": "Livello 1",
+        "2": "Livello 2",
+        "3": "Livello 3",
+        "4": "Livello 4"
+    },
+    "maxBattleRoleOptions": {
+        "ANY": "Qualsiasi",
+        "DPS": "Attaccante (DPS)",
+        "TANK": "Scudiero",
+        "HEALER": "Curatore"
+    },
+    "adventureEffects": {
+        "title": "Effetti Avventura",
+        "BEHEMOTH_BLADE": {
+            "label": "Taglio Maestoso (Zacian Re delle Spade)",
+            "description": "+10% di danni inflitti nei raid, +5% nelle Lotte Max"
+        },
+        "BEHEMOTH_BASH": {
+            "label": "Colpo Maestoso (Zamazenta Re degli Scudi)",
+            "description": "+10% di difesa nei raid, +5% nelle Lotte Max"
+        }
+    },
+    "betaProgram": {
+        "title": "Programma beta",
+        "useBetaServers": "Usa i server beta",
+        "hosts": "Ora stai usando {{api}} e {{auth}}",
+        "warning": "I server beta ricevono per primi le nuove funzioni e possono essere più lenti, sbagliare o essere offline. Torna alla produzione se qualcosa sembra non funzionare.",
+        "restartRequired": "Riavvia l'app per applicare la modifica.",
+        "join": {
+            "title": "Partecipa alla beta dell'app",
+            "description": "Le versioni beta dell'app arrivano giorni o settimane prima della pubblicazione sugli store. È una cosa diversa dall'interruttore dei server qui sopra.",
+            "ios": "iPhone / iPad — TestFlight",
+            "iosInstructions": "Installa l'app gratuita TestFlight di Apple dall'App Store, poi apri l'invito qui sotto, tocca Accetta e poi Installa. TestFlight ti avvisa ogni volta che è pronta una nuova versione beta.",
+            "android": "Android — Google Play",
+            "androidInstructions": "Apri l'invito qui sotto dopo aver effettuato l'accesso a Google Play con l'account che usi per Pokebattler, tocca Diventa tester, poi aggiorna Pokebattler dal Play Store. Da allora Play ti terrà automaticamente sulle versioni beta.",
+            "link": "Apri l'invito"
+        },
+        "unreachable": "Impossibile raggiungere i server beta, quindi questa sessione usa la produzione. Disattiva l'interruttore per restare in produzione."
     }
 }

@@ -4,35 +4,35 @@
   "loading": "Génération de l'analyse de bataille détaillée pour $t(constants:pokemon.{{pokemon}}) en cours. Plus d'un million de simulations sont nécessaires pour générer cette page, mais ça ne prendra pas longtemps.",
   "about": {
     "title": "A propos de cette Analyse de Bataille",
-    "text1": "This analysis for {{pokemon}} is based off simulating combat with level {{attackerLevel}} attackers battling level {{defenderLevel}} defenders. The ranking simulation was run with the {{attackStrategy}} attack strategy using {{dodgeStrategy}} based on the Monte Carlo simulation type. First the best 32 counters and worst 32 matchups were found using the expected strategy comparing each fully evolved pokemon with every possible moveset as both attacker and defender vs. {{pokemon}}. Hundreds of monte carlo simulations were performed against each of the 5 best movesets for those 32 counters/matchups for a total of {{simulationCount}} simulations. The best 30 counters as well as the worst 30 matchups with their best moveset based on {{sort}} were kept and are displayed here.",
-    "text2": "You can click on any of the attackers to see the results for that particular simulation. Sort order can be changed by clicking the sort icon in the top right of each result and selecting the type of sort you prefer",
+    "text1": "Cette analyse de {{pokemon}} repose sur la simulation de combats entre des attaquants de niveau {{attackerLevel}} et des défenseurs de niveau {{defenderLevel}}. La simulation du classement a été exécutée avec la stratégie d'attaque {{attackStrategy}} et {{dodgeStrategy}}, selon le type de simulation Monte Carlo. Les 32 meilleurs contres et les 32 pires duels ont d'abord été trouvés avec la stratégie attendue, en comparant chaque Pokémon entièrement évolué avec chaque combinaison d'attaques possible, en attaquant comme en défenseur, contre {{pokemon}}. Des centaines de simulations Monte Carlo ont été effectuées sur chacune des 5 meilleures combinaisons de ces 32 contres/duels, pour un total de {{simulationCount}} simulations. Les 30 meilleurs contres et les 30 pires duels avec leur meilleure combinaison selon {{sort}} ont été conservés et sont affichés ici.",
+    "text2": "Vous pouvez cliquer sur n'importe quel attaquant pour voir les résultats de cette simulation. L'ordre de tri peut être modifié en cliquant sur l'icône de tri en haut à droite de chaque résultat et en choisissant le type de tri voulu",
     "text3": {
-      "text": "Additional information can be found in the {{link}}",
-      "link": "help section"
+      "text": "Vous trouverez des informations supplémentaires dans la {{link}}",
+      "link": "section d'aide"
     }
   },
   "meta": {
-    "description": "Pokemon Go {{defender}} Pokedex is a customizable guide to what Pokemon counter {{defender}} and what Pokemon {{defender}} has the best attack matchups against.",
+    "description": "Le Pokédex Pokémon Go de {{defender}} est un guide personnalisable des Pokémon qui contrent {{defender}} et de ceux contre qui {{defender}} a les meilleurs duels en attaque.",
     "image": "https://static.pokebattler.com/images/og_gym_pokedex.jpg"
   },
   "bestAttack": {
-    "title": "Best Attack Movesets",
+    "title": "Meilleures attaques en attaque",
     "subtitle": "By $t(common:properties.{{sort}})",
-    "rankingTitle": "Avg Combat Stats Vs. Worst 30 Matchups"
+    "rankingTitle": "Stats moy. de combat contre les 30 pires duels"
   },
   "bestDefense": {
-    "title": "Best Defense Movesets",
+    "title": "Meilleures attaques en défense",
     "subtitle": "By $t(common:properties.{{sort}})",
-    "rankingTitle": "Avg Combat Stats Vs. Top 6 Counters"
+    "rankingTitle": "Stats moy. de combat contre les 6 meilleurs contres"
   },
   "attackMatchups": {
-    "title": "Attack Matchups",
+    "title": "Duels en attaque",
     "subtitle": "By $t(common:properties.{{sort}})",
-    "text": "The following analysis shows the results versus the most difficult {{defenderLevel}} defenders for a level {{attackerLevel}} $t(constants:pokemon.{{pokemon}}). This ranking is relative to how well all attackers do versus the defenders in terms of $t(common:properties.{{sort}}). In short, use $t(constants:pokemon.{{pokemon}}) against the pokemon at the top of this list!"
+    "text": "L'analyse suivante montre les résultats contre les défenseurs {{defenderLevel}} les plus difficiles pour un $t(constants:pokemon.{{pokemon}}) de niveau {{attackerLevel}}. Ce classement est relatif aux performances de tous les attaquants contre les défenseurs en termes de $t(common:properties.{{sort}}). En bref, utilisez $t(constants:pokemon.{{pokemon}}) contre les Pokémon en haut de cette liste !"
   },
   "bestCounters": {
-    "title": "Best Counters",
+    "title": "Meilleurs contres",
     "subtitle": "By $t(common:properties.{{sort}})",
-    "text": "The following analysis shows the level {{attackerLevel}} pokemon that are the strongest attackers in terms of $t(common:properties.{{sort}}) against a level {{defenderLevel}} $t(constants:pokemon.{{pokemon}}). These are the best pokemon to use if $t(constants:pokemon.{{pokemon}}) is defending the gym."
+    "text": "L'analyse suivante montre les Pokémon de niveau {{attackerLevel}} qui sont les attaquants les plus forts en termes de $t(common:properties.{{sort}}) contre un $t(constants:pokemon.{{pokemon}}) de niveau {{defenderLevel}}. Ce sont les meilleurs Pokémon à utiliser si $t(constants:pokemon.{{pokemon}}) défend l'arène."
   }
 }

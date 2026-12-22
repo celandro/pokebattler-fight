@@ -1,51 +1,51 @@
 {
-  "title": "Pokebox",
-  "addPokemon": "Add Pokemon",
+  "title": "Pokébox",
+  "addPokemon": "Ajouter un Pokémon",
   "errors": {
-    "failed": "Couldn't load Pokebox"
+    "failed": "Impossible de charger la Pokébox"
   },
   "add": {
-    "title": "New Pokemon",
-    "failed": "Could not add this pokemon",
-    "full": "Your pokebox is full. Subscribe for more server storage",
-    "autocomplete": "Enter Pokemon Name Or Type"
+    "title": "Nouveau Pokémon",
+    "failed": "Impossible d'ajouter ce Pokémon",
+    "full": "Votre Pokébox est pleine. Abonnez-vous pour plus de stockage sur le serveur",
+    "autocomplete": "Saisissez un nom ou un type de Pokémon"
   },
   "edit": {
-    "title": "Edit Pokemon",
-    "full": "Your pokebox is overflowing. Resubscribe or delete excess Pokemon",
-    "failed": "Sadly editing this pokemon failed"
+    "title": "Modifier le Pokémon",
+    "full": "Votre Pokébox déborde. Réabonnez-vous ou supprimez les Pokémon en trop",
+    "failed": "Désolé, la modification de ce Pokémon a échoué"
   },
   "delete": {
-    "title": "Delete Pokemon",
-    "failed": "Sadly deleting this pokemon failed"
+    "title": "Supprimer le Pokémon",
+    "failed": "Désolé, la suppression de ce Pokémon a échoué"
   },
   "bulkImport": {
-    "title": "Bulk Import Pokemon",
-    "failed": "Sadly bulk importing pokemon failed",
-    "selectAll": "Select All",
-    "clearSelection": "Clear Selection",
-    "importNPokemon": "Import {{count}}/{{total}}",
-    "beginImport": "Begin Import",
-    "paste": "Paste",
+    "title": "Importer des Pokémon en masse",
+    "failed": "Désolé, l'importation en masse des Pokémon a échoué",
+    "selectAll": "Tout sélectionner",
+    "clearSelection": "Effacer la sélection",
+    "importNPokemon": "Importer {{count}}/{{total}}",
+    "beginImport": "Commencer l'importation",
+    "paste": "Coller",
     "errors": {
-      "parse": "Pasted data was not a supported format. Please make sure to include a header row.",
-      "pokemonId": "$t(common:pokemon) is not valid.",
-      "quickMove": "$t(pokeform.quickMove.label) is not valid.",
-      "cinematicMove": "$t(pokeform.cinematicMove.label) is not valid.",
-      "cinematicMove2": "$t(pokeform.cinematicMove2.label) is not valid.",
-      "level": "$t(pokeform.level.label) is not  is not a number between 1 and 41",
-      "individualAttack": "$t(pokeform.individualAttack.label) is not a number between 0 and 15.",
-      "individualDefense": "$t(pokeform.individualDefense.label) is not a number between 0 and 15",
-      "individualStamina": "$t(pokeform.individualStamina.label) is not a number between 0 and 15",
-      "cp": "$t(pokeform.cp.label) is not a number"
+      "parse": "Le format des données collées n'est pas pris en charge. Veillez à inclure une ligne d'en-tête.",
+      "pokemonId": "$t(common:pokemon) non valide.",
+      "quickMove": "$t(pokeform.quickMove.label) non valide.",
+      "cinematicMove": "$t(pokeform.cinematicMove.label) non valide.",
+      "cinematicMove2": "$t(pokeform.cinematicMove2.label) non valide.",
+      "level": "$t(pokeform.level.label) n'est pas un nombre entre 1 et 41",
+      "individualAttack": "$t(pokeform.individualAttack.label) n'est pas un nombre entre 0 et 15.",
+      "individualDefense": "$t(pokeform.individualDefense.label) n'est pas un nombre entre 0 et 15",
+      "individualStamina": "$t(pokeform.individualStamina.label) n'est pas un nombre entre 0 et 15",
+      "cp": "$t(pokeform.cp.label) n'est pas un nombre"
     }
   },
   "bulkDelete": {
-    "title": "Bulk Delete Pokemon",
-    "failed": "Sadly bulk deleting pokemon failed",
-    "selectAll": "Select All",
-    "clearSelection": "Clear Selection",
-    "deleteNPokemon": "Delete {{count}} pokemon"
+    "title": "Supprimer des Pokémon en masse",
+    "failed": "Désolé, la suppression en masse des Pokémon a échoué",
+    "selectAll": "Tout sélectionner",
+    "clearSelection": "Effacer la sélection",
+    "deleteNPokemon": "Supprimer {{count}} Pokémon"
   },
   "pokeform": {
     "cp": {
@@ -53,35 +53,35 @@
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "nickname": {
-      "label": "Nickname",
+      "label": "Surnom",
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "quickMove": {
-      "label": "Quick Move",
+      "label": "Attaque immédiate",
       "placeholder": "$t(common:placeholders.dropdown.required)"
     },
     "cinematicMove": {
-      "label": "Charge Move",
+      "label": "Attaque chargée",
       "placeholder": "$t(common:placeholders.dropdown.required)"
     },
     "cinematicMove2": {
-      "label": "Second Charge Move",
+      "label": "Seconde attaque chargée",
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "individualAttack": {
-      "label": "Attack",
+      "label": "Attaque",
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "individualDefense": {
-      "label": "Defense",
+      "label": "Défense",
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "individualStamina": {
-      "label": "Stamina",
+      "label": "Endurance",
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "level": {
-      "label": "Level",
+      "label": "Niveau",
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "submit": {
@@ -91,17 +91,36 @@
       "label": "$t(common:save)"
     },
     "megaLevel": {
-      "placeholder": "$t(common:placeholders.dropdown.optional)"
+      "placeholder": "$t(common:placeholders.dropdown.optional)",
+      "label": "Niveau Méga"
+    },
+    "megaFormLevel": {
+      "label": "Niveau {{form}}"
     }
   },
   "poketile": {
     "cp": "$t(cp)",
-    "temporary": "Saving to server"
+    "temporary": "Enregistrement sur le serveur"
   },
   "noPokemon": {
-    "title": "No Pokemon Found",
-    "clearFilter": "Clear Search Filter",
-    "description": "Pokebattler Raid Party requires you to add your best Pokemon in order to find the best counters! The more you add, the more accurate the raid party suggestions will be!",
-    "addPokemon": "The fastest way to add Pokemon is by clicking the plus button on the boss counters page. You can also add Pokemon one by one or by using the bulk import functionality."
+    "title": "Aucun Pokémon trouvé",
+    "clearFilter": "Effacer le filtre de recherche",
+    "description": "Pokebattler Raid Party a besoin que vous ajoutiez vos meilleurs Pokémon pour trouver les meilleurs contres ! Plus vous en ajoutez, plus les suggestions de groupe de raid seront précises !",
+    "addPokemon": "Le moyen le plus rapide d'ajouter des Pokémon est de toucher le bouton plus sur la page des contres du boss. Vous pouvez aussi ajouter des Pokémon un par un ou utiliser l'importation en masse."
+  },
+  "verify": {
+    "title": "Vérifier",
+    "helpBody": "Sélectionnez les Pokémon à vérifier, copiez la chaîne de recherche, collez-la dans la recherche de la boîte de Pokémon GO, faites une capture d'écran du résultat, puis importez-la ici. La vérification coûte {{coins}} pièces et dure {{days}} jours ; les nouveaux scans sont gratuits tant qu'elle est active.",
+    "helpBodyVerified": "Votre compte est vérifié. Sélectionnez des Pokémon, copiez la chaîne de recherche, faites une capture d'écran de votre boîte filtrée dans Pokémon GO et importez-la : les nouveaux scans sont gratuits tant que votre vérification est active.",
+    "copySearchString": "Copier la recherche",
+    "searchStringCopied": "Chaîne de recherche copiée : collez-la dans la recherche de la boîte de Pokémon GO, puis faites une capture d'écran.",
+    "numSelected": "{{count}} sélectionnés",
+    "clearSelection": "Effacer",
+    "uploadButton": "Importer la capture et vérifier ({{count}})",
+    "noPermission": "L'accès à la photothèque est nécessaire pour importer votre capture d'écran.",
+    "success": "{{count}} Pokémon vérifiés ! ✓",
+    "noneMatched": "Le serveur n'a reconnu aucun des Pokémon sélectionnés sur cette capture. Effacez les surnoms, assurez-vous que les PC sont visibles et réessayez.",
+    "notEnoughCoins": "Pas assez de pièces pour la vérification.",
+    "failed": "La vérification a échoué. Veuillez réessayer."
   }
 }

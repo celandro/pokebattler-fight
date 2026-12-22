@@ -1,115 +1,132 @@
 {
-  "title": "Settings",
+  "title": "Réglages",
   "form": {
-    "playerName": "Trainer Name",
-    "playerLevel": "Level",
-    "playerFaction": "Faction",
+    "playerName": "Nom de Dresseur",
+    "playerLevel": "Niveau",
+    "playerFaction": "Équipe",
     "autoRaidParty": "Auto Raid Party",
-    "discordUsername": "Discord Username",
-    "language": "Language",
-    "title": "Global Raid Setup",
-    "subtitle": "Required player information",
-    "basics": "Basics",
-    "includeShadow": "Shadow",
-    "includeLegendary": "Legendary",
-    "includeMegas": "Megas",
-    "weather": "Weather",
-    "sort": "Sort",
+    "discordUsername": "Nom d'utilisateur Discord",
+    "language": "Langue",
+    "title": "Configuration des raids publics",
+    "subtitle": "Informations obligatoires du joueur",
+    "basics": "Général",
+    "includeShadow": "Obscurs",
+    "includeLegendary": "Légendaires",
+    "includeMegas": "Méga",
+    "weather": "Météo",
+    "sort": "Tri",
     "karma": "Karma",
-    "coins": "Coins",
-    "numRemoteInvites": "Remote Invites",
-    "randomAssistants": "Additional Players",
-    "friendLevel": "Friendship",
-    "theme": "Theme",
+    "coins": "Pièces",
+    "numRemoteInvites": "Invitations à distance",
+    "randomAssistants": "Joueurs en plus",
+    "friendLevel": "Amitié",
+    "theme": "Thème",
     "themeOptions": {
-      "system": "System Default",
-      "light": "Light",
-      "dark": "Dark"
+      "system": "Par défaut du système",
+      "light": "Clair",
+      "dark": "Sombre"
     },
     "themeWarnings": {
       "light": "",
       "dark": "",
-      "system": "Requires app restart"
+      "system": "Nécessite de redémarrer l'application"
     },
     "artStyleWarnings": {
-      "default": ""
+      "default": "",
+      "goldfish": "Illustrations stylisées disponibles pour certains Pokémon"
     },
-    "disclaimerText": "Having issues linking? Email admin@pokebattler.com both of your Pokebattler user ids",
-    "raidCounterSettings": "Raid Counter Settings",
-    "pushNotificationSettings": "Push Notification Settings",
-    "friendCode": "Friend Code",
-    "discordConnect": "Pokebattler Raid Party Network includes raids that are coordinated using Discord. To join a Discord raid connect your Pokebattler account with a new or existing Discord account.",
-    "correctness": "Correct Trainer Name and Friend Code are required for smooth Raid Party coordination",
-    "friendCodeHint": "Paste your friend code here. It should be 12 digits, no spaces"
+    "disclaimerText": "Un problème pour lier vos comptes ? Envoyez vos deux identifiants d'utilisateur Pokebattler à admin@pokebattler.com",
+    "raidCounterSettings": "Réglages des contres de raid",
+    "pushNotificationSettings": "Réglages des notifications push",
+    "friendCode": "Code ami",
+    "discordConnect": "Le Pokebattler Raid Party Network comprend des raids coordonnés via Discord. Pour rejoindre un raid Discord, connectez votre compte Pokebattler à un compte Discord nouveau ou existant.",
+    "correctness": "Un nom de Dresseur et un code ami corrects sont nécessaires pour une bonne coordination des groupes de raid",
+    "friendCodeHint": "Collez votre code ami ici. Il doit comporter 12 chiffres, sans espaces",
+    "maxBattleRole": "Rôle en Combat Max",
+    "megaPokemon": "Votre Méga",
+    "megaAuto": "Auto (mieux classé)",
+    "megaLevel": "Niveau Méga",
+    "artStyle": "Illustrations Pokémon",
+    "artStyleOptions": {
+      "default": "Classique",
+      "goldfish": "CaptGoldfish"
+    },
+    "hostNeedsFriendCode": "Pour héberger, il faut votre nom de Dresseur et votre code ami : chaque joueur qui rejoint vous envoie une demande d'ami.",
+    "backToHosting": "Revenir à l'hébergement"
   },
   "autoRaidPartyOptions": {
-    "BATTLE_PARTY_POKEBOX": "Pokebox",
-    "BATTLE_PARTY_LEVEL_20": "Level 20",
-    "BATTLE_PARTY_LEVEL_25": "Level 25",
-    "BATTLE_PARTY_LEVEL_30": "Level 30",
-    "BATTLE_PARTY_LEVEL_35": "Level 35",
-    "BATTLE_PARTY_LEVEL_40": "Level 40",
-    "BATTLE_PARTY_LEVEL_45": "Level 45",
-    "BATTLE_PARTY_LEVEL_50": "Level 50"
+    "BATTLE_PARTY_POKEBOX": "Pokébox",
+    "BATTLE_PARTY_LEVEL_20": "Niveau 20",
+    "BATTLE_PARTY_LEVEL_25": "Niveau 25",
+    "BATTLE_PARTY_LEVEL_30": "Niveau 30",
+    "BATTLE_PARTY_LEVEL_35": "Niveau 35",
+    "BATTLE_PARTY_LEVEL_40": "Niveau 40",
+    "BATTLE_PARTY_LEVEL_45": "Niveau 45",
+    "BATTLE_PARTY_LEVEL_50": "Niveau 50"
   },
   "updateSetting": {
-    "success": "User settings updated correctly",
+    "success": "Réglages mis à jour",
     "errors": {
-      "updateSettingGeneral": "There was an error updating your settings",
-      "friendCodeLength": "Friend code must be exactly 12 numbers long",
-      "themeSaveFailed": "Failed to save theme preference"
+      "updateSettingGeneral": "Une erreur est survenue lors de la mise à jour de vos réglages",
+      "friendCodeLength": "Le code ami doit comporter exactement 12 chiffres",
+      "themeSaveFailed": "Impossible d'enregistrer le thème choisi"
     },
-    "autoBattleParty": "Switching counters to your Pokebox"
+    "autoBattleParty": "Passage des contres à votre Pokébox"
   },
   "notifications": {
     "groups": {
       "raidParty": {
-        "name": "Raid party",
-        "description": "Informs you of raids you are interested in"
+        "name": "Groupe de raid",
+        "description": "Vous informe des raids qui vous intéressent"
       }
     },
     "channels": {
       "createParty": {
-        "name": "Create raid party",
-        "description": "Raid party creation by your friends."
+        "name": "Création de groupe de raid",
+        "description": "Création de groupes de raid par vos amis."
       },
       "updateParty": {
-        "name": "Update raid party",
-        "description": "Setting changes for your Raid Parties."
+        "name": "Mise à jour du groupe de raid",
+        "description": "Changements de réglages de vos groupes de raid."
       },
       "deleteParty": {
-        "name": "Cancel raid party",
-        "description": "Raid party cancelled."
+        "name": "Annulation du groupe de raid",
+        "description": "Groupe de raid annulé."
       },
       "addUser": {
-        "name": "User joined party",
-        "description": "User joined  your raid party."
+        "name": "Joueur arrivé dans le groupe",
+        "description": "Un joueur a rejoint votre groupe de raid."
       },
       "removeUser": {
-        "name": "User left party",
-        "description": "User left your raid party."
+        "name": "Joueur parti du groupe",
+        "description": "Un joueur a quitté votre groupe de raid."
       },
       "updateUser": {
-        "name": "User updated party",
-        "description": "User in your party updated their settings."
+        "name": "Joueur mis à jour",
+        "description": "Un joueur de votre groupe a mis à jour ses réglages."
       },
       "kickedUser": {
-        "name": "Kicked User",
-        "description": "User was kicked from party."
+        "name": "Joueur exclu",
+        "description": "Un joueur a été exclu du groupe."
       },
       "raidInvitingNow": {
-        "name": "Raid Inviting",
-        "description": "Raid invites going out now"
+        "name": "Invitations au raid",
+        "description": "Les invitations au raid partent maintenant"
       },
       "raidStartingNow": {
-        "name": "Raid Starting",
-        "description": "Raid starting now"
+        "name": "Début du raid",
+        "description": "Le raid commence maintenant"
+      },
+      "raidMarket": {
+        "name": "Offre et demande de raids",
+        "description": "Boss qui ont besoin d'hôtes, raids pour lesquels vous avez demandé à être prévenu et autres nouvelles du marché des raids."
       }
     },
     "liveStatus": {
       "name": "Statut du raid en direct",
       "description": "Affiche la progression de votre groupe de raid sur l'écran verrouillé et dans la Dynamic Island."
-    }
+    },
+    "pausedOffline": "En pause tant que vous êtes hors ligne sur la page Raid : réactivez l'interrupteur là-bas pour reprendre les notifications de raid."
   },
   "simulationSettings": {
     "title": "Réglages de simulation",
@@ -218,5 +235,45 @@
       "partySize": "groupe de {{count}}",
       "soloTechniques": "{{count}} techniques solo"
     }
+  },
+  "megaLevelOptions": {
+    "1": "Niveau 1",
+    "2": "Niveau 2",
+    "3": "Niveau 3",
+    "4": "Niveau 4"
+  },
+  "maxBattleRoleOptions": {
+    "ANY": "Tous",
+    "DPS": "Attaquant (DPS)",
+    "TANK": "Protecteur",
+    "HEALER": "Soigneur"
+  },
+  "adventureEffects": {
+    "title": "Effets d'aventure",
+    "BEHEMOTH_BLADE": {
+      "label": "Gladius Maximus (Zacian Couronné)",
+      "description": "+10 % de dégâts infligés en raid, +5 % en Combat Max"
+    },
+    "BEHEMOTH_BASH": {
+      "label": "Aegis Maxima (Zamazenta Couronné)",
+      "description": "+10 % de défense en raid, +5 % en Combat Max"
+    }
+  },
+  "betaProgram": {
+    "title": "Programme bêta",
+    "useBetaServers": "Utiliser les serveurs bêta",
+    "hosts": "Utilisation de {{api}} et {{auth}}",
+    "warning": "Les serveurs bêta reçoivent les nouveautés en premier et peuvent être plus lents, erronés ou hors ligne. Revenez en production si quelque chose semble cassé.",
+    "restartRequired": "Redémarrez l'application pour appliquer ce changement.",
+    "join": {
+      "title": "Rejoindre la bêta de l'appli",
+      "description": "Les versions bêta de l'application arrivent des jours ou des semaines avant la sortie sur les stores. Ceci est distinct de l'interrupteur de serveur ci-dessus.",
+      "ios": "iPhone / iPad — TestFlight",
+      "iosInstructions": "Installez l'application gratuite TestFlight d'Apple depuis l'App Store, puis ouvrez l'invitation ci-dessous, touchez Accepter puis Installer. TestFlight vous prévient dès qu'une nouvelle version bêta est prête.",
+      "android": "Android — Google Play",
+      "androidInstructions": "Ouvrez l'invitation ci-dessous en étant connecté à Google Play avec le compte que vous utilisez pour Pokebattler, touchez Devenir testeur, puis mettez Pokebattler à jour depuis le Play Store. Play vous gardera ensuite automatiquement sur les versions bêta.",
+      "link": "Ouvrir l'invitation"
+    },
+    "unreachable": "Impossible de joindre les serveurs bêta, cette session utilise donc la production. Désactivez l'interrupteur pour rester en production."
   }
 }

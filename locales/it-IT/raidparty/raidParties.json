@@ -15,60 +15,480 @@
     },
     "raidPartyCard": {
         "id": "#{{id}}",
-        "globalTime": "{{globalTime}}"
+        "globalTime": "{{globalTime}}",
+        "title": "Gruppo di {{ownerName}}",
+        "createdAt": "Creato alle {{createdAt}}.",
+        "verifiedRaidNote": "✓ Raid verificato: tutti gli Allenatori qui hanno squadre lotta verificate dal server.",
+        "verifiedRaidMegaNote": "✓ Raid verificato: servono squadre verificate e ogni squadra deve includere una Mega o un Archeo."
     },
     "raidPartySummaryCard": {
         "title": "{{defender}}",
         "subtitle": "{{ownerName}}"
     },
     "raidPartyHost": {
-        "hostInfo": "{{name}}"
+        "hostInfo": "{{name}}",
+        "title": "Host del raid",
+        "description": "Invia una richiesta di amicizia a {{name}} in Pokémon GO",
+        "friendInviteSent": "Richiesta inviata",
+        "confirmFriend": "Conferma l'amicizia con {{name}}",
+        "PRIVATE": {
+            "instructions": "Questo è un raid privato. Condividi il tuo gruppo raid con i tuoi amici usando l'icona di condivisione in alto a destra."
+        },
+        "FRIEND": {
+            "instructions": "Le notifiche sono state inviate ai tuoi amici nell'app. Condividi il tuo gruppo raid con altri usando l'icona di condivisione in alto a destra."
+        },
+        "GLOBAL": {
+            "instructions": "Il tuo raid globale è aperto a tutti! Cerca le richieste di amicizia nel gioco. Quando hai abbastanza giocatori, avvia il conto alla rovescia del raid"
+        }
     },
     "raidPartyPlayer": {
         "title": "{{name}}",
         "id": "#{{id}}"
     },
     "share": {
-        "title": "{{name}} #{{id}}"
+        "title": "{{name}} #{{id}}",
+        "message": "Unisciti al gruppo raid $t(raids:tierList.{{tier}}.title) $t(constants:pokemon.{{defender}}) #{{id}}.",
+        "friendMessage": "Unisciti al gruppo raid $t(raids:tierList.{{tier}}.title) $t(constants:pokemon.{{defender}}) #{{id}}.",
+        "error": "Errore nella condivisione del gruppo raid"
     },
     "highMaxPlayers": {
-        "url": "https://youtube.com/shorts/Bn9kwYhm1M0"
+        "url": "https://youtube.com/shorts/Bn9kwYhm1M0",
+        "title": "ATTENZIONE",
+        "description": "Invitare più di 10 giocatori a distanza è piuttosto complicato! Assicurati di sapere come si fa. Il video mostra la tecnica con le vecchie ondate da 5 inviti: oggi funziona esattamente allo stesso modo, solo con 10 inviti per ondata.",
+        "button": "Guarda come invitare una lobby piena!"
     },
     "goCommand": "Go",
     "countdownDone": "Go",
     "raidVotingPopup": {
         "player": {
-            "close": "$t(raidBosses:leaveParty)"
+            "close": "$t(raidBosses:leaveParty)",
+            "title": "Conferma - Lascia il raid",
+            "thankYou": "Grazie per aver fatto raid con Pokebattler Raid Party!",
+            "rate": "Vuoi valutare il gruppo di {{ownerName}}?"
         },
         "host": {
-            "close": "$t(raidBosses:finishParty)"
+            "close": "$t(raidBosses:finishParty)",
+            "title": "Conferma - Termina raid",
+            "thankYou": "Grazie per aver ospitato un raid con Pokebattler Raid Party!",
+            "rate": "Scorri a sinistra o a destra per valutare i membri del gruppo"
         },
         "abandon": {
-            "rate": ""
+            "rate": "",
+            "title": "Conferma - Abbandona raid",
+            "thankYou": "Purtroppo nessuno è entrato nel tuo raid 😔",
+            "close": "Abbandona raid"
         }
     },
     "createRaidForm": {
         "verified": {
             "estimator": {
-                "upTo": "≤{{count}}"
+                "upTo": "≤{{count}}",
+                "any": "Qualsiasi",
+                "relaxed": "Rilassata",
+                "strong": "Forte",
+                "elite": "Élite",
+                "solo": "Solo",
+                "duo": "Duo",
+                "trio": "Trio"
+            },
+            "selectLabel": "Raid verificato",
+            "helpBody": "I Raid verificati ammettono solo Allenatori il cui account e la cui squadra lotta sono stati verificati da un vero screenshot di Pokémon GO, così tutti portano i Pokémon che possiedono davvero. Ospitare costa poche monete; per gli Allenatori verificati entrare è gratis.",
+            "enableLabel": "Richiedi Allenatori verificati",
+            "requireMegaLabel": "Richiedi una Mega o un Archeo in ogni squadra",
+            "hostCost": "Ospitare questo Raid verificato costa {{coins}} monete.",
+            "insufficientCoins": "Ti servono altre {{moreCoins}} monete per ospitare un Raid verificato.",
+            "hostNotVerified": "Anche gli host devono essere verificati. Verifica il tuo Pokebox con uno screenshot per sbloccare i Raid verificati.",
+            "verifyNowCta": "Verifica il mio Pokebox",
+            "estimatorLabel": "Forza della squadra richiesta per entrare",
+            "estimatorHelp": "Soglie più severe ammettono solo squadre lotta più forti; anche tu devi rispettare la tua soglia."
+        },
+        "whoCanJoin": "Chi può partecipare",
+        "title": "Crea gruppo raid",
+        "noRaidsForTier": "Nessun raid disponibile per questo livello",
+        "notInScheduleWarning": "Questo Pokémon non è nel calendario attuale dei raid. Il server potrebbe limitare questo raid ai soli amici.",
+        "karmaWarning": {
+            "title": "Attenzione, priorità bassa",
+            "description": "Ci sono host con priorità più alta. Valuta di partecipare a uno dei loro raid."
+        },
+        "priority": {
+            "header": "Attenzione, priorità bassa",
+            "headerExtreme": "Priorità estremamente bassa",
+            "line1": "Ci sono {{numHigherKarmaParties}} host con priorità più alta della tua.",
+            "line2": "Attenzione! L'aumento di priorità è una funzione beta. Non verranno concessi rimborsi se non accompagnati da una segnalazione dettagliata del bug ad admin@pokebattler.com. Usalo a tuo rischio! La priorità si basa sul tuo karma e può essere aumentata solo con le monete.",
+            "insufficientCoins": "Ti servono altre {{moreCoins}} monete per aumentare la priorità. Ti consigliamo vivamente di partecipare ad altri raid per guadagnare più Karma o di ospitare fuori dalle ore dei raid!",
+            "sortBoostTitle": "Spendi monete per aumentare la priorità",
+            "sortBoostSubTitle": "Con una priorità più alta comparirai più in alto nella lista dei raid disponibili e il tuo raid si riempirà prima.",
+            "placeholder": "Nessun aumento",
+            "option1": "Priorità massima",
+            "option2": "Seconda priorità",
+            "option3": "Terza priorità"
+        },
+        "suggestedParty": {
+            "header": "Raid globale disponibile",
+            "line1": "Valuta di partecipare invece di ospitare"
+        },
+        "superMega": {
+            "helpTitle": "Come battere i raid Super Mega",
+            "helpBody": "I boss Super Mega vanno in Enrage a metà battaglia e alzano degli scudi. Finché gli scudi sono attivi il boss è invulnerabile e può essere danneggiato SOLO dall'attacco caricato di una vera Megaevoluzione (per esempio MegaRayquaza: gli Archeo come ArcheoGroudon e ArcheoKyogre NON contano). Metti una Mega nell'ultimo posto della squadra, così entra automaticamente quando il boss va in Enrage e rompe uno scudo con il suo attacco caricato. Gli Archeo e i Pokémon non Mega infliggono comunque grandi danni, ma non possono rompere gli scudi: per un boss Super Mega misterioso con circa 12 scudi serve una lobby piena di circa 12 o più giocatori, tutti con le Mega.",
+            "megaSlotWarning": {
+                "title": "Metti una Mega nell'ultimo posto",
+                "description": "Solo una vera Megaevoluzione può rompere gli scudi di questo boss. Metti una Mega nell'ultimo posto della squadra: gli Archeo e i Pokémon non Mega non possono rompere gli scudi."
             }
+        },
+        "karmaBoost": {
+            "selectLabel": "Karma Boost",
+            "helpTitle": "Raid Karma Boost",
+            "helpBody": "I raid Karma Boost premiano tutti con Karma extra per il raid: 2x per Super Karma, 5x per Mega Karma. Ospitare costa monete all'host e anche ogni giocatore che entra paga monete, così fai raid solo con Allenatori esperti e motivati. Questi raid compaiono nell'app ma non vengono mai condivisi su Discord o sulla rete bot.",
+            "none": "Nessun Karma Boost",
+            "superTitle": "Super Karma (2x)",
+            "megaTitle": "Mega Karma (5x)",
+            "hostCost": "Ospitare costa {{coins}} monete",
+            "joinCost": "Entrare costa {{coins}} monete per {{multiplier}}x Karma",
+            "confirmJoinTitle": "Raid Karma Boost",
+            "confirmJoin": "Entrare in questo raid Karma Boost {{multiplier}}x costa {{coins}} monete. Guadagnerai {{multiplier}}x Karma per il raid. Continuare?",
+            "insufficientCoins": "Ti servono altre {{moreCoins}} monete per ospitare questo raid Karma Boost. Guadagna monete guardando annunci, completando raid o comprando un pacchetto di monete.",
+            "insufficientCoinsJoin": "Ti servono altre {{moreCoins}} monete per entrare in questo raid Karma Boost.",
+            "getCoins": "Ottieni monete"
+        },
+        "hostParty": "Crea gruppo",
+        "maxRoles": {
+            "title": "Ruoli della lobby",
+            "helpBody": "Le lobby delle Lotte Max ospitano 4 Allenatori. Lascia attivi i ruoli Qualsiasi per far entrare chiunque, oppure riserva posti per Attaccanti, Scudieri e Curatori.",
+            "anyRoles": "Qualsiasi ruolo",
+            "DPS": {
+                "label": "Attaccanti",
+                "description": "Porta i tuoi 3 attaccanti più forti. Infliggi danni e accumula rapidamente energia Max."
+            },
+            "TANK": {
+                "label": "Scudieri",
+                "description": "Porta Pokémon resistenti. Fai prima il Dynamax e usa Difesa Dynamax per proteggere la squadra."
+            },
+            "HEALER": {
+                "label": "Curatori",
+                "description": "Porta Pokémon di supporto con tanti PS, come Blissey. Usa Spirito Dynamax per tenere in vita la squadra."
+            },
+            "slotTotal": "{{total}} di {{max}} Allenatori"
+        },
+        "yourRole": {
+            "title": "Il tuo ruolo",
+            "subtitle": "Scegli il ruolo che avrai in questa lobby. Viene salvato come predefinito per le prossime Lotte Max."
+        },
+        "demand": {
+            "shortageTitle": "⚡ Servono host subito!",
+            "shortageBody": "{{count}} Allenatori aspettano questo boss: il tuo raid si riempirà in fretta e guadagnerai Karma doppio per ospitare durante il picco.",
+            "shortageBodyGeneric": "Ci sono Allenatori che aspettano questo boss: il tuo raid si riempirà in fretta e ospitare durante il picco dà Karma bonus.",
+            "glutBody": "🌊 Ci sono molte lobby aperte per questo boss. Entrare in un raid quasi pieno potrebbe essere più veloce che crearne uno nuovo."
         }
     },
     "chat": {
         "presets": {
-            "GG": "GG! 🎉"
-        }
+            "GG": "GG! 🎉",
+            "READY": "Sono pronto! ✅",
+            "LETS_GO": "Andiamo! 🚀",
+            "WAITING_FOR_INVITE": "Sto ancora aspettando la richiesta di amicizia ⏳",
+            "INVITE_SENT": "Invito inviato ✉️",
+            "FRIEND_REQUEST_SENT": "Richiesta di amicizia inviata 🤝",
+            "ONE_MORE_INVITE_WAVE": "Sta arrivando un'altra ondata di inviti 🌊",
+            "JOINING_NOW": "Entro ora 🏃",
+            "SORRY_HAVE_TO_LEAVE": "Scusate, devo andare 😢",
+            "THANKS": "Grazie! 🙏"
+        },
+        "costHint": "I messaggi predefiniti costano 1 moneta e vengono tradotti nella lingua di ogni Allenatore.",
+        "notEnoughCoins": "Ti servono monete per inviare messaggi in chat. Guadagnale facendo raid o visita il Negozio."
     },
     "provisional": {
-        "on": "On"
+        "on": "On",
+        "estimateUpdating": "Stima, in aggiornamento",
+        "estimateUpdatingDescription": "I counter di alcuni giocatori sono ancora in simulazione. Questa è una stima con le impostazioni predefinite e si aggiorna automaticamente.",
+        "servedTitle": "Stima con le impostazioni predefinite mentre le tue vengono simulate",
+        "setting": "{{label}}: {{served}} (richiesto {{requested}})",
+        "off": "Disattivato",
+        "default": "Predefinito",
+        "fields": {
+            "autoBattleParty": "Squadra",
+            "weatherCondition": "Meteo",
+            "friendLevel": "Amicizia",
+            "strategy": "Strategia",
+            "dodgeStrategy": "Schivata",
+            "sort": "Ordina",
+            "includeLegendary": "Leggendari",
+            "includeShadow": "Ombra",
+            "includeMegas": "Mega",
+            "numParty": "Gruppi",
+            "primalAssistants": "Assistenti Archeo",
+            "adventureEffects": "Effetti Avventura"
+        }
     },
     "noRaidParty": {
-        "linkTo": "RaidBosses"
+        "linkTo": "RaidBosses",
+        "title": "Nessun gruppo raid trovato",
+        "description": "I gruppi raid di Pokebattler sono un modo rapido e facile per sapere se batterai un boss dei raid con i tuoi amici. Puoi creare un gruppo raid toccando il pulsante blu più, oppure dai counter raid toccando un raid e poi Entra in Raid Party",
+        "link": "Raid attuali"
     },
     "noFriendRaidParty": {
-        "linkTo": "Friends"
+        "linkTo": "Friends",
+        "title": "Nessun gruppo raid di amici trovato",
+        "description": "Aggiungi i tuoi amici a Pokebattler Raid Party per sapere quando fanno raid ed entrare rapidamente nei loro gruppi. Puoi aggiungere amici dalla Lista amici o dai risultati del gruppo raid.",
+        "link": "Lista amici"
     },
     "noGlobalRaidParty": {
-        "linkTo": "RaidBosses"
+        "linkTo": "RaidBosses",
+        "title": "Tutti i gruppi raid globali sono al completo",
+        "description": "Al momento non ci sono raid disponibili. Ospitane uno tu, a cui altri possano partecipare dal tuo server Discord o dall'app",
+        "link": "Raid attuali"
+    },
+    "title": "Gruppi raid",
+    "helpModal": {
+        "raidNetwork": {
+            "title": "Pokebattler Raid Network",
+            "subtitle": "Entra nei raid a distanza",
+            "description": "Pokebattler Raid Network è un modo per fare raid con i tuoi amici nell'app Pokebattler, in app di terze parti o su Discord. ",
+            "description2": "Entrare nei raid Discord della Pokebattler Raid Network è facile e veloce! Basta entrare nel raid: verrai aggiunto temporaneamente al server Discord e al raid, e portato nel canale Discord per comunicare con l'host. Dopo un po' di tempo Discord ti rimuoverà automaticamente dal server.  Il tuo posto nel raid viene tenuto per breve tempo, finché non clicchi per unirti temporaneamente al server su Discord ",
+            "description3": "Per usare la rete devi inserire il nome Allenatore e il codice amico. Questi dati vengono condivisi con i bot Discord per permettere il coordinamento dei raid. Per i raid Discord è necessario anche collegare il tuo account Discord.",
+            "description4": "I raid Discord sono ospitati nei bot Pokenav o Nexus e sono controllati dai proprietari dei server. Questi raid globali vengono inviati alla rete dopo un ritardo, così gli utenti del server possono entrare per primi.  Puoi entrare quando il conto alla rovescia arriva a 0 o compare il pulsante ⏩.",
+            "description5": "Gli abbonati Pokebattler hanno al momento un piccolo vantaggio per entrare nei raid. Lo si può ottenere anche spendendo monete. Puoi entrare in anticipo nel raid cliccando sul pulsante ⏩.",
+            "joinDescription": "I raid con chat sono supportati tramite le integrazioni con i bot Discord e possono essere ospitati in qualsiasi server Discord con Nexus o PokeNav configurato per la Raid Network.",
+            "joinButton": "Entra nel Discord Pokebattler Raid Party",
+            "beConsiderate": "Rispetta i server a cui ti unisci e comportati al meglio! I giocatori offensivi, chi crea disordine e chi non si coordina con il raid verrà bandito in modo permanente dalla rete raid."
+        },
+        "raidPlayer": {
+            "title": "Raid dell'app Pokebattler Raid Party",
+            "subtitle": "Partecipare a un raid",
+            "description": "Nella Pokebattler Raid Network puoi partecipare a due tipi di raid",
+            "description2": "I raid Pokebattler sono ospitati in questa app e offrono un percorso raid guidato. I raid Discord sono ospitati nelle community Discord partner e supportano la chat.",
+            "appRaid": "Raid Pokebattler",
+            "appRaid1": "Quando entri in un raid Pokebattler, ci sono pochi semplici passaggi da seguire",
+            "appRaid1Step1": "Scegli se sei in presenza o a distanza.",
+            "appRaid1Step2": "Se sei a distanza, il codice amico dell'host viene copiato automaticamente. Apri Pokémon GO, aggiungi un amico e incolla il codice",
+            "appRaid1Step3": "Torna all'app Pokebattler Raid Party e tocca Richiesta inviata",
+            "appRaid2": "Ora puoi fare il raid! Quando l'host avvia il raid, riceverai una notifica push e comparirà un conto alla rovescia",
+            "discordRaid": "Raid Discord",
+            "discordRaid1": "Pokebattler Raid Network supporta sia il bot PokeNav sia il bot Nexus.",
+            "discordRaid2": "Quando entri in un raid Discord, Pokebattler ti porta automaticamente nel canale del raid e ti aggiunge al raid su Discord",
+            "discordRaid3": "Comunica con i membri del raid su Discord!",
+            "discordRaid4": "Per i raid Discord serve l'app Discord installata sul telefono. Le istruzioni per usare i bot si trovano sui loro siti web"
+        },
+        "raidHost": {
+            "title": "Raid dell'app Pokebattler Raid Party",
+            "subtitle": "Ospitare un raid",
+            "description": "Ospitare un raid nell'app Pokebattler è più semplice di quanto pensi! I raid in app sono un percorso guidato pensato per aiutare il raid ad andare a buon fine. Pokebattler dirà a tutti i membri del gruppo cosa fare e ti farà sapere se il gruppo vincerà!",
+            "description2": "Prima scegli il livello di privacy, il livello del raid e il boss, poi tocca Gioca. Il tuo raid sarà subito disponibile per gli amici nell'app. Se hai scelto globale, tutti gli utenti dell'app e i server Discord della rete raid saranno avvisati e potranno entrare dopo qualche secondo",
+            "description3": "Man mano che i giocatori entrano, il tuo codice amico viene condiviso automaticamente con loro, che vengono avvisati di dover inviarti richieste di amicizia in Pokémon GO. Quando gli utenti inviano le richieste vengono segnati come pronti e riceverai una notifica push che ti invita a controllare le richieste di amicizia in Pokémon GO. Accetta le richieste",
+            "description4": "Ultimo passo: torna nell'app Pokebattler Raid Party e, quando sei pronto, tocca GO!",
+            "advanced": "Avanzate",
+            "advanced1": "Ora che conosci le basi, l'hosting include molte altre funzioni per i giocatori che vogliono davvero fare raid con sicurezza",
+            "advanced2": "Abbiamo scelto per te le impostazioni predefinite, ma tocca il pulsante di modifica per configurare il raid come preferisci.",
+            "options": {
+                "weatherCondition": {
+                    "label": "Condizioni meteo",
+                    "description": "Se sono davvero previste meteoriti, lascia il meteo su Estremo. Altrimenti scegli il meteo giusto!"
+                },
+                "quickMove": {
+                    "label": "Attacco Veloce",
+                    "description": "L'attacco veloce del boss. Sinceramente, se lo scegli, probabilmente sbaglierai"
+                },
+                "cinematicMove": {
+                    "label": "Attacco Caricato",
+                    "description": "L'attacco caricato del boss. Se in qualche modo sai che arriverà una mossa di tipo Elettro, puoi sceglierla"
+                },
+                "privacy": {
+                    "label": "Privacy",
+                    "description": "Quando crei un gruppo, puoi scegliere chi può partecipare. A quello globale può partecipare chiunque. A quello per amici possono partecipare i tuoi amici. A quello privato si entra solo con l'ID del gruppo raid"
+                },
+                "maxInvites": {
+                    "label": "Inviti massimi",
+                    "description": "Numero di giocatori che puoi invitare al raid"
+                },
+                "randomAssistants": {
+                    "label": "Giocatori extra",
+                    "description": "Numero di giocatori extra che partecipano al raid senza usare l'app"
+                }
+            }
+        }
+    },
+    "raidPartyRejoinCard": {
+        "title": "Torna al raid in corso",
+        "subtitle": "Puoi partecipare a un solo raid alla volta. Clicca per rientrare e terminare il raid"
+    },
+    "demandChip": {
+        "shortage": "🔥 Molto richiesto",
+        "glut": "🧊 Ben fornito"
+    },
+    "hostingToggle": {
+        "online": "Online",
+        "offline": "Offline",
+        "offlineHint": "Le notifiche di creazione raid sono in pausa mentre sei offline."
+    },
+    "raidPartyKicked": {
+        "title": "Rimosso dal raid",
+        "description": "L'host ti ha rimosso dal raid.",
+        "reasonHeading": "Motivi comuni di rimozione",
+        "reason1": "Non hai inviato una richiesta di amicizia all'host.",
+        "reason2": "Il tuo nome utente e il codice amico non corrispondono esattamente a quelli in Pokémon GO.",
+        "reason3": "L'host pensa che il raid non avrà successo. Alcuni boss sono estremamente difficili e non si possono battere con giocatori di livello basso, che spesso non usano counter ad alto danno.",
+        "pokebox": "Aggiungi i tuoi Pokémon al Pokebox per mostrare all'host che usi i counter giusti"
+    },
+    "raidPartyUserStatus": {
+        "NONE": {
+            "hostDescription": "Scegli se sei in presenza o a distanza"
+        },
+        "READY": {
+            "hostDescription": "Cerca {{name}} intorno a te!"
+        },
+        "INTERESTED": {
+            "hostDescription": "Scegli se sei in presenza o a distanza"
+        },
+        "REMOTE": {
+            "hostDescription": "Invia una richiesta di amicizia a {{name}} in Pokémon GO"
+        },
+        "REMOTE_READY": {
+            "hostDescription": "Aspetta l'invito al raid da {{name}} in Pokémon GO"
+        },
+        "DONE": {
+            "hostDescription": "Hai lasciato il gruppo"
+        }
+    },
+    "raidPartyActions": {
+        "errors": {
+            "createRaidPartyGeneral": "Impossibile creare il gruppo raid per {{raidPartyPokemon}}",
+            "updateRaidPartyGeneral": "Impossibile aggiornare il gruppo raid per {{raidPartyPokemon}}",
+            "fetchRaidPartyGeneral": "Gruppo raid {{raidPartyId}} non trovato",
+            "getRaidResultsGeneral": "Impossibile recuperare i risultati raid del gruppo {{raidPartyId}}",
+            "removeUserFromRaidPartyGeneral": "Impossibile uscire dal gruppo #{{raidPartyId}}",
+            "addUserToRaidPartyGeneral": "Impossibile entrare nel gruppo #{{raidPartyId}}",
+            "getUserRaidPartiesGeneral": "Impossibile recuperare i gruppi raid",
+            "addUserToRaidPartyGone": "Il gruppo raid #{{raidPartyId}} è terminato",
+            "addUserToRaidPartyFull": "Il gruppo raid #{{raidPartyId}} è ora al completo",
+            "addUserToRaidPartyGlobal": "Il gruppo raid #{{raidPartyId}} non è ancora disponibile, aspetta il conto alla rovescia",
+            "addUserToRaidPartyNotEnoughCoins": "Non hai abbastanza monete per entrare in questo raid Karma Boost. Ottieni altre monete per partecipare.",
+            "addUserToRaidPartyAccountNotVerified": "Questo è un Raid verificato: prima verifica il tuo account con uno screenshot del Pokebox (Pokebox → Verifica).",
+            "addUserToRaidPartyPartyNotVerified": "Questo è un Raid verificato: ogni Pokémon della tua squadra lotta deve essere verificato. Verificali in Pokebox → Verifica.",
+            "addUserToRaidPartyMegaRequired": "Per questo Raid verificato l'host richiede una Mega o un Archeo nella tua squadra lotta.",
+            "addUserToRaidPartyEstimatorTooHigh": "La tua squadra lotta non soddisfa il requisito di forza di questo Raid verificato. Porta attaccanti (verificati) più forti.",
+            "createRaidPartyNotEnoughCoins": "Non hai abbastanza monete per ospitare questo raid Karma Boost. Ottieni altre monete per ospitarlo.",
+            "createRaidPartyPrecondition": "Questo raid non può essere ospitato con queste impostazioni. Aggiorna l'app all'ultima versione e riprova.",
+            "addUserToRaidPartyRoleSlotFull": "Quel ruolo è al completo per questo raid: scegline un altro o Qualsiasi.",
+            "createRaidPartyCompositionConflict": "Questi posti per ruolo non vanno bene per questo raid. Modifica il numero di Attaccanti/Scudieri/Curatori e riprova.",
+            "updateRaidPartyCompositionConflict": "Non puoi rimuovere posti per ruolo già occupati dagli Allenatori. Aggiungi posti o aspetta che escano."
+        }
+    },
+    "globalRaidList": {
+        "title": "Pokebattler Raid Network",
+        "tab": "Globale",
+        "subtitle": "Entra nei raid a distanza da tutto il mondo! Per i raid Discord verrai aggiunto al raid e portato direttamente nel canale Discord per coordinarvi."
+    },
+    "friendRaidList": {
+        "title": "Raid degli amici",
+        "tab": "Amici",
+        "subtitle": "Aggiungi amici nell'app Pokebattler Raid e partecipa qui ai loro raid. Riceverai notifiche push quando i tuoi amici fanno raid, e gli amici reciproci possono entrare nei raid globali prima degli altri"
+    },
+    "selfRaidList": {
+        "title": "I tuoi raid",
+        "tab": "Cronologia",
+        "subtitle": "Qui ci sono i raid che hai ospitato o a cui hai partecipato. Sfogliali per trovare amici da aggiungere nella Pokebattler Raid Network"
+    },
+    "refresh": "Ricarica",
+    "placeholder": "Inserisci un boss personalizzato da simulare",
+    "discord": {
+        "joinServer": "Entra nel server",
+        "privateServer": "Server privato",
+        "joinChat": "Entra in chat",
+        "oneClickJoin": "Entra subito",
+        "joinToServerInfo": "Per questo raid devi entrare da Discord. Entra nel server, segui i messaggi di benvenuto, poi unisciti al raid con le icone del bot",
+        "coordinateInChannel": "Questo raid si coordina su Discord. Comunica nel canale. Problemi? Assicurati che su Discord tu abbia effettuato l'accesso con lo stesso account che hai collegato a questo account Pokebattler."
+    },
+    "startRaidIn": "Avvia il raid tra",
+    "noTimeSpecified": "Orario non specificato",
+    "raidNotStarted": "{{ownerName}} non ha ancora avviato il raid",
+    "countdownTitle": "Ora di inizio del raid",
+    "startingTime": {
+        "default": "Scegli l'ora di inizio",
+        "15": "15 secondi",
+        "30": "30 secondi",
+        "120": "2 minuti",
+        "300": "5 minuti"
+    },
+    "goCommandInstruction": "Toccando GO chiuderai il raid ad altri giocatori e avviserai tutti che il raid sta iniziando! Assicurati di aver accettato tutte le richieste di amicizia. Una volta toccato GO non puoi tornare indietro!",
+    "raidStarting": "Il raid sta iniziando, entra nel gioco!",
+    "raidStartingOwner": "Avvia subito il raid in Pokémon GO!",
+    "raidComplete": "Questo raid è terminato. Grazie per aver fatto raid con Pokebattler Raid Party!",
+    "raidPartyList": {
+        "unavailable": "Gruppi raid non disponibili",
+        "available": "Gruppi raid disponibili",
+        "recent": "Gruppi raid recenti"
+    },
+    "clipboard": {
+        "copyAttackers": "Copia attaccanti",
+        "friendCodeCopied": "Codice amico di {{ownerName}} copiato! Incollalo nel gioco per inviare la richiesta di amicizia all'host!",
+        "attackersCopied": "Attaccanti consigliati copiati! Incollali nella ricerca della squadra lotta nel gioco!",
+        "partyTrainersCopied": "Nomi degli Allenatori copiati e pronti per il raid! Incolla il testo nel gioco e invitali al tuo raid!"
+    },
+    "kickUserPreviewPopup": {
+        "title": "Espelli giocatore",
+        "questionMessage": "Vuoi espellere",
+        "rateMessage": "Valutazione (facoltativa)"
+    },
+    "coins": {
+        "spendCard": {
+            "title": "Guadagna monete o abbonati per entrare in anticipo nei raid.",
+            "button": "Entra prima ⏩"
+        },
+        "upgradePopup": {
+            "title": "Upgrade con le monete!",
+            "cardSubtitle": "Spendi monete per passare a un livello di abbonamento superiore",
+            "nonUpgradeRole": {
+                "title": "Grazie per esserti abbonato!",
+                "topText": "Grazie per aver scelto il livello massimo di avanzamento rapido!",
+                "bottomText": "Apprezziamo moltissimo il tuo sostegno"
+            },
+            "disabled": {
+                "message": "Non hai abbastanza monete per passare a questo livello"
+            },
+            "allowed": {
+                "message": "Dopo l'upgrade potrai entrare in anticipo nei raid: tocca per entrare quando compare ⏩!",
+                "upgrade": "Upgrade",
+                "noteText": "Ogni raid in cui entri in anticipo ha un costo. Per i raid falliti le monete vengono rimborsate automaticamente dopo 24 ore."
+            },
+            "subtitle": "Modi attuali per ottenere monete:",
+            "rewards1": "• +1 moneta per una valutazione 👍 o 👎",
+            "rewards2": "• +5 monete se ricevi un 👍",
+            "maximumGain": "Guadagno massimo per raid: 30 per gli host e 6 per gli ospiti",
+            "noteText": "Non perdi monete se ricevi un 👎, ma perdi Karma. Il Karma è visibile agli altri utenti e rende il mondo un posto migliore",
+            "surgeNote": "⚡ Prezzo maggiorato: questo boss è molto richiesto, quindi ora entrare in anticipo costa più delle solite {{base}} monete. I raid annullati vengono rimborsati automaticamente."
+        }
+    },
+    "hostForm": {
+        "noRaidsForTier": "Al momento in Pokémon GO non ci sono raid {{tier}} disponibili."
+    },
+    "filterRaidForm": {
+        "title": "Filtra gruppi raid",
+        "apply": "Applica",
+        "tier": "Livello raid",
+        "allTiers": "Tutti i livelli",
+        "openRole": "Posto ruolo libero",
+        "anyRole": "Qualsiasi ruolo"
+    },
+    "notifications": {
+        "banner": "Attiva le notifiche push per coordinare i raid con il tuo gruppo in tempo reale.",
+        "enable": "Attiva"
+    },
+    "joinMaxRole": {
+        "title": "Scegli il tuo ruolo",
+        "subtitle": "L'host può riservare posti nella lobby per ogni ruolo. Scegli il ruolo che avrai, oppure Qualsiasi per coprire ciò che serve.",
+        "join": "Entra nel raid",
+        "DPS": {
+            "description": "Porta i tuoi 3 attaccanti più forti. Infliggi danni e accumula rapidamente energia Max."
+        },
+        "TANK": {
+            "description": "Porta Pokémon resistenti. Fai prima il Dynamax e usa Difesa Dynamax per proteggere la squadra."
+        },
+        "HEALER": {
+            "description": "Porta Pokémon di supporto con tanti PS, come Blissey. Usa Spirito Dynamax per tenere in vita la squadra."
+        }
+    },
+    "wants": {
+        "notifyMe": "🔔 Avvisami quando qualcuno ospita questo boss",
+        "notifyMeSet": "✅ Riceverai un avviso quando questo boss verrà ospitato",
+        "limitReached": "Hai già impostato il numero massimo di notifiche raid."
     }
 }

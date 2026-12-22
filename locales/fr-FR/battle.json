@@ -14,7 +14,7 @@
     "modify": "Modifier",
     "title": "Combats apparentés",
     "parameterTitle": "Changer les paramètres",
-    "switch": "Switch to modify {{type}}"
+    "switch": "Changer pour modifier {{type}}"
   },
   "results": {
     "title": {
@@ -24,7 +24,7 @@
     },
     "description": "Un {{attacker.name}} de niveau {{attacker.level}} avec {{attacker.cp}} PC {{result}} un {{defender.name}} de niveau {{defender.level}} avec {{defender.cp}} PC dans cette simulation de combat. Le {{attacker.name}} attaquant utilise {{attacker.quickMove}} comme attaque immédiate et {{attacker.specialMove}} comme attaque chargée. Le {{defender.name}} défenseur utilise {{defender.quickMove}} comme attaque immédiate et {{defender.specialMove}} comme attaque chargée. La simulation du combat a été réalisée avec la stratégie d'attaque {{strategies.attack}} utilisant {{strategies.dodge}} basé sur une simulation de type {{strategies.defense}} par temps {{weatherCondition}}. $t(common:simulation, {'count': {{numSims}}}) ont été réalisée pour obtenir ce résultat.",
     "help": {
-      "text": "Vous pouvez trouver plus d'informations sur la manière dont ces simulations sont calculées en visitant la {{helpLink}}. Les sources des recherches sur les combats dans Pokémon GO peuvent être trouvées sur la {{aboutLink}}. Pokebattler est un projet Open Source, n'hésitez pas à signaler les bugs ou problèmes sur la page {{repoLink}}.",
+      "text": "Pour en savoir plus sur le calcul de ces simulations, consultez {{helpLink}}. Les références des recherches sur le combat dans Pokémon Go se trouvent dans {{aboutLink}}.",
       "links": {
         "repo": "Page du Projet"
       }
@@ -36,119 +36,272 @@
     "logTitle": "Journal du Combat",
     "about": "A propos de ce combat",
     "gym": {
-      "title": "{{attacker.name}} vs. {{defender.name}} Battle Simulation",
+      "title": "Simulation de combat : {{attacker.name}} contre {{defender.name}}",
       "meta": {
-        "description": "Gym battle results for {{attacker.name}} with {{attacker.quickMove}} and {{attacker.specialMove}} vs. {{defender.name}} with {{defender.quickMove}} and {{defender.specialMove}}",
+        "description": "Résultats du combat d'arène pour {{attacker.name}} avec {{attacker.quickMove}} et {{attacker.specialMove}} contre {{defender.name}} avec {{defender.quickMove}} et {{defender.specialMove}}",
         "image": "https://static.pokebattler.com/gym/{{attacker.id}}/{{defender.id}}.png"
       }
     },
     "explore": {
-      "title": "Explore this result",
-      "subtitle": "Click to load your breakdown",
-      "select": "Chart Type",
+      "title": "Explorer ce résultat",
+      "subtitle": "Cliquez pour charger votre détail",
+      "select": "Type de graphique",
       "columns": {
         "attackerId": "Id",
-        "attackerGroup": "Group",
-        "attackerOrder": "Order",
-        "battlePartyUserId": "User",
-        "battlePartyTrainer": "Trainer",
-        "combatTime": "Combat Time",
-        "currentTime": "Current Time",
-        "damageDealt": "Damage Out",
-        "damageReceived": "Damage In",
-        "energy": "Energy",
-        "move": "Move",
-        "moveType": "Move Type",
-        "attacker": "Attacker",
-        "defender": "Defender",
-        "actor": "Actor"
+        "attackerGroup": "Groupe",
+        "attackerOrder": "Ordre",
+        "battlePartyUserId": "Utilisateur",
+        "battlePartyTrainer": "Dresseur",
+        "combatTime": "Temps de combat",
+        "currentTime": "Temps actuel",
+        "damageDealt": "Dégâts infligés",
+        "damageReceived": "Dégâts subis",
+        "energy": "Énergie",
+        "move": "Attaque",
+        "moveType": "Type d'attaque",
+        "attacker": "Attaquant",
+        "defender": "Défenseur",
+        "actor": "Acteur"
       },
       "pivotTypes": {
         "damageByTrainer": {
-          "title": "Damage by Trainer",
-          "description": "Damage output by each trainer is shown here."
+          "title": "Dégâts par Dresseur",
+          "description": "Les dégâts infligés par chaque Dresseur sont affichés ici."
         },
         "damageByPokemon": {
-          "title": "Damage by Pokemon",
-          "description": "Damage output for each of your Pokemon is shown here."
+          "title": "Dégâts par Pokémon",
+          "description": "Les dégâts infligés par chacun de vos Pokémon sont affichés ici."
         },
         "dpsByPokemon": {
-          "title": "DPS by Pokemon",
-          "description": "DPS for each of your Pokemon is shown here."
+          "title": "DPS par Pokémon",
+          "description": "Le DPS de chacun de vos Pokémon est affiché ici."
         },
         "damageByGroup": {
-          "title": "Damage by Group",
-          "description": "Damage output for each Group by Pokemon is shown."
+          "title": "Dégâts par groupe",
+          "description": "Les dégâts infligés par chaque groupe, Pokémon par Pokémon, sont affichés."
         },
         "custom": {
-          "title": "Custom Analysis",
-          "description": "You can perform advanced analysis here! This works best on desktop or in landscape mode."
+          "title": "Analyse personnalisée",
+          "description": "Vous pouvez effectuer des analyses avancées ici ! Cela fonctionne mieux sur ordinateur ou en mode paysage."
         }
       }
     },
     "battleParty": {
-      "title": "{{attacker.name}} vs. {{defender.name}} Raid Simulation",
+      "title": "Simulation de raid : {{attacker.name}} contre {{defender.name}}",
       "meta": {
-        "description": "Raid simulator results for {{attacker.name}} vs. {{defender.name}} with {{defender.quickMove}} and {{defender.specialMove}}",
+        "description": "Résultats du simulateur de raid pour {{attacker.name}} contre {{defender.name}} avec {{defender.quickMove}} et {{defender.specialMove}}",
         "image": "https://static.pokebattler.com/images/og_raid_simulator.jpg"
       },
-      "description": "User {{attacker.userId}} with battle party {{attacker.battlePartyId}} {{result}} a {{defender.tier}} {{defender.name}} with {{defender.cp}} CP in this battle simulation.  The combat simulation was run with the {{strategies.attack}} attack strategy using {{strategies.dodge}} based on the {{strategies.defense}} simulation type with {{weatherCondition}} weather. $t(common:simulation, {'count': {{numSims}}}) performed to generate this battle result."
+      "description": "L'utilisateur {{attacker.userId}} avec l'équipe de combat {{attacker.battlePartyId}} {{result}} un {{defender.name}} {{defender.tier}} de {{defender.cp}} PC dans cette simulation de combat.  La simulation a été exécutée avec la stratégie d'attaque {{strategies.attack}} et {{strategies.dodge}}, selon le type de simulation {{strategies.defense}}, par temps {{weatherCondition}}. $t(common:simulation, {'count': {{numSims}}}) effectuées pour générer ce résultat de combat."
     },
     "pvp": {
-      "title": "{{attacker.name}} vs. {{defender.name}} PvP Simulation",
+      "title": "Simulation JcJ : {{attacker.name}} contre {{defender.name}}",
       "meta": {
-        "description": "PvP simulator results for {{attacker.name}} vs. {{defender.name}}",
+        "description": "Résultats du simulateur JcJ pour {{attacker.name}} contre {{defender.name}}",
         "image": "https://static.pokebattler.com/images/og_pvp_simulator.jpg"
       },
-      "description": "User {{attacker.userId}} with battle party {{attacker.battlePartyId}} {{result}} user {{defender.userId}} with battle party {{defender.battlePartyId}} in this battle simulation.  The combat simulation was run with the {{strategies.attack}} attack strategy using {{strategies.dodge}} versus the {{strategies.defense}} attack strategy using {{strategies.defenseDodge}} with {{weatherCondition}} weather. $t(common:simulation, {'count': {{numSims}}}) performed to generate this battle result.",
-      "descriptionShields": "User {{attacker.userId}} with battle party {{attacker.battlePartyId}} {{result}} user {{defender.userId}} with battle party {{defender.battlePartyId}} in this battle simulation.  The combat simulation was run with the {{strategies.attack}} attack strategy using {{strategies.shield}} versus the {{strategies.defense}} attack strategy using {{strategies.defenseShield}}. $t(common:simulation, {'count': {{numSims}}}) performed to generate this battle result."
+      "description": "L'utilisateur {{attacker.userId}} avec l'équipe de combat {{attacker.battlePartyId}} {{result}} l'utilisateur {{defender.userId}} avec l'équipe de combat {{defender.battlePartyId}} dans cette simulation de combat.  La simulation a été exécutée avec la stratégie d'attaque {{strategies.attack}} et {{strategies.dodge}} contre la stratégie d'attaque {{strategies.defense}} et {{strategies.defenseDodge}}, par temps {{weatherCondition}}. $t(common:simulation, {'count': {{numSims}}}) effectuées pour générer ce résultat de combat.",
+      "descriptionShields": "L'utilisateur {{attacker.userId}} avec l'équipe de combat {{attacker.battlePartyId}} {{result}} l'utilisateur {{defender.userId}} avec l'équipe de combat {{defender.battlePartyId}} dans cette simulation de combat.  La simulation a été exécutée avec la stratégie d'attaque {{strategies.attack}} et {{strategies.shield}} contre la stratégie d'attaque {{strategies.defense}} et {{strategies.defenseShield}}. $t(common:simulation, {'count': {{numSims}}}) effectuées pour générer ce résultat de combat."
     },
     "assistants": {
-      "title": "Extra Trainers Feature",
-      "both": "The results below include {{numExplicit}} additional trainers and {{numRandom}} random level additional battle parties level 30-40.  This is intended to simulate a realistic raid combat outcome with multiple trainers. The win% above shows the chance to win before your battle party faints if you have these additional people helping you. Often rejoining in this scenario will allow you to win. The power, time to win, potions and overall rating are all based on what your own battle party of 6 can do and does not include the other battle parties. This page will eventually show much more information - only the combat log is complete at this time. There is also be a better interface for selecting how many trainers and additional battle parties helping you on the ",
-      "explicit": "The results below include {{numExplicit}} additional trainers.  This is intended to simulate a realistic actual combat scenario.  The win% above shows the chance to win before your battle party faints if you have these additional people helping you. Often rejoining in this scenario will make you win. The power, time to win, potions and overall rating are all based on what your entire battle party of 6 can do. This page will eventually show much more information only the combat log is complete at this time. There is also be a better UI for selecting how many and which battle parties are helping you on the",
-      "random": "The results below include {{numRandom}} random additional battle parties between levels 30-40. This is intended to simulate a realistic raid combat outcome with multiple trainers. The win% above shows the chance to win before your battle party faints if you have these additional people helping you. Often rejoining in this scenario will allow you to win. The power, time to win, potions and overall rating are all based on what your own battle party of 6 can do and does not include the other battle parties. This page will eventually show much more information - only the combat log is complete at this time. ",
-      "link": "raid simulation page.",
+      "title": "Fonction Dresseurs supplémentaires",
+      "both": "Les résultats ci-dessous incluent {{numExplicit}} Dresseurs supplémentaires et {{numRandom}} équipes de combat supplémentaires de niveau aléatoire entre 30 et 40.  L'objectif est de simuler l'issue réaliste d'un raid avec plusieurs Dresseurs. Le % de victoire ci-dessus indique la chance de gagner avant que votre équipe de combat ne soit K.O. si ces personnes vous aident. Souvent, rejoindre à nouveau le raid dans ce scénario vous permettra de gagner. La puissance, le temps pour gagner, les potions et la note globale reposent tous sur ce que votre propre équipe de 6 peut faire et n'incluent pas les autres équipes de combat. Cette page finira par afficher beaucoup plus d'informations ; seul le journal de combat est complet pour l'instant. Il y aura aussi une meilleure interface pour choisir combien de Dresseurs et d'équipes supplémentaires vous aident sur la ",
+      "explicit": "Les résultats ci-dessous incluent {{numExplicit}} Dresseurs supplémentaires.  L'objectif est de simuler un scénario de combat réaliste.  Le % de victoire ci-dessus indique la chance de gagner avant que votre équipe de combat ne soit K.O. si ces personnes vous aident. Souvent, rejoindre à nouveau le raid dans ce scénario vous fera gagner. La puissance, le temps pour gagner, les potions et la note globale reposent tous sur ce que votre équipe de 6 au complet peut faire. Cette page finira par afficher beaucoup plus d'informations ; seul le journal de combat est complet pour l'instant. Il y aura aussi une meilleure interface pour choisir combien et quelles équipes de combat vous aident sur la",
+      "random": "Les résultats ci-dessous incluent {{numRandom}} équipes de combat supplémentaires aléatoires de niveau 30 à 40. L'objectif est de simuler l'issue réaliste d'un raid avec plusieurs Dresseurs. Le % de victoire ci-dessus indique la chance de gagner avant que votre équipe de combat ne soit K.O. si ces personnes vous aident. Souvent, rejoindre à nouveau le raid dans ce scénario vous permettra de gagner. La puissance, le temps pour gagner, les potions et la note globale reposent tous sur ce que votre propre équipe de 6 peut faire et n'incluent pas les autres équipes de combat. Cette page finira par afficher beaucoup plus d'informations ; seul le journal de combat est complet pour l'instant. ",
+      "link": "page de simulation de raid.",
       "name": "Assistant"
     }
   },
   "runAgain": "Exécuter cette simulation à nouveau",
   "meta": {
-    "description": "Pokebattler Gym Simulator gives the World's #1 most accurate results for gym battles including weather bonuses and second by second analysis.",
+    "description": "Le simulateur d'arène Pokebattler offre les résultats les plus précis au monde pour les combats d'arène, avec les bonus météo et une analyse seconde par seconde.",
     "image": "https://static.pokebattler.com/images/og_gym_simulator.jpg"
   },
-  "raidBattlePartyTitle": "Raid Battle Party Simulator",
+  "raidBattlePartyTitle": "Simulateur d'équipe de raid",
   "raid": {
-    "title": "Raid Simulator",
+    "title": "Simulateur de raid",
     "meta": {
-      "description": "Pokebattler Raid Simulator is the World's #1 most accurate. Get results for up to 20 battle parties, friends bonuses and weather bonuses.",
+      "description": "Le simulateur de raid Pokebattler est le plus précis au monde. Obtenez des résultats pour jusqu'à 20 équipes de combat, avec les bonus d'amitié et les bonus météo.",
       "image": "https://static.pokebattler.com/images/og_raid_simulator.jpg"
     }
   },
   "pvp": {
-    "title": "PvP Simulator",
+    "title": "Simulateur JcJ",
     "meta": {
-      "description": "Pokebattler PvP Simulator lets you battle your friends Pokemon to see how comes out on top with the World's #1 Most accurate simulator.",
+      "description": "Le simulateur JcJ de Pokebattler vous permet d'affronter les Pokémon de vos amis pour voir qui l'emporte, avec le simulateur le plus précis au monde.",
       "image": "https://static.pokebattler.com/images/og_pvp_simulator.jpg"
     }
   },
-  "recommended": "Recommended",
-  "runSolo": "Run as solo attempt",
-  "addBattleParty": "Save this battle party",
+  "recommended": "Recommandé",
+  "runSolo": "Lancer en solo",
+  "addBattleParty": "Enregistrer cette équipe de combat",
   "maxSim": {
     "meta": {
-      "image": "https://static.pokebattler.com/images/og_raid_counters.jpg"
+      "image": "https://static.pokebattler.com/images/og_raid_counters.jpg",
+      "description": "Simulez les Combats Max de Pokémon Go avec votre propre équipe de combat, des stats de boss personnalisées, des soigneurs et des protecteurs."
     },
     "slotRole": {
-      "none": "-"
-    }
+      "none": "-",
+      "title": "Rôle"
+    },
+    "title": "Simulateur de Combat Max",
+    "description": "Simulez un Combat Max complet. Choisissez un boss Dynamax ou Gigamax (ou définissez des stats de boss entièrement personnalisées), choisissez votre équipe de combat et consultez le journal de combat complet, avec les soins et les boucliers de la Phase Max. Partagez l'URL de la page de résultats pour partager exactement votre simulation.",
+    "boss": {
+      "title": "Boss Max",
+      "custom": "Stats de boss personnalisées",
+      "customHp": "PV personnalisés du boss",
+      "customCpm": "CPM personnalisé du boss",
+      "customAtkMult": "Multiplicateur d'attaque personnalisé",
+      "customEnergyGainMult": "Multiplicateur de gain d'énergie personnalisé"
+    },
+    "players": "Joueurs",
+    "healers": "Assistants soigneurs",
+    "shielders": "Assistants protecteurs",
+    "maxStrategy": {
+      "title": "Stratégie des Attaques Max",
+      "POWER_ONLY": "Attaque Max uniquement",
+      "HEAL_ONLY": "Esprit Max uniquement",
+      "SHIELD_ONLY": "Garde Max uniquement",
+      "MAX_POWER_NONE": "Aucune Attaque Max"
+    },
+    "picker": {
+      "role": "Rôle de cet emplacement",
+      "sortedBy": "Meilleurs {{role}} contre ce boss d'abord, puis par PC",
+      "sortedByCp": "Triés par PC (classement indisponible)",
+      "loadingRanking": "Chargement du classement... (tri par PC en attendant)",
+      "notDynamax": "Dynamax impossible : interdit en Combat Max",
+      "unavailable": "Indisponible"
+    },
+    "party": {
+      "title": "Votre équipe de combat"
+    },
+    "results": {
+      "description": "Cette simulation de Combat Max contre {{defender.name}} a été calculée avec {{numSims}} simulations de combat complètes par le simulateur Pokebattler, avec les attaques, soins et boucliers de la Phase Max."
+    },
+    "edit": "Modifier la simulation",
+    "error": "La simulation n'a pas pu aboutir. Vérifiez vos réglages et réessayez."
   },
   "soloAttempts": {
     "attempts": {
-      "unknownSpare": "-"
+      "unknownSpare": "-",
+      "seed": "Graine",
+      "result": "Résultat",
+      "margin": "Marge",
+      "deaths": "K.O.",
+      "win": "Victoire",
+      "loss": "Défaite",
+      "spare": "{{seconds}} s restantes",
+      "hpLeft": "{{percent}} de PV restants",
+      "showing": "Affichage des {{shown}} premiers essais sur {{total}}"
+    },
+    "title": "Essais en solo",
+    "description": "Le même combat lancé de nombreuses fois. Chaque essai est un raid à part : le graphique montre à quel point chacun s'est approché de la victoire, et chacun peut être ouvert avec son journal de combat complet.",
+    "attemptsLabel": "Essais",
+    "loading": "Lancement des essais...",
+    "failed": "Impossible de lancer les essais pour le moment. Changez le nombre d'essais ou réessayez.",
+    "clickHint": "Cliquez sur une barre ou une ligne pour ouvrir cet essai comme un combat unique avec son journal complet.",
+    "notSolo": "Les essais en solo sont affichés pour un raid en solo : un seul Dresseur, aucun autre joueur pour aider. Ce combat compte d'autres Dresseurs.",
+    "runSolo": "Lancer ce combat en solo",
+    "headline": {
+      "winRatio": "Chance de gagner en un essai",
+      "withinFive": "Chance de gagner en 5 essais",
+      "winsLosses": "Victoires / défaites",
+      "attempts": "Essais simulés"
+    },
+    "chart": {
+      "axis": "Défaites : PV du boss restants à la fin du temps. Victoires : secondes restantes.",
+      "axisNoSpare": "Défaites : PV du boss restants à la fin du temps. Les victoires forment une seule barre : ce résultat n'indique pas le chrono du raid.",
+      "lossBin": "{{from}}-{{to}} % de PV restants",
+      "winBin": "{{from}}-{{to}} s restantes",
+      "winsAll": "Victoires",
+      "tooltip": "{{attempts}} essais - graines {{seeds}}",
+      "moreSeeds": "{{seeds}} +{{extra}} autres",
+      "empty": "Aucun essai"
+    },
+    "slots": {
+      "slot": "Place",
+      "pokemon": "Pokémon",
+      "damage": "Dégâts totaux",
+      "alive": "Secondes en vie",
+      "chargeMoves": "Attaques chargées",
+      "deaths": "K.O."
     }
   },
   "soloTechniques": {
-    "summaryOn": "{{count}} on"
+    "summaryOn": "{{count}} on",
+    "title": "Techniques avancées de raid en solo",
+    "description": "Techniques manuelles du glossaire des Solo Raid Archive. Cochez celles que vous exécuterez vraiment et le combat est resimulé avec elles ; le lien conserve vos choix pour que vous puissiez le partager. Elles sont toutes désactivées par défaut.",
+    "subscribersOnly": "Les techniques de raid en solo sont réservées aux abonnés. Abonnez-vous pour les activer.",
+    "archiveLink": "Solo Raid Archive",
+    "archiveDescription": "explique chaque technique, avec des extraits en exemple.",
+    "learnMore": "En savoir plus",
+    "clearAll": "Tout désactiver",
+    "summaryOff": "Tout désactivé : la simulation standard",
+    "notSimulated": {
+      "title": "Aussi dans l'archive, pas encore simulées",
+      "description": "Ces techniques ne sont pas encore modélisées par le simulateur, elles ne peuvent donc pas être activées."
+    },
+    "types": {
+      "CATCH_TANK": {
+        "label": "Catch Tank",
+        "description": "Faites entrer un tank pour encaisser une grosse attaque chargée du boss, puis ripostez vite avec une attaque chargée grâce à l'énergie gagnée."
+      },
+      "CLEAN_EXIT": {
+        "label": "Sortie propre",
+        "description": "Quittez et rejoignez le salon pendant l'animation d'une attaque chargée du boss, sans perdre d'énergie ni de temps."
+      },
+      "HOT_SWAP": {
+        "label": "Échange à chaud",
+        "description": "Passez à l'attaquant suivant dès que l'actuel ne peut plus atteindre une autre attaque chargée."
+      },
+      "HOTSWAP_CHAIN": {
+        "label": "Échanges en chaîne",
+        "description": "Enchaînez le catch tank d'un attaquant directement au suivant quand le boss lance des attaques chargées coup sur coup."
+      },
+      "CHARGE_MOVE_BUFFER": {
+        "label": "Tampon d'attaque chargée",
+        "description": "Mettez une attaque chargée en mémoire pendant l'échange pour que l'attaquant qui arrive la lance immédiatement."
+      },
+      "TRAILING_CATCH_TANK": {
+        "label": "Catch tank de fin",
+        "description": "Un 6e Pokémon avec des attaques peu coûteuses, gardé pour encaisser les dernières attaques chargées juste avant de rejoindre."
+      },
+      "DOUBLE_CATCH_TANK": {
+        "label": "Double catch tank",
+        "description": "Un seul catch tank encaisse deux attaques chargées lors de deux échanges, puis lance une grosse attaque chargée."
+      },
+      "SUBSTITUTE": {
+        "label": "Remplaçant",
+        "description": "À partir du 2e cycle, votre attaquant principal est en 2e position pour ne jamais revenir sur une attaque chargée mortelle."
+      },
+      "TICK_PERFECT_CAST": {
+        "label": "Lancement au tick près",
+        "description": "Calez le dernier tap d'attaque immédiate juste avant de lancer, pour que l'attaque chargée évite le délai de prise en compte de l'énergie."
+      },
+      "REJOIN": {
+        "label": "Rejoindre",
+        "description": "Un retour en 6,5 à 7 secondes qui n'utilise que des potions pour revenir vite au combat."
+      },
+      "EXECUTE": {
+        "label": "Exécution",
+        "description": "Achevez le boss avec une attaque chargée à animation courte ou peu coûteuse."
+      },
+      "COMBO_CHARGE_MOVE": {
+        "label": "Attaque chargée en combo",
+        "description": "Lancez une petite attaque chargée quand l'attaque chargée du boss qui arrive ferait déborder votre énergie."
+      },
+      "ADVANCED_REJOIN": {
+        "label": "Retour avancé",
+        "description": "Un retour en 5,5 secondes : glissez vers l'équipe et mettez l'animation en mémoire en touchant le sac de soins en sortant."
+      },
+      "CHARGE_MOVE_DELAY": {
+        "label": "Retarder l'attaque",
+        "description": "Contre les boss à 1 barre, gardez votre attaque chargée pour forcer le boss à utiliser des attaques immédiates."
+      },
+      "DOUBLE_BATTLE_PARTY": {
+        "label": "Double équipe",
+        "description": "Deux équipes de combat identiques : un retour sur deux est environ 40 % plus court."
+      }
+    }
   }
 }

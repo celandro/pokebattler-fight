@@ -3,7 +3,44 @@
         "colImprove": "Δ",
         "colLevel": "Lv",
         "colXl": "XL",
-        "vs": "vs."
+        "vs": "vs.",
+        "analyzeCta": "Analizza i raid attuali",
+        "analyzeHint": "Controlla il tuo Pokebox contro tutti i {{count}} raid attuali.",
+        "analyzing": "Analisi del tuo Pokebox…",
+        "apply": "Applica",
+        "biggestTop6": "Miglioramento maggiore nei primi 6 Pokémon: {{pct}}% di Estimator",
+        "budgetHint": "I consigli vengono ricalcolati con questo budget.",
+        "budgetTitle": "Risorse disponibili per i potenziamenti",
+        "candy": "Caramelle",
+        "colCandy": "Caram.",
+        "colDust": "Polvere",
+        "colEstimator": "Est",
+        "colNow": "ora",
+        "current": "Attuale",
+        "detailError": "Impossibile caricare i consigli di potenziamento per questo Pokémon.",
+        "detailFootnote2": "Tocca una riga per scegliere il livello da raggiungere, poi Applica. Δ = variazione dell'Estimator rispetto ad ora; i costi sono cumulativi.",
+        "detailNone": "Nessun potenziamento disponibile.",
+        "detailTitle": "Consigli di potenziamento",
+        "excludeFuture": "Escludi raid futuri",
+        "filterHint": "Vale per le schede Raid attuali e I miei Pokémon.",
+        "filterTitle": "Filtra raid",
+        "ifMaxed": "se potenziato",
+        "ifPoweredUp": "Se potenziato",
+        "noBox": "Aggiungi Pokémon al tuo Pokebox per ricevere consigli personalizzati.",
+        "noRaids": "Al momento non ci sono raid attuali su cui darti consigli.",
+        "none": "Nessun counter utilizzabile nel tuo Pokebox per questo boss.",
+        "perMonHint": "I tuoi Pokémon classificati in base a quanti raid attuali li vedono tra i migliori counter. Tocca per vedere posizioni e potenziamenti.",
+        "processing": "Elaborazione dei miglioramenti da potenziamento {{done}}/{{total}}…",
+        "progress": "Analisi di {{done}} raid su {{total}}…",
+        "progressImprove": "Calcolo dei miglioramenti da potenziamento {{done}}/{{total}}…",
+        "rankN": "posizione #{{n}}",
+        "stardust": "Polvere di stelle",
+        "tabPerBoss": "Raid attuali",
+        "tabPerMon": "I miei Pokémon",
+        "tabPickBoss": "Analizza",
+        "title": "Consigli raid",
+        "topFor": "Miglior counter in {{n}} raid su {{total}}",
+        "xlCandy": "Caramelle XL"
     },
     "raidParties": "$t(raidParties:title)",
     "multiParty": {
@@ -11,13 +48,112 @@
     },
     "raidPartyCard": {
         "title": "{{defender}}",
-        "id": "$t(raidBosses:joinParty) #{{id}}"
+        "id": "$t(raidBosses:joinParty) #{{id}}",
+        "summary": "{{numReadyPlayers}} giocatori su {{players}} sono pronti. Il gruppo di {{ownerName}} è stato creato alle {{createdAt}}",
+        "emptyPokebox": "Pokebox vuoto, si usano i predefiniti",
+        "egg": "Uovo",
+        "maxComposition": {
+            "DPS": "{{num}} ATT",
+            "TANK": "{{num}} SCU",
+            "HEALER": "{{num}} CURA"
+        }
     },
     "raidPartyPlayer": {
         "title": "{{name}}",
-        "id": "#{{id}}"
+        "id": "#{{id}}",
+        "addFriendCode": "Aggiungi codice amico",
+        "userLevel": "Livello {{level}}"
     },
     "summary": {
-        "tabIcon": "poll"
-    }
+        "tabIcon": "poll",
+        "title": "Simulazione raid {{defender}}",
+        "tab": "Riepilogo",
+        "description": "Questi sono i tuoi 6 migliori counter per sconfiggere il boss raid {{defender}} {{tier}}. Tocca Crea RaidParty o Entra in Raid Party per ricevere aiuto contro questo boss!",
+        "rejoin": "Rientro in {{rejoinSeconds}}s",
+        "settings": {
+            "suggestPokebox": "Quando avrai preso confidenza, modifica le impostazioni per usare il tuo Pokebox, che puoi riempire rapidamente nella scheda alternativa",
+            "BATTLE_PARTY_LEVEL_20": "Uso dei migliori counter di livello 20. È un'ottima impostazione predefinita per iniziare.  $t(raidBosses:counters.settings.suggestPokebox)",
+            "BATTLE_PARTY_LEVEL_25": "Uso dei migliori counter di livello 25.  $t(raidBosses:counters.settings.suggestPokebox)",
+            "BATTLE_PARTY_LEVEL_30": "Uso dei migliori counter di livello 30.  $t(raidBosses:counters.settings.suggestPokebox)",
+            "BATTLE_PARTY_LEVEL_35": "Uso dei migliori counter di livello 35.  $t(raidBosses:counters.settings.suggestPokebox)",
+            "BATTLE_PARTY_LEVEL_40": "Uso dei migliori counter di livello 40.  $t(raidBosses:counters.settings.suggestPokebox)",
+            "BATTLE_PARTY_LEVEL_45": "Uso dei migliori counter di livello 45.  $t(raidBosses:counters.settings.suggestPokebox)",
+            "BATTLE_PARTY_LEVEL_50": "Uso dei migliori counter di livello 50.  $t(raidBosses:counters.settings.suggestPokebox)",
+            "BATTLE_PARTY_POKEBOX": "Uso dei tuoi migliori counter. Non vedi quello che hai? Aggiungi Pokémon al tuo Pokebox, che puoi riempire rapidamente nella scheda Counter"
+        },
+        "emptyPokebox": "I risultati personalizzati compariranno qui dopo che avrai aggiunto Pokémon al tuo Pokebox. Prova ad aggiungere i Pokémon che hai nella 3ª scheda."
+    },
+    "title": "Boss dei raid",
+    "selectWeather": "Scegli il meteo",
+    "countersTitle": "I tuoi counter",
+    "createParty": "Crea gruppo",
+    "loadParty": "Vedi gruppo raid #{{id}}",
+    "joinParty": "Entra nel gruppo",
+    "joinPrivate": "Entra in gruppo privato",
+    "leaveParty": "Esci dal gruppo",
+    "finishParty": "Termina raid",
+    "copyTrainers": "Copia Allenatori",
+    "confirmFriend": "Conferma amico",
+    "viewParty": "Vedi gruppo",
+    "remote": "A distanza",
+    "ready": "In presenza",
+    "remoteReady": "A distanza ✅",
+    "needsFriend": "Richiesta inviata",
+    "customBoss": "Personalizza",
+    "actionButtonsDescription": "Simula il tuo gruppo raid",
+    "quickSettings": {
+        "title": "Impostazioni rapide"
+    },
+    "counters": {
+        "settings": {
+            "suggestPokebox": "Il Pokebox offre consigli raid personalizzati"
+        },
+        "title": "Counter di {{defender}}",
+        "tab": "Counter",
+        "description": "Questi sono i tuoi 6 migliori counter per sconfiggere il boss raid {{defender}} {{tier}}. Aggiungi qui sotto Pokémon alternativi alla tua squadra!"
+    },
+    "roleBadge": {
+        "ATTACK": "Attaccante",
+        "DPS": "Attaccante",
+        "TANK": "Scudiero",
+        "SHIELD": "Scudiero",
+        "HEAL": "Curatore",
+        "HEALER": "Curatore"
+    },
+    "combatants": {
+        "title": "Gruppo raid {{defender}}",
+        "tab": "Gruppo",
+        "description": "Pokebattler ha eseguito 200 simulazioni della lotta raid per ogni counter possibile per scegliere quali Pokémon usare. I primi 6 sono poi stati simulati 200 volte come squadra. Di seguito i dettagli dei lottatori di un risultato tipico."
+    },
+    "joinPartyDialog": {
+        "title": "Entra nel gruppo",
+        "description": "Inserisci l'ID del gruppo del tuo amico per vedere i risultati del gruppo raid",
+        "partyIdPlaceholder": "Gruppo raid Pokebattler #",
+        "join": "Entra",
+        "cancel": "Annulla",
+        "fetch": "Recupera",
+        "errors": {
+            "pokemonMismatch": "Il gruppo raid {{id}} è per {{raidPartyPokemon}}, non per {{pokemon}}.",
+            "notFound": "Gruppo raid #{{id}} non trovato. Controlla il codice del gruppo e riprova."
+        }
+    },
+    "errors": {
+        "failed": "Impossibile ottenere i boss dei raid!",
+        "party": "Impossibile trovare la squadra ottimale",
+        "rankings": "Impossibile recuperare le classifiche attaccanti"
+    },
+    "chips": {
+        "estimator": "Estimator",
+        "power": "Danni del gruppo",
+        "deaths": "KO Pokémon",
+        "tdo": "Danni inflitti",
+        "win": "Prob. di vittoria",
+        "time": "Tempo di lotta"
+    },
+    "breakingNews": {
+        "from": "Dal",
+        "until": "Fino al",
+        "localTime": "Ora locale"
+    },
+    "autocomplete": "Scegli boss raid personalizzato"
 }

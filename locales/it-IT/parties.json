@@ -6,9 +6,39 @@
     },
     "add": {
         "title": "Squadra da battaglia",
-        "description": "Crea la tua squadra da battaglia"
+        "description": "Crea la tua squadra da battaglia",
+        "meta": {
+            "description": "Crea la tua squadra lotta"
+        },
+        "modify": "Aggiungi Pokémon dal tuo Pokebox"
     },
     "select": {
-        "emptyName": "$t(common:battleParty) {{value}}"
+        "emptyName": "$t(common:battleParty) {{value}}",
+        "label": "Scegli la tua $t(common:battleParty)",
+        "noneFound": "Nessuna $t(common:battleParties) trovata per questa lega",
+        "create": "Crea $t(common:battleParty)",
+        "edit": "Modifica",
+        "title": "Scegli una squadra lotta",
+        "open": "Scegli  $t(common:battleParty)",
+        "close": "Seleziona"
+    },
+    "meta": {
+        "description": "Salva la tua squadra lotta di Pokémon GO"
+    },
+    "full": {
+        "title": "Squadra piena",
+        "description": "Hai raggiunto il limite di Pokémon nella squadra per questa lega"
+    },
+    "empty": {
+        "title": "Squadra vuota",
+        "description": "Non hai aggiunto nessun Pokémon del tuo Pokebox a questa squadra"
+    },
+    "edit": {
+        "title": "Modifica squadra lotta",
+        "meta": {
+            "description": "Modifica la tua squadra lotta"
+        },
+        "description": "Aggiorna il nome della tua squadra lotta nella casella di testo qui sotto. Puoi anche cambiare la lega dal menu a tendina. Poi cambia i membri della squadra cliccando sul pulsante 'cambia i membri della squadra lotta'. Infine, modifica le statistiche di ogni Pokémon cliccandoci sopra!",
+        "modify": "Cambia i membri della squadra lotta"
     }
 }

@@ -13,7 +13,15 @@
         "success": {
             "title": "Accesso eseguito con successo",
             "fromApi": "$t(login.success.title)! Per favore aspetta un attimo prima di continuare."
-        }
+        },
+        "connect": "Collega il tuo account",
+        "autoCreate": "Con l'autenticazione verrà creato automaticamente il tuo account Pokebattler ed eseguito l'accesso",
+        "discord": "Accedi con Discord",
+        "device": "Salta",
+        "loginReason": "Accedi per abilitare le funzioni tra dispositivi e piattaforme del tuo account sul sito Pokebattler.com e con app di terze parti come i bot Discord",
+        "emailReason": "Pokebattler usa il tuo indirizzo email solo per il collegamento degli account e per l'assistenza clienti.",
+        "appleUnknownError": "Impossibile completare l'accesso con Apple. Assicurati di aver effettuato l'accesso a iCloud con il tuo ID Apple nelle Impostazioni, poi riprova.",
+        "incomplete": "L'accesso non è stato completato. Tocca il pulsante di accesso e riprova."
     },
     "details": {
         "welcome": "Benvenuto",
@@ -25,21 +33,27 @@
         "meta": {
             "description": "Salva le tue informazioni e i tuoi pokemon di Pokemon Go."
         },
-        "profileButton": "Il tuo profilo"
+        "profileButton": "Il tuo profilo",
+        "discordLink": {
+            "instructions": "Per collegare il tuo account Discord, esci e accedi di nuovo con l'opzione di accesso Discord e l'indirizzo email legato a questo account.",
+            "linkAccounts": "Collega il tuo account Discord a questo account Pokebattler per attivare la Pokebattler Raid Network",
+            "error": "Problemi nel collegamento? Invia ad admin@pokebattler.com i tuoi due ID utente Pokebattler."
+        }
     },
     "logout": {
         "title": "Sconnesso",
         "description": "Ti sei sconnesso con successo. Torna più tardi su qualunque tuo dispositivo e il tuo Pokebox sarà lì ad aspettarti!",
         "back": "Torna indietro per connetterti",
-        "button": "Logout",
+        "button": "Esci",
         "meta": {
             "description": "Ti sei disconnesso con successo da Pokebattler"
-        }
+        },
+        "connectAccount": "Collega account"
     },
     "roles": {
         "title": "Informazioni dell'account",
         "heading": "Benefici correnti",
-        "description": "",
+        "description": "Contribuisci a Pokebattler per avere vantaggi premium, tra cui un Pokebox più grande e un'esperienza senza pubblicità. Pokebattler è possibile solo grazie al generoso sostegno di persone come te, che contribuiscono ai crescenti costi dei server di questo sito.",
         "maxPokemon": "Limite Pokemon",
         "quality": "Qualità della simulazione",
         "thanks": "Ti ringraziamo per supportare Pokebattler! Il tuo contributo è largamente apprezzato.",
@@ -53,9 +67,22 @@
             "ROLE_FANATIC": "Fanatico di Pokebattler",
             "ROLE_CONTEST": "Vincitore di un concorso di Pokebattler",
             "ROLE_PATREON_USER": "Utente Patreon di Pokebattler",
-            "ROLE_SUPPORTER2": "Sostenitore di Pokebattler"
+            "ROLE_SUPPORTER2": "Sostenitore di Pokebattler",
+            "ROLE_BASIC": "Basic",
+            "ROLE_STANDARD": "Standard",
+            "ROLE_BATTLER": "Battler",
+            "ROLE_CHAMPION": "Champion"
         },
-        "maxBattleParties": "Limite Squadre Lotta"
+        "maxBattleParties": "Limite Squadre Lotta",
+        "maxNumParty": "Dimensione max potere di gruppo",
+        "globalRaidHeadStartMs": "Vantaggio iniziale nei raid globali",
+        "matrixMaxPokemon": "Matrice - Max Pokémon",
+        "matrixMaxType": "Matrice - Max tipi",
+        "matrixMetaTypes": "Matrice - Tipi del meta",
+        "hideAds": "Senza pubblicità",
+        "enabled": "Attivato",
+        "disabled": "Disattivato",
+        "rankingByType": "Filtro classifiche per tipo"
     },
     "meta": {
         "description": "Pokebattler archivia i tuoi pokemon di Pokemon GO nel Pokedex per trovare velocemente i counters dei Raid ed altro ancora!"
@@ -63,41 +90,187 @@
     "defaultName": "$t(user:user) #{{userId}}",
     "subscription": {
         "meta": {
-            "image": "https://static.pokebattler.com/images/og_user_subscription.png"
+            "image": "https://static.pokebattler.com/images/og_user_subscription.png",
+            "description": "Pokebattler è gratis per tutti grazie ai generosi abbonamenti di persone come te! Abbonandoti disattivi la pubblicità e sblocchi funzioni potenti per aiutarti a battere quel boss del raid o i tuoi amici nel PvP!"
         },
         "confirmation": {
-            "description": "$t(user:subscription.choosePlan)"
+            "description": "$t(user:subscription.choosePlan)",
+            "button": "Abbonati"
         },
         "plans": {
             "3month": {
-                "shortDiscount": "-{{discount}}%"
+                "shortDiscount": "-{{discount}}%",
+                "title": "3 mesi - ${{intervalCost}}/mese",
+                "subtitle": "Ti verranno addebitati ${{cost}} ogni 3 mesi dopo la prova gratuita di {{trialPeriodDays}} giorni.",
+                "discount": "Risparmi il {{discount}}% - Prova gratuita di {{trialPeriodDays}} giorni",
+                "shortTitle": "3 mesi",
+                "monthlyPrice": "Compra 3 mesi in anticipo a {{currency}}{{intervalCost}} al mese."
             },
             "6month": {
-                "shortDiscount": "-{{discount}}%"
+                "shortDiscount": "-{{discount}}%",
+                "title": "6 mesi - ${{intervalCost}}/mese",
+                "subtitle": "Ti verranno addebitati ${{cost}} ogni 6 mesi dopo la prova gratuita di {{trialPeriodDays}} giorni.",
+                "discount": "Risparmi il {{discount}}% - Prova gratuita di {{trialPeriodDays}} giorni",
+                "shortTitle": "6 mesi",
+                "monthlyPrice": "Compra 6 mesi in anticipo a {{currency}}{{intervalCost}} al mese."
+            },
+            "1month": {
+                "title": "1 mese - ${{intervalCost}}/mese",
+                "subtitle": "Ti verranno addebitati ${{cost}} ogni mese dopo la prova gratuita di {{trialPeriodDays}} giorni.",
+                "discount": "Risparmia scegliendo un piano di più mesi",
+                "shortTitle": "1 mese",
+                "monthlyPrice": "Compra un solo mese. Risparmia scegliendo un piano di più mesi!"
             }
-        }
+        },
+        "title": "Abbonati a Pokebattler",
+        "app": {
+            "description": "Gli abbonamenti Pokebattler sono collegati al tuo account e offrono funzioni avanzate e analisi più dettagliate su tutti i tuoi dispositivi: app, web mobile e computer.",
+            "allDevices": "Funzioni",
+            "desktopOnly": "Funzioni solo per computer",
+            "support": {
+                "description": "Problemi con l'abbonamento?  Gli abbonamenti Pokebattler sono collegati all'account con cui avevi effettuato l'accesso al momento dell'acquisto. Contatta l'assistenza indicando il vecchio e il nuovo ID Pokebattler per unire gli account",
+                "restorePurchases": "Ripristina acquisti",
+                "contactSupport": "Contatta l'assistenza"
+            },
+            "restore": {
+                "begin": "Rielaborazione delle transazioni",
+                "complete": "Rielaborazione completata",
+                "noneFound": "Nessun acquisto precedente con questo ID Apple"
+            },
+            "freeTrial": "L'addebito avverrà al termine del periodo di prova gratuita. Puoi annullare l'abbonamento prima della fine della prova per evitare qualsiasi addebito."
+        },
+        "paymentRequest": "Abbonati con un clic",
+        "paymentRequestDescription": "L'abbonamento con un clic è supportato sulla maggior parte dei dispositivi mobili. In alternativa puoi inserire i tuoi dati qui sotto",
+        "currentProduct": "Vantaggi attuali",
+        "chooseProduct": "Scegli il tuo piano",
+        "choosePlan": "Scegli la durata",
+        "purchase": "Inizia la prova gratuita!",
+        "creditCard": "Inserisci i dati della tua carta di credito",
+        "paymentType": "Metodo di pagamento",
+        "name": "Nome e cognome",
+        "email": "Email",
+        "line1": "Indirizzo, riga 1",
+        "line2": "Indirizzo, riga 2",
+        "city": "Città",
+        "state": "Provincia",
+        "country": "Paese",
+        "idealBank": "Banca iDEAL",
+        "description": "I dati della tua carta di credito sono gestiti in modo sicuro da Stripe e non vengono mai inviati a Pokebattler. Stripe elabora i tuoi abbonamenti e informa Pokebattler dello stato del tuo abbonamento.",
+        "multiMonth": "Risparmia con un piano di più mesi!",
+        "requiresLogin": "Devi accedere per abbonarti",
+        "ibanDescription": "Fornendo il tuo IBAN e confermando questo pagamento, autorizzi Pokebattler.com e Stripe, il nostro fornitore di servizi di pagamento, a inviare istruzioni alla tua banca per addebitare il tuo conto, e la tua banca ad addebitare il tuo conto in conformità con tali istruzioni. Hai diritto a un rimborso da parte della tua banca secondo i termini e le condizioni del tuo contratto con la banca. Il rimborso deve essere richiesto entro 8 settimane dalla data di addebito sul tuo conto.",
+        "notNeccessary": "I campi seguenti di solito non sono obbligatori. Devi compilarli solo se il pagamento viene rifiutato.",
+        "freeTrial": "Prova gratuita di {{trialPeriodDays}} giorni",
+        "paymentTypes": {
+            "creditCard": "Carta di credito",
+            "iban": "IBAN",
+            "ideal": "IDEAL"
+        },
+        "products": {
+            "ROLE_BASIC": {
+                "title": "Piano Basic",
+                "subtitle": "Un abbonamento conveniente di grande valore"
+            },
+            "ROLE_STANDARD": {
+                "title": "Piano Standard",
+                "subtitle": "Livello di abbonamento consigliato per la maggior parte dei giocatori"
+            },
+            "ROLE_BATTLER": {
+                "title": "Piano Battler",
+                "subtitle": "Un livello superiore per i giocatori più analitici"
+            },
+            "ROLE_CHAMPION": {
+                "title": "Piano Champion",
+                "subtitle": "Il miglior livello di abbonamento per i giocatori più accaniti"
+            },
+            "ROLE_USER": {
+                "title": "Non abbonato",
+                "subtitle": "Vantaggi gratuiti per tutti gli utenti"
+            },
+            "ROLE_ADMIN": {
+                "title": "Admin di Pokebattler",
+                "subtitle": "Potresti abbonarti, ma sarebbe un downgrade"
+            },
+            "ROLE_FAN": {
+                "title": "Patreon Fan",
+                "subtitle": "Se ti abboni qui sotto, ricordati di annullare le donazioni su Patreon"
+            },
+            "ROLE_SUPPORTER": {
+                "title": "Patreon Supporter",
+                "subtitle": "Se ti abboni qui sotto, ricordati di annullare le donazioni su Patreon"
+            },
+            "ROLE_PATREON": {
+                "title": "Patreon Patreon",
+                "subtitle": "Se ti abboni qui sotto, ricordati di annullare le donazioni su Patreon"
+            },
+            "ROLE_FANATIC": {
+                "title": "Patreon Fanatic",
+                "subtitle": "Se ti abboni qui sotto, ricordati di annullare le donazioni su Patreon"
+            },
+            "ROLE_CONTEST": {
+                "title": "Vincitore del concorso",
+                "subtitle": "Equivale al piano Champion qui sotto"
+            },
+            "ROLE_PATREON_USER": {
+                "title": "Utente Patreon",
+                "subtitle": "Attenzione: presto il tuo livello tornerà a quello di un non abbonato"
+            },
+            "ROLE_SUPPORTER2": {
+                "title": "Patreon Supporter",
+                "subtitle": "Se ti abboni qui sotto, ricordati di annullare le donazioni su Patreon"
+            }
+        },
+        "upsell": {
+            "rankingByType": "Gli abbonati hanno accesso a funzioni delle classifiche troppo costose da offrire a tutti, tra cui potere di gruppo, classifiche per tipo e potenziamenti Archeo!",
+            "premium": "Funzioni classifica premium"
+        },
+        "transaction": {
+            "start": "Elaborazione dell'abbonamento",
+            "verify": "Upgrade del tuo account in corso",
+            "confirm": "Upgrade dell'account completato",
+            "complete": "Grazie per il tuo sostegno",
+            "restore": "Ripristino dei tuoi abbonamenti. Potrebbe volerci un po'"
+        },
+        "error": {
+            "playLogin": "Impossibile completare la transazione. Accedi a Google Play e riprova",
+            "unknown": "Impossibile completare la transazione! Contatta admin@pokebattler.com",
+            "cancelled": "Abbonamento annullato",
+            "verification": "Impossibile verificare la transazione! Contatta admin@pokebattler.com",
+            "store": "Errore di connessione allo store",
+            "restore": "Impossibile ripristinare le transazioni! Contatta admin@pokebattler.com",
+            "transactionRestore": "Impossibile applicare la transazione. Accedi con l'account originale o contatta admin@pokebattler.com",
+            "differentAccount": "Questo acquisto appartiene a un altro account Pokebattler, quindi non è stato ripristinato."
+        },
+        "pending": "Il pagamento è in sospeso. L'acquisto verrà applicato automaticamente al completamento."
     },
     "userSubscription": {
         "createdAt": {
-            "value": "{{createdAt,shortdate}}"
+            "value": "{{createdAt,shortdate}}",
+            "label": "Creato il"
         },
         "endedAt": {
-            "value": "{{endedAt,shortdate}}"
+            "value": "{{endedAt,shortdate}}",
+            "label": "Terminato il"
         },
         "currentPeriodStart": {
-            "value": "{{currentPeriodStart,shortdate}}"
+            "value": "{{currentPeriodStart,shortdate}}",
+            "label": "Inizio periodo attuale"
         },
         "currentPeriodEnd": {
-            "value": "{{currentPeriodEnd,shortdate}}"
+            "value": "{{currentPeriodEnd,shortdate}}",
+            "label": "Fine periodo attuale"
         },
         "trialStart": {
-            "value": "{{trialStart,shortdate}}"
+            "value": "{{trialStart,shortdate}}",
+            "label": "Inizio prova"
         },
         "trialEnd": {
-            "value": "{{trialEnd,shortdate}}"
+            "value": "{{trialEnd,shortdate}}",
+            "label": "Fine prova"
         },
         "lastUpdate": {
-            "value": "{{lastUpdate,shortdate}}"
+            "value": "{{lastUpdate,shortdate}}",
+            "label": "Ultimo aggiornamento"
         },
         "subscriptionPlatform": {
             "label": "",
@@ -107,56 +280,300 @@
             "ios": {
                 "link": "https://apps.apple.com/account/subscriptions",
                 "icon": "https://static.pokebattler.com/images/pokebattler_raid_party.png",
-                "platformLink": "itms-apps://apps.apple.com/account/subscriptions"
+                "platformLink": "itms-apps://apps.apple.com/account/subscriptions",
+                "title": "Abbonamento App Store",
+                "manageSubscription": "Gestisci questo abbonamento App Store "
             },
             "android": {
                 "platformLink": "https://play.google.com/store/account/subscriptions",
                 "link": "https://play.google.com/store/account/subscriptions",
-                "icon": "https://static.pokebattler.com/images/pokebattler_raid_party.png"
+                "icon": "https://static.pokebattler.com/images/pokebattler_raid_party.png",
+                "title": "Abbonamento Play Store",
+                "manageSubscription": "Gestisci questo abbonamento Play Store"
             },
             "stripe": {
                 "platformLink": "https://www.pokebattler.com/user/subscription",
                 "link": "https://www.pokebattler.com/user/subscription",
-                "icon": "https://static.pokebattler.com/images/pokebattler_raid_party.png"
+                "icon": "https://static.pokebattler.com/images/pokebattler_raid_party.png",
+                "title": "Abbonamento dal sito",
+                "manageSubscription": "Gestisci questo abbonamento Stripe sul sito."
             },
             "patreon": {
                 "platformLink": "https://www.patreon.com/pokebattler",
                 "link": "https://www.patreon.com/pokebattler",
-                "icon": "https://static.pokebattler.com/images/pokebattler_square.png"
+                "icon": "https://static.pokebattler.com/images/pokebattler_square.png",
+                "title": "Abbonamento Patreon",
+                "manageSubscription": "Gestisci questo abbonamento Patreon"
             }
         },
         "statuses": {
             "canceled": {
-                "cancelled": "$t(userSubscription.statuses.canceled.description)"
+                "cancelled": "$t(userSubscription.statuses.canceled.description)",
+                "title": "Iscrizione annullata",
+                "description": "La tua iscrizione a Pokebattler è stata annullata.  L'ultima data della tua iscrizione è stata {{currentPeriodEnd}}."
             },
             "cancelled": {
                 "title": "$t(userSubscription.statuses.canceled.title)",
                 "description": "$t(userSubscription.statuses.canceled.description)",
                 "cancelled": "$t(userSubscription.statuses.canceled.description)"
+            },
+            "trialing": {
+                "title": "Periodo di prova gratuita",
+                "description": "Il tuo abbonamento Pokebattler include un periodo di prova, così puoi annullare senza alcun addebito se il servizio non ti soddisfa.",
+                "cancelled": "Il tuo abbonamento Pokebattler è stato annullato. Perché non ci dai un'altra possibilità?"
+            },
+            "active": {
+                "title": "Iscrizione attiva",
+                "description": "La tua iscrizione a Pokebattler è iniziata.  Il rinnovo è previsto per {{currentPeriodEnd}}",
+                "cancelled": "La tua iscrizione a Pokebattler verrà annullata a partire da {{currentPeriodEnd}}. Goditi l'abbonamento fino ad allora!"
+            },
+            "incomplete": {
+                "title": "Iscrizione incompleta",
+                "description": "Per completare la tua iscrizione a Pokebattler serve un tuo intervento.  Devi confermare l'abbonamento con il tuo fornitore di pagamenti."
+            },
+            "incomplete_expired": {
+                "title": "Iscrizione incompleta",
+                "description": "Per completare la tua iscrizione a Pokebattler serviva un tuo intervento, ma il tempo è scaduto. Dovrai abbonarti di nuovo."
+            },
+            "past_due": {
+                "title": "Iscrizione con pagamento scaduto",
+                "description": "Il pagamento della tua iscrizione a Pokebattler non è andato a buon fine.  Dovrai aggiornare i dati di pagamento e abbonarti di nuovo"
             }
-        }
+        },
+        "planId": "ID piano",
+        "cancel": "Annulla l'abbonamento",
+        "renew": "Rinnova l'abbonamento"
     },
     "sponsor": {
         "sponsored": {
             "pokenav": {
-                "iconUrl": "https://pokenavbot.com/assets/images/logo.png"
+                "iconUrl": "https://pokenavbot.com/assets/images/logo.png",
+                "description": "PokeNav è un bot Discord di Pokémon GO per raid, scambi e altro. Fornisce counter e gruppi raid di Pokebattler ai server Discord",
+                "quote": "Sponsorizzare PokeNav aiuta a sostenerne lo sviluppo e a coprirne i costi continui",
+                "thanks": "Grazie per sponsorizzare PokeNav! Il tuo contributo aiuta a coprirne i costi continui e lo sviluppo.",
+                "name": "IVpips",
+                "app": "Pokenav"
             },
             "clembotdark": {
                 "name": "B!",
-                "iconUrl": "https://cdn.discordapp.com/app-icons/363917328880107522/2f4e04668ff5ef15d309faaec40f9418.png?size=256"
+                "iconUrl": "https://cdn.discordapp.com/app-icons/363917328880107522/2f4e04668ff5ef15d309faaec40f9418.png?size=256",
+                "description": "Clembot Dark è un bot Discord di Pokémon GO per i raid",
+                "quote": "Pokebattler è una risorsa fantastica per trovare tutte le risposte sui raid (personalizzabile per ogni utente). L'integrazione di Pokebattler con Clembot punta a portare tutte queste informazioni anche sui server Discord: non vediamo l'ora!",
+                "thanks": "Grazie mille per sostenere Clembot.",
+                "app": "Clembot Dark"
             },
             "pvpoke": {
-                "iconUrl": "https://pvpoke.com/img/app_192.png"
+                "iconUrl": "https://pvpoke.com/img/app_192.png",
+                "description": "PvPoke è uno strumento open source per simulare, classificare e creare squadre per le lotte PvP (giocatore contro giocatore) di Pokémon GO",
+                "quote": "Sono entusiasta di collaborare con Pokebattler per portarti il meglio delle simulazioni di lotta! Con un abbonamento Pokebattler potrai salvare centinaia dei tuoi Pokémon PvP da analizzare su Pokebattler e PvPoke.com.",
+                "thanks": "Grazie mille per l'abbonamento e per il sostegno a PvPoke! Ci vediamo nell'arena!",
+                "name": "Matt",
+                "app": "PvPoke.com"
             },
             "nexus": {
-                "iconUrl": "https://static.pokebattler.com/images/nexus_logo.png"
+                "iconUrl": "https://static.pokebattler.com/images/nexus_logo.png",
+                "description": "Nexus è un bot Discord per organizzare raid e scambi e ottenere informazioni utili su Pokémon GO",
+                "quote": "Sponsorizzando Nexus aiuti a coprire i costi mentre l'applicazione cresce",
+                "thanks": "Grazie per sponsorizzare Nexus! Permetti al bot di restare attivo",
+                "name": "10Criz",
+                "app": "Nexus"
             },
             "minpoke": {
-                "iconUrl": "https://static.pokebattler.com/images/minpokelogo.png"
+                "iconUrl": "https://static.pokebattler.com/images/minpokelogo.png",
+                "description": "Minpoke è un sito di Pokémon GO che offre un bot Discord per organizzare raid e scambi e ottenere informazioni utili su Pokémon GO",
+                "quote": "Sponsorizzando Minpoke aiuti a coprire i costi mentre l'applicazione cresce",
+                "thanks": "Grazie per sponsorizzare Minpoke! Permetti al sito di restare online",
+                "name": "Minpoke",
+                "app": "Minpoke"
             },
             "leekduck": {
-                "iconUrl": "https://leekduck.com/assets/img/favicon/apple-touch-icon.png"
+                "iconUrl": "https://leekduck.com/assets/img/favicon/apple-touch-icon.png",
+                "description": "LeekDuck.com è il punto di riferimento per i calendari degli eventi di Pokémon GO, gli elenchi dei boss dei raid, le ricerche e i contenuti delle uova",
+                "quote": "Felici di fare squadra con Pokebattler! Il tuo abbonamento aiuta a mantenere le guide agli eventi e gli strumenti di LeekDuck gratuiti per tutti gli Allenatori.",
+                "thanks": "Grazie per sponsorizzare LeekDuck! Con il tuo sostegno le guide agli eventi continueranno ad arrivare.",
+                "name": "LeekDuck",
+                "app": "LeekDuck.com"
             }
+        },
+        "title": "Sostieni {{app}}",
+        "meta": {
+            "description": "Assegna una percentuale della tua iscrizione a Pokebattler a {{app}}"
+        },
+        "description": "Pokebattler ora offre un modo per sponsorizzare alcuni partner selezionati di Pokebattler che forniscono servizi preziosi alla community. Pokebattler spera che prenderai in considerazione di sostenere questi creator per aiutare la community a restare viva e a crescere",
+        "cancel": "Annulla sponsorizzazione",
+        "how": {
+            "title": "Come funziona",
+            "description": "Se scegli di sponsorizzare un creator, riceverà una percentuale del tuo abbonamento al lordo di tasse, commissioni o sconti.  Più alto è il livello del tuo abbonamento, più alta è la percentuale.  All'inizio di ogni mese Pokebattler paga ogni creator in base agli abbonamenti attivi del mese.  Ai creator viene fornito un elenco degli sponsor con una parte delle informazioni del loro profilo pubblico e il livello di abbonamento.",
+            "description2": "Questa sponsorizzazione non ha alcun costo aggiuntivo e  non modifica in alcun modo i termini del tuo abbonamento Pokebattler."
+        },
+        "legal": {
+            "title": "Note legali",
+            "description": "Sponsorizzando una terza parte autorizzi Pokebattler a condividere con essa i dati del profilo pubblico, inclusi ID utente, nome Allenatore e nome Discord, oltre a dati non pubblici relativi a date e livelli di abbonamento. L'indirizzo email e gli ID degli account non vengono condivisi con i creator sponsorizzati. La sponsorizzazione vale solo per gli abbonamenti Stripe, Apple e Google; gli abbonamenti Patreon non sono inclusi."
+        },
+        "button": {
+            "title": "Sponsorizza {{name}}"
+        },
+        "currentSponsored": "Stai sponsorizzando {{name}} ({{app}})",
+        "notSubscribed": "Al momento non sei abbonato a Pokebattler. Dovrai abbonarti per sostenere {{app}}"
+    },
+    "ads": {
+        "watchToEarn": "Guarda un annuncio e guadagna {{coins}} monete",
+        "rewardPending": "Accredito delle monete…",
+        "rewardGranted": "Hai guadagnato {{coins}} monete!",
+        "notReady": "Nessun annuncio ancora pronto. Riprova tra poco.",
+        "failed": "Non è stato possibile mostrare l'annuncio. Riprova più tardi.",
+        "primer": {
+            "title": "Ora Pokebattler ha gli annunci",
+            "body1": "I costi dei server di Pokebattler sono aumentati molto con la crescita della community. Abbiamo aggiunto gli annunci per coprirli e mantenere Pokebattler attivo.",
+            "body2": "Nella schermata successiva, iOS ti chiederà se consentire il tracciamento. Accettando potremo mostrarti annunci più pertinenti, che rendono di più e aiutano a mantenere Pokebattler attivo e gratuito per tutti. Puoi cambiare questa scelta in qualsiasi momento in Impostazioni > Privacy e sicurezza > Tracciamento.",
+            "continue": "Continua"
         }
+    },
+    "coinHistory": {
+        "title": "Cronologia monete",
+        "recent": "Transazioni recenti",
+        "empty": "Ancora nessuna transazione.",
+        "loading": "Caricamento…",
+        "types": {
+            "earnedAds": "Annuncio guardato",
+            "payment": "Monete acquistate",
+            "refund": "Rimborso",
+            "incomingVote": "Voto ricevuto",
+            "outgoingVote": "Voto espresso",
+            "joinEarly": "Ingresso anticipato in un raid",
+            "hostBoost": "Raid potenziato"
+        }
+    },
+    "store": {
+        "coins": {
+            "title": "Compra monete",
+            "description": "Le monete sbloccano l'aumento di priorità per gli host dei raid e altro. Guadagnale gratis ricevendo un pollice in su o guardando un annuncio. Sostieni l'app comprando un pacchetto.  I pacchetti più grandi hanno grandi sconti!",
+            "bonus": "+{{percent}}% di bonus",
+            "save": "Risparmi il {{percent}}%",
+            "unavailable": "I pacchetti di monete non sono disponibili al momento. Riprova più tardi.",
+            "purchaseComplete": "{{coins}} monete aggiunte!",
+            "disclosure": "Le monete sono una valuta virtuale consumabile utilizzabile solo in Pokebattler Raid Party. Non hanno valore monetario, non sono rimborsabili e non possono essere convertite in denaro."
+        }
+    },
+    "link": {
+        "shortTitle": "Collega account",
+        "title": "Collega i tuoi accessi social",
+        "description": "Puoi collegare il tuo account Pokebattler a più metodi di accesso. Quando esegui questa operazione, l'account che stai cercando di collegare verrà unito all'account attuale. Assicurati di aver effettuato l'accesso con l'account che vuoi conservare!",
+        "google": "Collega account Google",
+        "facebook": "Collega account Facebook",
+        "discord": "Collega account Discord",
+        "patreon": "Collega account Patreon",
+        "allLinked": "Wow! Hai collegato tutti i tuoi account. Congratulazioni, sei diventato un Maestro degli account Pokebattler!",
+        "success": {
+            "title": "Account collegato"
+        }
+    },
+    "account": {
+        "title": "Il tuo account",
+        "email": "Email",
+        "noEmail": "Nessuna email registrata",
+        "linkedAccounts": "Account collegati",
+        "linked": "Collegato",
+        "notLinked": "Non collegato",
+        "noneLinked": "Nessun accesso è ancora collegato a questo account. Collegane uno qui sotto per non perdere il tuo Pokebox se cambi dispositivo.",
+        "providers": {
+            "google": "Google",
+            "apple": "Apple",
+            "facebook": "Facebook",
+            "discord": "Discord",
+            "patreon": "Patreon",
+            "device": "Solo questo dispositivo"
+        }
+    },
+    "settings": {
+        "showListImages": "Mostra immagini"
+    },
+    "raidParty": {
+        "title": "Impostazioni Raid Party",
+        "description": "Impostazioni dell'app Pokebattler Raid Party."
+    },
+    "delete": {
+        "title": "Elimina il tuo account Pokebattler",
+        "privacy": "Pokebattler protegge la tua privacy. L'unico dato personale raccolto per il tuo account è il tuo indirizzo email. Usiamo l'indirizzo email solo per l'assistenza e il collegamento degli account, mai per email di spam. ",
+        "description": "Non usi il tuo account e non tornerai più? Puoi eliminarlo dai server di Pokebattler. Questo NON influirà sul tuo vero account Pokémon GO, perché non siamo Niantic",
+        "confirmation": "La rimozione dell'account è permanente e non può essere annullata! Vuoi continuare?",
+        "success": "Il tuo account è stato eliminato. Puoi ricreare un account vuoto accedendo di nuovo.",
+        "back": "Torna a Pokebattler",
+        "button": "Elimina account"
+    },
+    "subscribed": {
+        "title": "Grazie per il tuo sostegno",
+        "meta": {
+            "description": "Pokebattler è gratis per tutti grazie ai generosi abbonamenti di persone come te! Il tuo abbonamento disattiva la pubblicità e sblocca funzioni potenti per aiutarti a battere quel boss del raid o i tuoi amici nel PvP!"
+        },
+        "patreon": "Invitiamo gli abbonati Patreon a passare alle opzioni basate su Stripe qui sotto, per prezzi più bassi e assistenza migliore.  Quando cambi, puoi scrivere ad admin@pokebattler.com per ricevere un coupon applicato al tuo abbonamento. L'importo del coupon dipende dalla parte residua del tuo abbonamento Patreon. Gli utenti di paesi non supportati da Stripe, come Brasile e Messico, e quelli che vogliono pagare con PayPal devono continuare a usare Patreon.",
+        "chooseProduct": "Cambia il tuo abbonamento",
+        "currentSubscription": "Informazioni sull'abbonamento attuale",
+        "choosePlan": "Scegli il tuo piano",
+        "purchase": "Aggiorna la durata",
+        "currentPlan": "Piano attuale",
+        "chargeAmount": "Ti verrà addebitato subito un importo proporzionale di ${{chargeAmount}}. L'importo completo verrà addebitato all'inizio di ogni ciclo di fatturazione.",
+        "duringTrial": {
+            "button": "Cambia abbonamento",
+            "description": "Durante il periodo di prova puoi cambiare liberamente abbonamento"
+        },
+        "upgradeSubscription": {
+            "button": "Upgrade abbonamento",
+            "description": "Fai subito l'upgrade del tuo abbonamento."
+        },
+        "downgradeSubscription": {
+            "button": "Downgrade abbonamento",
+            "description": "Fai il downgrade alla fine dell'abbonamento attuale."
+        },
+        "changeCreditCard": {
+            "title": "Modifica i dati di pagamento",
+            "button": "Aggiorna dati"
+        }
+    },
+    "mcp": {
+        "title": "Accesso MCP per Claude",
+        "subtitle": "Usa le simulazioni di Pokebattler nel tuo Claude",
+        "description": "Gli abbonati possono collegare Claude (Claude Code o Claude Desktop) direttamente al simulatore di lotte di Pokebattler. Chiedi a Claude counter per i raid, simulazioni di lotta, set di mosse e matchup tra tipi, con lo stesso motore di questo sito.",
+        "generateButton": "Genera token MCP",
+        "tokenLabel": "Il tuo token MCP",
+        "commandLabel": "Comando di configurazione per Claude Code",
+        "geminiCommandLabel": "Comando di configurazione per Gemini CLI",
+        "codexConfigLabel": "Configurazione di OpenAI Codex: aggiungi a ~/.codex/config.toml",
+        "expires": "Questo token è valido fino al",
+        "keepSecret": "Trattalo come una password: chiunque abbia questo token può usare il tuo abbonamento. Genera un nuovo token per sostituirlo.",
+        "subscribePrompt": "L'accesso MCP è incluso negli abbonamenti Standard e superiori.",
+        "error": "Impossibile generare un token. Riprova o contatta l'assistenza."
+    },
+    "countryCodes": {
+        "AR": "Argentina",
+        "AU": "Australia",
+        "AT": "Austria",
+        "BE": "Belgio",
+        "BG": "Bulgaria",
+        "CA": "Canada",
+        "DK": "Danimarca",
+        "FI": "Finlandia",
+        "FR": "Francia",
+        "DE": "Germania",
+        "HK": "Hong Kong",
+        "HU": "Ungheria",
+        "IE": "Irlanda",
+        "IT": "Italia",
+        "JP": "Giappone",
+        "LU": "Lussemburgo",
+        "NL": "Paesi Bassi",
+        "NZ": "Nuova Zelanda",
+        "NO": "Norvegia",
+        "PT": "Portogallo",
+        "ES": "Spagna",
+        "SE": "Svezia",
+        "CH": "Svizzera",
+        "GB": "Regno Unito",
+        "US": "Stati Uniti"
+    },
+    "lostAccess": {
+        "title": "Hai perso l'accesso al tuo account, o paghi ma non vedi un abbonamento?",
+        "description": "Se ti sei abbonato in passato ma qui non compare nulla, o non riesci più ad accedere all'email o all'account con cui ti sei abbonato, possiamo trovarlo: scrivici prima di aprire una contestazione con la banca. Includi qualsiasi dato della ricevuta (numero di ricevuta, numero di fattura o le ultime 4 cifre della carta) e troveremo il tuo abbonamento per spostarlo sul tuo account attuale, annullarlo o rimborsarlo. Di solito rispondiamo entro 24 ore.",
+        "emailSubject": "Aiutami a ritrovare il mio account o abbonamento Pokebattler"
     }
 }

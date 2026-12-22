@@ -1814,7 +1814,7 @@
     "MAROWAK_ALOLA_SHADOW_FORM": "$t(constants:pokemon.SHADOW_FORM) $t(constants:pokemon.ALOLA_FORM) $t(constants:pokemon.MAROWAK)",
     "ARCEUS_DRAGON_FORM": "Arceus - Dragon",
     "ARCEUS_POISON_FORM": "Arceus - Poison",
-    "BASCULEGION": "Basculegion",
+    "BASCULEGION": "Paragruel",
     "MEGA_EVO": "Mega",
     "MEGA_X_EVO": "X",
     "MEGA_Y_EVO": "Y",
@@ -2964,8 +2964,8 @@
     "SCALD_BLASTOISE": "$t(constants:moves.SCALD) - $t(constants:pokemon.BLASTOISE)",
     "WATER_GUN_FAST_BLASTOISE": "$t(constants:moves.WATER_GUN_FAST) - $t(constants:pokemon.BLASTOISE)",
     "PARTY_POWER": "Party Power",
-    "MAX_BEHEMOTH_BLADE": "Behemoth Blade",
-    "MAX_BEHEMOTH_BASH": "Behemoth Bash",
+    "MAX_BEHEMOTH_BLADE": "Gladius Maximus",
+    "MAX_BEHEMOTH_BASH": "Aegis Maxima",
     "MAX_SHIELD": "Shield",
     "MAX_HEAL": "Heal",
     "VN_BM_001": "$t(constants:moves.MAX_FLARE) 1",
@@ -3097,7 +3097,7 @@
     "GMAX_FIREBALL3": "$t(constants:moves.GMAX_FIREBALL) MAX",
     "GMAX_HYDROSNIPE3": "$t(constants:moves.GMAX_HYDROSNIPE) MAX",
     "GMAX_ONE_BLOW3": "$t(constants:moves.GMAX_ONE_BLOW) MAX",
-    "AURA_WHEEL_MOVE": "Aura Wheel",
+    "AURA_WHEEL_MOVE": "Roue Libre",
     "AURA_WHEEL_DARK": "$t(constants:moves.AURA_WHEEL_MOVE) ($t(constants:types.POKEMON_TYPE_DARK))",
     "DYNAMAX_START": "Dynamax Start",
     "DYNAMAX_END": "Dynamax End",
@@ -3182,7 +3182,7 @@
     "POKEMON_TYPE_DARK": "Ténèbre",
     "POKEMON_TYPE_FAIRY": "Fée",
     "POKEMON_TYPE_NONE": "Inconnu",
-    "POKEMON_TYPE_ALL": "All"
+    "POKEMON_TYPE_ALL": "Tous"
   },
   "strategies": {
     "attack": {
@@ -3221,6 +3221,30 @@
       "PVP": {
         "label": "JcJ",
         "description": "This strategy uses pvp mechanices."
+      },
+      "PVP_POKE": {
+        "label": "IA PvPoke",
+        "description": "IA de combat PvPoke : appâtage de boucliers et optimisation des attaques, avec les simulations Monte Carlo de Pokébattler."
+      },
+      "BAIT_NONE": {
+        "label": "IA PvPoke - sans appât",
+        "description": "IA de combat PvPoke qui n'appâte jamais les boucliers : elle lance toujours son attaque chargée la plus puissante."
+      },
+      "BAIT_17": {
+        "label": "IA PvPoke - appât 17 %",
+        "description": "IA de combat PvPoke qui appâte les boucliers dans 17 % des simulations."
+      },
+      "BAIT_33": {
+        "label": "IA PvPoke - appât 33 %",
+        "description": "IA de combat PvPoke qui appâte les boucliers dans 33 % des simulations."
+      },
+      "BAIT_50": {
+        "label": "IA PvPoke - appât 50 %",
+        "description": "IA de combat PvPoke qui appâte les boucliers dans 50 % des simulations."
+      },
+      "LEGACY_RAID_STRATEGY": {
+        "label": "Optimale",
+        "description": "Cette stratégie évite un bug. Voir https://www.reddit.com/r/TheSilphRoad/comments/1rrf4ef/_/"
       }
     },
     "dodge": {
@@ -3252,7 +3276,7 @@
         "label": "Esquive Réaliste Pro",
         "description": "Simule un esquiveur humain réaliste et expérimenté. Les chances d'esquive varient de 70% pour une attaque chargée rapide (1 seconde) à 90% pour une attaque chargée lente (3,5 secondes). De plus, si l'attaquant utilise des coups Super Efficaces ou Peu Efficaces, une pénalité de 10% est appliquée, amenant les chances d'esquive entre 63% et 81%. Enfin, un léger bonus est ajouté aux attaques plus rapides, selon leur vitesse par rapport au flash d'esquive."
       },
-      "label": "Dodge Strategy"
+      "label": "Stratégie d'esquive"
     },
     "defense": {
       "DEFENSE_RANDOM": {
@@ -3293,93 +3317,93 @@
       }
     },
     "meta": {
-      "label": "Move Meta",
+      "label": "Méta des attaques",
       "DUAL_MOVE": {
-        "label": "All Dual Charge Moves",
-        "description": "All Pokemon use the best charge move combinations. Up to 30 movesets are returned."
+        "label": "Toutes les doubles attaques chargées",
+        "description": "Tous les Pokémon utilisent les meilleures combinaisons d'attaques chargées. Jusqu'à 30 combinaisons sont renvoyées."
       },
       "SINGLE_MOVE": {
-        "label": "All Single Charge Moves",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 12 movesets are returned."
+        "label": "Toutes les attaques chargées simples",
+        "description": "Tous les Pokémon utilisent les meilleures attaques chargées sans apprendre de deuxième attaque. Jusqu'à 12 combinaisons sont renvoyées."
       },
       "DUAL_MOVE_6": {
-        "label": "Dual Charge Moves - Top 6",
-        "description": "All Pokemon use the best charge move combinations. Up to 6 movesets are considered"
+        "label": "Doubles attaques chargées - Top 6",
+        "description": "Tous les Pokémon utilisent les meilleures combinaisons d'attaques chargées. Jusqu'à 6 combinaisons sont prises en compte"
       },
       "SINGLE_MOVE_6": {
-        "label": "Single Charge Move - Top 6 ",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 6 movesets are considered"
+        "label": "Attaque chargée simple - Top 6 ",
+        "description": "Tous les Pokémon utilisent les meilleures attaques chargées sans apprendre de deuxième attaque. Jusqu'à 6 combinaisons sont prises en compte"
       },
       "DUAL_MOVE_3": {
-        "label": "Dual Charge Moves - Top 3",
-        "description": "All Pokemon use the best charge move combinations. Up to 3 movesets are considered"
+        "label": "Doubles attaques chargées - Top 3",
+        "description": "Tous les Pokémon utilisent les meilleures combinaisons d'attaques chargées. Jusqu'à 3 combinaisons sont prises en compte"
       },
       "SINGLE_MOVE_3": {
-        "label": "Single Charge Move - Top 3 ",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 3 movesets are considered"
+        "label": "Attaque chargée simple - Top 3 ",
+        "description": "Tous les Pokémon utilisent les meilleures attaques chargées sans apprendre de deuxième attaque. Jusqu'à 3 combinaisons sont prises en compte"
       },
       "DUAL_MOVE_1": {
-        "label": "Top Dual Charge Moves",
-        "description": "All Pokemon use the best charge move combinations. Only the best moveset is considered"
+        "label": "Meilleures doubles attaques chargées",
+        "description": "Tous les Pokémon utilisent les meilleures combinaisons d'attaques chargées. Seule la meilleure combinaison est prise en compte"
       },
       "SINGLE_MOVE_1": {
-        "label": "Best Single Charge Move",
-        "description": "All Pokemon use the best charge moves without learning a second move. Only the best moveset is considered"
+        "label": "Meilleure attaque chargée simple",
+        "description": "Tous les Pokémon utilisent les meilleures attaques chargées sans apprendre de deuxième attaque. Seule la meilleure combinaison est prise en compte"
       },
       "CURRENT_DUAL_MOVE": {
-        "label": "Current Dual Charge Moves",
-        "description": "All Pokemon use the best charge move combinations. Up to 30 currently available movesets are returned."
+        "label": "Doubles attaques chargées actuelles",
+        "description": "Tous les Pokémon utilisent les meilleures combinaisons d'attaques chargées. Jusqu'à 30 combinaisons actuellement disponibles sont renvoyées."
       },
       "CURRENT_SINGLE_MOVE": {
-        "label": "Current Single Charge Moves",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 12 currently available movesets are returned."
+        "label": "Attaques chargées simples actuelles",
+        "description": "Tous les Pokémon utilisent les meilleures attaques chargées sans apprendre de deuxième attaque. Jusqu'à 12 combinaisons actuellement disponibles sont renvoyées."
       },
       "CURRENT_DUAL_MOVE_6": {
-        "label": "Dual Charge Moves - Current 6",
-        "description": "All Pokemon use the best charge move combinations. Up to 6currently available  movesets are considered"
+        "label": "Doubles attaques chargées - 6 actuelles",
+        "description": "Tous les Pokémon utilisent les meilleures combinaisons d'attaques chargées. Jusqu'à 6 combinaisons actuellement disponibles sont prises en compte"
       },
       "CURRENT_SINGLE_MOVE_6": {
-        "label": "Single Charge Move - Current 6 ",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 6 currently available movesets are considered"
+        "label": "Attaque chargée simple - 6 actuelles ",
+        "description": "Tous les Pokémon utilisent les meilleures attaques chargées sans apprendre de deuxième attaque. Jusqu'à 6 combinaisons actuellement disponibles sont prises en compte"
       },
       "CURRENT_DUAL_MOVE_3": {
-        "label": "Dual Charge Moves - Current 3",
-        "description": "All Pokemon use the best charge move combinations. Up to 3 currently available movesets are considered"
+        "label": "Doubles attaques chargées - 3 actuelles",
+        "description": "Tous les Pokémon utilisent les meilleures combinaisons d'attaques chargées. Jusqu'à 3 combinaisons actuellement disponibles sont prises en compte"
       },
       "CURRENT_SINGLE_MOVE_3": {
-        "label": "Single Charge Move - Current 3 ",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 3 currently available movesets are considered"
+        "label": "Attaque chargée simple - 3 actuelles ",
+        "description": "Tous les Pokémon utilisent les meilleures attaques chargées sans apprendre de deuxième attaque. Jusqu'à 3 combinaisons actuellement disponibles sont prises en compte"
       },
       "CURRENT_DUAL_MOVE_1": {
-        "label": "Top Current Dual Charge Moves",
-        "description": "All Pokemon use the best charge move combinations. Only the best moveset currently available is considered"
+        "label": "Meilleures doubles attaques actuelles",
+        "description": "Tous les Pokémon utilisent les meilleures combinaisons d'attaques chargées. Seule la meilleure combinaison actuellement disponible est prise en compte"
       },
       "CURRENT_SINGLE_MOVE_1": {
-        "label": "Top Current Single Charge Move",
-        "description": "All Pokemon use the best charge moves without learning a second move. Only the best moveset currently available is considered"
+        "label": "Meilleure attaque chargée actuelle",
+        "description": "Tous les Pokémon utilisent les meilleures attaques chargées sans apprendre de deuxième attaque. Seule la meilleure combinaison actuellement disponible est prise en compte"
       }
     },
     "shield": {
-      "label": "Shield Strategy",
+      "label": "Stratégie de bouclier",
       "SHIELD_RANDOM": {
-        "label": "Randomly Shield",
-        "description": "Shields once 33% of the time and twice 17% of the time"
+        "label": "Bouclier aléatoire",
+        "description": "Utilise un bouclier une fois dans 33 % des cas et deux fois dans 17 % des cas"
       },
       "SHIELD_0": {
-        "label": "Never Shield",
-        "description": "Never tries to shield"
+        "label": "Jamais de bouclier",
+        "description": "N'essaie jamais d'utiliser un bouclier"
       },
       "SHIELD_1": {
-        "label": "Shield Once",
-        "description": "Shields the first special move it can"
+        "label": "Un bouclier",
+        "description": "Bloque la première attaque chargée possible"
       },
       "SHIELD_2": {
-        "label": "Shield Twice",
-        "description": "Shields the first two special moves it can"
+        "label": "Deux boucliers",
+        "description": "Bloque les deux premières attaques chargées possibles"
       }
     },
     "defenderShield": {
-      "label": "Defender Shield Strategy",
+      "label": "Stratégie de bouclier du défenseur",
       "SHIELD_RANDOM": {
         "label": "$t(strategies.shield.SHIELD_RANDOM.label)",
         "description": "$t(strategies.shield.SHIELD_RANDOM.description)"
@@ -3399,45 +3423,45 @@
     },
     "max": {
       "shield": {
-        "label": "Max Shield Level",
+        "label": "Niveau de Garde Max",
         "MAX_SHIELD0": {
-          "label": "No Shield"
+          "label": "Sans bouclier"
         },
         "MAX_SHIELD1": {
-          "label": "Level 1"
+          "label": "Niveau 1"
         },
         "MAX_SHIELD2": {
-          "label": "Level 2"
+          "label": "Niveau 2"
         },
         "MAX_SHIELD3": {
-          "label": "Max!"
+          "label": "Max !"
         }
       },
       "heal": {
-        "label": "Max Heal Level",
+        "label": "Niveau d'Esprit Max",
         "MAX_HEAL0": {
-          "label": "No Heal"
+          "label": "Sans soin"
         },
         "MAX_HEAL1": {
-          "label": "Level 1"
+          "label": "Niveau 1"
         },
         "MAX_HEAL2": {
-          "label": "Level 2"
+          "label": "Niveau 2"
         },
         "MAX_HEAL3": {
-          "label": "Max!"
+          "label": "Max !"
         }
       },
       "power": {
-        "label": "Max Power Level",
+        "label": "Niveau d'Attaque Max",
         "MAX_POWER1": {
-          "label": "Level 1"
+          "label": "Niveau 1"
         },
         "MAX_POWER2": {
-          "label": "Level 2"
+          "label": "Niveau 2"
         },
         "MAX_POWER3": {
-          "label": "Max!"
+          "label": "Max !"
         }
       }
     }
@@ -3544,219 +3568,229 @@
   "levelVs": "Attaquant Niveau {{attackerLevel}} VS Défenseur Niveau {{defenderLevel}}",
   "levelVsPokebox": "Attaquant Niveau {{attackerLevel}} VS Défenseur Pokebox {{userId}}",
   "generations": {
-    "label": "Generations",
+    "label": "Générations",
     "GEN_1": {
-      "label": "Gen 1"
+      "label": "Gén. 1"
     },
     "GEN_2": {
-      "label": "Gen 2"
+      "label": "Gén. 2"
     },
     "GEN_3": {
-      "label": "Gen 3"
+      "label": "Gén. 3"
     },
     "GEN_4": {
-      "label": "Gen 4"
+      "label": "Gén. 4"
     },
     "GEN_5": {
-      "label": "Gen 5"
+      "label": "Gén. 5"
     },
     "GEN_6": {
-      "label": "Gen 6"
+      "label": "Gén. 6"
     },
     "GEN_7": {
-      "label": "Gen 7"
+      "label": "Gén. 7"
     },
     "GEN_8": {
-      "label": "Gen 8"
+      "label": "Gén. 8"
     }
   },
   "sorts": {
-    "label": "Sort Order",
+    "label": "Ordre de tri",
     "OVERALL": {
       "label": "$t(common:properties.overall)",
-      "description": "A weighted strength score"
+      "description": "Un score de force pondéré"
     },
     "POWER": {
       "label": "$t(common:properties.power)",
-      "description": "The percent of opponents health removed within the time limit"
+      "description": "Le pourcentage de PV de l'adversaire retiré dans le temps imparti"
     },
     "WIN": {
       "label": "$t(common:properties.win)",
-      "description": "Chance of victory"
+      "description": "Chance de victoire"
     },
     "TIME": {
       "label": "$t(common:properties.time)",
-      "description": "Time to win assuming infinite number of Pokemon"
+      "description": "Temps pour gagner avec un nombre infini de Pokémon"
     },
     "POTIONS": {
       "label": "$t(common:properties.potions)",
-      "description": "1 point for each potion and 5 points for each revive"
+      "description": "1 point par potion et 5 points par rappel"
     },
     "TDO": {
       "label": "$t(common:properties.tdo)",
-      "description": "Damage done per Pokemon"
+      "description": "Dégâts infligés par Pokémon"
     },
     "ESTIMATOR": {
       "label": "$t(common:properties.estimator)",
-      "description": "Approximate number of players required to win"
+      "description": "Nombre approximatif de joueurs nécessaires pour gagner"
     },
     "WEATHER": {
-      "label": "Weather",
-      "description": "Best in weather"
+      "label": "Météo",
+      "description": "Les meilleurs selon la météo"
     },
     "DODGE_SPECIALS": {
-      "label": "Dodge Specials",
-      "description": "Best when dodging"
+      "label": "Esquive spéciales",
+      "description": "Les meilleurs avec esquive"
     },
     "40+W+F": {
-      "label": "40 + Boosts",
-      "description": "Level 40, Weather, Best Friends"
+      "label": "40 + bonus",
+      "description": "Niveau 40, météo, Meilleurs Amis"
     }
   },
   "levels": {
-    "20": "Level 20",
-    "25": "Level 25",
-    "30": "Level 30",
-    "35": "Level 35",
-    "40": "Level 40",
-    "40+W+F": "40 + Boosts"
+    "20": "Niveau 20",
+    "25": "Niveau 25",
+    "30": "Niveau 30",
+    "35": "Niveau 35",
+    "40": "Niveau 40",
+    "40+W+F": "40 + bonus"
   },
   "autoBattlePartyTypes": {
-    "label": "Auto Raid Party",
+    "label": "Équipe de raid auto",
     "BATTLE_PARTY_POKEBOX": {
-      "label": "Pokebox",
-      "description": "Use the best Pokemon from your Pokebox"
+      "label": "Pokébox",
+      "description": "Utiliser les meilleurs Pokémon de votre Pokébox"
     },
     "BATTLE_PARTY_LEVEL_20": {
-      "label": "Level 20",
-      "description": "Use the best level 20 Pokemon"
+      "label": "Niveau 20",
+      "description": "Utiliser les meilleurs Pokémon de niveau 20"
     },
     "BATTLE_PARTY_LEVEL_25": {
-      "label": "Level 25",
-      "description": "Use the best level 25 Pokemon"
+      "label": "Niveau 25",
+      "description": "Utiliser les meilleurs Pokémon de niveau 25"
     },
     "BATTLE_PARTY_LEVEL_30": {
-      "label": "Level 30",
-      "description": "Use the best level 30 Pokemon"
+      "label": "Niveau 30",
+      "description": "Utiliser les meilleurs Pokémon de niveau 30"
     },
     "BATTLE_PARTY_LEVEL_35": {
-      "label": "Level 35",
-      "description": "Use the best level 35 Pokemon"
+      "label": "Niveau 35",
+      "description": "Utiliser les meilleurs Pokémon de niveau 35"
     },
     "BATTLE_PARTY_LEVEL_40": {
-      "label": "Level 40",
-      "description": "Use the best level 40 Pokemon"
+      "label": "Niveau 40",
+      "description": "Utiliser les meilleurs Pokémon de niveau 40"
     },
     "BATTLE_PARTY_LEVEL_45": {
-      "label": "Level 45",
-      "description": "Use the best level 45 Pokemon"
+      "label": "Niveau 45",
+      "description": "Utiliser les meilleurs Pokémon de niveau 45"
     },
     "BATTLE_PARTY_LEVEL_50": {
-      "label": "Level 50",
-      "description": "Use the best level 50 Pokemon"
+      "label": "Niveau 50",
+      "description": "Utiliser les meilleurs Pokémon de niveau 50"
     }
   },
   "battlePartyTypes": {
-    "label": "League",
+    "label": "Ligue",
     "COMBAT_LEAGUE_RAIDS_GYMS": {
-      "label": "Raids & Gyms",
-      "description": "6 pokemon with no limits."
+      "label": "Raids et arènes",
+      "description": "6 Pokémon sans limite."
     },
     "COMBAT_LEAGUE_DEFAULT_GREAT": {
-      "label": "Great League",
-      "description": "3 Pokemon with a maximum CP of 1500."
+      "label": "Super Ligue",
+      "description": "3 Pokémon avec un maximum de 1500 PC."
     },
     "COMBAT_LEAGUE_DEFAULT_ULTRA": {
-      "label": "Ultra League",
-      "description": "3 Pokemon with a maximum CP of 2500."
+      "label": "Hyper Ligue",
+      "description": "3 Pokémon avec un maximum de 2500 PC."
     },
     "COMBAT_LEAGUE_DEFAULT_MASTER": {
-      "label": "Master League",
-      "description": "3 Pokemon with no limits."
+      "label": "Ligue Master",
+      "description": "3 Pokémon sans limite."
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_FLYING": {
-      "label": "Flying Cup",
-      "description": "3 Flying Pokemon with a maximum CP of 1500."
+      "label": "Coupe Vol",
+      "description": "3 Pokémon de type Vol avec un maximum de 1500 PC."
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_HALLOWEEN": {
-      "label": "Halloween Cup",
-      "description": "3 Pokemon of Poison, Bug, Ghost, Dark or Fairy types with a maximum CP of 1500."
+      "label": "Coupe Halloween",
+      "description": "3 Pokémon de type Poison, Insecte, Spectre, Ténèbres ou Fée avec un maximum de 1500 PC."
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_KANTO": {
-      "label": "Kanto Cup",
-      "description": "3 Pokemon from Gen 1 with a maximum CP of 1500."
+      "label": "Coupe Kanto",
+      "description": "3 Pokémon de la 1re génération avec un maximum de 1500 PC."
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_HOLIDAY": {
-      "label": "Holiday Cup",
-      "description": "3 Pokemon of Normal, Grass, Electric, Ice, Flying, or Ghost types with a maximum CP of 1500."
+      "label": "Coupe des Fêtes",
+      "description": "3 Pokémon de type Normal, Plante, Électrik, Glace, Vol ou Spectre avec un maximum de 1500 PC."
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_REMIX": {
-      "label": "Great League - Remix",
-      "description": "10 most popular Great League Pokemon are banned with a maximum CP of 1500."
+      "label": "Super Ligue - Remix",
+      "description": "Les 10 Pokémon les plus populaires de la Super Ligue sont bannis, avec un maximum de 1500 PC."
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_ELEMENT": {
-      "label": "Great League - Element",
-      "description": "A restricted cup with a maximum CP of 500."
+      "label": "Super Ligue - Éléments",
+      "description": "Une coupe restreinte avec un maximum de 500 PC."
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_BIDOOF": {
-      "label": "Great League - Bidoof",
-      "description": "Bidoof? Bidoof!"
+      "label": "Super Ligue - Keunotor",
+      "description": "Keunotor ? Keunotor !"
     },
     "COMBAT_LEAGUE_PREMIER_CUP": {
-      "label": "Premier Cup",
-      "description": "3 non-legendary, non-mythical Pokemon."
+      "label": "Coupe Premier",
+      "description": "3 Pokémon ni légendaires ni fabuleux."
     },
     "COMBAT_LEAGUE_ULTRA_PREMIER_CUP": {
-      "label": "Ultra Premier Cup",
-      "description": "3 non-legendary, non-mythical Pokemon with a maximum CP of 2500."
+      "label": "Coupe Premier Hyper",
+      "description": "3 Pokémon ni légendaires ni fabuleux avec un maximum de 2500 PC."
     },
     "COMBAT_LEAGUE_VS_SEEKER_MASTER_PREMIER_CLASSIC": {
-      "label": "Premier Cup Classic",
-      "description": "3 non-legendary, non-mythical Pokemon."
+      "label": "Coupe Premier Classique",
+      "description": "3 Pokémon ni légendaires ni fabuleux."
     },
     "COMBAT_LEAGUE_VS_SEEKER_ULTRA_PREMIER_CLASSIC": {
-      "label": "Ultra Premier Cup Classic",
-      "description": "3 non-legendary, non-mythical Pokemon with a maximum CP of 2500."
+      "label": "Coupe Premier Hyper Classique",
+      "description": "3 Pokémon ni légendaires ni fabuleux avec un maximum de 2500 PC."
     },
     "COMBAT_LEAGUE_SILPH_SUNRISE_CUP": {
-      "label": "Silph Arena Sunrise Cup",
-      "description": "The October Silph Arena Season 3 Cup tournament."
+      "label": "Coupe Sunrise de la Silph Arena",
+      "description": "Le tournoi d'octobre de la Coupe Silph Arena, saison 3."
     },
     "COMBAT_LEAGUE_SILPH_MARSH_CUP": {
-      "label": "Silph Arena Marsh Cup",
-      "description": "The November Silph Arena Season 3 Cup tournament."
+      "label": "Coupe Marsh de la Silph Arena",
+      "description": "Le tournoi de novembre de la Coupe Silph Arena, saison 3."
     },
     "COMBAT_LEAGUE_SILPH_NIGHTFALL_CUP": {
-      "label": "Silph Arena Nightfall Cup",
-      "description": "The December Silph Arena Season 3 Cup tournament."
+      "label": "Coupe Nightfall de la Silph Arena",
+      "description": "Le tournoi de décembre de la Coupe Silph Arena, saison 3."
     },
     "COMBAT_LEAGUE_SILPH_LABYRINTH_CUP": {
-      "label": "Silph Arena Labyrinth Cup",
-      "description": "The February Silph Arena Season 3 Cup tournament."
+      "label": "Coupe Labyrinth de la Silph Arena",
+      "description": "Le tournoi de février de la Coupe Silph Arena, saison 3."
     }
   },
   "privacy": {
     "PRIVATE": {
-      "label": "Private",
-      "description": "A raid that can only be joined by people who know the raid party id"
+      "label": "Privé",
+      "description": "Un raid que seules les personnes connaissant l'identifiant du groupe de raid peuvent rejoindre"
     },
     "FRIEND": {
-      "label": "Friend",
-      "description": "A raid for your friends to join. A push notification will be sent to your friends"
+      "label": "Amis",
+      "description": "Un raid ouvert à vos amis. Une notification push sera envoyée à vos amis"
     },
     "GLOBAL": {
-      "label": "Global",
-      "description": "A raid for anyone to join"
+      "label": "Public",
+      "description": "Un raid ouvert à tous"
     }
   },
   "resists": {
-    "title": "{{name}} Weaknesses in Pokemon Go",
-    "subtitle": "{{name}} is weak to {{types}} attacks",
-    "resistAlt": "{{name}} is {{resistType}} weak to {{resist}} attacks`}",
+    "title": "Faiblesses de {{name}} dans Pokémon Go",
+    "subtitle": "{{name}} est faible contre les attaques de type {{types}}",
+    "resistAlt": "{{name}} est {{resistType}} faible contre les attaques {{resist}}`}",
     "types": {
       "1_600000": "1.6 ×",
       "2_560000": "2.56 ×",
       "4_096000": "4.096 ×"
+    }
+  },
+  "adventureEffects": {
+    "BEHEMOTH_BLADE": {
+      "label": "Gladius Maximus (Zacian)",
+      "description": "+10 % de dégâts infligés en raid, +5 % en Combat Max."
+    },
+    "BEHEMOTH_BASH": {
+      "label": "Aegis Maxima (Zamazenta)",
+      "description": "+10 % de défense en raid, +5 % en Combat Max."
     }
   }
 }

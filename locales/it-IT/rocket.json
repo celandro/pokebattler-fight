@@ -1,45 +1,335 @@
 {
     "custom": {
         "levelsLabel": "Livello Attaccante",
-        "attackersLabel": "Attaccanti"
+        "attackersLabel": "Attaccanti",
+        "title": "Counter personalizzati del Team GO Rocket",
+        "buttonLabel": "Trova i migliori counter"
     },
     "results": {
         "counters": {
             "title": "counter",
             "subtitle": "Migliori Attaccanti per",
-            "chooseMovesetLabel": "Scegli Moveset"
+            "chooseMovesetLabel": "Scegli Moveset",
+            "description": "La seguente analisi mostra i Pokémon che sono i counter più forti in termini di {{sort}} contro {{pokemon}}.",
+            "moveSetOrderingDescription": "I set di mosse sono ordinati dal più difficile da affrontare al più facile: controllane diversi, i risultati possono variare molto!",
+            "difficultyNote": "I Pokémon Ombra delle invasioni del Team GO Rocket sono molto più difficili di una lotta normale: valuta bene le tue opzioni."
         },
         "hardestMovesets": {
-            "subtitle": "Per {{pokemon}} in base a {{sort}}"
+            "subtitle": "Per {{pokemon}} in base a {{sort}}",
+            "title": "Lotte più difficili",
+            "tableTitle": "Set di mosse più difficili da affrontare",
+            "description": "La difficoltà delle lotte del Team GO Rocket può variare molto in base al set di mosse del Pokémon difensore!"
         },
         "analysis": {
             "title": "Riguardo questa Analisi",
             "attackers": {
                 "byLevel": "livello {{attackerLevel}} attaccanti",
                 "pokebox": "il Pokemon personalizzato dalla pokebox dell'utente #{{userId}}"
-            }
+            },
+            "description": "Questa analisi delle lotte del Team GO Rocket si basa sulla simulazione di un combattimento contro {{defender.pokemon}} in difesa con {{defender.cp}} CP e {{attackers}}. La simulazione è stata eseguita con un simulatore delle invasioni del Team GO Rocket. Sono state eseguite {{numSims}} simulazioni con ogni possibile set di mosse di {{defender.pokemon}} contro ogni singolo Pokémon con ogni possibile set di mosse. I 30 migliori attaccanti, con il loro set di mosse migliore in base a {{sort}}, sono stati conservati e sono mostrati qui. "
         },
         "patreon": {
             "link": "Guarda tutti i benefici che avrai registrandoti",
-            "thanks": "Grazie per il tuo supporto!"
+            "thanks": "Grazie per il tuo supporto!",
+            "description": "Risultati più precisi per i set di mosse sconosciuti grazie al sostegno degli abbonati. Gli abbonati ricevono più spazio nel Pokebox, risultati ancora più precisi per tutti i set di mosse e altro."
         },
-        "title": "{{defender}} Counters",
+        "title": "Counter di {{defender}}",
         "meta": {
-            "image": "https://static.pokebattler.com/raid/{{defenderId}}.png"
-        }
+            "image": "https://static.pokebattler.com/raid/{{defenderId}}.png",
+            "description": "I migliori counter di {{defender}} del Team GO Rocket, con livelli e scudi configurabili"
+        },
+        "calculating": "Analisi delle difese del Team GO Rocket",
+        "description": "Benvenuto nella guida di Pokebattler ai counter del Team GO Rocket per {{pokemon}}. Qui trovi i migliori counter in base al set di mosse di ogni Pokémon Ombra. La guida è personalizzabile in diversi modi. Puoi accedere e inserire i tuoi Pokémon nel Pokebox per risultati ancora più precisi, oppure vedere questi risultati generali con varie opzioni di ordinamento."
     },
     "meta": {
-        "image": "https://static.pokebattler.com/images/og_raid_counters.jpg"
+        "image": "https://static.pokebattler.com/images/og_raid_counters.jpg",
+        "description": "Trova i counter del Team GO Rocket di Pokémon GO. Scopri i 30 migliori counter con la guida personalizzata al Team GO Rocket n. 1 al mondo."
     },
     "breakingNews": {
-        "title": "Ultime notizie"
+        "title": "Ultime notizie",
+        "subtitle": "Invasioni del Team GO Rocket in Pokémon GO",
+        "header": "Counter GO Rocket di $t(constants:pokemon.{{pokemonId}})"
     },
     "tierList": {
         "RAID_LEVEL_6_LEGACY": {
-            "title": "Livello 6 Legacy"
+            "title": "Livello 6 Legacy",
+            "subtitle": "Lotte Ombra misteriose difficili",
+            "intro": "Queste lotte non sono nell'attuale rotazione del Team GO Rocket"
         },
         "CHARACTER_GHOST_GRUNT_MALE": {
-            "intro": "Ke... ke... ke... ke... ke... ke!"
+            "intro": "Ke... ke... ke... ke... ke... ke!",
+            "title": "Recluta Spettro ♂",
+            "subtitle": "Team GO Rocket"
+        },
+        "rocketTier": "Livello GO Rocket",
+        "common": {
+            "boss": "Invasione Ombra",
+            "raidTier": "Livello Ombra"
+        },
+        "RAID_LEVEL_1": {
+            "title": "GO Rocket livello 1",
+            "subtitle": "Lotte Ombra comuni",
+            "intro": "Le lotte GO Rocket di livello 1 sono più facili e chiunque dovrebbe poterle vincere con i counter adatti. Per i giocatori di livello 40 sono contro Pokémon potenziati di livello 27. I giocatori di livello più basso affrontano Pokémon più facili"
+        },
+        "RAID_LEVEL_1_FUTURE": {
+            "title": "Futuro GO Rocket livello 1",
+            "subtitle": "Lotte Ombra comuni",
+            "intro": "La nostra migliore ipotesi sulle future invasioni del Team GO Rocket di livello 1"
+        },
+        "RAID_LEVEL_2": {
+            "title": "GO Rocket livello 2",
+            "subtitle": "Lotte Ombra rare",
+            "intro": "Le lotte GO Rocket di livello 2 sono difficili, ma chiunque dovrebbe poterle vincere con counter adatti e potenziati. Per i giocatori di livello 40 sono contro Pokémon potenziati di livello 30. I giocatori di livello più basso affrontano Pokémon più facili"
+        },
+        "RAID_LEVEL_2_FUTURE": {
+            "title": "Futuro GO Rocket livello 2",
+            "subtitle": "Lotte Ombra rare",
+            "intro": "La nostra migliore ipotesi sulle future invasioni del Team GO Rocket di livello 2"
+        },
+        "RAID_LEVEL_3": {
+            "title": "GO Rocket livello 3",
+            "subtitle": "Lotte Ombra leggendarie",
+            "intro": "Al momento non esistono lotte GO Rocket di livello 3"
+        },
+        "RAID_LEVEL_4": {
+            "title": "GO Rocket livello 4",
+            "subtitle": "Lotte Ombra leggendarie difficili",
+            "intro": "Al momento non esistono lotte GO Rocket di livello 4"
+        },
+        "RAID_LEVEL_5": {
+            "title": "GO Rocket livello 5",
+            "subtitle": "Lotte Ombra misteriose",
+            "intro": "Al momento non esistono lotte GO Rocket di livello 5"
+        },
+        "RAID_LEVEL_6": {
+            "title": "GO Rocket livello 3",
+            "subtitle": "Lotte Ombra misteriose difficili",
+            "intro": "Al momento non esistono lotte GO Rocket di livello 3"
+        },
+        "RAID_LEVEL_UNSET": {
+            "title": "GO Rocket livello ?",
+            "subtitle": "Lotte Ombra sconosciute",
+            "intro": "Questi Pokémon Ombra faranno parte di future invasioni del Team GO Rocket. Usa questa sezione se è uscita una nuova invasione e il sito non è ancora stato aggiornato. Puoi usarla anche per analizzare cosa succederebbe con un'invasione del Team GO Rocket con un leggendario Squirtle Ombra!"
+        },
+        "RAID_LEVEL_1_LEGACY": {
+            "title": "GO Rocket livello 1 Legacy",
+            "subtitle": "Lotte Ombra comuni",
+            "intro": "Queste lotte non sono nell'attuale rotazione del Team GO Rocket."
+        },
+        "RAID_LEVEL_2_LEGACY": {
+            "title": "GO Rocket livello 2 Legacy",
+            "subtitle": "Lotte Ombra rare",
+            "intro": "Queste lotte non sono nell'attuale rotazione del Team GO Rocket."
+        },
+        "RAID_LEVEL_3_LEGACY": {
+            "title": "GO Rocket livello 3 Legacy",
+            "subtitle": "Lotte Ombra leggendarie",
+            "intro": "Queste lotte non sono nell'attuale rotazione del Team GO Rocket."
+        },
+        "RAID_LEVEL_4_LEGACY": {
+            "title": "GO Rocket livello 4 Legacy",
+            "subtitle": "Lotte Ombra leggendarie difficili",
+            "intro": "Queste lotte non sono nell'attuale rotazione del Team GO Rocket."
+        },
+        "RAID_LEVEL_5_LEGACY": {
+            "title": "GO Rocket livello 5 Legacy",
+            "subtitle": "Lotte Ombra misteriose",
+            "intro": "Queste lotte non sono nell'attuale rotazione del Team GO Rocket"
+        },
+        "CHARACTER_EXECUTIVE_CLIFF": {
+            "title": "Leader Cliff",
+            "subtitle": "Leader del Team GO Rocket ",
+            "intro": "La mia forza viene dalla lealtà al Team GO Rocket.",
+            "intro2": "Farò di tutto per il Team GO Rocket.",
+            "intro3": "Devo la vita al capo. Farei qualsiasi cosa per lui.",
+            "intro4": "Il Team GO Rocket mi ha salvato. È ora di ricambiare il favore!",
+            "intro5": "Aggiungi il mio nome all'elenco delle tue debolezze."
+        },
+        "CHARACTER_EXECUTIVE_SIERRA": {
+            "title": "Leader Sierra",
+            "subtitle": "Leader del Team GO Rocket",
+            "intro": "Ti invidio: puoi lottare contro di me!",
+            "intro2": "Sono sicura che questa lotta non la dimenticherai mai.",
+            "intro3": "Lo sai già, ma non hai nessuna possibilità.",
+            "intro4": "Non puoi proprio competere con la mia abilità, tesoro.",
+            "intro5": "Spero che il sapore della sconfitta ti piaccia!"
+        },
+        "CHARACTER_EXECUTIVE_ARLO": {
+            "title": "Leader Arlo",
+            "subtitle": "Leader del Team GO Rocket",
+            "intro": "È ora che impari qual è il tuo posto nel mondo.",
+            "intro2": "Io non perdo mai.",
+            "intro3": "Preparati a soffrire.",
+            "intro4": "L'arroganza porta al fallimento.",
+            "intro5": "La tua sconfitta arriva su ali veloci."
+        },
+        "CHARACTER_GIOVANNI": {
+            "title": "Giovanni",
+            "subtitle": "Il Capo",
+            "intro": "Non tollererò le tue interferenze.",
+            "intro2": "Non puoi fermarmi... ma il tuo tentativo mi diverte.",
+            "intro3": "Il tuo professore non ti ha preparato a ciò che ti aspetta.",
+            "intro4": "Sei arrivato fin qui. Vediamo quanto sei forte davvero.",
+            "intro5": "Non sconfiggerai mai il Team GO Rocket."
+        },
+        "CHARACTER_GRUNTB_MALE": {
+            "title": "James",
+            "subtitle": "Mongolfiera del Team GO Rocket",
+            "intro": "Per unire tutti i popoli nella nostra nazione!",
+            "intro2": "Per estendere il nostro potere fino alle stelle!",
+            "intro3": "Ehi, ti andrebbe di unirti al Team Rocket?",
+            "intro4": "Te ne pentirai!",
+            "intro5": "Arrenditi subito o preparati a lottare!"
+        },
+        "CHARACTER_GRUNTB_FEMALE": {
+            "title": "Jessie",
+            "subtitle": "Mongolfiera del Team GO Rocket",
+            "intro": "Per proteggere il mondo dalla devastazione!",
+            "intro2": "Per denunciare i mali della verità e dell'amore!",
+            "intro3": "Ehi, vuoi unirti al Team Rocket?",
+            "intro4": "Il Persian del capo è così elegante...",
+            "intro5": "Ma chi sono questi Leader del Team GO Rocket?"
+        },
+        "CHARACTER_NORMAL_GRUNT_MALE": {
+            "title": "Recluta Normale ♂",
+            "subtitle": "Team GO Rocket",
+            "intro": "Normale non significa debole."
+        },
+        "CHARACTER_FAIRY_GRUNT_FEMALE": {
+            "title": "Recluta Folletto ♀",
+            "subtitle": "Team GO Rocket",
+            "intro": "Guarda i miei Pokémon carini!"
+        },
+        "CHARACTER_FIGHTING_GRUNT_FEMALE": {
+            "title": "Recluta Lotta ♀",
+            "subtitle": "Team GO Rocket",
+            "intro": "Questo fisico scolpito non è solo per bellezza!"
+        },
+        "CHARACTER_FLYING_GRUNT_FEMALE": {
+            "title": "Recluta Volante ♀",
+            "subtitle": "Team GO Rocket",
+            "intro": "Lotta contro i miei Pokémon di tipo Volante!"
+        },
+        "CHARACTER_POISON_GRUNT_FEMALE": {
+            "title": "Recluta Veleno ♀",
+            "subtitle": "Team GO Rocket",
+            "intro": "Avvolti a spirale e pronti a colpire!"
+        },
+        "CHARACTER_GROUND_GRUNT_MALE": {
+            "title": "Recluta Terra ♂",
+            "subtitle": "Team GO Rocket",
+            "intro": "La tua sconfitta ti farà finire sottoterra"
+        },
+        "CHARACTER_ROCK_GRUNT_MALE": {
+            "title": "Recluta Roccia ♂",
+            "subtitle": "Team GO Rocket",
+            "intro": "Si balla il rock!"
+        },
+        "CHARACTER_BUG_GRUNT_MALE": {
+            "title": "Recluta Coleottero ♂",
+            "subtitle": "Team GO Rocket",
+            "intro": "Andate, miei super Pokémon Coleottero!"
+        },
+        "CHARACTER_FIRE_GRUNT_FEMALE": {
+            "title": "Recluta Fuoco ♀",
+            "subtitle": "Team GO Rocket",
+            "intro": "Sai quanto può scottare il soffio di fuoco di un Pokémon?"
+        },
+        "CHARACTER_ICE_GRUNT_FEMALE": {
+            "title": "Recluta Ghiaccio ♀",
+            "subtitle": "Team GO Rocket",
+            "intro": "Resterai di ghiaccio"
+        },
+        "CHARACTER_WATER_GRUNT_MALE": {
+            "title": "Recluta Acqua ♂",
+            "subtitle": "Team GO Rocket",
+            "intro": "Queste acque sono insidiose!"
+        },
+        "CHARACTER_WATER_GRUNT_FEMALE": {
+            "title": "Recluta Acqua ♀",
+            "subtitle": "Team GO Rocket",
+            "intro": "Queste acque sono insidiose!"
+        },
+        "CHARACTER_GRASS_GRUNT_MALE": {
+            "title": "Recluta Erba ♂",
+            "subtitle": "Team GO Rocket",
+            "intro": "Non metterti in un groviglio con noi!"
+        },
+        "CHARACTER_ELECTRIC_GRUNT_FEMALE": {
+            "title": "Recluta Elettro ♀",
+            "subtitle": "Team GO Rocket",
+            "intro": "Preparati a una bella scossa!"
+        },
+        "CHARACTER_PSYCHIC_GRUNT_MALE": {
+            "title": "Recluta Psico ♂",
+            "subtitle": "Team GO Rocket",
+            "intro": "Hai paura dei sensitivi che usano poteri invisibili?"
+        },
+        "CHARACTER_DRAGON_GRUNT_FEMALE": {
+            "title": "Recluta Drago ♀",
+            "subtitle": "Team GO Rocket",
+            "intro": "ROAR! ...Com'è venuto?"
+        },
+        "CHARACTER_DARK_GRUNT_FEMALE": {
+            "title": "Recluta Buio ♀",
+            "subtitle": "Team GO Rocket",
+            "intro": "Dove c'è luce c'è sempre anche ombra."
+        },
+        "CHARACTER_STEEL_GRUNT_MALE": {
+            "title": "Recluta Acciaio ♂",
+            "subtitle": "Team GO Rocket",
+            "intro": "Non puoi niente contro la mia volontà di ferro!"
+        },
+        "CHARACTER_GRUNT_MALE": {
+            "title": "Recluta Starter",
+            "subtitle": "Team GO Rocket",
+            "intro": "Lascia perdere: ho già vinto",
+            "intro2": "Preparati alla sconfitta",
+            "intro3": "Vincere è roba da vincenti"
+        },
+        "CHARACTER_GRUNT_FEMALE": {
+            "title": "Recluta difficile",
+            "subtitle": "Team GO Rocket",
+            "intro": "Lascia perdere: ho già vinto",
+            "intro2": "Preparati alla sconfitta",
+            "intro3": "Vincere è roba da vincenti"
+        },
+        "CHARACTER_DECOY_GRUNT_MALE": {
+            "title": "Recluta esca ♂",
+            "subtitle": "Esca del capo",
+            "intro": "Ci sei cascato, pivello.",
+            "intro2": "Non posso credere che tu ci sia cascato!",
+            "intro3": "In nome del capo, ti distruggerò!",
+            "intro4": "Non arriverai mai da lui!",
+            "intro5": "È bello vederti deluso."
+        },
+        "CHARACTER_DECOY_GRUNT_FEMALE": {
+            "title": "Recluta esca ♀",
+            "subtitle": "Esca del capo",
+            "intro": "Ci sei cascato, pivello.",
+            "intro2": "Non posso credere che tu ci sia cascato!",
+            "intro3": "In nome del capo, ti distruggerò!",
+            "intro4": "Non arriverai mai da lui!",
+            "intro5": "È bello vederti deluso."
         }
+    },
+    "title": "Counter del Team GO Rocket",
+    "linkLabel": "Counter del Team GO Rocket",
+    "intro": "Il Team GO Rocket ha invaso Pokémon GO e Pokebattler è qui per aiutarti a respingerlo! Le lotte sono 3 contro 3: i tuoi 3 Pokémon affrontano i Pokémon potenziati del Team GO Rocket. Queste lotte possono essere estremamente impegnative, quindi preparati prima di sfidarli!",
+    "articles": {
+        "title": "Ultime notizie sul Team GO Rocket!",
+        "subtitle": "Articoli e video sul Team GO Rocket dei migliori giocatori e ricercatori"
+    },
+    "note": {
+        "default": "Le reclute del Team GO Rocket non sono molto difficili perché non usano scudi. I Leader del Team GO Rocket e Giovanni hanno statistiche più alte e usano lo scudo contro i primi due attacchi speciali. Resistere all'attacco veloce e usare Pokémon che costringano i Pokémon Ombra a usare gli scudi è il modo migliore per battere questi avversari tosti!",
+        "loggedIn": "Nota: assicurati che il tuo livello Allenatore sia impostato correttamente. Si sta ancora studiando la meccanica esatta dei Pokémon del Team GO Rocket, ma il livello del giocatore è un fattore. I Pokémon del Team GO Rocket non sono più potenti come una volta: ricontrolla i tuoi counter personalizzati"
+    },
+    "executives": {
+        "title": "Leader del Team GO Rocket",
+        "description": "I Leader del Team GO Rocket offrono lotte più difficili, con gli scudi! Preparati a tutto ciò che il Team GO Rocket ha in serbo per te!"
+    },
+    "grunts": {
+        "title": "Reclute del Team GO Rocket",
+        "description": "Le reclute del Team GO Rocket sono lotte più facili, senza scudi."
     }
 }

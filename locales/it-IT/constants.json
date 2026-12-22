@@ -2841,7 +2841,10 @@
     "ZYGARDE_MEGA_C": "$t(constants:pokemon.MEGA) $t(constants:pokemon.ZYGARDE)-C",
     "GIRATINA_ORIGIN_SHADOW_FORM": "$t(constants:pokemon.SHADOW_FORM) $t(constants:pokemon.GIRATINA_ORIGIN_FORM)",
     "PIKACHU_BB_2026_FORM": "$t(constants:pokemon.PIKACHU) - BB 2026",
-    "PIKACHU_K_2026_A_01_FORM": "$t(constants:pokemon.PIKACHU) - K 2026"
+    "PIKACHU_K_2026_A_01_FORM": "$t(constants:pokemon.PIKACHU) - K 2026",
+    "BASCULEGION": "Basculegion",
+    "KYUREM_BLACK_FORM": "Kyurem Nero",
+    "KYUREM_WHITE_FORM": "Kyurem Bianco"
   },
   "moves": {
     "ACID_FAST": "Acido",
@@ -3515,7 +3518,13 @@
     "GMAX_RAPID_FLOW2": "$t(constants:moves.GMAX_RAPID_FLOW) 2",
     "MAX_BEHEMOTH_BLADE3": "$t(constants:moves.MAX_BEHEMOTH_BLADE) 3",
     "MAX_BEHEMOTH_BASH3": "$t(constants:moves.MAX_BEHEMOTH_BASH) 3",
-    "AURA_WHEEL_DARK": "$t(constants:moves.AURA_WHEEL_MOVE) ($t(constants:types.POKEMON_TYPE_DARK))"
+    "AURA_WHEEL_DARK": "$t(constants:moves.AURA_WHEEL_MOVE) ($t(constants:types.POKEMON_TYPE_DARK))",
+    "WEATHER_BALL_FIRE": "Palla Clima",
+    "WEATHER_BALL_ICE": "Palla Clima",
+    "WEATHER_BALL_ROCK": "Palla Clima",
+    "MAX_BEHEMOTH_BLADE": "Taglio Maestoso",
+    "MAX_BEHEMOTH_BASH": "Colpo Maestoso",
+    "CHILLING_WATER": "Chilling Water"
   },
   "types": {
     "POKEMON_TYPE_NONE": "Sconosciuto",
@@ -3536,7 +3545,8 @@
     "POKEMON_TYPE_ICE": "Ghiaccio",
     "POKEMON_TYPE_DRAGON": "Drago",
     "POKEMON_TYPE_DARK": "Buio",
-    "POKEMON_TYPE_FAIRY": "Folletto"
+    "POKEMON_TYPE_FAIRY": "Folletto",
+    "POKEMON_TYPE_ALL": "Tutti"
   },
   "strategies": {
     "attack": {
@@ -3571,6 +3581,34 @@
       "undefined": {
         "label": "Sconosciuto",
         "description": "Questo non dovrebbe succedere. Per favore facci sapere che questo è successo!"
+      },
+      "PVP": {
+        "label": "PvP",
+        "description": "Questa strategia usa le meccaniche PvP."
+      },
+      "PVP_POKE": {
+        "label": "IA PvPoke",
+        "description": "IA di lotta PvPoke: esche per gli scudi e ottimizzazione delle mosse, basata sulle simulazioni Monte Carlo di Pokebattler."
+      },
+      "BAIT_NONE": {
+        "label": "IA PvPoke - Senza esche",
+        "description": "IA di lotta PvPoke che non usa mai esche per gli scudi: lancia sempre l'attacco caricato più forte."
+      },
+      "BAIT_17": {
+        "label": "IA PvPoke - Esca 17%",
+        "description": "IA di lotta PvPoke che usa esche per gli scudi nel 17% delle simulazioni."
+      },
+      "BAIT_33": {
+        "label": "IA PvPoke - Esca 33%",
+        "description": "IA di lotta PvPoke che usa esche per gli scudi nel 33% delle simulazioni."
+      },
+      "BAIT_50": {
+        "label": "IA PvPoke - Esca 50%",
+        "description": "IA di lotta PvPoke che usa esche per gli scudi nel 50% delle simulazioni."
+      },
+      "LEGACY_RAID_STRATEGY": {
+        "label": "Ottimale",
+        "description": "Questa strategia evita un bug. Vedi https://www.reddit.com/r/TheSilphRoad/comments/1rrf4ef/_/"
       }
     },
     "dodge": {
@@ -3601,7 +3639,8 @@
       "DODGE_90": {
         "label": "90% Schivamento",
         "description": "Scegli di schivare il 90% delle volte"
-      }
+      },
+      "label": "Strategia di schivata"
     },
     "defense": {
       "DEFENSE": {
@@ -3629,13 +3668,16 @@
         "description": "Il risultato più accurato. Vengono lanciate 200 simulazioni casuali e calcolate insieme per avere un unico risultato complessivo. La media dei risultati nel complesso è usato per i log combattimenti come esempio. Molto utile in combinazione con una strategia di schivata non perfetta."
       },
       "DEFENSE_RANDOM_MC_EX": {
-        "label": "Monte Carlo - Platino"
+        "label": "Monte Carlo - Platino",
+        "description": "Un vantaggio speciale per Fanatics e Champions. Un risultato estremamente accurato. Vengono lanciate 500 simulazioni casuali e combinate in un unico risultato complessivo in base all'aggregazione scelta. È più utile quando guardi i percentili"
       },
       "DEFENSE_PATTERN": {
-        "label": "Schema Difensivo - RNG"
+        "label": "Schema Difensivo - RNG",
+        "description": "Per questa singola simulazione si usa un generatore di numeri casuali estremamente prevedibile. Pokebattler lo usa internamente per ottimizzare le simulazioni Monte Carlo con schivata casuale"
       },
       "DEFENSE_PATTERN2": {
-        "label": "Schema Difensivo"
+        "label": "Schema Difensivo",
+        "description": "Per questa singola simulazione si usa uno schema fisso di ritardi e attacchi. Pokebattler lo usa internamente per ottimizzare le simulazioni Monte Carlo senza schivata"
       }
     },
     "defenderShield": {
@@ -3654,6 +3696,137 @@
       "SHIELD_2": {
         "label": "$t(strategies.shield.SHIELD_2.label)",
         "description": "$t(strategies.shield.SHIELD_2.description)"
+      },
+      "label": "Strategia scudo del difensore"
+    },
+    "meta": {
+      "label": "Meta delle mosse",
+      "DUAL_MOVE": {
+        "label": "Tutte le doppie caricate",
+        "description": "Tutti i Pokémon usano le migliori combinazioni di attacchi caricati. Vengono restituiti fino a 30 set di mosse."
+      },
+      "SINGLE_MOVE": {
+        "label": "Tutte le singole caricate",
+        "description": "Tutti i Pokémon usano i migliori attacchi caricati senza imparare una seconda mossa. Vengono restituiti fino a 12 set di mosse."
+      },
+      "DUAL_MOVE_6": {
+        "label": "Doppie caricate - Top 6",
+        "description": "Tutti i Pokémon usano le migliori combinazioni di attacchi caricati. Si considerano fino a 6 set di mosse"
+      },
+      "SINGLE_MOVE_6": {
+        "label": "Singola caricata - Top 6 ",
+        "description": "Tutti i Pokémon usano i migliori attacchi caricati senza imparare una seconda mossa. Si considerano fino a 6 set di mosse"
+      },
+      "DUAL_MOVE_3": {
+        "label": "Doppie caricate - Top 3",
+        "description": "Tutti i Pokémon usano le migliori combinazioni di attacchi caricati. Si considerano fino a 3 set di mosse"
+      },
+      "SINGLE_MOVE_3": {
+        "label": "Singola caricata - Top 3 ",
+        "description": "Tutti i Pokémon usano i migliori attacchi caricati senza imparare una seconda mossa. Si considerano fino a 3 set di mosse"
+      },
+      "DUAL_MOVE_1": {
+        "label": "Migliori doppie caricate",
+        "description": "Tutti i Pokémon usano le migliori combinazioni di attacchi caricati. Si considera solo il miglior set di mosse"
+      },
+      "SINGLE_MOVE_1": {
+        "label": "Migliore singola caricata",
+        "description": "Tutti i Pokémon usano i migliori attacchi caricati senza imparare una seconda mossa. Si considera solo il miglior set di mosse"
+      },
+      "CURRENT_DUAL_MOVE": {
+        "label": "Doppie caricate attuali",
+        "description": "Tutti i Pokémon usano le migliori combinazioni di attacchi caricati. Vengono restituiti fino a 30 set di mosse disponibili attualmente."
+      },
+      "CURRENT_SINGLE_MOVE": {
+        "label": "Singole caricate attuali",
+        "description": "Tutti i Pokémon usano i migliori attacchi caricati senza imparare una seconda mossa. Vengono restituiti fino a 12 set di mosse disponibili attualmente."
+      },
+      "CURRENT_DUAL_MOVE_6": {
+        "label": "Doppie caricate - Attuali 6",
+        "description": "Tutti i Pokémon usano le migliori combinazioni di attacchi caricati. Si considerano fino a 6 set di mosse disponibili attualmente"
+      },
+      "CURRENT_SINGLE_MOVE_6": {
+        "label": "Singola caricata - Attuali 6 ",
+        "description": "Tutti i Pokémon usano i migliori attacchi caricati senza imparare una seconda mossa. Si considerano fino a 6 set di mosse disponibili attualmente"
+      },
+      "CURRENT_DUAL_MOVE_3": {
+        "label": "Doppie caricate - Attuali 3",
+        "description": "Tutti i Pokémon usano le migliori combinazioni di attacchi caricati. Si considerano fino a 3 set di mosse disponibili attualmente"
+      },
+      "CURRENT_SINGLE_MOVE_3": {
+        "label": "Singola caricata - Attuali 3 ",
+        "description": "Tutti i Pokémon usano i migliori attacchi caricati senza imparare una seconda mossa. Si considerano fino a 3 set di mosse disponibili attualmente"
+      },
+      "CURRENT_DUAL_MOVE_1": {
+        "label": "Migliori doppie caricate attuali",
+        "description": "Tutti i Pokémon usano le migliori combinazioni di attacchi caricati. Si considera solo il miglior set di mosse disponibile attualmente"
+      },
+      "CURRENT_SINGLE_MOVE_1": {
+        "label": "Migliore singola caricata attuale",
+        "description": "Tutti i Pokémon usano i migliori attacchi caricati senza imparare una seconda mossa. Si considera solo il miglior set di mosse disponibile attualmente"
+      }
+    },
+    "shield": {
+      "label": "Strategia di Scudo",
+      "SHIELD_RANDOM": {
+        "label": "Scudo casuale",
+        "description": "Usa lo scudo una volta nel 33% dei casi e due volte nel 17% dei casi"
+      },
+      "SHIELD_0": {
+        "label": "Mai lo scudo",
+        "description": "Non prova mai a usare lo scudo"
+      },
+      "SHIELD_1": {
+        "label": "Uno scudo",
+        "description": "Usa lo scudo contro il primo attacco speciale possibile"
+      },
+      "SHIELD_2": {
+        "label": "Due scudi",
+        "description": "Usa lo scudo contro i primi due attacchi speciali possibili"
+      }
+    },
+    "max": {
+      "shield": {
+        "label": "Livello Difesa Dynamax",
+        "MAX_SHIELD0": {
+          "label": "Nessuno scudo"
+        },
+        "MAX_SHIELD1": {
+          "label": "Livello 1"
+        },
+        "MAX_SHIELD2": {
+          "label": "Livello 2"
+        },
+        "MAX_SHIELD3": {
+          "label": "Max!"
+        }
+      },
+      "heal": {
+        "label": "Livello Spirito Dynamax",
+        "MAX_HEAL0": {
+          "label": "Nessuna cura"
+        },
+        "MAX_HEAL1": {
+          "label": "Livello 1"
+        },
+        "MAX_HEAL2": {
+          "label": "Livello 2"
+        },
+        "MAX_HEAL3": {
+          "label": "Max!"
+        }
+      },
+      "power": {
+        "label": "Livello Attacco Dynamax",
+        "MAX_POWER1": {
+          "label": "Livello 1"
+        },
+        "MAX_POWER2": {
+          "label": "Livello 2"
+        },
+        "MAX_POWER3": {
+          "label": "Max!"
+        }
       }
     }
   },
@@ -3693,54 +3866,82 @@
   },
   "levelVs": "Attaccante di Livello {{attackerLevel}} Vs. Difensore di Livello {{defenderLevel}}",
   "levelVsPokebox": "Attaccante di livello {{attackerLevel}} Vs. Difensori del Pokebox {{userId}}",
-  "pokeboxVsLevel": "Attaccanti del Pokebox {{userId}} Vs. Difensore di livello {{attackerLevel}}",
+  "pokeboxVsLevel": "Attaccanti del Pokebox {{userId}} contro Difensore di livello {{defenderLevel}}",
   "aggregations": {
     "AVERAGE": {
-      "label": "Nella media"
+      "label": "Nella media",
+      "description": "Fa la media dei risultati delle simulazioni Monte Carlo. Nota: il registro di combattimento e i report dettagliati dei danni si basano sulla mediana"
     },
     "MEDIAN": {
-      "label": "Previsto - 50%"
+      "label": "Previsto - 50%",
+      "description": "Ordina i risultati delle simulazioni Monte Carlo in base alla valutazione complessiva e restituisce il 50° percentile."
     },
     "PERCENTILE_99": {
-      "label": "Estremamente fortunato - 99%"
+      "label": "Estremamente fortunato - 99%",
+      "description": "Ordina i risultati delle simulazioni Monte Carlo in base alla valutazione complessiva e restituisce il 99° percentile."
     },
     "PERCENTILE_95": {
-      "label": "Veramente fortunato - 95%"
+      "label": "Veramente fortunato - 95%",
+      "description": "Ordina i risultati delle simulazioni Monte Carlo in base alla valutazione complessiva e restituisce il 95° percentile."
     },
     "PERCENTILE_75": {
-      "label": "Fortunato - 75%"
+      "label": "Fortunato - 75%",
+      "description": "Ordina i risultati delle simulazioni Monte Carlo in base alla valutazione complessiva e restituisce il 75° percentile."
     },
     "PERCENTILE_25": {
-      "label": "Sfortunato - 25%"
+      "label": "Sfortunato - 25%",
+      "description": "Ordina i risultati delle simulazioni Monte Carlo in base alla valutazione complessiva e restituisce il 25° percentile."
     },
     "PERCENTILE_5": {
-      "label": "Veramente sfortunato - 5%"
+      "label": "Veramente sfortunato - 5%",
+      "description": "Ordina i risultati delle simulazioni Monte Carlo in base alla valutazione complessiva e restituisce il 5° percentile."
     },
     "PERCENTILE_1": {
-      "label": "Estremamente sfortunato - 1%"
+      "label": "Estremamente sfortunato - 1%",
+      "description": "Ordina i risultati delle simulazioni Monte Carlo in base alla valutazione complessiva e restituisce il 1° percentile."
     }
   },
   "sorts": {
     "OVERALL": {
-      "label": "$t(common:properties.overall)"
+      "label": "$t(common:properties.overall)",
+      "description": "Un punteggio di forza ponderato"
     },
     "POWER": {
-      "label": "$t(common:properties.power)"
+      "label": "$t(common:properties.power)",
+      "description": "La percentuale di PS avversari tolta entro il limite di tempo"
     },
     "WIN": {
-      "label": "$t(common:properties.win)"
+      "label": "$t(common:properties.win)",
+      "description": "Probabilità di vittoria"
     },
     "TIME": {
-      "label": "$t(common:properties.time)"
+      "label": "$t(common:properties.time)",
+      "description": "Tempo per vincere presumendo un numero infinito di Pokémon"
     },
     "POTIONS": {
-      "label": "$t(common:properties.potions)"
+      "label": "$t(common:properties.potions)",
+      "description": "1 punto per ogni pozione e 5 punti per ogni revitalizzante"
     },
     "TDO": {
-      "label": "$t(common:properties.tdo)"
+      "label": "$t(common:properties.tdo)",
+      "description": "Danni inflitti per Pokémon"
     },
     "ESTIMATOR": {
-      "label": "$t(common:properties.estimator)"
+      "label": "$t(common:properties.estimator)",
+      "description": "Numero approssimativo di giocatori necessari per vincere"
+    },
+    "label": "Ordinamento",
+    "WEATHER": {
+      "label": "Meteo",
+      "description": "Migliore con il meteo"
+    },
+    "DODGE_SPECIALS": {
+      "label": "Schiva speciali",
+      "description": "Migliore schivando"
+    },
+    "40+W+F": {
+      "label": "40 + bonus",
+      "description": "Livello 40, meteo, migliori amici"
     }
   },
   "resists": {
@@ -3748,6 +3949,212 @@
       "1_600000": "1.6 ×",
       "2_560000": "2.56 ×",
       "4_096000": "4.096 ×"
+    },
+    "title": "Debolezze di {{name}} in Pokémon GO",
+    "subtitle": "{{name}} è debole contro gli attacchi {{types}}",
+    "resistAlt": "{{name}} è {{resistType}} debole contro gli attacchi {{resist}}`}"
+  },
+  "generations": {
+    "label": "Generazioni",
+    "GEN_1": {
+      "label": "Gen 1"
+    },
+    "GEN_2": {
+      "label": "Gen 2"
+    },
+    "GEN_3": {
+      "label": "Gen 3"
+    },
+    "GEN_4": {
+      "label": "Gen 4"
+    },
+    "GEN_5": {
+      "label": "Gen 5"
+    },
+    "GEN_6": {
+      "label": "Gen 6"
+    },
+    "GEN_7": {
+      "label": "Gen 7"
+    },
+    "GEN_8": {
+      "label": "Gen 8"
+    }
+  },
+  "levels": {
+    "20": "Livello 20",
+    "25": "Livello 25",
+    "30": "Livello 30",
+    "35": "Livello 35",
+    "40": "Livello 40",
+    "40+W+F": "40 + bonus"
+  },
+  "friendLevels": {
+    "FRIENDSHIP_LEVEL_UNSET": {
+      "label": "Non amici",
+      "description": "Se non sei amico di nessun altro nel raid, non ricevi alcun bonus all'attacco."
+    },
+    "FRIENDSHIP_LEVEL_0": {
+      "label": "Nuovi amici",
+      "description": "Se sei un nuovo amico di qualcun altro nel raid, non ricevi alcun bonus all'attacco. Puoi scambiare solo Pokémon normali che entrambi i giocatori possiedono già."
+    },
+    "FRIENDSHIP_LEVEL_1": {
+      "label": "Buoni amici",
+      "description": "Il livello di amicizia più alto che hai con qualcuno nel raid. I Buoni amici ricevono un bonus del 3% all'attacco e possono scambiare Pokémon non misteriosi."
+    },
+    "FRIENDSHIP_LEVEL_2": {
+      "label": "Grandi amici",
+      "description": "Il livello di amicizia più alto che hai con qualcuno nel raid. I Grandi amici ricevono un bonus del 5% all'attacco e 1 Ball bonus extra nei raid. Possono scambiare Pokémon non misteriosi con uno sconto del 20% sulla polvere di stelle."
+    },
+    "FRIENDSHIP_LEVEL_3": {
+      "label": "Ultra amici",
+      "description": "Il livello di amicizia più alto che hai con qualcuno nel raid. Gli Ultra amici ricevono un bonus del 7% all'attacco e 2 Ball bonus extra nei raid. Possono scambiare Pokémon non misteriosi con uno sconto del 92% sulla polvere di stelle."
+    },
+    "FRIENDSHIP_LEVEL_4": {
+      "label": "Migliori amici",
+      "description": "Il livello di amicizia più alto che hai con qualcuno nel raid. I Migliori amici ricevono un bonus del 10% all'attacco e 4 Ball bonus extra nei raid. Possono scambiare Pokémon non misteriosi con uno sconto del 96% sulla polvere di stelle."
+    },
+    "FRIENDSHIP_LEVEL_5": {
+      "label": "Amici per sempre",
+      "description": "Il livello di amicizia più alto che hai con qualcuno nel raid. Gli Amici per sempre ricevono un bonus del 12% all'attacco e possono scambiare a distanza."
+    }
+  },
+  "autoBattlePartyTypes": {
+    "label": "Squadra raid auto",
+    "BATTLE_PARTY_POKEBOX": {
+      "label": "Pokebox",
+      "description": "Usa i migliori Pokémon del tuo Pokebox"
+    },
+    "BATTLE_PARTY_LEVEL_20": {
+      "label": "Livello 20",
+      "description": "Usa i migliori Pokémon di livello 20"
+    },
+    "BATTLE_PARTY_LEVEL_25": {
+      "label": "Livello 25",
+      "description": "Usa i migliori Pokémon di livello 25"
+    },
+    "BATTLE_PARTY_LEVEL_30": {
+      "label": "Livello 30",
+      "description": "Usa i migliori Pokémon di livello 30"
+    },
+    "BATTLE_PARTY_LEVEL_35": {
+      "label": "Livello 35",
+      "description": "Usa i migliori Pokémon di livello 35"
+    },
+    "BATTLE_PARTY_LEVEL_40": {
+      "label": "Livello 40",
+      "description": "Usa i migliori Pokémon di livello 40"
+    },
+    "BATTLE_PARTY_LEVEL_45": {
+      "label": "Livello 45",
+      "description": "Usa i migliori Pokémon di livello 45"
+    },
+    "BATTLE_PARTY_LEVEL_50": {
+      "label": "Livello 50",
+      "description": "Usa i migliori Pokémon di livello 50"
+    }
+  },
+  "battlePartyTypes": {
+    "label": "Lega",
+    "COMBAT_LEAGUE_RAIDS_GYMS": {
+      "label": "Raid e palestre",
+      "description": "6 Pokémon senza limiti."
+    },
+    "COMBAT_LEAGUE_DEFAULT_GREAT": {
+      "label": "Lega Mega",
+      "description": "3 Pokémon con un massimo di 1500 CP."
+    },
+    "COMBAT_LEAGUE_DEFAULT_ULTRA": {
+      "label": "Lega Ultra",
+      "description": "3 Pokémon con un massimo di 2500 CP."
+    },
+    "COMBAT_LEAGUE_DEFAULT_MASTER": {
+      "label": "Lega Master",
+      "description": "3 Pokémon senza limiti."
+    },
+    "COMBAT_LEAGUE_VS_SEEKER_GREAT_FLYING": {
+      "label": "Coppa Volante",
+      "description": "3 Pokémon di tipo Volante con un massimo di 1500 CP."
+    },
+    "COMBAT_LEAGUE_VS_SEEKER_GREAT_HALLOWEEN": {
+      "label": "Coppa Halloween",
+      "description": "3 Pokémon di tipo Veleno, Coleottero, Spettro, Buio o Folletto con un massimo di 1500 CP."
+    },
+    "COMBAT_LEAGUE_VS_SEEKER_GREAT_KANTO": {
+      "label": "Coppa Kanto",
+      "description": "3 Pokémon di prima generazione con un massimo di 1500 CP."
+    },
+    "COMBAT_LEAGUE_VS_SEEKER_GREAT_HOLIDAY": {
+      "label": "Coppa Feste",
+      "description": "3 Pokémon di tipo Normale, Erba, Elettro, Ghiaccio, Volante o Spettro con un massimo di 1500 CP."
+    },
+    "COMBAT_LEAGUE_VS_SEEKER_GREAT_REMIX": {
+      "label": "Lega Mega - Remix",
+      "description": "I 10 Pokémon più popolari della Lega Mega sono vietati, con un massimo di 1500 CP."
+    },
+    "COMBAT_LEAGUE_VS_SEEKER_GREAT_ELEMENT": {
+      "label": "Lega Mega - Elementi",
+      "description": "Una coppa con restrizioni e un massimo di 500 CP."
+    },
+    "COMBAT_LEAGUE_VS_SEEKER_GREAT_BIDOOF": {
+      "label": "Lega Mega - Bidoof",
+      "description": "Bidoof? Bidoof!"
+    },
+    "COMBAT_LEAGUE_PREMIER_CUP": {
+      "label": "Coppa Premier",
+      "description": "3 Pokémon non leggendari e non misteriosi."
+    },
+    "COMBAT_LEAGUE_ULTRA_PREMIER_CUP": {
+      "label": "Coppa Premier Ultra",
+      "description": "3 Pokémon non leggendari e non misteriosi con un massimo di 2500 CP."
+    },
+    "COMBAT_LEAGUE_VS_SEEKER_MASTER_PREMIER_CLASSIC": {
+      "label": "Coppa Premier Classica",
+      "description": "3 Pokémon non leggendari e non misteriosi."
+    },
+    "COMBAT_LEAGUE_VS_SEEKER_ULTRA_PREMIER_CLASSIC": {
+      "label": "Coppa Premier Ultra Classica",
+      "description": "3 Pokémon non leggendari e non misteriosi con un massimo di 2500 CP."
+    },
+    "COMBAT_LEAGUE_SILPH_SUNRISE_CUP": {
+      "label": "Coppa Alba della Silph Arena",
+      "description": "Il torneo di ottobre della Coppa Stagione 3 della Silph Arena."
+    },
+    "COMBAT_LEAGUE_SILPH_MARSH_CUP": {
+      "label": "Coppa Palude della Silph Arena",
+      "description": "Il torneo di novembre della Coppa Stagione 3 della Silph Arena."
+    },
+    "COMBAT_LEAGUE_SILPH_NIGHTFALL_CUP": {
+      "label": "Coppa Crepuscolo della Silph Arena",
+      "description": "Il torneo di dicembre della Coppa Stagione 3 della Silph Arena."
+    },
+    "COMBAT_LEAGUE_SILPH_LABYRINTH_CUP": {
+      "label": "Coppa Labirinto della Silph Arena",
+      "description": "Il torneo di febbraio della Coppa Stagione 3 della Silph Arena."
+    }
+  },
+  "privacy": {
+    "PRIVATE": {
+      "label": "Privato",
+      "description": "Un raid a cui può partecipare solo chi conosce l'ID del gruppo raid"
+    },
+    "FRIEND": {
+      "label": "Amici",
+      "description": "Un raid a cui possono partecipare i tuoi amici. Ai tuoi amici verrà inviata una notifica push"
+    },
+    "GLOBAL": {
+      "label": "Globale",
+      "description": "Un raid aperto a tutti"
+    }
+  },
+  "adventureEffects": {
+    "BEHEMOTH_BLADE": {
+      "label": "Taglio Maestoso (Zacian)",
+      "description": "+10% di danni inflitti nei raid, +5% nelle Lotte Max."
+    },
+    "BEHEMOTH_BASH": {
+      "label": "Colpo Maestoso (Zamazenta)",
+      "description": "+10% di difesa nei raid, +5% nelle Lotte Max."
     }
   }
 }
