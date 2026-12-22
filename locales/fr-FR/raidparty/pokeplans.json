@@ -1,0 +1,81 @@
+{
+  "screen": {
+    "title": "Pokeplans",
+    "intro": "Des plans créés à partir de votre Pokébox et des prochains boss.",
+    "requestLabel": "Que voulez-vous planifier ?",
+    "placeholder": "Heure de raids Boréas avec deux amis",
+    "build": "Créer le plan",
+    "types": "Ou partez d'un type de plan",
+    "quota": {
+      "free": "Plans gratuits restants aujourd'hui : {{left}}",
+      "freeThenCoins": "Plans gratuits restants aujourd'hui : {{left}}. Ensuite, {{price}} pièces chacun.",
+      "coins": "Chaque plan coûte {{price}} pièces. Vous en avez {{coins}}.",
+      "unknown": "Impossible de charger votre limite de plans."
+    },
+    "building": {
+      "title": "Création de votre plan",
+      "body": "Cela peut prendre jusqu'à deux minutes. Vous pouvez utiliser d'autres écrans, mais gardez l'application ouverte.",
+      "cancel": "Annuler"
+    },
+    "ready": {
+      "title": "Votre plan est prêt",
+      "open": "Ouvrir le plan"
+    },
+    "confirm": {
+      "title": "Créer ce plan ?",
+      "coins": "Ce plan coûte {{price}} pièces. Vous en avez {{coins}}.",
+      "lost": "Votre dernier plan a peut-être déjà été décompté. Ceci en lance un nouveau."
+    },
+    "notice": {
+      "quota": "Vous avez utilisé les plans gratuits du jour.",
+      "quotaUntil": "Vous avez utilisé vos plans gratuits. D'autres seront disponibles {{time}}.",
+      "coins": "Un plan coûte {{price}} pièces et vous en avez {{coins}}.",
+      "paidCap": "Vous avez créé tous les plans payants autorisés aujourd'hui. Réessayez demain ou abonnez-vous pour des plans gratuits chaque jour.",
+      "subscription": "Créer un plan nécessite un abonnement Pokebattler. Vous pouvez toujours ouvrir vos plans enregistrés.",
+      "busy": "Un plan est encore en cours de création pour vous. Réessayez dans une minute.",
+      "rate": "Trop de demandes. Attendez une minute et réessayez.",
+      "disabled": "Pokeplans n'est pas disponible pour le moment.",
+      "auth": "Votre connexion a expiré. Déconnectez-vous dans les paramètres du compte, puis reconnectez-vous.",
+      "link": "Associez un compte Google, Apple, Facebook ou Patreon pour créer des plans.",
+      "network": "Pas de connexion. Vérifiez votre accès à Internet et réessayez.",
+      "request": "Impossible de planifier cela. Essayez de le décrire autrement.",
+      "failed": "Le plan n'a pas pu être créé. Il n'a pas été décompté.",
+      "lost": "La connexion a été perdue avant l'arrivée de votre plan. Il n'a pas été décompté pour l'instant.",
+      "lostCounted": "La connexion a été perdue avant l'arrivée de votre plan. Ce plan a été décompté.",
+      "lostUnknown": "La connexion a été perdue avant l'arrivée de votre plan. Nous n'avons pas pu vérifier s'il a été décompté.",
+      "cancelled": "Annulé. Un plan arrêté après son lancement peut tout de même être décompté.",
+      "cancelledCounted": "Annulé, mais ce plan avait déjà été décompté.",
+      "unsaved": "Enregistrez ou supprimez vos plans non enregistrés avant d'en créer un autre.",
+      "confirm": "Vos plans gratuits sont épuisés. Le prochain plan coûte {{price}} pièces."
+    },
+    "action": {
+      "store": "Voir les abonnements",
+      "coins": "Obtenir des pièces",
+      "retry": "Réessayer",
+      "again": "Créer à nouveau",
+      "account": "Paramètres du compte",
+      "link": "Associer un compte"
+    },
+    "plans": {
+      "title": "Vos plans",
+      "subtitle": "Enregistrés sur votre compte, aussi sur pokebattler.com",
+      "empty": "Aucun plan enregistré pour l'instant.",
+      "error": "Impossible de charger vos plans.",
+      "showAll": "Tout afficher ({{total}})"
+    },
+    "save": {
+      "saving": "Enregistrement…",
+      "failed": "Pas encore enregistré sur votre compte.",
+      "cap": "Votre compte ne peut plus enregistrer de plans. Supprimez-en un sur pokebattler.com, puis enregistrez celui-ci à nouveau.",
+      "save": "Enregistrer",
+      "website": "Ouvrir le site",
+      "discard": "Supprimer",
+      "discardConfirm": "Supprimer ce plan ? Il ne pourra pas être récupéré."
+    },
+    "view": {
+      "error": "Impossible d'ouvrir ce plan.",
+      "gone": "Ce plan n'existe plus.",
+      "empty": "Ce plan est vide."
+    }
+  }
+}
