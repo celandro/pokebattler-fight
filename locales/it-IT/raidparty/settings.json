@@ -7,6 +7,9 @@
         "autoRaidParty": "Auto Raid Party",
         "discordUsername": "Discord Username",
         "language": "Language",
+        "artStyleWarnings": {
+            "default": ""
+        },
         "pushNotificationSettings": "Impostazioni delle notifiche push",
         "friendCode": "Codice Amico",
         "discordConnect": "Pokebattler Raid Party Network include raid coordinati tramite Discord. Per partecipare a un raid su Discord collega il tuo account Pokebattler con un account Discord nuovo o esistente.",
@@ -34,9 +37,118 @@
             "raidParty": {
                 "description": "Ti informiamo sui raid a cui sei interessato"
             }
+        },
+        "liveStatus": {
+            "name": "Stato del raid in diretta",
+            "description": "Mostra l'avanzamento del tuo gruppo raid sulla schermata di blocco e nella Dynamic Island."
+        }
+    },
+    "simulationSettings": {
+        "title": "Impostazioni simulazione",
+        "reset": "Ripristina",
+        "groups": {
+            "battle": "Lotta",
+            "team": "La tua squadra",
+            "subscriber": "Impostazioni abbonati",
+            "subscriberHint": "Incluse nell'abbonamento o sbloccabili con monete, come su pokebattler.com"
+        },
+        "weather": "Meteo",
+        "weatherSetByHost": "Scelto dall'host",
+        "friendship": "Amicizia",
+        "sortBy": "Ordina per",
+        "team": "Squadra",
+        "includeShadow": "Con Ombra",
+        "includeMegas": "Con Mega",
+        "includeLegendary": "Con Leggendari",
+        "adventureEffect": "Effetto avventura",
+        "megaLevel": "Livello Mega",
+        "maxBattleNote": "Nelle Lotte Max, il tuo ruolo Lotta Max sostituisce le impostazioni Mega e Ombra.",
+        "partyPower": "Potere di gruppo",
+        "partyPowerHint": "Potenzia l'attacco caricato in gruppi di 2",
+        "partySize": "Numero nel gruppo",
+        "partySizeHint": "Per il Potere di gruppo, fino al limite del tuo piano",
+        "partySizeLockedHint": "2 Allenatori. Per 3 o 4 serve l'abbonamento",
+        "partySizeOption": "{{count}} Allenatori",
+        "badges": {
+            "subscribers": "Abbonati",
+            "subscribeOrCoins": "Abbonati o monete"
+        },
+        "soloTechniques": "Tecniche per raid in solitaria",
+        "soloTechniquesHint": "Tutte disattivate di default. Attiva solo quelle che eseguirai davvero.",
+        "soloTechniqueTypes": {
+            "CATCH_TANK": {
+                "label": "Tank di cattura",
+                "description": "Inserisci un tank per assorbire un potente attacco caricato del boss, poi rispondi con un attacco caricato grazie all'energia ottenuta."
+            },
+            "TICK_PERFECT_CAST": {
+                "label": "Lancio al tick",
+                "description": "Calibra l'ultimo tocco dell'attacco veloce appena prima del lancio, così l'attacco caricato evita il ritardo di calcolo dell'energia."
+            },
+            "REJOIN": {
+                "label": "Rientro",
+                "description": "Un rientro in 6,5-7 secondi che usa solo pozioni per tornare rapidamente in lotta."
+            },
+            "EXECUTE": {
+                "label": "Colpo finale",
+                "description": "Finisci il boss con un attacco caricato dall'animazione breve o dal costo basso."
+            },
+            "COMBO_CHARGE_MOVE": {
+                "label": "Combo attacco caricato",
+                "description": "Lancia un piccolo attacco caricato quando quello in arrivo dal boss farebbe traboccare la tua energia."
+            },
+            "ADVANCED_REJOIN": {
+                "label": "Rientro avanzato",
+                "description": "Un rientro in 5,5 secondi: scorri alla squadra e concatena l'animazione toccando la borsa cure mentre esci."
+            },
+            "CHARGE_MOVE_DELAY": {
+                "label": "Ritarda l'attacco",
+                "description": "Contro i boss a 1 barra, trattieni l'attacco caricato per costringere il boss a usare attacchi veloci."
+            },
+            "DOUBLE_BATTLE_PARTY": {
+                "label": "Doppia Squadra Lotta",
+                "description": "Due Squadre Lotta identiche: un rientro su due è circa il 40% più breve."
+            }
+        },
+        "unlock": {
+            "body": "Sono incluse nell'abbonamento; i gruppi da 3 e 4 dipendono dal tuo piano. Senza, {{price}} monete sbloccano Livello Mega e tecniche in solitaria per {{minutes}} minuti, fino a {{cap}} volte al giorno. Tutto quanto sopra è gratis.",
+            "bodyNoOffer": "Sono incluse nell'abbonamento; i gruppi da 3 e 4 dipendono dal tuo piano. Senza, le monete sbloccano Livello Mega e tecniche in solitaria per un po'. Tutto quanto sopra è gratis.",
+            "subscribe": "Abbonati",
+            "coins": "{{minutes}} min · {{price}} monete",
+            "active": "Sbloccato con monete: {{minutes}} min rimasti",
+            "getCoins": "Ottieni monete",
+            "errors": {
+                "notEnoughCoins": "Monete insufficienti: ne servono {{price}} e ne hai {{balance}}.",
+                "dailyCap": "Hai usato tutti i {{cap}} sblocchi di oggi. Abbonati o torna domani.",
+                "general": "Impossibile sbloccare con le monete. Riprova."
+            }
         }
     },
   "bossCounters": {
-    "myPokemonTab": "Simulatore"
+    "myPokemonTab": "Simulatore",
+    "settingsButton": "Opzioni",
+    "quick": {
+      "team": "Squadra",
+      "weather": "Meteo",
+      "friendship": "Amicizia",
+      "partyPower": "Potere di gruppo",
+      "on": "Sì",
+      "off": "No"
+    },
+    "alsoApplied": "Applicati anche: {{list}}.",
+    "change": "Cambia",
+    "summary": {
+      "sortedBy": "ordine: {{sort}}",
+      "included": "con {{list}}",
+      "excluded": "senza {{list}}",
+      "maxBattleRole": "ruolo {{role}}",
+      "listAnd": "{{head}} e {{last}}",
+      "names": {
+        "shadow": "Ombra",
+        "mega": "Mega",
+        "legendary": "Leggendari"
+      },
+      "partySize": "gruppo di {{count}}",
+      "soloTechniques": "{{count}} tecniche in solitaria"
+    }
   }
 }

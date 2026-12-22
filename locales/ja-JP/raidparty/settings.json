@@ -31,6 +31,9 @@
       "dark": "",
       "system": "Requires app restart"
     },
+    "artStyleWarnings": {
+      "default": ""
+    },
     "disclaimerText": "Having issues linking? Email admin@pokebattler.com both of your Pokebattler user ids",
     "raidCounterSettings": "Raid Counter Settings",
     "pushNotificationSettings": "Push Notification Settings",
@@ -102,9 +105,118 @@
         "name": "Raid Starting",
         "description": "Raid starting now"
       }
+    },
+    "liveStatus": {
+      "name": "レイドのライブ状況",
+      "description": "ロック画面とDynamic Islandにレイドパーティの進行状況を表示します。"
+    }
+  },
+  "simulationSettings": {
+    "title": "シミュレーション設定",
+    "reset": "リセット",
+    "groups": {
+      "battle": "バトル",
+      "team": "あなたのチーム",
+      "subscriber": "登録者向け設定",
+      "subscriberHint": "サブスク登録に含まれます。pokebattler.comと同じくコインでも解放できます"
+    },
+    "weather": "天候",
+    "weatherSetByHost": "ホストが設定",
+    "friendship": "フレンド度",
+    "sortBy": "並び替え",
+    "team": "チーム",
+    "includeShadow": "シャドウを含む",
+    "includeMegas": "メガを含む",
+    "includeLegendary": "伝説を含む",
+    "adventureEffect": "アドベンチャー効果",
+    "megaLevel": "メガレベル",
+    "maxBattleNote": "マックスバトルでは、メガとシャドウの設定の代わりにマックスバトルの役割が使われます。",
+    "partyPower": "パーティパワー",
+    "partyPowerHint": "2人パーティでスペシャルアタックを強化",
+    "partySize": "パーティ人数",
+    "partySizeHint": "パーティパワー用、プランの上限まで",
+    "partySizeLockedHint": "トレーナー2人。3～4人は登録が必要",
+    "partySizeOption": "トレーナー{{count}}人",
+    "badges": {
+      "subscribers": "登録者",
+      "subscribeOrCoins": "登録かコイン"
+    },
+    "soloTechniques": "ソロレイドのテクニック",
+    "soloTechniquesHint": "初期設定はすべてオフです。実際に使うものをオンにしてください。",
+    "soloTechniqueTypes": {
+      "CATCH_TANK": {
+        "label": "キャッチタンク",
+        "description": "耐久役に交代してボスの強力なスペシャルアタックを受け、得たエネルギーでスペシャルアタックを撃ち返します。"
+      },
+      "TICK_PERFECT_CAST": {
+        "label": "ティックぴったり発動",
+        "description": "発動直前に最後のノーマルアタックをタップし、スペシャルアタックがエネルギー反映の遅れを受けないようにします。"
+      },
+      "REJOIN": {
+        "label": "再参加",
+        "description": "キズぐすりだけを使い、6.5～7秒で素早くバトルに復帰します。"
+      },
+      "EXECUTE": {
+        "label": "とどめ",
+        "description": "モーションが短いか消費の少ないスペシャルアタックでボスを倒しきります。"
+      },
+      "COMBO_CHARGE_MOVE": {
+        "label": "コンボ発動",
+        "description": "ボスのスペシャルアタックでエネルギーがあふれる場合は、小さいスペシャルアタックを撃ちます。"
+      },
+      "ADVANCED_REJOIN": {
+        "label": "上級再参加",
+        "description": "5.5秒の再参加：パーティ画面へスワイプし、出る時に回復バッグをタップしてモーションを先行入力します。"
+      },
+      "CHARGE_MOVE_DELAY": {
+        "label": "発動を遅らせる",
+        "description": "ゲージ1本のボスには、スペシャルアタックを温存してボスにノーマルアタックを使わせます。"
+      },
+      "DOUBLE_BATTLE_PARTY": {
+        "label": "ダブルバトルパーティ",
+        "description": "同じバトルパーティを2つ用意すると、2回に1回の再参加が約40%短くなります。"
+      }
+    },
+    "unlock": {
+      "body": "これらはサブスク登録に含まれます。パーティ人数3～4人はプランによります。未登録でも{{price}}コインでメガレベルとソロのテクニックを{{minutes}}分間解放できます（1日{{cap}}回まで）。上の項目はすべて無料です。",
+      "bodyNoOffer": "これらはサブスク登録に含まれます。パーティ人数3～4人はプランによります。未登録でもコインでメガレベルとソロのテクニックを一定時間解放できます。上の項目はすべて無料です。",
+      "subscribe": "登録する",
+      "coins": "{{minutes}}分 · {{price}}コイン",
+      "active": "コインで解放中：残り{{minutes}}分",
+      "getCoins": "コイン入手",
+      "errors": {
+        "notEnoughCoins": "コインが足りません：{{price}}必要で、所持は{{balance}}です。",
+        "dailyCap": "本日の解放{{cap}}回を使い切りました。登録するか、明日また利用してください。",
+        "general": "コインで解放できませんでした。もう一度お試しください。"
+      }
     }
   },
   "bossCounters": {
-    "myPokemonTab": "シミュレーター"
+    "myPokemonTab": "シミュレーター",
+    "settingsButton": "設定",
+    "quick": {
+      "team": "チーム",
+      "weather": "天候",
+      "friendship": "フレンド度",
+      "partyPower": "パーティパワー",
+      "on": "オン",
+      "off": "オフ"
+    },
+    "alsoApplied": "その他の適用：{{list}}。",
+    "change": "変更",
+    "summary": {
+      "sortedBy": "{{sort}}順",
+      "included": "{{list}}を含む",
+      "excluded": "{{list}}を除く",
+      "maxBattleRole": "役割：{{role}}",
+      "listAnd": "{{head}}と{{last}}",
+      "names": {
+        "shadow": "シャドウ",
+        "mega": "メガ",
+        "legendary": "伝説"
+      },
+      "partySize": "{{count}}人パーティ",
+      "soloTechniques": "ソロテクニック{{count}}個"
+    }
   }
 }
