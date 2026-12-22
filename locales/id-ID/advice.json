@@ -1,18 +1,18 @@
 {
   "title": "Saran Raid",
   "meta": {
-    "description": "Saran Raid Pokémon GO membantumu mengetahui Pokémon mana yang perlu ditingkatkan untuk mengalahkan Bos Raid dan menggunakan permen serta stardust paling efisien",
+    "description": "Saran Raid Pokémon GO membantumu mengetahui Pokémon mana yang perlu diperkuat untuk mengalahkan Bos Raid dan menggunakan permen serta Debu Bintang paling efisien",
     "image": "https://static.pokebattler.com/images/og_raid_advice.jpg"
   },
   "linkLabel": "Panduan Raid",
-  "pokeboxRequired": "Saran Pokebattler memerlukan Pokémon milikmu dimasukkan ke Pokebox agar berfungsi dengan baik. Cukup masuk dan tambahkan Pokémon terkuatmu ke Pokebox untuk menemukan Pokémon terbaik yang perlu ditingkatkan.",
-  "intro": "Saran Pokebattler adalah fitur khusus yang dirancang untuk membantumu mengoptimalkan Pokebox untuk raid tertentu. Cukup pilih Bos Raid yang ingin kamu cari Pokémon potensial terbaik untuk melawannya, lalu masukkan stardust dan permen yang kamu punya untuk melihat seperti apa Pokémon-mu setelah ditingkatkan. Alat ini membantumu memutuskan Pokémon mana yang paling diuntungkan dari stardust dan permen itu, sehingga kamu tahu cara menggunakannya dengan efisiensi maksimal.",
-  "intro2": "Setelah menjalankan simulasi, klik Pokémon mana pun untuk melihat seberapa besar peningkatan yang didapat setelah tiap Tingkatkan. Sering ada breakpoint tempat kamu bisa berhenti meningkatkan Pokémon setelah mencapainya, sehingga hemat stardust dan permen! Ini berbeda dari alat breakpoint lain yang pernah kamu lihat karena ia menemukan breakpoint secara empiris, bahkan yang tidak terlihat jelas.",
+  "pokeboxRequired": "Saran Pokebattler memerlukan Pokémon milikmu dimasukkan ke Pokebox agar berfungsi dengan baik. Cukup masuk dan tambahkan Pokémon terkuatmu ke Pokebox untuk menemukan Pokémon terbaik yang perlu diperkuat.",
+  "intro": "Saran Pokebattler adalah fitur khusus yang dirancang untuk membantumu mengoptimalkan Pokebox untuk raid tertentu. Cukup pilih Bos Raid yang ingin kamu cari Pokémon potensial terbaik untuk melawannya, lalu masukkan Debu Bintang dan permen yang kamu punya untuk melihat seperti apa Pokémon-mu setelah diperkuat. Alat ini membantumu memutuskan Pokémon mana yang paling diuntungkan dari Debu Bintang dan permen itu, sehingga kamu tahu cara menggunakannya dengan efisiensi maksimal.",
+  "intro2": "Setelah menjalankan simulasi, klik Pokémon mana pun untuk melihat seberapa besar peningkatan yang didapat setelah tiap Perkuat. Sering ada breakpoint tempat kamu bisa berhenti memperkuat Pokémon setelah mencapainya, sehingga hemat Debu Bintang dan permen! Ini berbeda dari alat breakpoint lain yang pernah kamu lihat karena ia menemukan breakpoint secara empiris, bahkan yang tidak terlihat jelas.",
   "inputs": {
     "title": "Pengaturan Saran",
     "subtitle": "Kamu Perlu Saran untuk Apa?"
   },
-  "buttonLabel": "Tingkatkan Pokémon",
+  "buttonLabel": "Perkuat Pokémon",
   "results": {
     "title": "Saran Raid untuk {{attacker}} vs {{defender}}",
     "meta": {
@@ -41,24 +41,24 @@
         "pokebox": "Pokémon khusus dari Pokebox pengguna #{{userId}}"
       }
     },
-    "description": "Selamat datang di saran raid Pokebattler untuk {{pokemon}}. Kamu bisa menemukan counter potensial terbaik berdasarkan set serangan tiap bos. Panduan ini bisa disesuaikan dengan beberapa cara. Kamu bisa memilih level penyerang dan strategi serangan yang ingin dipakai, serta berbagai opsi pengurutan. Kamu juga bisa memilih jumlah stardust dan permen yang kamu punya."
+    "description": "Selamat datang di saran raid Pokebattler untuk {{pokemon}}. Kamu bisa menemukan counter potensial terbaik berdasarkan set serangan tiap bos. Panduan ini bisa disesuaikan dengan beberapa cara. Kamu bisa memilih level penyerang dan strategi serangan yang ingin dipakai, serta berbagai opsi pengurutan. Kamu juga bisa memilih jumlah Debu Bintang dan permen yang kamu punya."
   },
   "result": {
     "title": "Detail Saran Raid untuk {{attacker}} vs {{defender}}",
     "meta": {
-      "description": "Detail Saran Raid Pokémon GO untuk {{attacker}} vs. {{defender}} menampilkan breakpoint dan efisiensi stardust",
+      "description": "Detail Saran Raid Pokémon GO untuk {{attacker}} vs. {{defender}} menampilkan breakpoint dan efisiensi Debu Bintang",
       "image": "https://static.pokebattler.com/images/og_raid_advice_details.jpg"
     },
     "subTitle": "{{attacker}} vs. {{defender}}",
-    "description": "Hasil tiap Tingkatkan untuk {{attacker}} vs. Bos Raid {{defender}} ditampilkan di bawah. Hasilnya akan berbeda tergantung serangan {{defender}}.",
+    "description": "Hasil tiap Perkuat untuk {{attacker}} vs. Bos Raid {{defender}} ditampilkan di bawah. Hasilnya akan berbeda tergantung serangan {{defender}}.",
     "summaryStart": "Hasil Awal",
     "summaryEnd": "Hasil Setelah Ditingkatkan",
     "graphTitle": "{{yAxis}} Versus {{xAxis}}",
-    "detail": "Hasil Rinci untuk Tiap Tingkatkan",
+    "detail": "Hasil Rinci untuk Tiap Perkuat",
     "back": "Kembali ke Pengaturan Saran",
     "powerUpDialog": {
-      "title": "Tingkatkan",
-      "description": "Mau tingkatkan {{pokemon}} {{powerUps}} kali hingga {{cp}}?",
+      "title": "Perkuat",
+      "description": "Mau perkuat {{pokemon}} {{powerUps}} kali hingga {{cp}}?",
       "submit": "Ya",
       "cancel": "No"
     }
