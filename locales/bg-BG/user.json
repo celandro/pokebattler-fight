@@ -1,296 +1,300 @@
 {
-  "title": "Log in to Pokebattler",
+  "title": "Вход в Pokebattler",
   "meta": {
-    "description": "Pokebattler stores your Pokemon Go Pokemon in its Pokedex for fast raid counters and more!"
+    "description": "Pokebattler съхранява твоите Покемони от Pokemon Go в своя Pokedex за бързи контри за рейдове и още!"
   },
-  "description": "Create a free account to access your Pokebox and get free personalized counters!",
-  "explanation": "Pokebattler does not and can not log in to your Pokemon Go account. We do not connect to Niantic servers in any way. Pokebattler only uses this login to know who you are across all your devices. You can login on your phone or tablet or computer and see all the Pokemon that you have entered into our site. We do not share your information or use it for marketing purposes or any other way.",
-  "privacy": "For more information, see our privacy policy",
-  "loading": "Fetching Pokebattler Data",
-  "user": "User",
+  "description": "Създай безплатен акаунт, за да имаш достъп до своя Pokebox и да получаваш безплатни персонализирани контри!",
+  "explanation": "Pokebattler не влиза и не може да влезе в твоя акаунт в Pokemon Go. Не се свързваме със сървърите на Niantic по никакъв начин. Pokebattler използва този вход само за да знае кой си на всички свои устройства. Можеш да влезеш на телефона, таблета или компютъра си и да виждаш всички Покемони, които си въвел в нашия сайт. Не споделяме информацията ти и не я използваме за маркетинг или по друг начин.",
+  "privacy": "За повече информация виж нашата политика за поверителност",
+  "loading": "Извличане на данни от Pokebattler",
+  "user": "Потребител",
   "defaultName": "$t(user:user) #{{userId}}",
   "login": {
-    "connect": "Connect Your Account",
-    "autoCreate": "Authenticating will automatically create your Pokebattler account and log you in",
-    "google": "Sign in with Google",
-    "facebook": "Continue with Facebook",
-    "discord": "Log in with Discord",
-    "patreon": "Log in with Patreon",
-    "patreonDescription": "Pokebattler now supports direct Stripe subscriptions! We highly encourage current Patreon subscribers to migrate to the new subscription plans. Users from countries that Stripe does not support such as Brazil and Mexico as well as users who want to pay through Paypal should continue to use Patreon.",
-    "device": "Skip",
-    "loginReason": "Log in to enable cross device and platform functionality for your account on the Pokebattler.com website and with third party apps such as discord bots",
-    "emailReason": "Pokebattler uses your email address for account linking and customer support purposes only.",
+    "connect": "Свържи акаунта си",
+    "autoCreate": "С удостоверяването автоматично ще се създаде твоят акаунт в Pokebattler и ще влезеш в него",
+    "google": "Вход с Google",
+    "facebook": "Продължи с Facebook",
+    "discord": "Вход с Discord",
+    "patreon": "Вход с Patreon",
+    "patreonDescription": "Pokebattler вече поддържа директни абонаменти чрез Stripe! Силно препоръчваме на настоящите абонати в Patreon да преминат към новите абонаментни планове. Потребителите от държави, които Stripe не поддържа, като Бразилия и Мексико, както и тези, които искат да плащат чрез Paypal, трябва да продължат да използват Patreon.",
+    "device": "Пропусни",
+    "loginReason": "Влез, за да отключиш работата на акаунта си между устройства и платформи на сайта Pokebattler.com и с външни приложения като ботовете в Discord",
+    "emailReason": "Pokebattler използва имейл адреса ти само за свързване на акаунти и поддръжка на клиентите.",
     "success": {
-      "title": "Logged in Successfully",
-      "fromApi": "$t(login.success.title)! Please wait a moment to continue."
-    }
+      "title": "Успешен вход",
+      "fromApi": "$t(login.success.title)! Изчакай малко, за да продължиш."
+    },
+    "appleUnknownError": "Входът с Apple не можа да бъде завършен. Увери се, че си влязъл в iCloud с Apple ID от Настройки, и опитай отново.",
+    "incomplete": "Входът не беше завършен. Натисни бутона за вход и опитай отново."
   },
   "link": {
-    "shortTitle": "Connect Accounts",
-    "title": "Connect Your Social Logins",
-    "description": "You can link your Pokebattler account with multiple login methods. When you perform this action, the account you attempt to link to will be merged into the current account. Make sure you are logged in with the account you wish to keep!",
-    "google": "Connect Google Account",
-    "facebook": "Connect Facebook Account",
-    "discord": "Connect Discord Account",
-    "patreon": "Connect Patreon Account",
-    "allLinked": "Wow! You have linked all your accounts. Congratulations on becoming a Pokebattler Account Master!",
+    "shortTitle": "Свържи акаунти",
+    "title": "Свържи социалните си профили",
+    "description": "Можеш да свържеш акаунта си в Pokebattler с няколко начина за вход. Когато направиш това, акаунтът, който опитваш да свържеш, ще бъде слят с текущия. Увери се, че си влязъл с акаунта, който искаш да запазиш!",
+    "google": "Свържи акаунт в Google",
+    "facebook": "Свържи акаунт във Facebook",
+    "discord": "Свържи акаунт в Discord",
+    "patreon": "Свържи акаунт в Patreon",
+    "allLinked": "Уау! Свърза всичките си акаунти. Поздравления, вече си майстор на акаунтите в Pokebattler!",
     "success": {
-      "title": "Account Linked Successfully"
+      "title": "Акаунтът е свързан успешно"
     }
   },
   "settings": {
-    "showListImages": "Show Images"
+    "showListImages": "Показвай изображения"
   },
   "details": {
-    "welcome": "Welcome",
-    "description": "Your trainer information below will be used to customize the site and will be displayed to other users."
+    "welcome": "Добре дошъл",
+    "description": "Информацията за треньора ти по-долу ще се използва за персонализиране на сайта и ще се показва на другите потребители."
   },
   "raidParty": {
-    "title": "Raid Party Settings",
-    "description": "Settings for the Pokebattler Raid Party App."
+    "title": "Настройки на Raid Party",
+    "description": "Настройки за приложението Pokebattler Raid Party."
   },
   "loggedIn": {
-    "title": "Public Profile",
-    "description": "You have successfully logged in. Fill out your trainer information below, then click on the Pokebox to add your Pokemon for custom results. Then create Battle Parties for use for custom raid results.",
+    "title": "Публичен профил",
+    "description": "Влязъл си успешно. Попълни информацията за треньора си по-долу, после кликни върху Pokebox, за да добавиш Покемоните си за персонализирани резултати. След това създай бойни отбори, които да използваш за персонализирани резултати за рейдове.",
     "meta": {
-      "description": "Store your Pokemon Go User Info and Pokemon."
+      "description": "Съхрани информацията за потребителя и Покемоните си от Pokemon Go."
     },
-    "profileButton": "Your Profile",
+    "profileButton": "Твоят профил",
     "discordLink": {
-      "instructions": "To link your discord account, log out and log back in using the discord login option and the email address tied to this account.",
-      "linkAccounts": "Link your Discord account to this Pokebattler account to enable the Pokebattler Raid Network",
-      "error": "Having issues linking? Email admin@pokebattler.com both of your Pokebattler user ids."
+      "instructions": "За да свържеш акаунта си в Discord, излез и влез отново с опцията за вход с Discord и имейл адреса, свързан с този акаунт.",
+      "linkAccounts": "Свържи акаунта си в Discord с този акаунт в Pokebattler, за да включиш Pokebattler Raid Network",
+      "error": "Имаш проблеми със свързването? Изпрати на admin@pokebattler.com имейл с двата си потребителски идентификатора в Pokebattler."
     }
   },
   "logout": {
-    "title": "Logged out",
+    "title": "Излязъл си",
     "meta": {
-      "description": "You have successfully logged out of Pokebattler."
+      "description": "Успешно излезе от Pokebattler."
     },
-    "description": "You have been successfully logged out. Come back later on any device and your Pokebox will be there waiting for you!",
-    "back": "Back to login",
-    "connectAccount": "Connect Account",
-    "button": "Logout"
+    "description": "Излезе успешно. Върни се по-късно от което и да е устройство и твоят Pokebox ще те чака!",
+    "back": "Обратно към вход",
+    "connectAccount": "Свържи акаунт",
+    "button": "Изход"
   },
   "delete": {
-    "title": "Remove your Pokebattler account",
-    "privacy": "Pokebattler protects your privacy. The only personal data collected for your account is your email address. We only use the email address for account support and linking accounts, never for spam emails. ",
-    "description": "Not using your account and never coming back? You can delete your account from the Pokebattler servers. This will NOT affect your actual Pokemon Go account because we aren't Niantic",
-    "confirmation": "Account removal is permanent and can not be undone! Are you sure?",
-    "success": "Your account has been successfully deleted. You can recreate an empty account by logging back in again.",
-    "back": "Back to Pokebattler",
-    "button": "Delete Account"
+    "title": "Премахни акаунта си в Pokebattler",
+    "privacy": "Pokebattler пази поверителността ти. Единствените лични данни, които се събират за акаунта ти, са имейл адресът ти. Използваме имейл адреса само за поддръжка на акаунта и свързване на акаунти, никога за спам имейли. ",
+    "description": "Не използваш акаунта си и няма да се върнеш? Можеш да изтриеш акаунта си от сървърите на Pokebattler. Това НЯМА да засегне истинския ти акаунт в Pokemon Go, защото ние не сме Niantic",
+    "confirmation": "Премахването на акаунта е окончателно и не може да бъде отменено! Сигурен ли си?",
+    "success": "Акаунтът ти беше изтрит успешно. Можеш да създадеш отново празен акаунт, като влезеш пак.",
+    "back": "Обратно към Pokebattler",
+    "button": "Изтрий акаунта"
   },
   "subscribed": {
-    "title": "Thank You For Your Support",
+    "title": "Благодарим ти за подкрепата",
     "meta": {
-      "description": "Pokebattler is made free to use for all through the generous subscriptions of people just like you! Your subscription disables advertisements and unlocks powerful features to help you beat that raid boss or your friends in pvp!"
+      "description": "Pokebattler е безплатен за всички благодарение на щедрите абонаменти на хора като теб! Абонаментът ти изключва рекламите и отключва мощни функции, които ти помагат да победиш рейд боса или приятелите си в PvP!"
     },
-    "patreon": "Patreon subscribers are encouraged to switch to the Stripe based options below for lower prices and better support.  You may email admin@pokebattler.com to receive a coupon applied to your subscription when you switch. Coupon amount will be based on your remaining Patreon subscription. Users in countries Stripe does not support such as Brazil and Mexico as well as users who wish to pay using Paypal should continue using Patreon.",
-    "chooseProduct": "Change Your Subscription",
-    "currentSubscription": "Current Subscription Information",
-    "choosePlan": "Choose Your Plan",
-    "purchase": "Update Your Duration",
-    "currentPlan": "Current Plan",
-    "chargeAmount": "You will be immediately charged a prorated amount of ${{chargeAmount}} immediately. The full amount will be charged at the beginning of each billing cycle.",
+    "patreon": "Препоръчваме на абонатите в Patreon да преминат към опциите със Stripe по-долу за по-ниски цени и по-добра поддръжка.  Можеш да изпратиш имейл на admin@pokebattler.com, за да получиш купон, приложен към абонамента ти, когато преминеш. Стойността на купона зависи от оставащия ти абонамент в Patreon. Потребителите от държави, които Stripe не поддържа, като Бразилия и Мексико, както и тези, които искат да плащат с Paypal, трябва да продължат да използват Patreon.",
+    "chooseProduct": "Смени абонамента си",
+    "currentSubscription": "Информация за текущия абонамент",
+    "choosePlan": "Избери своя план",
+    "purchase": "Смени продължителността",
+    "currentPlan": "Текущ план",
+    "chargeAmount": "Веднага ще ти бъде таксувана пропорционална сума от ${{chargeAmount}}. Пълната сума ще се таксува в началото на всеки период на плащане.",
     "duringTrial": {
-      "button": "Change Subscription",
-      "description": "During your trial, you may change your subscription freely"
+      "button": "Смени абонамента",
+      "description": "По време на пробния период можеш свободно да сменяш абонамента си"
     },
     "upgradeSubscription": {
-      "button": "Upgrade Subscription",
-      "description": "Upgrade your subscription immediately."
+      "button": "Надгради абонамента",
+      "description": "Надгради абонамента си веднага."
     },
     "downgradeSubscription": {
-      "button": "Downgrade Subscription",
-      "description": "Downgrade your subscription at the end of your current subscription."
+      "button": "Понижи абонамента",
+      "description": "Понижи абонамента си в края на текущия абонамент."
     },
     "changeCreditCard": {
-      "title": "Change Your Payment Information",
-      "button": "Update Information"
+      "title": "Смени информацията за плащане",
+      "button": "Обнови информацията"
     }
   },
   "subscription": {
-    "title": "Subscribe to Pokebattler",
+    "title": "Абонирай се за Pokebattler",
     "meta": {
-      "description": "Pokebattler is made free to use for all through the generous subscriptions of people just like you! Subscribing disables advertisements and unlocks powerful features to help you beat that raid boss or your friends in pvp!",
+      "description": "Pokebattler е безплатен за всички благодарение на щедрите абонаменти на хора като теб! Абонаментът изключва рекламите и отключва мощни функции, които ти помагат да победиш рейд боса или приятелите си в PvP!",
       "image": "https://static.pokebattler.com/images/og_user_subscription.png"
     },
     "app": {
-      "description": "Pokebattler subscriptions are connected to your account and provide enhanced functionality and more detailed analytics across all your devices, app, mobile web and desktop.",
-      "allDevices": "Features",
-      "desktopOnly": "Desktop Only Features",
+      "description": "Абонаментите за Pokebattler са свързани с акаунта ти и дават разширени функции и по-подробни анализи на всички твои устройства - приложение, мобилен уеб и компютър.",
+      "allDevices": "Функции",
+      "desktopOnly": "Функции само за компютър",
       "support": {
-        "description": "Having problems with your subscription?  Pokebattler subscriptions are connected to the account you were logged in with at purchase time. Contact support with your old and new Pokebattler ids to merge your accounts",
-        "restorePurchases": "Restore Purchases",
-        "contactSupport": "Contact Support"
+        "description": "Имаш проблеми с абонамента?  Абонаментите за Pokebattler са свързани с акаунта, с който си бил влязъл при покупката. Свържи се с поддръжката и изпрати стария и новия си идентификатор в Pokebattler, за да слеем акаунтите ти",
+        "restorePurchases": "Възстанови покупките",
+        "contactSupport": "Свържи се с поддръжката"
       },
       "restore": {
-        "begin": "Reprocessing transactions",
-        "complete": "Reprocessing complete",
-        "noneFound": "No prior purchases on this Apple Id"
+        "begin": "Повторна обработка на транзакциите",
+        "complete": "Повторната обработка приключи",
+        "noneFound": "Няма предишни покупки с този Apple ID"
       },
-      "freeTrial": "Your account will be charged after the free trial period ends. You may cancel your subscription before the free trial ends to avoid any charges."
+      "freeTrial": "Акаунтът ти ще бъде таксуван след края на безплатния пробен период. Можеш да отмениш абонамента преди края му, за да не плащаш нищо."
     },
-    "paymentRequest": "One Click Subscribe",
-    "paymentRequestDescription": "One Click Subscribe is supported on most mobile devices. You can also choose to enter in your information below instead",
-    "currentProduct": "Current Benefits",
-    "chooseProduct": "Choose Your Plan",
-    "choosePlan": "Choose Your Duration",
-    "purchase": "Start Your Free Trial!",
-    "creditCard": "Enter your credit card information",
-    "paymentType": "Payment Type",
-    "name": "First and Last Name",
-    "email": "Email",
-    "line1": "Address Line 1",
-    "line2": "Address Line 2",
-    "city": "City",
-    "state": "State",
-    "country": "Country",
-    "idealBank": "iDEAL Bank",
-    "description": "Your credit card information is securely handled by Stripe and never sent to Pokebattler. Stripe processes your subscriptions and informs Pokebattler of your subscription status.",
-    "multiMonth": "Save with a multi month plan!",
-    "requiresLogin": "You Must Log In To Subscribe",
-    "ibanDescription": "By providing your IBAN and confirming this payment, you are authorizing Pokebattler.com and Stripe, our payment service provider, to send instructions to your bank to debit your account and your bank to debit your account in accordance with those instructions. You are entitled to a refund from your bank under the terms and conditions of your agreement with your bank. A refund must be claimed within 8 weeks starting from the date on which your account was debited.",
-    "notNeccessary": "The following fields are usually not required. You only need to fill these out if your payment is declined.",
-    "freeTrial": "{{trialPeriodDays}} Day Free Trial",
+    "paymentRequest": "Абонамент с едно кликване",
+    "paymentRequestDescription": "Абонаментът с едно кликване се поддържа на повечето мобилни устройства. Можеш вместо това да въведеш данните си по-долу",
+    "currentProduct": "Текущи предимства",
+    "chooseProduct": "Избери своя план",
+    "choosePlan": "Избери продължителност",
+    "purchase": "Започни безплатния пробен период!",
+    "creditCard": "Въведи данните на кредитната си карта",
+    "paymentType": "Начин на плащане",
+    "name": "Име и фамилия",
+    "email": "Имейл",
+    "line1": "Адрес, ред 1",
+    "line2": "Адрес, ред 2",
+    "city": "Град",
+    "state": "Щат/област",
+    "country": "Държава",
+    "idealBank": "iDEAL банка",
+    "description": "Данните на кредитната ти карта се обработват сигурно от Stripe и никога не се изпращат до Pokebattler. Stripe обработва абонаментите ти и информира Pokebattler за състоянието им.",
+    "multiMonth": "Спести с план за няколко месеца!",
+    "requiresLogin": "Трябва да влезеш, за да се абонираш",
+    "ibanDescription": "С предоставянето на своя IBAN и потвърждаването на това плащане упълномощаваш Pokebattler.com и Stripe, нашия доставчик на платежни услуги, да изпратят нареждания до твоята банка за дебитиране на сметката ти, а твоята банка - да дебитира сметката ти в съответствие с тези нареждания. Имаш право на възстановяване на сумата от банката си съгласно общите условия на договора ти с нея. Възстановяването трябва да бъде поискано в срок от 8 седмици от датата, на която сметката ти е била дебитирана.",
+    "notNeccessary": "Следните полета обикновено не са задължителни. Попълни ги само ако плащането ти бъде отхвърлено.",
+    "freeTrial": "Безплатен пробен период от {{trialPeriodDays}} дни",
     "paymentTypes": {
-      "creditCard": "Credit Card",
+      "creditCard": "Кредитна карта",
       "iban": "IBAN",
       "ideal": "IDEAL"
     },
     "confirmation": {
-      "button": "Subscribe",
+      "button": "Абонирай се",
       "description": "$t(user:subscription.choosePlan)"
     },
     "plans": {
       "1month": {
-        "title": "1 month - ${{intervalCost}}/mo",
-        "subtitle": "You will be charged ${{cost}} each month after your {{trialPeriodDays}} day free trial.",
-        "discount": "Save by selecting a multi month plan",
-        "shortTitle": "1 Month",
-        "monthlyPrice": "Buy a single month. Save by selecting a multi month plan!"
+        "title": "1 месец - ${{intervalCost}}/мес.",
+        "subtitle": "Ще ти бъдат таксувани ${{cost}} всеки месец след безплатния пробен период от {{trialPeriodDays}} дни.",
+        "discount": "Спести, като избереш план за няколко месеца",
+        "shortTitle": "1 месец",
+        "monthlyPrice": "Купи един месец. Спести, като избереш план за няколко месеца!"
       },
       "3month": {
-        "title": "3 months - ${{intervalCost}}/mo",
-        "subtitle": "You will be charged ${{cost}} every 3 months after your {{trialPeriodDays}} day free trial.",
-        "discount": "Save {{discount}}% - {{trialPeriodDays}} Day Free Trial",
-        "shortTitle": "3 Month",
+        "title": "3 месеца - ${{intervalCost}}/мес.",
+        "subtitle": "Ще ти бъдат таксувани ${{cost}} на всеки 3 месеца след безплатния пробен период от {{trialPeriodDays}} дни.",
+        "discount": "Спести {{discount}}% - {{trialPeriodDays}} дни безплатно",
+        "shortTitle": "3 месеца",
         "shortDiscount": "-{{discount}}%",
-        "monthlyPrice": "Buy 3 months upfront for {{currency}}{{intervalCost}} per month."
+        "monthlyPrice": "Купи 3 месеца предварително за {{currency}}{{intervalCost}} на месец."
       },
       "6month": {
-        "title": "6 months - ${{intervalCost}}/mo",
-        "subtitle": "You will be charged ${{cost}} every 6 months after your {{trialPeriodDays}} day free trial.",
-        "discount": "Save {{discount}}% - {{trialPeriodDays}} Day Free Trial",
-        "shortTitle": "6 Month",
+        "title": "6 месеца - ${{intervalCost}}/мес.",
+        "subtitle": "Ще ти бъдат таксувани ${{cost}} на всеки 6 месеца след безплатния пробен период от {{trialPeriodDays}} дни.",
+        "discount": "Спести {{discount}}% - {{trialPeriodDays}} дни безплатно",
+        "shortTitle": "6 месеца",
         "shortDiscount": "-{{discount}}%",
-        "monthlyPrice": "Buy 6 months upfront for {{currency}}{{intervalCost}} per month."
+        "monthlyPrice": "Купи 6 месеца предварително за {{currency}}{{intervalCost}} на месец."
       }
     },
     "products": {
       "ROLE_BASIC": {
-        "title": "Basic Plan",
-        "subtitle": "An affordable subscription that provides great value"
+        "title": "План Basic",
+        "subtitle": "Достъпен абонамент с отлична стойност"
       },
       "ROLE_STANDARD": {
-        "title": "Standard Plan",
-        "subtitle": "Recommended subscription level for most players"
+        "title": "План Standard",
+        "subtitle": "Препоръчително ниво на абонамент за повечето играчи"
       },
       "ROLE_BATTLER": {
-        "title": "Battler Plan",
-        "subtitle": "A higher tier for more analytical players"
+        "title": "План Battler",
+        "subtitle": "По-високо ниво за по-аналитичните играчи"
       },
       "ROLE_CHAMPION": {
-        "title": "Champion Plan",
-        "subtitle": "The best subscription level for the hard core player"
+        "title": "План Champion",
+        "subtitle": "Най-добрият абонамент за най-запалените играчи"
       },
       "ROLE_USER": {
-        "title": "Non-Subscriber",
-        "subtitle": "Free benefits for all users"
+        "title": "Без абонамент",
+        "subtitle": "Безплатни предимства за всички потребители"
       },
       "ROLE_ADMIN": {
-        "title": "Pokebattler Admin",
-        "subtitle": "You could subscribe but it would be a downgrade"
+        "title": "Админ на Pokebattler",
+        "subtitle": "Можеш да се абонираш, но ще е понижение"
       },
       "ROLE_FAN": {
         "title": "Patreon Fan",
-        "subtitle": "If you subscribe below, please remember to cancel your Patreon donations"
+        "subtitle": "Ако се абонираш по-долу, не забравяй да спреш даренията си в Patreon"
       },
       "ROLE_SUPPORTER": {
         "title": "Patreon Supporter",
-        "subtitle": "If you subscribe below, please remember to cancel your Patreon donations"
+        "subtitle": "Ако се абонираш по-долу, не забравяй да спреш даренията си в Patreon"
       },
       "ROLE_PATREON": {
         "title": "Patreon Patreon",
-        "subtitle": "If you subscribe below, please remember to cancel your Patreon donations"
+        "subtitle": "Ако се абонираш по-долу, не забравяй да спреш даренията си в Patreon"
       },
       "ROLE_FANATIC": {
         "title": "Patreon Fanatic",
-        "subtitle": "If you subscribe below, please remember to cancel your Patreon donations"
+        "subtitle": "Ако се абонираш по-долу, не забравяй да спреш даренията си в Patreon"
       },
       "ROLE_CONTEST": {
-        "title": "Contest Winner",
-        "subtitle": "Equivalent to a Champion plan below"
+        "title": "Победител в конкурс",
+        "subtitle": "Равностоен на плана Champion по-долу"
       },
       "ROLE_PATREON_USER": {
-        "title": "Patreon User",
-        "subtitle": "Notice: Your level will revert to a non-subscriber soon"
+        "title": "Потребител от Patreon",
+        "subtitle": "Внимание: скоро нивото ти ще се върне на „без абонамент“"
       },
       "ROLE_SUPPORTER2": {
         "title": "Patreon Supporter",
-        "subtitle": "If you subscribe below, please remember to cancel your Patreon donations"
+        "subtitle": "Ако се абонираш по-долу, не забравяй да спреш даренията си в Patreon"
       }
     },
     "upsell": {
-      "rankingByType": "Subscribers have access to ranking features that are too expensive to give to everyone including party power, ranking by type and primal boosts!",
-      "premium": "Premium ranking features"
+      "rankingByType": "Абонатите имат достъп до функции на класациите, които са твърде скъпи, за да са за всички, включително party power, класации по тип и Primal бонуси!",
+      "premium": "Премиум функции на класациите"
     },
     "transaction": {
-      "start": "Processing subscription",
-      "verify": "Upgrading your account",
-      "confirm": "Account successfully upgraded",
-      "complete": "Thank you for your support",
-      "restore": "Restoring your subscriptions. This may take some time"
+      "start": "Обработване на абонамента",
+      "verify": "Надграждане на акаунта ти",
+      "confirm": "Акаунтът е надграден успешно",
+      "complete": "Благодарим ти за подкрепата",
+      "restore": "Възстановяване на абонаментите ти. Може да отнеме известно време"
     },
     "error": {
-      "playLogin": "Could not complete transaction. Please log in to Google Play and try again",
-      "unknown": "Could not complete transaction! Please contact admin@pokebattler.com",
-      "cancelled": "Subscription cancelled",
-      "verification": "Could not verify transaction! Please contact admin@pokebattler.com",
-      "store": "Error connecting to store",
-      "restore": "Could not restore transactions! Please contact admin@pokebattler.com",
-      "transactionRestore": "Can not apply transaction. Please log in on original account or contact admin@pokebattler.com"
-    }
+      "playLogin": "Транзакцията не можа да бъде завършена. Влез в Google Play и опитай отново",
+      "unknown": "Транзакцията не можа да бъде завършена! Свържи се с admin@pokebattler.com",
+      "cancelled": "Абонаментът е отменен",
+      "verification": "Транзакцията не можа да бъде потвърдена! Свържи се с admin@pokebattler.com",
+      "store": "Грешка при свързване с магазина",
+      "restore": "Транзакциите не можаха да бъдат възстановени! Свържи се с admin@pokebattler.com",
+      "transactionRestore": "Транзакцията не може да бъде приложена. Влез в първоначалния акаунт или се свържи с admin@pokebattler.com",
+      "differentAccount": "Тази покупка принадлежи на друг акаунт в Pokebattler, затова не беше възстановена."
+    },
+    "pending": "Плащането ти се обработва. Покупката ще бъде приложена автоматично, щом приключи."
   },
   "roles": {
-    "title": "Account Information",
-    "heading": "Current Benefits",
-    "description": "Contribute to Pokebattler for premium benefits including a larger Pokebox and an ad free experience. Pokebattler is only possible by the generous support of people just like you, contributing to the increasing server costs of hosting this site.",
-    "maxPokemon": "Max Pokemon",
-    "maxBattleParties": "Max Battle Parties",
-    "maxNumParty": "Max Party Power Size",
-    "globalRaidHeadStartMs": "Global Raid Head Start",
-    "quality": "Simulation Quality",
-    "thanks": "Thank you for supporting Pokebattler! Your contributions are greatly appreciated.",
-    "support": "Support Pokebattler",
-    "matrixMaxPokemon": "Matrix - Max Pokemon",
-    "matrixMaxType": "Matrix - Max Types",
-    "matrixMetaTypes": "Matrix - Meta Types",
-    "hideAds": "Ad Free Experience",
-    "enabled": "Enabled",
-    "disabled": "Disabled",
-    "rankingByType": "Ranking Filter By Types",
+    "title": "Информация за акаунта",
+    "heading": "Текущи предимства",
+    "description": "Подкрепи Pokebattler и получи премиум предимства, включително по-голям Pokebox и ползване без реклами. Pokebattler е възможен само благодарение на щедрата подкрепа на хора като теб, които помагат за растящите разходи за сървърите на сайта.",
+    "maxPokemon": "Макс. Покемони",
+    "maxBattleParties": "Макс. бойни отбори",
+    "maxNumParty": "Макс. размер за party power",
+    "globalRaidHeadStartMs": "Глобална преднина за рейд",
+    "quality": "Качество на симулацията",
+    "thanks": "Благодарим ти, че подкрепяш Pokebattler! Много ценим приноса ти.",
+    "support": "Подкрепи Pokebattler",
+    "matrixMaxPokemon": "Матрица - макс. Покемони",
+    "matrixMaxType": "Матрица - макс. типове",
+    "matrixMetaTypes": "Матрица - мета типове",
+    "hideAds": "Без реклами",
+    "enabled": "Включено",
+    "disabled": "Изключено",
+    "rankingByType": "Филтър на класациите по тип",
     "role": {
-      "ROLE_USER": "Pokebattler User",
-      "ROLE_ADMIN": "Pokebattler Admin",
-      "ROLE_FAN": "Pokebattler Fan",
-      "ROLE_SUPPORTER": "Pokebattler Supporter (Legacy)",
+      "ROLE_USER": "Потребител на Pokebattler",
+      "ROLE_ADMIN": "Админ на Pokebattler",
+      "ROLE_FAN": "Фен на Pokebattler",
+      "ROLE_SUPPORTER": "Поддръжник на Pokebattler (стар план)",
       "ROLE_PATREON": "Pokebattler Patreon",
-      "ROLE_FANATIC": "Pokebattler Fanatic",
-      "ROLE_CONTEST": "Pokebattler Contest Winner",
-      "ROLE_PATREON_USER": "Pokebattler Patreon User",
-      "ROLE_SUPPORTER2": "Pokebattler Supporter",
+      "ROLE_FANATIC": "Фанатик на Pokebattler",
+      "ROLE_CONTEST": "Победител в конкурс на Pokebattler",
+      "ROLE_PATREON_USER": "Потребител на Pokebattler от Patreon",
+      "ROLE_SUPPORTER2": "Поддръжник на Pokebattler",
       "ROLE_BASIC": "Basic",
       "ROLE_STANDARD": "Standard",
       "ROLE_BATTLER": "Battler",
@@ -299,65 +303,65 @@
   },
   "userSubscription": {
     "createdAt": {
-      "label": "Created At",
+      "label": "Създаден на",
       "value": "{{createdAt,shortdate}}"
     },
     "endedAt": {
-      "label": "Ended At",
+      "label": "Приключил на",
       "value": "{{endedAt,shortdate}}"
     },
     "currentPeriodStart": {
-      "label": "Current Period Start",
+      "label": "Начало на текущия период",
       "value": "{{currentPeriodStart,shortdate}}"
     },
     "currentPeriodEnd": {
-      "label": "Current Period End",
+      "label": "Край на текущия период",
       "value": "{{currentPeriodEnd,shortdate}}"
     },
     "trialStart": {
-      "label": "Trial Start",
+      "label": "Начало на пробния период",
       "value": "{{trialStart,shortdate}}"
     },
     "trialEnd": {
-      "label": "Trial End",
+      "label": "Край на пробния период",
       "value": "{{trialEnd,shortdate}}"
     },
     "lastUpdate": {
-      "label": "Last Update",
+      "label": "Последна промяна",
       "value": "{{lastUpdate,shortdate}}"
     },
     "subscriptionPlatform": {
       "label": "",
       "value": "{{subscriptionPlatform}} - {{role}}"
     },
-    "planId": "Plan Id",
-    "cancel": "Cancel Your Subscription",
-    "renew": "Renew Your Subscription",
+    "planId": "ID на плана",
+    "cancel": "Отмени абонамента си",
+    "renew": "Поднови абонамента си",
     "platform": {
       "ios": {
-        "title": "App Store Subscription",
-        "manageSubscription": "Manage this App Store subscription ",
+        "title": "Абонамент от App Store",
+        "manageSubscription": "Управлявай този абонамент от App Store ",
         "platformLink": "itms-apps://apps.apple.com/account/subscriptions",
         "link": "https://apps.apple.com/account/subscriptions",
         "icon": "https://static.pokebattler.com/images/pokebattler_raid_party.png"
       },
       "android": {
-        "title": "Play Store Subscription",
-        "manageSubscription": "Manage this Play Store subscription",
+        "title": "Абонамент от Play Store",
+        "manageSubscription": "Управлявай този абонамент от Play Store",
         "platformLink": "https://play.google.com/store/account/subscriptions",
         "link": "https://play.google.com/store/account/subscriptions",
         "icon": "https://static.pokebattler.com/images/pokebattler_raid_party.png"
       },
       "stripe": {
-        "title": "Website Subscription",
-        "manageSubscription": "Manage this Stripe subscription on the website.",
+        "title": "Абонамент от уебсайта",
+        "manageSubscription": "Управлявай този абонамент в Stripe на уебсайта.",
         "platformLink": "https://www.pokebattler.com/user/subscription",
         "link": "https://www.pokebattler.com/user/subscription",
         "icon": "https://static.pokebattler.com/images/pokebattler_raid_party.png"
       },
       "patreon": {
-        "title": "Patreon Subscription",
-        "manageSubscription": "Manage this Patreon subscription",
+        "title": "Абонамент от Patreon",
+        "manageSubscription": "Управлявай този абонамент от Patreon",
         "platformLink": "https://www.patreon.com/pokebattler",
         "link": "https://www.patreon.com/pokebattler",
         "icon": "https://static.pokebattler.com/images/pokebattler_square.png"
@@ -365,30 +369,30 @@
     },
     "statuses": {
       "trialing": {
-        "title": "Free Trial Period",
-        "description": "Your Pokebattler subscription comes with a trial period to allow you the option to cancel with no charge if you are not happy with the service.",
-        "cancelled": "Your Pokebattler subscription was cancelled. Why not try us again?"
+        "title": "Безплатен пробен период",
+        "description": "Абонаментът ти за Pokebattler има пробен период, за да можеш да се откажеш без такса, ако не си доволен от услугата.",
+        "cancelled": "Абонаментът ти за Pokebattler беше отменен. Защо не ни пробваш отново?"
       },
       "active": {
-        "title": "Active Membership",
-        "description": "Your Pokebattler membership is started.  Your membership is set to renew at {{currentPeriodEnd}}",
-        "cancelled": "Your Pokebattler membership will cancel as of {{currentPeriodEnd}}. Please continue to enjoy your subscription until then!"
+        "title": "Активно членство",
+        "description": "Членството ти в Pokebattler е започнало.  То ще се поднови на {{currentPeriodEnd}}",
+        "cancelled": "Членството ти в Pokebattler ще бъде прекратено на {{currentPeriodEnd}}. Дотогава се наслаждавай на абонамента си!"
       },
       "incomplete": {
-        "title": "Incomplete Membership",
-        "description": "Your Pokebattler membership requires action by you to complete.  You need to confirm your subscription with your payment provider."
+        "title": "Незавършено членство",
+        "description": "Членството ти в Pokebattler изисква действие от твоя страна, за да бъде завършено.  Трябва да потвърдиш абонамента си при доставчика на плащания."
       },
       "incomplete_expired": {
-        "title": "Incomplete Membership",
-        "description": "Your Pokebattler membership required action by you to complete but that time has passed. You will need to subscribe again."
+        "title": "Незавършено членство",
+        "description": "Членството ти в Pokebattler изискваше действие от твоя страна, но срокът изтече. Ще трябва да се абонираш отново."
       },
       "past_due": {
-        "title": "Past Due Membership",
-        "description": "Your Pokebattler membership did not go through.  You will need to update your payment information and subscribe again"
+        "title": "Просрочено членство",
+        "description": "Плащането за членството ти в Pokebattler не мина.  Ще трябва да обновиш информацията за плащане и да се абонираш отново"
       },
       "canceled": {
-        "title": "Canceled Membership",
-        "description": "Your Pokebattler membership was canceled.  Your last membership date was {{currentPeriodEnd}}.",
+        "title": "Отменено членство",
+        "description": "Членството ти в Pokebattler беше отменено.  Последната дата на членството ти беше {{currentPeriodEnd}}.",
         "cancelled": "$t(userSubscription.statuses.canceled.description)"
       },
       "cancelled": {
@@ -399,97 +403,177 @@
     }
   },
   "sponsor": {
-    "title": "Support {{app}}",
+    "title": "Подкрепи {{app}}",
     "meta": {
-      "description": "Assign a percentage of your Pokebattler membership to {{app}}"
+      "description": "Задай процент от членството си в Pokebattler на {{app}}"
     },
-    "description": "Pokebattler now offers a way to sponsor selected Pokebattler partners who provide valuable services for the community. Pokebattler hopes you consider supporting these creators to help keep the community alive and thriving",
-    "cancel": "Cancel Sponsorship",
+    "description": "Pokebattler вече предлага начин да спонсорираш избрани партньори на Pokebattler, които предоставят ценни услуги на общността. Pokebattler се надява да обмислиш да подкрепиш тези създатели, за да остане общността жива и да процъфтява",
+    "cancel": "Отмени спонсорството",
     "how": {
-      "title": "How it works",
-      "description": "If you choose to sponsor a creator, they will receive a percentage of your subscription before any taxes, fees or discounts.  The higher your subscription level, the higher the percentage.  At the beginning of each month, Pokebattler cuts a check to each creator based on the active subscriptions for the month.  The creators are provided a list of sponsors along with a portion of their public profile information and subscription level.",
-      "description2": "This sponsorship does not cost anything extra and  does not change the terms of your Pokebattler subscription in any way."
+      "title": "Как работи",
+      "description": "Ако решиш да спонсорираш създател, той ще получава процент от абонамента ти преди данъци, такси и отстъпки.  Колкото по-високо е нивото на абонамента ти, толкова по-висок е процентът.  В началото на всеки месец Pokebattler изплаща на всеки създател сума според активните абонаменти за месеца.  Създателите получават списък със спонсорите си, заедно с част от информацията от публичните им профили и нивото на абонамента.",
+      "description2": "Това спонсорство не струва нищо допълнително и  не променя по никакъв начин условията на абонамента ти за Pokebattler."
     },
     "legal": {
-      "title": "Legal",
-      "description": "Sponsoring a 3rd party authorizes Pokebattler to share public profile data with that third party including user id, trainer name and discord name as well as non-public data regarding subscription dates and levels. Email address and account ids are not shared with sponsored creators. Sponsorship applies to Stripe, Apple and Google subscriptions only, Patreon subscriptions are not included."
+      "title": "Правна информация",
+      "description": "Спонсорирането на трета страна упълномощава Pokebattler да споделя с тази трета страна данни от публичния профил, включително потребителски идентификатор, треньорско име и име в Discord, както и непублични данни за датите и нивата на абонамента. Имейл адресът и идентификаторите на акаунти не се споделят със спонсорираните създатели. Спонсорството важи само за абонаменти през Stripe, Apple и Google, абонаментите в Patreon не са включени."
     },
     "button": {
-      "title": "Sponsor {{name}}"
+      "title": "Спонсорирай {{name}}"
     },
-    "currentSponsored": "Currently Sponsoring {{name}} ({{app}})",
-    "notSubscribed": "You are not currently subscribed to Pokebattler. You will need to subscribe in order to support {{app}}",
+    "currentSponsored": "В момента спонсорираш {{name}} ({{app}})",
+    "notSubscribed": "В момента нямаш абонамент за Pokebattler. Трябва да се абонираш, за да подкрепиш {{app}}",
     "sponsored": {
       "pokenav": {
-        "description": "PokeNav is a Pokemon Go Discord Bot for raiding, trading and more. It provides Pokebattler counters and raid parties to Discord servers",
-        "quote": "Sponsoring PokeNav helps support its development and cover it's ongoing costs",
-        "thanks": "Thank you for sponsoring PokeNav! Your contribution helps cover its ongoing costs and development.",
+        "description": "PokeNav е бот в Discord за Pokemon Go за рейдове, размени и още. Той предоставя контрите и рейд групите на Pokebattler в Discord сървъри",
+        "quote": "Спонсорирането на PokeNav помага за разработката му и покрива текущите му разходи",
+        "thanks": "Благодарим ти, че спонсорираш PokeNav! Приносът ти помага за покриване на текущите разходи и разработката.",
         "name": "IVpips",
         "app": "Pokenav",
         "iconUrl": "https://pokenavbot.com/assets/images/logo.png"
       },
       "clembotdark": {
-        "description": "Clembot Dark is a Pokemon Go Discord Bot for raiding",
-        "quote": "Pokebattler is an amazing resource to all your answers related to raiding (customizable per user). Pokebattler integration with Clembot is aimed to bring all that information on discord servers as well, so excited!",
-        "thanks": "Thank you so much for supporting Clembot.",
+        "description": "Clembot Dark е бот в Discord за Pokemon Go за рейдове",
+        "quote": "Pokebattler е невероятен източник на всички отговори за рейдовете (персонализиран за всеки потребител). Интеграцията на Pokebattler с Clembot цели да пренесе цялата тази информация и в Discord сървърите, много се вълнуваме!",
+        "thanks": "Много ти благодарим, че подкрепяш Clembot.",
         "name": "B!",
         "app": "Clembot Dark",
         "iconUrl": "https://cdn.discordapp.com/app-icons/363917328880107522/2f4e04668ff5ef15d309faaec40f9418.png?size=256"
       },
       "pvpoke": {
-        "description": "Pvpoke is open-source tool for simulating, ranking, and building teams for Pokemon GO PvP (player versus player) battles",
-        "quote": "I'm very excited to partner with Pokebattler to help bring the best of battle simulation! With a Pokebattler subscription, you'll be able to store hundreds of your PvP Pokemon to analyze on Pokebattler and PvPoke.com.",
-        "thanks": "Thanks so much for subscribing and for your support for PvPoke! I'll see you in the arena!",
+        "description": "Pvpoke е инструмент с отворен код за симулиране, класиране и съставяне на отбори за PvP битки (играч срещу играч) в Pokemon GO",
+        "quote": "Много се радвам да си партнирам с Pokebattler, за да предложим най-доброто в симулацията на битки! С абонамент за Pokebattler ще можеш да съхраняваш стотици от своите PvP Покемони и да ги анализираш в Pokebattler и PvPoke.com.",
+        "thanks": "Много ти благодаря за абонамента и за подкрепата за PvPoke! Ще се видим на арената!",
         "name": "Matt",
         "app": "PvPoke.com",
         "iconUrl": "https://pvpoke.com/img/app_192.png"
       },
       "nexus": {
-        "description": "Nexus is a discord bot for coordinating raids, trades and getting useful information for Pokémon Go",
-        "quote": "By sponsoring Nexus you are helping to cover costs as the application grows",
-        "thanks": "Thank you for sponsoring Nexus! You make it possible to keep the bot up and running",
+        "description": "Nexus е бот в Discord за координиране на рейдове, размени и получаване на полезна информация за Pokémon Go",
+        "quote": "Като спонсорираш Nexus, помагаш за покриване на разходите, докато приложението расте",
+        "thanks": "Благодарим ти, че спонсорираш Nexus! Благодарение на теб ботът продължава да работи",
         "name": "10Criz",
         "app": "Nexus",
         "iconUrl": "https://static.pokebattler.com/images/nexus_logo.png"
       },
       "minpoke": {
-        "description": "Minpoke is a Pokémon Go website that provides is a discord bot for coordinating raids, trades and getting useful information for Pokémon Go",
-        "quote": "By sponsoring Minpoke you are helping to cover costs as the application grows",
-        "thanks": "Thank you for sponsoring Minpoke! You make it possible to keep the website up and running",
+        "description": "Minpoke е сайт за Pokémon Go, който предоставя бот в Discord за координиране на рейдове, размени и получаване на полезна информация за Pokémon Go",
+        "quote": "Като спонсорираш Minpoke, помагаш за покриване на разходите, докато приложението расте",
+        "thanks": "Благодарим ти, че спонсорираш Minpoke! Благодарение на теб сайтът продължава да работи",
         "name": "Minpoke",
         "app": "Minpoke",
         "iconUrl": "https://static.pokebattler.com/images/minpokelogo.png"
       },
       "leekduck": {
-        "iconUrl": "https://leekduck.com/assets/img/favicon/apple-touch-icon.png"
+        "iconUrl": "https://leekduck.com/assets/img/favicon/apple-touch-icon.png",
+        "description": "LeekDuck.com е най-търсеният източник за графици на събития в Pokémon GO, списъци с рейд босове, изследователски задачи и пулове от яйца",
+        "quote": "Радвам се да си партнирам с Pokebattler! Твоят абонамент помага наръчниците и инструментите за събития на LeekDuck да останат безплатни за всеки треньор.",
+        "thanks": "Благодарим ти, че спонсорираш LeekDuck! Благодарение на подкрепата ти наръчниците за събития продължават да излизат.",
+        "name": "LeekDuck",
+        "app": "LeekDuck.com"
       }
     }
   },
   "countryCodes": {
-    "AR": "Argentina",
-    "AU": "Australia",
-    "AT": "Austria",
-    "BE": "Belgium",
-    "BG": "Bulgaria",
-    "CA": "Canada",
-    "DK": "Denmark",
-    "FI": "Finland",
-    "FR": "France",
-    "DE": "Germany",
-    "HK": "Hong Kong",
-    "HU": "Hungary",
-    "IE": "Ireland",
-    "IT": "Italy",
-    "JP": "Japan",
-    "LU": "Luxembourg",
-    "NL": "Netherlands",
-    "NZ": "New Zealand",
-    "NO": "Norway",
-    "PT": "Portugal",
-    "ES": "Spain",
-    "SE": "Sweden",
-    "CH": "Switzerland",
-    "GB": "United Kingdom",
-    "US": "United States"
+    "AR": "Аржентина",
+    "AU": "Австралия",
+    "AT": "Австрия",
+    "BE": "Белгия",
+    "BG": "България",
+    "CA": "Канада",
+    "DK": "Дания",
+    "FI": "Финландия",
+    "FR": "Франция",
+    "DE": "Германия",
+    "HK": "Хонконг",
+    "HU": "Унгария",
+    "IE": "Ирландия",
+    "IT": "Италия",
+    "JP": "Япония",
+    "LU": "Люксембург",
+    "NL": "Нидерландия",
+    "NZ": "Нова Зеландия",
+    "NO": "Норвегия",
+    "PT": "Португалия",
+    "ES": "Испания",
+    "SE": "Швеция",
+    "CH": "Швейцария",
+    "GB": "Обединено кралство",
+    "US": "Съединени щати"
+  },
+  "ads": {
+    "watchToEarn": "Гледай реклама и спечели {{coins}} монети",
+    "rewardPending": "Начисляване на монетите ти…",
+    "rewardGranted": "Спечели {{coins}} монети!",
+    "notReady": "Все още няма готова реклама. Опитай отново след малко.",
+    "failed": "Рекламата не можа да се покаже. Опитай по-късно.",
+    "primer": {
+      "title": "Pokebattler вече има реклами",
+      "body1": "Разходите за сървърите на Pokebattler се увеличиха значително с растежа на общността. Добавихме реклами, за да ги покрием и Pokebattler да продължи да работи.",
+      "body2": "На следващия екран iOS ще попита дали да разреши проследяването. Ако се съгласиш, можем да показваме по-подходящи реклами — те носят повече приходи и помагат Pokebattler да продължи да работи и да е безплатен за всички. Можеш да промениш това по всяко време в Настройки > Поверителност и сигурност > Проследяване.",
+      "continue": "Продължи"
+    }
+  },
+  "coinHistory": {
+    "title": "История на монетите",
+    "recent": "Последни транзакции",
+    "empty": "Все още няма транзакции.",
+    "loading": "Зареждане…",
+    "types": {
+      "earnedAds": "Гледана реклама",
+      "payment": "Купени монети",
+      "refund": "Възстановяване",
+      "incomingVote": "Получен глас",
+      "outgoingVote": "Даден глас",
+      "joinEarly": "Ранно присъединяване към рейд",
+      "hostBoost": "Подсилен рейд"
+    }
+  },
+  "store": {
+    "coins": {
+      "title": "Купи монети",
+      "description": "С монети отключваш подсилване на рейдове като домакин и още. Спечели ги безплатно с палец нагоре или като гледаш реклама. Подкрепи приложението, като купиш пакет.  По-големите пакети са с големи отстъпки!",
+      "bonus": "+{{percent}}% бонус",
+      "save": "Спести {{percent}}%",
+      "unavailable": "Пакетите монети не са достъпни в момента. Опитай по-късно.",
+      "purchaseComplete": "Добавени са {{coins}} монети!",
+      "disclosure": "Монетите са консумируема виртуална валута само за използване в Pokebattler Raid Party. Те нямат парична стойност, не подлежат на възстановяване и не могат да се обменят за пари."
+    }
+  },
+  "account": {
+    "title": "Твоят акаунт",
+    "email": "Имейл",
+    "noEmail": "Няма записан имейл",
+    "linkedAccounts": "Свързани акаунти",
+    "linked": "Свързан",
+    "notLinked": "Не е свързан",
+    "noneLinked": "Към този акаунт още не е свързан начин за вход. Свържи някой по-долу, за да не загубиш своя Pokebox, ако смениш устройството.",
+    "providers": {
+      "google": "Google",
+      "apple": "Apple",
+      "facebook": "Facebook",
+      "discord": "Discord",
+      "patreon": "Patreon",
+      "device": "Само това устройство"
+    }
+  },
+  "mcp": {
+    "title": "Claude MCP достъп",
+    "subtitle": "Използвай симулациите на Pokebattler в своя Claude",
+    "description": "Абонатите могат да свържат Claude (Claude Code или Claude Desktop) директно със симулатора на битки на Pokebattler. Питай Claude за контри за рейдове, симулации на битки, комплекти атаки и съвпадения на типове — със същия двигател като този сайт.",
+    "generateButton": "Генерирай MCP токен",
+    "tokenLabel": "Твоят MCP токен",
+    "commandLabel": "Команда за настройка на Claude Code",
+    "geminiCommandLabel": "Команда за настройка на Gemini CLI",
+    "codexConfigLabel": "Настройка на OpenAI Codex — добави в ~/.codex/config.toml",
+    "expires": "Този токен е валиден до",
+    "keepSecret": "Пази го като парола — всеки с този токен може да използва абонамента ти. Генерирай нов токен, за да го замениш.",
+    "subscribePrompt": "MCP достъпът е включен в абонаментите Standard и нагоре.",
+    "error": "Не можа да се генерира токен. Опитай отново или се свържи с поддръжката."
+  },
+  "lostAccess": {
+    "title": "Изгубил си достъп до акаунта си или плащаш, но не виждаш абонамент?",
+    "description": "Ако си се абонирал в миналото, но тук не се показва нищо, или вече не можеш да влезеш в имейла или акаунта, с който си се абонирал, можем да го намерим — пиши ни, преди да подадеш оспорване в банката. Включи каквото имаш от разписката си (номер на разписка, номер на фактура или последните 4 цифри на картата си) и ще открием абонамента ти и ще го преместим в текущия ти акаунт, ще го отменим или ще върнем парите. Обикновено отговаряме до 24 часа.",
+    "emailSubject": "Помогнете ми да намеря своя акаунт или абонамент в Pokebattler"
   }
 }

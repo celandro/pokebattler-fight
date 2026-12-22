@@ -3163,185 +3163,209 @@
     "CHILLING_WATER_PLUS_4": "$t(constants:moves.CHILLING_WATER_PLUS) 4"
   },
   "types": {
-    "POKEMON_TYPE_ALL": "All",
-    "POKEMON_TYPE_NONE": "Unknown",
-    "POKEMON_TYPE_NORMAL": "Normal",
-    "POKEMON_TYPE_FIGHTING": "Fighting",
-    "POKEMON_TYPE_FLYING": "Flying",
-    "POKEMON_TYPE_POISON": "Poison",
-    "POKEMON_TYPE_GROUND": "Ground",
-    "POKEMON_TYPE_ROCK": "Rock",
-    "POKEMON_TYPE_BUG": "Bug",
-    "POKEMON_TYPE_GHOST": "Ghost",
-    "POKEMON_TYPE_STEEL": "Steel",
-    "POKEMON_TYPE_FIRE": "Fire",
-    "POKEMON_TYPE_WATER": "Water",
-    "POKEMON_TYPE_GRASS": "Grass",
-    "POKEMON_TYPE_ELECTRIC": "Electric",
-    "POKEMON_TYPE_PSYCHIC": "Psychic",
-    "POKEMON_TYPE_ICE": "Ice",
-    "POKEMON_TYPE_DRAGON": "Dragon",
-    "POKEMON_TYPE_DARK": "Dark",
-    "POKEMON_TYPE_FAIRY": "Fairy"
+    "POKEMON_TYPE_ALL": "Всички",
+    "POKEMON_TYPE_NONE": "Неизвестен",
+    "POKEMON_TYPE_NORMAL": "Нормален",
+    "POKEMON_TYPE_FIGHTING": "Боен",
+    "POKEMON_TYPE_FLYING": "Летящ",
+    "POKEMON_TYPE_POISON": "Отровен",
+    "POKEMON_TYPE_GROUND": "Земен",
+    "POKEMON_TYPE_ROCK": "Каменен",
+    "POKEMON_TYPE_BUG": "Насекомо",
+    "POKEMON_TYPE_GHOST": "Призрачен",
+    "POKEMON_TYPE_STEEL": "Стоманен",
+    "POKEMON_TYPE_FIRE": "Огнен",
+    "POKEMON_TYPE_WATER": "Воден",
+    "POKEMON_TYPE_GRASS": "Тревен",
+    "POKEMON_TYPE_ELECTRIC": "Електрически",
+    "POKEMON_TYPE_PSYCHIC": "Психичен",
+    "POKEMON_TYPE_ICE": "Леден",
+    "POKEMON_TYPE_DRAGON": "Драконов",
+    "POKEMON_TYPE_DARK": "Тъмен",
+    "POKEMON_TYPE_FAIRY": "Приказен"
   },
   "strategies": {
     "attack": {
       "CINEMATIC_ATTACK_WHEN_POSSIBLE": {
-        "label": "No Dodging",
-        "description": "Use your fast attacks as quick as possible until you can unleash your charge attack"
+        "label": "Без избягване",
+        "description": "Използвай бързите атаки възможно най-бързо, докато можеш да пуснеш заредената атака"
       },
       "QUICK_ATTACK_ONLY": {
-        "label": "Only Fast Moves",
-        "description": "Use your fast moves as quick as possible!"
+        "label": "Само бързи атаки",
+        "description": "Използвай бързите атаки възможно най-бързо!"
       },
       "DODGE_SPECIALS2": {
-        "label": "Dodge Specials",
-        "description": "Use fast attacks until you can dodge their special, then use your charge attack."
+        "label": "Избягване на специалните",
+        "description": "Използвай бързи атаки, докато можеш да избегнеш специалната им атака, после пусни своята заредена атака."
       },
       "DODGE_SPECIALS": {
-        "label": "Dodge Specials PRO",
-        "description": "Use fast and charge moves as soon as you can, but dodge their charge attack!"
+        "label": "Избягване на специалните PRO",
+        "description": "Използвай бързи и заредени атаки веднага щом можеш, но избягвай заредената им атака!"
       },
       "DODGE_ALL2": {
-        "label": "Dodge All",
-        "description": "Use fast attacks and dodge their moves until you can dodge their charge attack, then use your charge attack!"
+        "label": "Избягване на всичко",
+        "description": "Използвай бързи атаки и избягвай техните атаки, докато можеш да избегнеш заредената им атака, после пусни своята заредена атака!"
       },
       "DODGE_ALL": {
-        "label": "Dodge All PRO",
-        "description": "Use fast attacks and charge attacks in between dodging all their moves!"
+        "label": "Избягване на всичко PRO",
+        "description": "Използвай бързи и заредени атаки между избягването на всички техни атаки!"
       },
       "DODGE_WEAVE_CAUTIOUS": {
-        "label": "Dodge All Weave",
-        "description": "This uses an attack pattern strategy that assumes that the worst case 1.5s delay between attacks could happen every time. This strategy should be reproducible by a human."
+        "label": "Избягване на всичко с вплитане",
+        "description": "Използва модел на атакуване, който приема, че най-лошото забавяне от 1,5 сек между атаките може да се случва всеки път. Тази стратегия би трябвало да може да се повтори от човек."
       },
       "PVP": {
         "label": "PvP",
         "description": "This strategy uses pvp mechanices."
       },
       "undefined": {
-        "label": "Unknown",
-        "description": "This should not occur. Please let us know this happened!"
+        "label": "Неизвестна",
+        "description": "Това не би трябвало да се случва. Кажи ни, че се е случило!"
+      },
+      "PVP_POKE": {
+        "label": "PvPoke AI",
+        "description": "Бойният AI на PvPoke: примамване на щитове и оптимизиране на атаките, със симулации Monte Carlo от Pokébattler."
+      },
+      "BAIT_NONE": {
+        "label": "PvPoke AI - без примамване",
+        "description": "Бойният AI на PvPoke, който никога не примамва щитове: винаги пуска най-силната си заредена атака."
+      },
+      "BAIT_17": {
+        "label": "PvPoke AI - примамване 17%",
+        "description": "Бойният AI на PvPoke, който примамва щитове в 17% от симулациите."
+      },
+      "BAIT_33": {
+        "label": "PvPoke AI - примамване 33%",
+        "description": "Бойният AI на PvPoke, който примамва щитове в 33% от симулациите."
+      },
+      "BAIT_50": {
+        "label": "PvPoke AI - примамване 50%",
+        "description": "Бойният AI на PvPoke, който примамва щитове в 50% от симулациите."
+      },
+      "LEGACY_RAID_STRATEGY": {
+        "label": "Оптимална",
+        "description": "Тази стратегия избягва един бъг. Виж https://www.reddit.com/r/TheSilphRoad/comments/1rrf4ef/_/"
       }
     },
     "dodge": {
-      "label": "Dodge Strategy",
+      "label": "Стил на избягване",
       "DODGE_100": {
-        "label": "Perfect Dodging",
-        "description": "Tries to dodge 100% of the time. This dodge strategy will almost never miss a dodge. You may still get hit in certain unavoidable situations such as when using a special move"
+        "label": "Идеално избягване",
+        "description": "Опитва да избягва в 100% от случаите. При тази стратегия почти никога не се пропуска избягване. Пак може да те ударят в някои неизбежни ситуации, например докато използваш специална атака"
       },
       "DODGE_REACTION_TIME": {
-        "label": "Realistic Dodging",
-        "description": "Attempts to simulate a realistic human dodger. Dodges vary from 50% success rate for a fast 1 second move to 90% success rate for a slow 3.5s move. In addition, if the attacker is using either super effective or not effective attacks, there is an additional 25% penalty to dodging, dropping the success rate to 37.5% to 67.5%. Finally a small bonus for faster attacker moves is added based on how much faster the move is than the dodge flash."
+        "label": "Реалистично избягване",
+        "description": "Опитва се да симулира реалистичен човек, който избягва. Успехът варира от 50% при бърза атака от 1 секунда до 90% при бавна атака от 3,5 сек. Освен това, ако нападателят използва супер ефективни или неефективни атаки, има допълнително наказание от 25% при избягването, което сваля успеха до 37,5% - 67,5%. Накрая се добавя малък бонус за по-бързи атаки на нападателя според това колко по-бърза е атаката от проблясъка за избягване."
       },
       "DODGE_REACTION_TIME2": {
-        "label": "Realistic Dodging Pro",
-        "description": "Attempts to simulate a realistic experienced human dodger. Dodges vary from 70% success rate for a fast 1 second move to 90% success rate for a slow 3.5s move. In addition, if the attacker is using either super effective or not effective attacks, there is an additional 10% penalty to dodging, dropping the success rate to 63.0% to 81.0%. Finally a small bonus for faster attack moves is added based on how much faster the move is than the dodge flash."
+        "label": "Реалистично избягване Pro",
+        "description": "Опитва се да симулира реалистичен опитен човек, който избягва. Успехът варира от 70% при бърза атака от 1 секунда до 90% при бавна атака от 3,5 сек. Освен това, ако нападателят използва супер ефективни или неефективни атаки, има допълнително наказание от 10% при избягването, което сваля успеха до 63,0% - 81,0%. Накрая се добавя малък бонус за по-бързи атаки според това колко по-бърза е атаката от проблясъка за избягване."
       },
       "DODGE_25": {
-        "label": "25% Dodging",
-        "description": "Chooses to dodge 25% of the time"
+        "label": "25% избягване",
+        "description": "Решава да избяга в 25% от случаите"
       },
       "DODGE_50": {
-        "label": "50% Dodging",
-        "description": "Chooses to dodge 50% of the time"
+        "label": "50% избягване",
+        "description": "Решава да избяга в 50% от случаите"
       },
       "DODGE_75": {
-        "label": "75% Dodging",
-        "description": "Chooses to dodge 75% of the time"
+        "label": "75% избягване",
+        "description": "Решава да избяга в 75% от случаите"
       },
       "DODGE_90": {
-        "label": "90% Dodging",
-        "description": "Chooses to dodge 90% of the time"
+        "label": "90% избягване",
+        "description": "Решава да избяга в 90% от случаите"
       }
     },
     "meta": {
-      "label": "Move Meta",
+      "label": "Мета на атаките",
       "DUAL_MOVE": {
-        "label": "All Dual Charge Moves",
-        "description": "All Pokemon use the best charge move combinations. Up to 30 movesets are returned."
+        "label": "Всички двойни заредени атаки",
+        "description": "Всички Покемони използват най-добрите комбинации от заредени атаки. Връщат се до 30 комплекта атаки."
       },
       "SINGLE_MOVE": {
-        "label": "All Single Charge Moves",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 12 movesets are returned."
+        "label": "Всички единични заредени атаки",
+        "description": "Всички Покемони използват най-добрите заредени атаки, без да учат втора атака. Връщат се до 12 комплекта атаки."
       },
       "DUAL_MOVE_6": {
-        "label": "Dual Charge Moves - Top 6",
-        "description": "All Pokemon use the best charge move combinations. Up to 6 movesets are considered"
+        "label": "Двойни заредени атаки - топ 6",
+        "description": "Всички Покемони използват най-добрите комбинации от заредени атаки. Разглеждат се до 6 комплекта атаки"
       },
       "SINGLE_MOVE_6": {
-        "label": "Single Charge Move - Top 6 ",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 6 movesets are considered"
+        "label": "Една заредена атака - топ 6 ",
+        "description": "Всички Покемони използват най-добрите заредени атаки, без да учат втора атака. Разглеждат се до 6 комплекта атаки"
       },
       "DUAL_MOVE_3": {
-        "label": "Dual Charge Moves - Top 3",
-        "description": "All Pokemon use the best charge move combinations. Up to 3 movesets are considered"
+        "label": "Двойни заредени атаки - топ 3",
+        "description": "Всички Покемони използват най-добрите комбинации от заредени атаки. Разглеждат се до 3 комплекта атаки"
       },
       "SINGLE_MOVE_3": {
-        "label": "Single Charge Move - Top 3 ",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 3 movesets are considered"
+        "label": "Една заредена атака - топ 3 ",
+        "description": "Всички Покемони използват най-добрите заредени атаки, без да учат втора атака. Разглеждат се до 3 комплекта атаки"
       },
       "DUAL_MOVE_1": {
-        "label": "Top Dual Charge Moves",
-        "description": "All Pokemon use the best charge move combinations. Only the best moveset is considered"
+        "label": "Най-добри двойни заредени атаки",
+        "description": "Всички Покемони използват най-добрите комбинации от заредени атаки. Разглежда се само най-добрият комплект атаки"
       },
       "SINGLE_MOVE_1": {
-        "label": "Best Single Charge Move",
-        "description": "All Pokemon use the best charge moves without learning a second move. Only the best moveset is considered"
+        "label": "Най-добра единична заредена атака",
+        "description": "Всички Покемони използват най-добрите заредени атаки, без да учат втора атака. Разглежда се само най-добрият комплект атаки"
       },
       "CURRENT_DUAL_MOVE": {
-        "label": "Current Dual Charge Moves",
-        "description": "All Pokemon use the best charge move combinations. Up to 30 currently available movesets are returned."
+        "label": "Текущи двойни заредени атаки",
+        "description": "Всички Покемони използват най-добрите комбинации от заредени атаки. Връщат се до 30 достъпни в момента комплекта атаки."
       },
       "CURRENT_SINGLE_MOVE": {
-        "label": "Current Single Charge Moves",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 12 currently available movesets are returned."
+        "label": "Текущи единични заредени атаки",
+        "description": "Всички Покемони използват най-добрите заредени атаки, без да учат втора атака. Връщат се до 12 достъпни в момента комплекта атаки."
       },
       "CURRENT_DUAL_MOVE_6": {
-        "label": "Dual Charge Moves - Current 6",
-        "description": "All Pokemon use the best charge move combinations. Up to 6currently available  movesets are considered"
+        "label": "Двойни заредени атаки - текущи 6",
+        "description": "Всички Покемони използват най-добрите комбинации от заредени атаки. Разглеждат се до 6 достъпни в момента комплекта атаки"
       },
       "CURRENT_SINGLE_MOVE_6": {
-        "label": "Single Charge Move - Current 6 ",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 6 currently available movesets are considered"
+        "label": "Една заредена атака - текущи 6 ",
+        "description": "Всички Покемони използват най-добрите заредени атаки, без да учат втора атака. Разглеждат се до 6 достъпни в момента комплекта атаки"
       },
       "CURRENT_DUAL_MOVE_3": {
-        "label": "Dual Charge Moves - Current 3",
-        "description": "All Pokemon use the best charge move combinations. Up to 3 currently available movesets are considered"
+        "label": "Двойни заредени атаки - текущи 3",
+        "description": "Всички Покемони използват най-добрите комбинации от заредени атаки. Разглеждат се до 3 достъпни в момента комплекта атаки"
       },
       "CURRENT_SINGLE_MOVE_3": {
-        "label": "Single Charge Move - Current 3 ",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 3 currently available movesets are considered"
+        "label": "Една заредена атака - текущи 3 ",
+        "description": "Всички Покемони използват най-добрите заредени атаки, без да учат втора атака. Разглеждат се до 3 достъпни в момента комплекта атаки"
       },
       "CURRENT_DUAL_MOVE_1": {
-        "label": "Top Current Dual Charge Moves",
-        "description": "All Pokemon use the best charge move combinations. Only the best moveset currently available is considered"
+        "label": "Най-добри текущи двойни заредени атаки",
+        "description": "Всички Покемони използват най-добрите комбинации от заредени атаки. Разглежда се само най-добрият достъпен в момента комплект атаки"
       },
       "CURRENT_SINGLE_MOVE_1": {
-        "label": "Top Current Single Charge Move",
-        "description": "All Pokemon use the best charge moves without learning a second move. Only the best moveset currently available is considered"
+        "label": "Най-добра текуща единична заредена атака",
+        "description": "Всички Покемони използват най-добрите заредени атаки, без да учат втора атака. Разглежда се само най-добрият достъпен в момента комплект атаки"
       }
     },
     "shield": {
-      "label": "Shield Strategy",
+      "label": "Стратегия с щитове",
       "SHIELD_RANDOM": {
-        "label": "Randomly Shield",
-        "description": "Shields once 33% of the time and twice 17% of the time"
+        "label": "Случайни щитове",
+        "description": "Слага щит веднъж в 33% от случаите и два пъти в 17% от случаите"
       },
       "SHIELD_0": {
-        "label": "Never Shield",
-        "description": "Never tries to shield"
+        "label": "Без щитове",
+        "description": "Никога не опитва да сложи щит"
       },
       "SHIELD_1": {
-        "label": "Shield Once",
-        "description": "Shields the first special move it can"
+        "label": "Един щит",
+        "description": "Блокира с щит първата специална атака, която може"
       },
       "SHIELD_2": {
-        "label": "Shield Twice",
-        "description": "Shields the first two special moves it can"
+        "label": "Два щита",
+        "description": "Блокира с щит първите две специални атаки, които може"
       }
     },
     "defenderShield": {
-      "label": "Defender Shield Strategy",
+      "label": "Стратегия с щитове на защитника",
       "SHIELD_RANDOM": {
         "label": "$t(strategies.shield.SHIELD_RANDOM.label)",
         "description": "$t(strategies.shield.SHIELD_RANDOM.description)"
@@ -3361,402 +3385,412 @@
     },
     "defense": {
       "DEFENSE": {
-        "label": "Expected Defender",
-        "description": "Statistically valid expected result. Attacks come every 2 seconds and special attacks are always 1 attack late."
+        "label": "Очакван защитник",
+        "description": "Статистически достоверен очакван резултат. Атаките идват на всеки 2 секунди, а специалните атаки винаги закъсняват с 1 атака."
       },
       "DEFENSE_LUCKY": {
-        "label": "Lucky Defender",
-        "description": "About as bad as it can get. Attacks come every 1.95s and special attacks are as early as possible"
+        "label": "Късметлия защитник",
+        "description": "Възможно най-лошият случай. Атаките идват на всеки 1,95 сек, а специалните - възможно най-рано"
       },
       "DEFENSE_RANDOM": {
-        "label": "Random",
-        "description": "Full random simulation! Attacks come between 1.5 and 2.5s apart. Special attacks are used 50% of the time if the defender has enough energy"
+        "label": "Случаен",
+        "description": "Напълно случайна симулация! Атаките идват през 1,5 до 2,5 сек. Специалните атаки се използват в 50% от случаите, ако защитникът има достатъчно енергия"
       },
       "DEFENSE_RANDOM_MC_FAST": {
-        "label": "Monte Carlo - Bronze",
-        "description": "A more accurate result. 10 random simulations are run and averaged together to make one overall result. The median result based on overall rating is used for combat logs as an example. Most useful in combination with non-perfect dodge strategies."
+        "label": "Monte Carlo - бронз",
+        "description": "По-точен резултат. Пускат се 10 случайни симулации, които се осредняват в един общ резултат. За дневника на битката се използва за пример медианният резултат по общата оценка. Най-полезно е в комбинация с несъвършени стилове на избягване."
       },
       "DEFENSE_RANDOM_MC_MID": {
-        "label": "Monte Carlo - Silver",
-        "description": "A highly accurate result. 50 random simulations are run and averaged together to make one overall result. The median result based on overall rating is used for combat logs as an example. Most useful in combination with non-perfect dodge strategies."
+        "label": "Monte Carlo - сребро",
+        "description": "Много точен резултат. Пускат се 50 случайни симулации, които се осредняват в един общ резултат. За дневника на битката се използва за пример медианният резултат по общата оценка. Най-полезно е в комбинация с несъвършени стилове на избягване."
       },
       "DEFENSE_RANDOM_MC": {
-        "label": "Monte Carlo - Gold",
-        "description": "The most accurate result. 200 random simulations are run and averaged together to make one overall result. The median result based on overall rating is used for combat logs as an example. Most useful in combination with non-perfect dodge strategies."
+        "label": "Monte Carlo - злато",
+        "description": "Най-точният резултат. Пускат се 200 случайни симулации, които се осредняват в един общ резултат. За дневника на битката се използва за пример медианният резултат по общата оценка. Най-полезно е в комбинация с несъвършени стилове на избягване."
       },
       "DEFENSE_RANDOM_MC_EX": {
-        "label": "Monte Carlo - Platinum",
-        "description": "A special benefit for Fanatics and Champions. An excessively accurate result. 500 random simulations are run and combined together to make one overall result based on your aggregation choice. Most useful when looking at percentiles"
+        "label": "Monte Carlo - платина",
+        "description": "Специална придобивка за Fanatics и Champions. Изключително точен резултат. Пускат се 500 случайни симулации, които се комбинират в един общ резултат според избраното от теб обобщаване. Най-полезно е, когато гледаш персентили"
       },
       "DEFENSE_PATTERN": {
-        "label": "Defense Pattern - RNG",
-        "description": "An extremely predictable random number generator is used for this single simulation. This is used internally by Pokebattler for optimizing Monte Carlo simulations with random dodging"
+        "label": "Модел на защитата - RNG",
+        "description": "За тази единична симулация се използва изключително предвидим генератор на случайни числа. Pokebattler го ползва вътрешно за оптимизиране на симулациите Monte Carlo със случайно избягване"
       },
       "DEFENSE_PATTERN2": {
-        "label": "Defense Pattern",
-        "description": "A pattern of delays and attacks is used for this single simulation. This is used internally by Pokebattler for optimizing Monte-Carlo simulations without dodging"
+        "label": "Модел на защитата",
+        "description": "За тази единична симулация се използва модел от забавяния и атаки. Pokebattler го ползва вътрешно за оптимизиране на симулациите Monte-Carlo без избягване"
       }
     },
     "max": {
       "shield": {
-        "label": "Max Shield Level",
+        "label": "Ниво на Макс щит",
         "MAX_SHIELD0": {
-          "label": "No Shield"
+          "label": "Без щит"
         },
         "MAX_SHIELD1": {
-          "label": "Level 1"
+          "label": "Ниво 1"
         },
         "MAX_SHIELD2": {
-          "label": "Level 2"
+          "label": "Ниво 2"
         },
         "MAX_SHIELD3": {
-          "label": "Max!"
+          "label": "Макс!"
         }
       },
       "heal": {
-        "label": "Max Heal Level",
+        "label": "Ниво на Макс лечение",
         "MAX_HEAL0": {
-          "label": "No Heal"
+          "label": "Без лечение"
         },
         "MAX_HEAL1": {
-          "label": "Level 1"
+          "label": "Ниво 1"
         },
         "MAX_HEAL2": {
-          "label": "Level 2"
+          "label": "Ниво 2"
         },
         "MAX_HEAL3": {
-          "label": "Max!"
+          "label": "Макс!"
         }
       },
       "power": {
-        "label": "Max Power Level",
+        "label": "Ниво на Макс сила",
         "MAX_POWER1": {
-          "label": "Level 1"
+          "label": "Ниво 1"
         },
         "MAX_POWER2": {
-          "label": "Level 2"
+          "label": "Ниво 2"
         },
         "MAX_POWER3": {
-          "label": "Max!"
+          "label": "Макс!"
         }
       }
     }
   },
   "generations": {
-    "label": "Generations",
+    "label": "Поколения",
     "GEN_1": {
-      "label": "Gen 1"
+      "label": "Пок. 1"
     },
     "GEN_2": {
-      "label": "Gen 2"
+      "label": "Пок. 2"
     },
     "GEN_3": {
-      "label": "Gen 3"
+      "label": "Пок. 3"
     },
     "GEN_4": {
-      "label": "Gen 4"
+      "label": "Пок. 4"
     },
     "GEN_5": {
-      "label": "Gen 5"
+      "label": "Пок. 5"
     },
     "GEN_6": {
-      "label": "Gen 6"
+      "label": "Пок. 6"
     },
     "GEN_7": {
-      "label": "Gen 7"
+      "label": "Пок. 7"
     },
     "GEN_8": {
-      "label": "Gen 8"
+      "label": "Пок. 8"
     }
   },
   "sorts": {
-    "label": "Sort Order",
+    "label": "Подредба",
     "OVERALL": {
       "label": "$t(common:properties.overall)",
-      "description": "A weighted strength score"
+      "description": "Претеглена оценка на силата"
     },
     "POWER": {
       "label": "$t(common:properties.power)",
-      "description": "The percent of opponents health removed within the time limit"
+      "description": "Процентът от здравето на противника, отнет в рамките на времевия лимит"
     },
     "WIN": {
       "label": "$t(common:properties.win)",
-      "description": "Chance of victory"
+      "description": "Шанс за победа"
     },
     "TIME": {
       "label": "$t(common:properties.time)",
-      "description": "Time to win assuming infinite number of Pokemon"
+      "description": "Време за победа при неограничен брой Покемони"
     },
     "POTIONS": {
       "label": "$t(common:properties.potions)",
-      "description": "1 point for each potion and 5 points for each revive"
+      "description": "1 точка за всяка отвара и 5 точки за всяко съживяване"
     },
     "TDO": {
       "label": "$t(common:properties.tdo)",
-      "description": "Damage done per Pokemon"
+      "description": "Нанесени щети на Покемон"
     },
     "ESTIMATOR": {
       "label": "$t(common:properties.estimator)",
-      "description": "Approximate number of players required to win"
+      "description": "Приблизителен брой играчи, нужни за победа"
     },
     "WEATHER": {
-      "label": "Weather",
-      "description": "Best in weather"
+      "label": "Време",
+      "description": "Най-добри при това време"
     },
     "DODGE_SPECIALS": {
-      "label": "Dodge Specials",
-      "description": "Best when dodging"
+      "label": "Избягване на специалните",
+      "description": "Най-добри при избягване"
     },
     "40+W+F": {
-      "label": "40 + Boosts",
-      "description": "Level 40, Weather, Best Friends"
+      "label": "40 + бонуси",
+      "description": "Ниво 40, време, най-добри приятели"
     }
   },
   "levels": {
-    "20": "Level 20",
-    "25": "Level 25",
-    "30": "Level 30",
-    "35": "Level 35",
-    "40": "Level 40",
-    "40+W+F": "40 + Boosts"
+    "20": "Ниво 20",
+    "25": "Ниво 25",
+    "30": "Ниво 30",
+    "35": "Ниво 35",
+    "40": "Ниво 40",
+    "40+W+F": "40 + бонуси"
   },
   "weatherConditions": {
     "NO_WEATHER": {
-      "label": "Extreme",
-      "description": "No bonus to any Pokemon"
+      "label": "Екстремно",
+      "description": "Без бонус за никой Покемон"
     },
     "CLEAR": {
-      "label": "Sunny/Clear",
-      "description": "20% bonus to Grass, Ground and Fire attacks"
+      "label": "Слънчево/Ясно",
+      "description": "20% бонус за тревни, земни и огнени атаки"
     },
     "RAINY": {
-      "label": "Rainy",
-      "description": "20% bonus to Water, Electric and Bug attacks"
+      "label": "Дъждовно",
+      "description": "20% бонус за водни, електрически и насекомски атаки"
     },
     "PARTLY_CLOUDY": {
-      "label": "Partly Cloudy",
-      "description": "20% bonus to Normal and Rock attacks"
+      "label": "Разкъсана облачност",
+      "description": "20% бонус за нормални и каменни атаки"
     },
     "OVERCAST": {
-      "label": "Cloudy",
-      "description": "20% bonus to Fairy, Fighting and Poison attacks"
+      "label": "Облачно",
+      "description": "20% бонус за приказни, бойни и отровни атаки"
     },
     "WINDY": {
-      "label": "Windy",
-      "description": "20% bonus to Dragon, Flying and Psychic attacks"
+      "label": "Ветровито",
+      "description": "20% бонус за драконови, летящи и психични атаки"
     },
     "SNOW": {
-      "label": "Snow",
-      "description": "20% bonus to Ice and Steel attacks"
+      "label": "Сняг",
+      "description": "20% бонус за ледени и стоманени атаки"
     },
     "FOG": {
-      "label": "Fog",
-      "description": "20% bonus to Dark and Ghost attacks"
+      "label": "Мъгла",
+      "description": "20% бонус за тъмни и призрачни атаки"
     }
   },
   "aggregations": {
     "AVERAGE": {
-      "label": "Average",
-      "description": "Average the results of the Monte Carlo simulations together. Note: The combat log and detailed damage reports are based on the median"
+      "label": "Средно",
+      "description": "Осредняват се резултатите от симулациите Monte Carlo. Забележка: дневникът на битката и подробните отчети за щетите се основават на медианата"
     },
     "MEDIAN": {
-      "label": "Expected - 50%",
-      "description": "Order the results of the Monte Carlo simulations together by Overall Rating and return the 50th percentile."
+      "label": "Очаквано - 50%",
+      "description": "Подрежда резултатите от симулациите Monte Carlo по обща оценка и връща 50-ия персентил."
     },
     "PERCENTILE_99": {
-      "label": "Extremely lucky - 99%",
-      "description": "Order the results of the Monte Carlo simulations together by Overall Rating and return the 99th percentile."
+      "label": "Изключителен късмет - 99%",
+      "description": "Подрежда резултатите от симулациите Monte Carlo по обща оценка и връща 99-ия персентил."
     },
     "PERCENTILE_95": {
-      "label": "Very lucky - 95%",
-      "description": "Order the results of the Monte Carlo simulations together by Overall Rating and return the 95th percentile."
+      "label": "Голям късмет - 95%",
+      "description": "Подрежда резултатите от симулациите Monte Carlo по обща оценка и връща 95-ия персентил."
     },
     "PERCENTILE_75": {
-      "label": "Lucky - 75%",
-      "description": "Order the results of the Monte Carlo simulations together by Overall Rating and return the 75th percentile."
+      "label": "Късмет - 75%",
+      "description": "Подрежда резултатите от симулациите Monte Carlo по обща оценка и връща 75-ия персентил."
     },
     "PERCENTILE_25": {
-      "label": "Unlucky - 25%",
-      "description": "Order the results of the Monte Carlo simulations together by Overall Rating and return the 25th percentile."
+      "label": "Малшанс - 25%",
+      "description": "Подрежда резултатите от симулациите Monte Carlo по обща оценка и връща 25-ия персентил."
     },
     "PERCENTILE_5": {
-      "label": "Very Unlucky - 5%",
-      "description": "Order the results of the Monte Carlo simulations together by Overall Rating and return the 5th percentile."
+      "label": "Голям малшанс - 5%",
+      "description": "Подрежда резултатите от симулациите Monte Carlo по обща оценка и връща 5-ия персентил."
     },
     "PERCENTILE_1": {
-      "label": "Extremely unlucky - 1%",
-      "description": "Order the results of the Monte Carlo simulations together by Overall Rating and return the 1st percentile."
+      "label": "Изключителен малшанс - 1%",
+      "description": "Подрежда резултатите от симулациите Monte Carlo по обща оценка и връща 1-вия персентил."
     }
   },
   "friendLevels": {
     "FRIENDSHIP_LEVEL_UNSET": {
-      "label": "Not Friends",
-      "description": "If you are not friends with anyone else in the raid, you get no bonus to attack."
+      "label": "Не сте приятели",
+      "description": "Ако не си приятел с никого в рейда, не получаваш бонус към атаката."
     },
     "FRIENDSHIP_LEVEL_0": {
-      "label": "New Friends",
-      "description": "If you are new friends with anyone else in the raid, you get no bonus to attack. You can only trade regular Pokemon both players already own."
+      "label": "Нови приятели",
+      "description": "Ако си нов приятел с някого в рейда, не получаваш бонус към атаката. Можете да разменяте само обикновени Покемони, които и двамата вече имате."
     },
     "FRIENDSHIP_LEVEL_1": {
-      "label": "Good Friends",
-      "description": "The maximum friend level you have with anyone at the raid. Good Friends get a 3% bonus to attack and can trade non-mythical Pokemon."
+      "label": "Добри приятели",
+      "description": "Най-високото ниво на приятелство, което имаш с някого в рейда. Добрите приятели получават 3% бонус към атаката и могат да разменят немитични Покемони."
     },
     "FRIENDSHIP_LEVEL_2": {
-      "label": "Great Friends",
-      "description": "The maximum friend level you have with anyone at the raid. Great Friends get a 5% bonus to attack, 1 extra bonus ball in raids. They can trade non-mythical Pokemon with a 20% stardust discount."
+      "label": "Страхотни приятели",
+      "description": "Най-високото ниво на приятелство, което имаш с някого в рейда. Страхотните приятели получават 5% бонус към атаката и 1 допълнителна бонус топка в рейдовете. Могат да разменят немитични Покемони с 20% отстъпка от звездния прах."
     },
     "FRIENDSHIP_LEVEL_3": {
-      "label": "Ultra Friends",
-      "description": "The maximum friend level you have with anyone at the raid. Ultra Friends get a 7% bonus to attack, 2 extra bonus balls in raids. They can trade non-mythical Pokemon with a 92% stardust discount."
+      "label": "Ултра приятели",
+      "description": "Най-високото ниво на приятелство, което имаш с някого в рейда. Ултра приятелите получават 7% бонус към атаката и 2 допълнителни бонус топки в рейдовете. Могат да разменят немитични Покемони с 92% отстъпка от звездния прах."
     },
     "FRIENDSHIP_LEVEL_4": {
-      "label": "Best Friends",
-      "description": "The maximum friend level you have with anyone at the raid. Best Friends get a 10% bonus to attack and 4 extra bonus balls in raids. They can trade non-mythical Pokemon with a 96% stardust discount."
+      "label": "Най-добри приятели",
+      "description": "Най-високото ниво на приятелство, което имаш с някого в рейда. Най-добрите приятели получават 10% бонус към атаката и 4 допълнителни бонус топки в рейдовете. Могат да разменят немитични Покемони с 96% отстъпка от звездния прах."
     },
     "FRIENDSHIP_LEVEL_5": {
-      "label": "Forever Friends",
-      "description": "The maximum friend level you have with anyone at the raid. Forever Friends get a 12% bonus to attack and can trade remotely."
+      "label": "Приятели завинаги",
+      "description": "Най-високото ниво на приятелство, което имаш с някого в рейда. Приятелите завинаги получават 12% бонус към атаката и могат да разменят от разстояние."
     }
   },
   "autoBattlePartyTypes": {
-    "label": "Auto Raid Party",
+    "label": "Автоматичен отбор за рейд",
     "BATTLE_PARTY_POKEBOX": {
       "label": "Pokebox",
-      "description": "Use the best Pokemon from your Pokebox"
+      "description": "Използвай най-добрите Покемони от своя Pokebox"
     },
     "BATTLE_PARTY_LEVEL_20": {
-      "label": "Level 20",
-      "description": "Use the best level 20 Pokemon"
+      "label": "Ниво 20",
+      "description": "Използвай най-добрите Покемони от ниво 20"
     },
     "BATTLE_PARTY_LEVEL_25": {
-      "label": "Level 25",
-      "description": "Use the best level 25 Pokemon"
+      "label": "Ниво 25",
+      "description": "Използвай най-добрите Покемони от ниво 25"
     },
     "BATTLE_PARTY_LEVEL_30": {
-      "label": "Level 30",
-      "description": "Use the best level 30 Pokemon"
+      "label": "Ниво 30",
+      "description": "Използвай най-добрите Покемони от ниво 30"
     },
     "BATTLE_PARTY_LEVEL_35": {
-      "label": "Level 35",
-      "description": "Use the best level 35 Pokemon"
+      "label": "Ниво 35",
+      "description": "Използвай най-добрите Покемони от ниво 35"
     },
     "BATTLE_PARTY_LEVEL_40": {
-      "label": "Level 40",
-      "description": "Use the best level 40 Pokemon"
+      "label": "Ниво 40",
+      "description": "Използвай най-добрите Покемони от ниво 40"
     },
     "BATTLE_PARTY_LEVEL_45": {
-      "label": "Level 45",
-      "description": "Use the best level 45 Pokemon"
+      "label": "Ниво 45",
+      "description": "Използвай най-добрите Покемони от ниво 45"
     },
     "BATTLE_PARTY_LEVEL_50": {
-      "label": "Level 50",
-      "description": "Use the best level 50 Pokemon"
+      "label": "Ниво 50",
+      "description": "Използвай най-добрите Покемони от ниво 50"
     }
   },
   "battlePartyTypes": {
-    "label": "League",
+    "label": "Лига",
     "COMBAT_LEAGUE_RAIDS_GYMS": {
-      "label": "Raids & Gyms",
-      "description": "6 pokemon with no limits."
+      "label": "Рейдове и зали",
+      "description": "6 Покемона без ограничения."
     },
     "COMBAT_LEAGUE_DEFAULT_GREAT": {
       "label": "Great League",
-      "description": "3 Pokemon with a maximum CP of 1500."
+      "description": "3 Покемона с максимум 1500 CP."
     },
     "COMBAT_LEAGUE_DEFAULT_ULTRA": {
       "label": "Ultra League",
-      "description": "3 Pokemon with a maximum CP of 2500."
+      "description": "3 Покемона с максимум 2500 CP."
     },
     "COMBAT_LEAGUE_DEFAULT_MASTER": {
       "label": "Master League",
-      "description": "3 Pokemon with no limits."
+      "description": "3 Покемона без ограничения."
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_FLYING": {
-      "label": "Flying Cup",
-      "description": "3 Flying Pokemon with a maximum CP of 1500."
+      "label": "Летяща купа",
+      "description": "3 летящи Покемона с максимум 1500 CP."
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_HALLOWEEN": {
-      "label": "Halloween Cup",
-      "description": "3 Pokemon of Poison, Bug, Ghost, Dark or Fairy types with a maximum CP of 1500."
+      "label": "Хелоуинска купа",
+      "description": "3 Покемона от тип отровен, насекомо, призрачен, тъмен или приказен с максимум 1500 CP."
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_KANTO": {
-      "label": "Kanto Cup",
-      "description": "3 Pokemon from Gen 1 with a maximum CP of 1500."
+      "label": "Купа Kanto",
+      "description": "3 Покемона от поколение 1 с максимум 1500 CP."
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_HOLIDAY": {
-      "label": "Holiday Cup",
-      "description": "3 Pokemon of Normal, Grass, Electric, Ice, Flying, or Ghost types with a maximum CP of 1500."
+      "label": "Празнична купа",
+      "description": "3 Покемона от тип нормален, тревен, електрически, леден, летящ или призрачен с максимум 1500 CP."
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_REMIX": {
       "label": "Great League - Remix",
-      "description": "10 most popular Great League Pokemon are banned with a maximum CP of 1500."
+      "description": "10-те най-популярни Покемона в Great League са забранени, максимум 1500 CP."
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_ELEMENT": {
       "label": "Great League - Element",
-      "description": "A restricted cup with a maximum CP of 500."
+      "description": "Ограничена купа с максимум 500 CP."
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_BIDOOF": {
       "label": "Great League - Bidoof",
       "description": "Bidoof? Bidoof!"
     },
     "COMBAT_LEAGUE_PREMIER_CUP": {
-      "label": "Premier Cup",
-      "description": "3 non-legendary, non-mythical Pokemon."
+      "label": "Premier купа",
+      "description": "3 нелегендарни и немитични Покемона."
     },
     "COMBAT_LEAGUE_ULTRA_PREMIER_CUP": {
-      "label": "Ultra Premier Cup",
-      "description": "3 non-legendary, non-mythical Pokemon with a maximum CP of 2500."
+      "label": "Ultra Premier купа",
+      "description": "3 нелегендарни и немитични Покемона с максимум 2500 CP."
     },
     "COMBAT_LEAGUE_VS_SEEKER_MASTER_PREMIER_CLASSIC": {
-      "label": "Premier Cup Classic",
-      "description": "3 non-legendary, non-mythical Pokemon."
+      "label": "Premier купа Classic",
+      "description": "3 нелегендарни и немитични Покемона."
     },
     "COMBAT_LEAGUE_VS_SEEKER_ULTRA_PREMIER_CLASSIC": {
-      "label": "Ultra Premier Cup Classic",
-      "description": "3 non-legendary, non-mythical Pokemon with a maximum CP of 2500."
+      "label": "Ultra Premier купа Classic",
+      "description": "3 нелегендарни и немитични Покемона с максимум 2500 CP."
     },
     "COMBAT_LEAGUE_SILPH_SUNRISE_CUP": {
       "label": "Silph Arena Sunrise Cup",
-      "description": "The October Silph Arena Season 3 Cup tournament."
+      "description": "Октомврийският турнир за купата на Silph Arena, сезон 3."
     },
     "COMBAT_LEAGUE_SILPH_MARSH_CUP": {
       "label": "Silph Arena Marsh Cup",
-      "description": "The November Silph Arena Season 3 Cup tournament."
+      "description": "Ноемврийският турнир за купата на Silph Arena, сезон 3."
     },
     "COMBAT_LEAGUE_SILPH_NIGHTFALL_CUP": {
       "label": "Silph Arena Nightfall Cup",
-      "description": "The December Silph Arena Season 3 Cup tournament."
+      "description": "Декемврийският турнир за купата на Silph Arena, сезон 3."
     },
     "COMBAT_LEAGUE_SILPH_LABYRINTH_CUP": {
       "label": "Silph Arena Labyrinth Cup",
-      "description": "The February Silph Arena Season 3 Cup tournament."
+      "description": "Февруарският турнир за купата на Silph Arena, сезон 3."
     }
   },
   "privacy": {
     "PRIVATE": {
-      "label": "Private",
-      "description": "A raid that can only be joined by people who know the raid party id"
+      "label": "Частен",
+      "description": "Рейд, към който могат да се присъединят само хора, които знаят номера на рейд групата"
     },
     "FRIEND": {
-      "label": "Friend",
-      "description": "A raid for your friends to join. A push notification will be sent to your friends"
+      "label": "Приятели",
+      "description": "Рейд, към който да се присъединят приятелите ти. Те ще получат push известие"
     },
     "GLOBAL": {
-      "label": "Global",
-      "description": "A raid for anyone to join"
+      "label": "Глобален",
+      "description": "Рейд, към който може да се присъедини всеки"
     }
   },
-  "levelVs": "Level {{attackerLevel}} Attacker Vs. Level {{defenderLevel}} Defender",
-  "levelVsPokebox": "Level {{attackerLevel}} Attacker Vs. Pokebox {{userId}} Defenders",
-  "pokeboxVsLevel": "Pokebox {{userId}} Attackers Vs. Level {{defenderLevel}} Defender",
+  "levelVs": "Нападател ниво {{attackerLevel}} срещу защитник ниво {{defenderLevel}}",
+  "levelVsPokebox": "Нападател ниво {{attackerLevel}} срещу защитници от Pokebox {{userId}}",
+  "pokeboxVsLevel": "Нападатели от Pokebox {{userId}} срещу защитник ниво {{defenderLevel}}",
   "resists": {
-    "title": "{{name}} Weaknesses in Pokemon Go",
-    "subtitle": "{{name}} is weak to {{types}} attacks",
-    "resistAlt": "{{name}} is {{resistType}} weak to {{resist}} attacks",
+    "title": "Слабости на {{name}} в Pokemon Go",
+    "subtitle": "{{name}} е слаб срещу атаки от тип {{types}}",
+    "resistAlt": "{{name}} е {{resistType}} слаб срещу атаки от тип {{resist}}",
     "types": {
       "1_600000": "1.6 ×",
       "2_560000": "2.56 ×",
       "4_096000": "4.096 ×"
+    }
+  },
+  "adventureEffects": {
+    "BEHEMOTH_BLADE": {
+      "label": "Behemoth Blade (Zacian)",
+      "description": "+10% нанесени щети в рейдове, +5% в Макс битки."
+    },
+    "BEHEMOTH_BASH": {
+      "label": "Behemoth Bash (Zamazenta)",
+      "description": "+10% защита в рейдове, +5% в Макс битки."
     }
   }
 }

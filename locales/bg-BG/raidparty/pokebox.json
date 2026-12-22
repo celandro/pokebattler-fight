@@ -1,51 +1,51 @@
 {
   "title": "Pokebox",
-  "addPokemon": "Add Pokemon",
+  "addPokemon": "Добави Покемон",
   "errors": {
-    "failed": "Couldn't load Pokebox"
+    "failed": "Pokebox не можа да се зареди"
   },
   "add": {
-    "title": "New Pokemon",
-    "failed": "Could not add this pokemon",
-    "full": "Your pokebox is full. Subscribe for more server storage",
-    "autocomplete": "Enter Pokemon Name Or Type"
+    "title": "Нов Покемон",
+    "failed": "Покемонът не можа да бъде добавен",
+    "full": "Твоят Pokebox е пълен. Абонирай се за повече място на сървъра",
+    "autocomplete": "Въведи име или тип на Покемон"
   },
   "edit": {
-    "title": "Edit Pokemon",
-    "full": "Your pokebox is overflowing. Resubscribe or delete excess Pokemon",
-    "failed": "Sadly editing this pokemon failed"
+    "title": "Редактиране на Покемон",
+    "full": "Твоят Pokebox прелива. Поднови абонамента си или изтрий излишните Покемони",
+    "failed": "За съжаление редактирането на Покемона не успя"
   },
   "delete": {
-    "title": "Delete Pokemon",
-    "failed": "Sadly deleting this pokemon failed"
+    "title": "Изтриване на Покемон",
+    "failed": "За съжаление изтриването на Покемона не успя"
   },
   "bulkImport": {
-    "title": "Bulk Import Pokemon",
-    "failed": "Sadly bulk importing pokemon failed",
-    "selectAll": "Select All",
-    "clearSelection": "Clear Selection",
-    "importNPokemon": "Import {{count}}/{{total}}",
-    "beginImport": "Begin Import",
-    "paste": "Paste",
+    "title": "Масов импорт на Покемони",
+    "failed": "За съжаление масовият импорт на Покемони не успя",
+    "selectAll": "Избери всички",
+    "clearSelection": "Изчисти избора",
+    "importNPokemon": "Импортирай {{count}}/{{total}}",
+    "beginImport": "Започни импорта",
+    "paste": "Постави",
     "errors": {
-      "parse": "Pasted data was not a supported format. Please make sure to include a header row.",
-      "pokemonId": "$t(common:pokemon) is not valid.",
-      "quickMove": "$t(pokeform.quickMove.label) is not valid.",
-      "cinematicMove": "$t(pokeform.cinematicMove.label) is not valid.",
-      "cinematicMove2": "$t(pokeform.cinematicMove2.label) is not valid.",
-      "level": "$t(pokeform.level.label) is not  is not a number between 1 and 41",
-      "individualAttack": "$t(pokeform.individualAttack.label) is not a number between 0 and 15.",
-      "individualDefense": "$t(pokeform.individualDefense.label) is not a number between 0 and 15",
-      "individualStamina": "$t(pokeform.individualStamina.label) is not a number between 0 and 15",
-      "cp": "$t(pokeform.cp.label) is not a number"
+      "parse": "Поставените данни не са в поддържан формат. Не забравяй да включиш ред със заглавия.",
+      "pokemonId": "$t(common:pokemon): невалидна стойност.",
+      "quickMove": "$t(pokeform.quickMove.label): невалидна стойност.",
+      "cinematicMove": "$t(pokeform.cinematicMove.label): невалидна стойност.",
+      "cinematicMove2": "$t(pokeform.cinematicMove2.label): невалидна стойност.",
+      "level": "$t(pokeform.level.label): не е число между 1 и 41",
+      "individualAttack": "$t(pokeform.individualAttack.label): не е число между 0 и 15.",
+      "individualDefense": "$t(pokeform.individualDefense.label): не е число между 0 и 15",
+      "individualStamina": "$t(pokeform.individualStamina.label): не е число между 0 и 15",
+      "cp": "$t(pokeform.cp.label): не е число"
     }
   },
   "bulkDelete": {
-    "title": "Bulk Delete Pokemon",
-    "failed": "Sadly bulk deleting pokemon failed",
-    "selectAll": "Select All",
-    "clearSelection": "Clear Selection",
-    "deleteNPokemon": "Delete {{count}} pokemon"
+    "title": "Масово изтриване на Покемони",
+    "failed": "За съжаление масовото изтриване на Покемони не успя",
+    "selectAll": "Избери всички",
+    "clearSelection": "Изчисти избора",
+    "deleteNPokemon": "Изтрий {{count}} Покемона"
   },
   "pokeform": {
     "cp": {
@@ -53,35 +53,35 @@
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "nickname": {
-      "label": "Nickname",
+      "label": "Прякор",
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "quickMove": {
-      "label": "Quick Move",
+      "label": "Бърза атака",
       "placeholder": "$t(common:placeholders.dropdown.required)"
     },
     "cinematicMove": {
-      "label": "Charge Move",
+      "label": "Заредена атака",
       "placeholder": "$t(common:placeholders.dropdown.required)"
     },
     "cinematicMove2": {
-      "label": "Second Charge Move",
+      "label": "Втора заредена атака",
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "individualAttack": {
-      "label": "Attack",
+      "label": "Атака",
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "individualDefense": {
-      "label": "Defense",
+      "label": "Защита",
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "individualStamina": {
-      "label": "Stamina",
+      "label": "Издръжливост",
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "level": {
-      "label": "Level",
+      "label": "Ниво",
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "submit": {
@@ -91,17 +91,36 @@
       "label": "$t(common:save)"
     },
     "megaLevel": {
-      "placeholder": "$t(common:placeholders.dropdown.optional)"
+      "placeholder": "$t(common:placeholders.dropdown.optional)",
+      "label": "Мега ниво"
+    },
+    "megaFormLevel": {
+      "label": "Ниво на {{form}}"
     }
   },
   "poketile": {
     "cp": "$t(cp)",
-    "temporary": "Saving to server"
+    "temporary": "Запазване на сървъра"
   },
   "noPokemon": {
-    "title": "No Pokemon Found",
-    "clearFilter": "Clear Search Filter",
-    "description": "Pokebattler Raid Party requires you to add your best Pokemon in order to find the best counters! The more you add, the more accurate the raid party suggestions will be!",
-    "addPokemon": "The fastest way to add Pokemon is by clicking the plus button on the boss counters page. You can also add Pokemon one by one or by using the bulk import functionality."
+    "title": "Няма намерени Покемони",
+    "clearFilter": "Изчисти филтъра за търсене",
+    "description": "За да намери най-добрите контри, Pokebattler Raid Party изисква да добавиш най-добрите си Покемони! Колкото повече добавиш, толкова по-точни ще са предложенията за рейд групата!",
+    "addPokemon": "Най-бързият начин да добавиш Покемони е с бутона плюс на страницата с контри срещу боса. Можеш също да ги добавяш един по един или чрез масовия импорт."
+  },
+  "verify": {
+    "title": "Потвърди",
+    "helpBody": "Избери Покемоните за потвърждаване, копирай низа за търсене, постави го в търсачката на кутията в Pokémon GO, направи екранна снимка на резултата и я качи тук. Потвърждаването струва {{coins}} монети и важи {{days}} дни — докато е активно, повторните сканирания са безплатни.",
+    "helpBodyVerified": "Акаунтът ти е потвърден. Избери Покемони, копирай низа за търсене, направи екранна снимка на филтрираната си кутия в Pokémon GO и я качи — повторните сканирания са безплатни, докато потвърждаването е активно.",
+    "copySearchString": "Копирай търсенето",
+    "searchStringCopied": "Низът за търсене е копиран — постави го в търсачката на кутията в Pokémon GO и направи екранна снимка.",
+    "numSelected": "Избрани: {{count}}",
+    "clearSelection": "Изчисти",
+    "uploadButton": "Качи снимка и потвърди ({{count}})",
+    "noPermission": "Нужно е разрешение за фотогалерията, за да качиш екранната снимка.",
+    "success": "Потвърдени Покемони: {{count}}! ✓",
+    "noneMatched": "Сървърът не разпозна нито един от избраните Покемони в тази снимка. Изчисти прякорите, увери се, че CP се вижда, и опитай отново.",
+    "notEnoughCoins": "Нямаш достатъчно монети за потвърждаване.",
+    "failed": "Потвърждаването не успя. Опитай отново."
   }
 }

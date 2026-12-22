@@ -1,67 +1,68 @@
 {
-  "title": "Raid Bosses",
-  "selectWeather": "Pick weather",
-  "countersTitle": "Your Counters",
-  "createParty": "Host Party",
-  "loadParty": "View Raid Party #{{id}}",
+  "title": "Рейд босове",
+  "selectWeather": "Избери време",
+  "countersTitle": "Твоите контри",
+  "createParty": "Създай група",
+  "loadParty": "Виж рейд група #{{id}}",
   "raidParties": "$t(raidParties:title)",
-  "joinParty": "Join Party",
-  "joinPrivate": "Join Private Party",
-  "leaveParty": "Leave Party",
-  "finishParty": "Finish Raid",
-  "copyTrainers": "Copy Trainers",
-  "confirmFriend": "Confirm Friend",
-  "viewParty": "View Party",
-  "remote": "Remote",
-  "ready": "Local",
-  "remoteReady": "Remote ✅",
-  "needsFriend": "Friend Invite Sent",
-  "customBoss": "Customize",
-  "actionButtonsDescription": "Simulate your raid party group",
+  "joinParty": "Присъедини се",
+  "joinPrivate": "Влез в частна група",
+  "leaveParty": "Напусни групата",
+  "finishParty": "Приключи рейда",
+  "copyTrainers": "Копирай треньорите",
+  "confirmFriend": "Потвърди приятел",
+  "viewParty": "Виж групата",
+  "remote": "Дистанционно",
+  "ready": "На място",
+  "remoteReady": "Дистанционно ✅",
+  "needsFriend": "Изпратих покана",
+  "customBoss": "Настрой",
+  "actionButtonsDescription": "Симулирай своята рейд група",
   "quickSettings": {
-    "title": "Quick Settings"
+    "title": "Бързи настройки"
   },
   "summary": {
-    "title": "{{defender}} Raid Simulation",
-    "tab": "Summary",
+    "title": "Симулация на рейд срещу {{defender}}",
+    "tab": "Обобщение",
     "tabIcon": "poll",
-    "description": "These are your top 6 counters to defeat a {{tier}} {{defender}} raid boss. Click Create RaidParty or Join Raid Party to get help vs. this boss!",
-    "rejoin": "Rejoined in {{rejoinSeconds}}s",
+    "description": "Това са 6-те ти най-добри контри, за да победиш рейд бос {{defender}} ({{tier}}). Натисни „Създай рейд група“ или „Присъедини се към рейд група“, за да получиш помощ срещу този бос!",
+    "rejoin": "Върнал се за {{rejoinSeconds}} сек",
     "settings": {
-      "suggestPokebox": "Once you get a hang of things, you should tweak your settings to use your Pokebox which you can quickly fill on the alternative tab",
-      "BATTLE_PARTY_LEVEL_20": "Using best level 20 counters. This is a great default setting to get started.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_25": "Using best level 25 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_30": "Using best level 30 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_35": "Using best level 35 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_40": "Using best level 40 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_45": "Using best level 45 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_50": "Using best level 50 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_POKEBOX": "Using your best counters. Don't see what you have here? Add Pokemon in your Pokebox which you can quickly fill on the counters tab"
+      "suggestPokebox": "Щом свикнеш, настрой опциите така, че да се използва твоят Pokebox, който можеш бързо да попълниш в другия раздел",
+      "BATTLE_PARTY_LEVEL_20": "Използват се най-добрите контри от ниво 20. Това е чудесна настройка по подразбиране за начало.  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_25": "Използват се най-добрите контри от ниво 25.  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_30": "Използват се най-добрите контри от ниво 30.  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_35": "Използват се най-добрите контри от ниво 35.  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_40": "Използват се най-добрите контри от ниво 40.  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_45": "Използват се най-добрите контри от ниво 45.  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_50": "Използват се най-добрите контри от ниво 50.  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_POKEBOX": "Използват се най-добрите ти контри. Не виждаш тук тези, които имаш? Добави Покемони в своя Pokebox, който можеш бързо да попълниш в раздела с контри"
     },
-    "emptyPokebox": "Custom results will be here after you add Pokemon to your Pokebox. Try adding pokemon that you have on the 3rd tab."
+    "emptyPokebox": "Персонализираните резултати ще се появят тук, след като добавиш Покемони в своя Pokebox. Пробвай да добавиш свои Покемони в 3-тия раздел."
   },
   "counters": {
     "settings": {
       "suggestPokebox": "Pokebox предоставя персонализирани препоръки за рейдове"
     },
-    "title": "{{defender}} Counters",
-    "tab": "Counters",
-    "description": "These are your top 6 counters to defeat a {{tier}} {{defender}} raid boss. Add alternative Pokemon to your party below!"
+    "title": "Контри срещу {{defender}}",
+    "tab": "Контри",
+    "description": "Това са 6-те ти най-добри контри, за да победиш рейд бос {{defender}} ({{tier}}). Добави алтернативни Покемони в отбора си по-долу!"
   },
   "combatants": {
-    "title": "{{defender}} Raid Party",
-    "tab": "Party",
-    "description": "Pokebattler performed 200 simulations of the raid battle for each possible counter to choose which Pokemon to use. The top 6 were then run in 200 simulations as a party. The following is the combatant details from a typical result."
+    "title": "Рейд група за {{defender}}",
+    "tab": "Група",
+    "description": "Pokebattler направи 200 симулации на рейд битката за всяка възможна контра, за да избере кои Покемони да използва. След това топ 6 бяха пуснати в 200 симулации като отбор. Следват подробности за участниците от типичен резултат."
   },
   "joinPartyDialog": {
-    "title": "Join Party",
-    "description": "Enter your friend's party id to see your raid party results",
-    "partyIdPlaceholder": "Pokebattler Raid Party #",
-    "join": "Join",
-    "cancel": "Cancel",
-    "fetch": "Fetch",
+    "title": "Присъединяване към група",
+    "description": "Въведи номера на групата на приятеля си, за да видиш резултатите на рейд групата",
+    "partyIdPlaceholder": "Pokebattler рейд група #",
+    "join": "Присъедини се",
+    "cancel": "Отказ",
+    "fetch": "Зареди",
     "errors": {
-      "pokemonMismatch": "Raid Party {{id}} is for {{raidPartyPokemon}} not {{pokemon}}."
+      "pokemonMismatch": "Рейд група {{id}} е за {{raidPartyPokemon}}, а не за {{pokemon}}.",
+      "notFound": "Рейд група #{{id}} не е намерена. Провери кода на групата и опитай отново."
     }
   },
   "multiParty": {
@@ -70,39 +71,89 @@
   "raidPartyCard": {
     "title": "{{defender}}",
     "id": "$t(raidBosses:joinParty) #{{id}}",
-    "summary": "{{numReadyPlayers}} out of {{players}} players are ready. {{ownerName}}'s party was created at {{createdAt}}",
-    "emptyPokebox": "Empty Pokebox, Using Defaults",
-    "egg": "Egg"
+    "summary": "{{numReadyPlayers}} от {{players}} играчи са готови. Групата на {{ownerName}} е създадена в {{createdAt}}",
+    "emptyPokebox": "Празен Pokebox, използват се стандартните",
+    "egg": "Яйце",
+    "maxComposition": {
+      "DPS": "{{num}} АТК",
+      "TANK": "{{num}} ЩИТ",
+      "HEALER": "{{num}} ЛЕЧ"
+    }
   },
   "raidPartyPlayer": {
     "title": "{{name}}",
     "id": "#{{id}}",
-    "addFriendCode": "Add Friend Code",
-    "userLevel": "Level {{level}}"
+    "addFriendCode": "Добави код за приятел",
+    "userLevel": "Ниво {{level}}"
   },
   "errors": {
-    "failed": "Failed to get raid bosses!",
-    "party": "Failed to find optimal party",
-    "rankings": "Failed to retrieve attacker rankings"
+    "failed": "Рейд босовете не можаха да се заредят!",
+    "party": "Не успяхме да намерим оптимален отбор",
+    "rankings": "Класацията на нападателите не можа да се зареди"
   },
   "chips": {
     "estimator": "Players Needed",
-    "power": "Group Damage",
-    "deaths": "Pokemon Faints",
-    "tdo": "Damage Dealt",
-    "win": "Chance To Win",
-    "time": "Combat Time"
+    "power": "Щети на групата",
+    "deaths": "Припаднали Покемони",
+    "tdo": "Нанесени щети",
+    "win": "Шанс за победа",
+    "time": "Време в битка"
   },
   "breakingNews": {
-    "from": "From",
-    "until": "Until",
-    "localTime": "Local Time"
+    "from": "От",
+    "until": "До",
+    "localTime": "Местно време"
   },
-  "autocomplete": "Choose Custom Raid Boss",
+  "autocomplete": "Избери собствен рейд бос",
   "advice": {
     "colImprove": "Δ",
     "colLevel": "Lv",
     "colXl": "XL",
-    "vs": "vs."
+    "vs": "vs.",
+    "analyzeCta": "Анализирай текущите рейдове",
+    "analyzeHint": "Провери своя Pokébox срещу всички {{count}} текущи рейда.",
+    "analyzing": "Анализиране на твоя Pokébox…",
+    "apply": "Приложи",
+    "biggestTop6": "Най-голямо подобрение в топ 6 Pokémon: {{pct}}% Estimator",
+    "budgetHint": "Съветът се преизчислява с този бюджет.",
+    "budgetTitle": "Налични ресурси за подсилване",
+    "candy": "Бонбони",
+    "colCandy": "Бонбони",
+    "colDust": "Прах",
+    "colEstimator": "Est",
+    "colNow": "сега",
+    "current": "Текущо",
+    "detailError": "Съветът за подсилване на този Pokémon не можа да се зареди.",
+    "detailFootnote2": "Докосни ред, за да избереш целево ниво, после „Приложи“. Δ = промяна на Estimator спрямо сега; разходите са натрупани.",
+    "detailNone": "Няма възможни стъпки за подсилване.",
+    "detailTitle": "Съвет за подсилване",
+    "excludeFuture": "Без бъдещите рейдове",
+    "filterHint": "Важи за разделите „Текущи рейдове“ и „Моите Покемони“.",
+    "filterTitle": "Филтрирай рейдовете",
+    "ifMaxed": "ако подсилиш",
+    "ifPoweredUp": "Ако подсилиш",
+    "noBox": "Добави Pokémon в своя Pokébox, за да получаваш персонализирани съвети.",
+    "noRaids": "В момента няма текущи рейдове, за които да дадем съвет.",
+    "none": "Няма подходящи контри за този бос в твоя Pokébox.",
+    "perMonHint": "Твоите Pokémon, класирани по броя текущи рейдове, в които са топ контри. Докосни, за да видиш позициите + подсилванията.",
+    "processing": "Обработка на подобренията от подсилване {{done}}/{{total}}…",
+    "progress": "Анализиране на {{done}} от {{total}} рейда…",
+    "progressImprove": "Изчисляване на подобренията от подсилване {{done}}/{{total}}…",
+    "rankN": "ранг #{{n}}",
+    "stardust": "Звезден прах",
+    "tabPerBoss": "Текущи рейдове",
+    "tabPerMon": "Моите Покемони",
+    "tabPickBoss": "Анализ",
+    "title": "Съвети за рейдове",
+    "topFor": "Топ контра в {{n}} от {{total}} рейда",
+    "xlCandy": "XL бонбони"
+  },
+  "roleBadge": {
+    "ATTACK": "Нападател",
+    "DPS": "Нападател",
+    "TANK": "Щитоносец",
+    "SHIELD": "Щитоносец",
+    "HEAL": "Лечител",
+    "HEALER": "Лечител"
   }
 }

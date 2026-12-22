@@ -8,7 +8,7 @@
     "line4": "$t(pushNotifications:defaultBody.line4)"
   },
   "ADD_USER": {
-    "title": "{{attackerName}} присъедини се {{tier}} {{defender}} raid party",
+    "title": "{{attackerName}} се включи в рейда срещу {{defender}}",
     "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
     "line1": "$t(pushNotifications:defaultBody.line1)",
     "line2": "$t(pushNotifications:defaultBody.line2)",
@@ -16,7 +16,7 @@
     "line4": "$t(pushNotifications:defaultBody.line4)"
   },
   "REMOVE_USER": {
-    "title": "{{attackerName}} Left {{defender}} Raid",
+    "title": "{{attackerName}} напусна рейда срещу {{defender}}",
     "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
     "line1": "$t(pushNotifications:defaultBody.line1)",
     "line2": "$t(pushNotifications:defaultBody.line2)",
@@ -24,7 +24,7 @@
     "line4": "$t(pushNotifications:defaultBody.line4)"
   },
   "UPDATE_USER": {
-    "title": "{{defender}} Raid Party Update",
+    "title": "Обновление на рейд групата за {{defender}}",
     "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
     "line1": "$t(pushNotifications:defaultBody.line1)",
     "line2": "$t(pushNotifications:defaultBody.line2)",
@@ -32,7 +32,7 @@
     "line4": "$t(pushNotifications:defaultBody.line4)"
   },
   "UPDATE_PARTY": {
-    "title": "{{defender}} Raid Party Update",
+    "title": "Обновление на рейд групата за {{defender}}",
     "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
     "line1": "$t(pushNotifications:defaultBody.line1)",
     "line2": "$t(pushNotifications:defaultBody.line2)",
@@ -40,7 +40,7 @@
     "line4": "$t(pushNotifications:defaultBody.line4)"
   },
   "UPDATE_PRIVACY": {
-    "title": "{{defender}} Raid Party Global",
+    "title": "Рейд групата за {{defender}} е глобална",
     "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
     "line1": "$t(pushNotifications:defaultBody.line1)",
     "line2": "$t(pushNotifications:defaultBody.line2)",
@@ -48,8 +48,8 @@
     "line4": "$t(pushNotifications:defaultBody.line4)"
   },
   "RAID_STARTING": {
-    "title": "{{defender}} Raid Starting In {{timeUntilRaidSeconds}} Seconds",
-    "subtitle": "Look for the invite in game",
+    "title": "Рейдът срещу {{defender}} започва след {{timeUntilRaidSeconds}} секунди",
+    "subtitle": "Потърси поканата в играта",
     "line1": "$t(pushNotifications:defaultBody.line1)",
     "line2": "$t(pushNotifications:defaultBody.line2)",
     "line3": "$t(pushNotifications:defaultBody.line3)",
@@ -57,42 +57,42 @@
   },
   "RAID_STARTING_NOW": {
     "title": "Рейдът започва сега!",
-    "subtitle": "Look for the invite in game",
+    "subtitle": "Потърси поканата в играта",
     "line1": "",
     "line2": "",
     "line3": "",
     "line4": ""
   },
   "RAID_INVITING_NOW": {
-    "title": "Send Raid Invites Now!",
+    "title": "Изпрати поканите за рейда сега!",
     "subtitle": "",
-    "line1": "First copy trainer names with the Copy Trainers Button in the Pokebattler Raid Party App",
-    "line2": "Then in Pokemon Go, join the raid, click invite friends, paste the trainer names",
+    "line1": "Първо копирай треньорските имена с бутона „Копирай треньорите“ в приложението Pokebattler Raid Party",
+    "line2": "После в Pokemon Go се включи в рейда, натисни „покани приятели“ и постави треньорските имена",
     "line3": "",
     "line4": ""
   },
   "RAID_DONE": {
-    "title": "{{defender}} Raid Complete",
+    "title": "Рейдът срещу {{defender}} приключи",
     "subtitle": "",
-    "line1": "Thanks for raiding with Pokebattler Raid Party",
+    "line1": "Благодарим, че участва в рейд с Pokebattler Raid Party",
     "line2": "",
     "line3": "",
     "line4": ""
   },
   "KICKED_USER": {
-    "title": "You have been kicked from the {{defender}} raid",
-    "subtitle": "The host has removed you.",
-    "line1": "Hosts can remove you for a variety of reasons. The most common are:",
-    "line2": "1. You have not sent the friend invite to the host",
-    "line3": "2. Trainer name or level does not match your settings",
-    "line4": "3. The boss is too difficult for someone of your level"
+    "title": "Отстранен си от рейда срещу {{defender}}",
+    "subtitle": "Домакинът те отстрани.",
+    "line1": "Домакините могат да те отстранят по различни причини. Най-честите са:",
+    "line2": "1. Не си изпратил покана за приятелство на домакина",
+    "line3": "2. Треньорското име или нивото не съвпадат с настройките ти",
+    "line4": "3. Босът е твърде труден за играч с твоето ниво"
   },
   "defaultBody": {
     "subtitle": "{{tier}} {{defender}} #{{raidPartyId}}",
     "line1": "{{numReadyAttackers}} от {{numAttackers}} играчи са готови",
-    "line2": "{{winPercent}}% Chance to Win",
-    "line3": "{{powerPercent}}% Group Damage",
-    "line4": "{{estimator}} Players Needed"
+    "line2": "{{winPercent}}% шанс за победа",
+    "line3": "{{powerPercent}}% щети на групата",
+    "line4": "Нужни играчи: {{estimator}}"
   },
   "discordLine": "#{{discordChannel}} - {{discordServerName}}",
   "globalRaidNetwork": {
@@ -100,24 +100,24 @@
     "username": "Pokebattler Raid Network",
     "title": "{{discordFlag}}**{{defender}}** - {{tier}} ({{discordLanguage}})",
     "titleUnknownLanguage": "{{discordFlag}}**{{defender}}** - {{tier}}",
-    "description": "{{remoteSlotsEmoji}} slots open - {{hostName}} ({{hostKarma}}:+1:)\n\n>>> 1-Click Join using the [Pokebattler Raid Party App](https://www.pokebattler.com/raidParty/{{raidPartyId}}/join) or by permanently joining the Discord server.\n",
-    "descriptionNonDiscord": "{{remoteSlotsEmoji}} slots open - {{hostName}} ({{hostKarma}}:+1:)\n",
+    "description": "{{remoteSlotsEmoji}} свободни места - {{hostName}} ({{hostKarma}}:+1:)\n\n>>> Присъедини се с 1 клик чрез [приложението Pokebattler Raid Party](https://www.pokebattler.com/raidParty/{{raidPartyId}}/join) или като се присъединиш за постоянно към Discord сървъра.\n",
+    "descriptionNonDiscord": "{{remoteSlotsEmoji}} свободни места - {{hostName}} ({{hostKarma}}:+1:)\n",
     "url": "https://www.pokebattler.com/raidParty/{{raidPartyId}}",
     "field1": {
-      "name": "Join Discord Server",
+      "name": "Влез в Discord сървъра",
       "value": "[{{discordGuildName}}]({{discordGuildInviteUrl}})"
     },
     "field2": {
-      "name": "Discord Raid Link",
-      "value": "[via {{botName}}](https://discord.com/channels/{{discordGuildId}}/{{discordChannelId}}/{{discordMessageId}})"
+      "name": "Discord връзка за рейда",
+      "value": "[чрез {{botName}}](https://discord.com/channels/{{discordGuildId}}/{{discordChannelId}}/{{discordMessageId}})"
     },
     "field3": {
-      "name": "1-Click Join",
-      "value": "[via Pokebattler Raid Network](https://www.pokebattler.com/raidParty/{{raidPartyId}}/join)"
+      "name": "Присъединяване с 1 клик",
+      "value": "[чрез Pokebattler Raid Network](https://www.pokebattler.com/raidParty/{{raidPartyId}}/join)"
     },
     "field1NonDiscord": {
-      "name": "Only available in app",
-      "value": "[Pokebattler Raid Party App](https://www.pokebattler.com/raidParty/{{raidPartyId}}/join)"
+      "name": "Достъпно само в приложението",
+      "value": "[Приложение Pokebattler Raid Party](https://www.pokebattler.com/raidParty/{{raidPartyId}}/join)"
     },
     "thumbnail": "{{pokemonIcon}}",
     "author": {
@@ -125,9 +125,22 @@
       "icon_url": "{{botIcon}}"
     },
     "appAuthor": {
-      "name": "Pokebattler Raid Party App",
+      "name": "Приложение Pokebattler Raid Party",
       "icon_url": "https://static.pokebattler.com/images/pokebattler_raid_party_logo.png"
     },
-    "footer": "{{numAttackers}} Players - $t(pushNotifications:defaultBody.line2) - $t(pushNotifications:defaultBody.line3) - $t(pushNotifications:defaultBody.line4)"
+    "footer": "{{numAttackers}} играчи - $t(pushNotifications:defaultBody.line2) - $t(pushNotifications:defaultBody.line3) - $t(pushNotifications:defaultBody.line4)"
+  },
+  "actions": {
+    "start": "Старт",
+    "open": "Отвори",
+    "ready": "Готов съм",
+    "goodHost": "Добър домакин",
+    "badHost": "Лош домакин",
+    "upvoteAll": "Гласувай „за“ за всички",
+    "ratePlayers": "Оцени играчите"
+  },
+  "actionFailed": {
+    "title": "Това не се получи",
+    "body": "Докосни, за да отвориш рейд група #{{raidPartyId}}, и опитай отново."
   }
 }

@@ -1,76 +1,76 @@
 {
   "index": {
-    "title": "Gym Rankings",
+    "title": "Класации за зали",
     "meta": {
-      "description": "Pokebattler's Pokemon Go Gym Rankings are the world's #1 most accurate, showing the top attackers and defenders for gyms based on your preferences.",
+      "description": "Класациите за зали в Pokemon Go на Pokebattler са най-точните в света и показват най-добрите нападатели и защитници за зали според твоите предпочитания.",
       "image": "https://static.pokebattler.com/images/og_gym_rankings.jpg"
     },
     "welcome": {
-      "title": "Welcome to Pokebattler Rankings 2.0!",
-      "paragraph1": "Welcome to the new, state of the art personalized rankings section of Pokebattler. Unlike other sites, you get to choose exactly what combination of settings you wish to build your own customized rankings! This site is extremely customizable, allowing you to choose your attacker level, defender level, attack strategy, dodge strategy, sort and grouping options.",
-      "paragraph2": "This page works by running over 30,000,000 combat simulations for each ranking setting. This covers every single possible combination of attacker, attacker move, defender and defender moves for your chosen setting. There are hundreds of thousands of different combinations of settings to choose from for both attacker and defender rankings! Feel free to try different ones until you get what you like."
+      "title": "Добре дошъл в Pokebattler Rankings 2.0!",
+      "paragraph1": "Добре дошъл в новия, най-модерен раздел с персонализирани класации на Pokebattler. За разлика от други сайтове, тук ти избираш точно каква комбинация от настройки искаш, за да съставиш свои класации! Сайтът може да се настройва изключително много: можеш да избереш нивото на нападателя и защитника, стила на атака, стила на избягване и опциите за сортиране и групиране.",
+      "paragraph2": "Тази страница пуска над 30 000 000 симулации на битки за всяка настройка на класацията. Това покрива всяка възможна комбинация от нападател, атака на нападателя, защитник и атаки на защитника за избраната настройка. Има стотици хиляди различни комбинации от настройки както за класациите на нападатели, така и за защитници! Пробвай различни, докато получиш това, което искаш."
     },
     "recommendations": {
-      "title": "Setting Recommendations",
+      "title": "Препоръчани настройки",
       "paragraph1": {
-        "text": "A good starting point for most players is the {{link1}}. It assumes a level 25 attacker and simulates attacking a hard level 30 gym. I like to use my attacks as soon as I can and try and dodge the specials. The results may surprise you. You can also try some fun things like {{link2}} or {{link3}}.",
-        "link1": "default attacker rankings",
-        "link2": "low level dodging attacker",
-        "link3": "level 40 battles"
+        "text": "Добра начална точка за повечето играчи е {{link1}}. Тя приема нападател от ниво 25 и симулира нападение на трудна зала от ниво 30. Аз обичам да атакувам веднага щом мога и да се опитвам да избягвам специалните. Резултатите може да те изненадат. Можеш също да пробваш забавни неща като {{link2}} или {{link3}}.",
+        "link1": "стандартната класация на нападатели",
+        "link2": "нападател с ниско ниво, който избягва",
+        "link3": "битки на ниво 40"
       },
       "paragraph2": {
-        "text": "For those looking on what defenders are difficult to beat with an underleveled defender try the {{link1}}. It assumes a level 25 attacker and simulates defending with a level 30 pokemon. You can also try and make things a bit more fair with {{link2}} or {{link3}}.",
-        "link1": "default defender rankings",
-        "link2": "level 30 dodge all defender rankings",
-        "link3": "high level combat"
+        "text": "Ако търсиш кои защитници са трудни за побеждаване със защитник с по-ниско ниво, пробвай {{link1}}. Тя приема нападател от ниво 25 и симулира защита с Покемон от ниво 30. Можеш да опиташ и да направиш нещата малко по-равностойни с {{link2}} или {{link3}}.",
+        "link1": "стандартната класация на защитници",
+        "link2": "класацията на защитници от ниво 30 с избягване на всичко",
+        "link3": "битки на високо ниво"
       }
     },
     "buttons": {
-      "attacker": "Attacker",
-      "defender": "Defender",
-      "gotoRankings": "Go to Ranking"
+      "attacker": "Нападател",
+      "defender": "Защитник",
+      "gotoRankings": "Към класацията"
     }
   },
   "list": {
-    "title": "Gym {{typeSelection}}",
+    "title": "{{typeSelection}} за зали",
     "meta": {
-      "description": "Pokebattler's Pokemon Go {{typeSelection}} are customizable based on level of attacker, level of defender, dodging ability and more!",
+      "description": "Класациите „{{typeSelection}}“ за Pokemon Go на Pokebattler могат да се настройват според нивото на нападателя, нивото на защитника, уменията за избягване и още!",
       "image": "https://static.pokebattler.com/images/og_pvp_rankings.jpg"
     },
     "descriptions": {
-      "title": "About these Rankings",
-      "text": "This {{type}} ranking is based off simulating combat with level {{levels.attacker}} attackers battling level {{levels.defender}} defenders. The ranking simulation was run with the {{strategies.attack}} attack strategy using {{strategies.dodge}} based on the $t(constants:strategies.defense.DEFENSE_RANDOM_MC.label) simulation type. $t(common:simulation, {'count': {{numSims}}}) performed with {{details}}.",
-      "textPokeboxAttackers": "This {{type}} ranking is based off simulating combat with trainer {{userId}}'s attackers battling level {{levels.defender}} defenders. The ranking simulation was run with the {{strategies.attack}} attack strategy using {{strategies.dodge}} based on the $t(constants:strategies.defense.DEFENSE_RANDOM_MC.label) simulation type. $t(common:simulation, {'count': {{numSims}}}) performed with {{details}}.",
-      "textPokeboxDefenders": "This {{type}} ranking is based off simulating combat with level {{levels.attacker}} attackers battling trainer {{userId}}'s defenders. The ranking simulation was run with the {{strategies.attack}} attack strategy using {{strategies.dodge}} based on the $t(constants:strategies.defense.DEFENSE_RANDOM_MC.label) simulation type. $t(common:simulation, {'count': {{numSims}}}) performed with {{details}}.",
-      "help1": "You can click on any of the {{type}} to see the results for different movesets or click the grouping icon second from the right in the top right to see them ungrouped. Sort order can be changed by clicking the top right sort icon and selecting the type of sort you prefer.",
-      "help2": "Additional information regarding these advanced ranking simulations can be found in the {{link}}.",
-      "attackers": "attackers",
-      "defenders": "defenders",
+      "title": "За тези класации",
+      "text": "Тази класация „{{type}}“ се основава на симулирани битки, в които нападатели от ниво {{levels.attacker}} се бият срещу защитници от ниво {{levels.defender}}. Симулацията за класацията е пусната със стил на атака {{strategies.attack}} с {{strategies.dodge}} според типа симулация $t(constants:strategies.defense.DEFENSE_RANDOM_MC.label). $t(common:simulation, {'count': {{numSims}}}) направени с {{details}}.",
+      "textPokeboxAttackers": "Тази класация „{{type}}“ се основава на симулирани битки, в които нападателите на треньор {{userId}} се бият срещу защитници от ниво {{levels.defender}}. Симулацията за класацията е пусната със стил на атака {{strategies.attack}} с {{strategies.dodge}} според типа симулация $t(constants:strategies.defense.DEFENSE_RANDOM_MC.label). $t(common:simulation, {'count': {{numSims}}}) направени с {{details}}.",
+      "textPokeboxDefenders": "Тази класация „{{type}}“ се основава на симулирани битки, в които нападатели от ниво {{levels.attacker}} се бият срещу защитниците на треньор {{userId}}. Симулацията за класацията е пусната със стил на атака {{strategies.attack}} с {{strategies.dodge}} според типа симулация $t(constants:strategies.defense.DEFENSE_RANDOM_MC.label). $t(common:simulation, {'count': {{numSims}}}) направени с {{details}}.",
+      "help1": "Можеш да кликнеш върху всеки от тези {{type}}, за да видиш резултатите за различни комплекти атаки, или върху втората отдясно икона за групиране горе вдясно, за да ги видиш без групиране. Подредбата се сменя с иконата за сортиране горе вдясно и избор на предпочитания тип сортиране.",
+      "help2": "Допълнителна информация за тези разширени симулации за класации има в {{link}}.",
+      "attackers": "нападатели",
+      "defenders": "защитници",
       "details": {
-        "attackers": "each fully evolved pokemon attacker with every possible moveset simulated against the best 30 defenders with every possible moveset with the Expected strategy. The best 30 attackers with their best moveset based on {{sort}} were kept and are displayed here.",
-        "defenders": "each possible moveset simulated against attackers with every possible moveset with the expected strategy. The worst 6 counters for each pokemon were found and used to determine the best 30 defenders with their best moveset based on {{sort}} were kept and are displayed here."
+        "attackers": "всеки напълно еволюирал Покемон нападател с всеки възможен комплект атаки, симулиран срещу 30-те най-добри защитници с всеки възможен комплект атаки с очакваната стратегия. Запазени са 30-те най-добри нападатели с най-добрия им комплект атаки по {{sort}} и са показани тук.",
+        "defenders": "всеки възможен комплект атаки, симулиран срещу нападатели с всеки възможен комплект атаки с очакваната стратегия. Намерени са 6-те най-лоши контри за всеки Покемон и с тях са определени 30-те най-добри защитници с най-добрия им комплект атаки по {{sort}}, които са запазени и показани тук."
       }
     },
-    "loading": "Generating {{type}} ranking results. Many millions of simulations were required to perform this analysis but the results will be soon",
+    "loading": "Генериране на резултатите за класацията „{{type}}“. За този анализ бяха нужни много милиони симулации, но резултатите ще са готови скоро",
     "typeSelection": {
-      "attacker": "Attacker Rankings",
-      "defender": "Defender Rankings",
+      "attacker": "Класация на нападатели",
+      "defender": "Класация на защитници",
       "attackers": "$t(rankings:list.typeSelection.attacker)",
       "defenders": "$t(rankings:list.typeSelection.defender)"
     },
     "settings": {
-      "level": "Pokemon Levels"
+      "level": "Нива на Покемоните"
     },
     "featured": {
-      "title": "Rank {{rank}}"
+      "title": "Място {{rank}}"
     }
   },
   "featured": {
     "title": {
-      "attacker": "Avg Combat Stats Vs. Best 30 Defenders",
-      "defender": "Avg Combat Stats Vs. Worst 6 Matchups",
-      "raid": "Avg Combat Stats Vs. {{pokemon}}"
+      "attacker": "Средни бойни показатели срещу 30-те най-добри защитници",
+      "defender": "Средни бойни показатели срещу 6-те най-лоши двубоя",
+      "raid": "Средни бойни показатели срещу {{pokemon}}"
     },
-    "deepLink": "See more details for {{pokemon}}"
+    "deepLink": "Виж повече подробности за {{pokemon}}"
   }
 }

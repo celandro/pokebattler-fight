@@ -1,115 +1,132 @@
 {
-  "title": "Settings",
+  "title": "Настройки",
   "form": {
-    "title": "Global Raid Setup",
-    "subtitle": "Required player information",
-    "basics": "Basics",
-    "playerName": "Trainer Name",
-    "playerLevel": "Level",
-    "playerFaction": "Faction",
-    "autoRaidParty": "Counters",
+    "title": "Настройка на глобален рейд",
+    "subtitle": "Нужна информация за играча",
+    "basics": "Основни",
+    "playerName": "Треньорско име",
+    "playerLevel": "Ниво",
+    "playerFaction": "Отбор",
+    "autoRaidParty": "Контри",
     "includeShadow": "Shadow",
-    "includeLegendary": "Legendary",
-    "includeMegas": "Megas",
-    "weather": "Weather",
-    "sort": "Sort",
+    "includeLegendary": "Легендарни",
+    "includeMegas": "Мега",
+    "weather": "Време",
+    "sort": "Сортиране",
     "karma": "Karma",
-    "coins": "Coins",
-    "numRemoteInvites": "Remote Invites",
-    "randomAssistants": "Additional Players",
-    "friendLevel": "Friendship",
-    "discordUsername": "Discord Username",
-    "language": "Language",
-    "theme": "Theme",
+    "coins": "Монети",
+    "numRemoteInvites": "Дистанционни покани",
+    "randomAssistants": "Допълнителни играчи",
+    "friendLevel": "Приятелство",
+    "discordUsername": "Потребителско име в Discord",
+    "language": "Език",
+    "theme": "Тема",
     "themeOptions": {
-      "system": "System Default",
-      "light": "Light",
-      "dark": "Dark"
+      "system": "Системна",
+      "light": "Светла",
+      "dark": "Тъмна"
     },
     "themeWarnings": {
       "light": "",
       "dark": "",
-      "system": "Requires app restart"
+      "system": "Изисква рестарт на приложението"
     },
     "artStyleWarnings": {
-      "default": ""
+      "default": "",
+      "goldfish": "Стилизирани изображения за някои Покемони"
     },
-    "disclaimerText": "Having issues linking? Email admin@pokebattler.com both of your Pokebattler user ids",
-    "raidCounterSettings": "Raid Counter Settings",
-    "pushNotificationSettings": "Push Notification Settings",
-    "friendCode": "Friend Code",
-    "discordConnect": "Pokebattler Raid Party Network includes raids that are coordinated using Discord. To join a Discord raid connect your Pokebattler account with a new or existing Discord account.",
-    "correctness": "Correct Trainer Name and Friend Code are required for smooth Raid Party coordination",
-    "friendCodeHint": "Paste your friend code here. It should be 12 digits, no spaces"
+    "disclaimerText": "Проблеми със свързването? Изпрати на admin@pokebattler.com и двата си потребителски номера в Pokebattler",
+    "raidCounterSettings": "Настройки на контрите за рейд",
+    "pushNotificationSettings": "Настройки на push известията",
+    "friendCode": "Код за приятел",
+    "discordConnect": "Мрежата Pokebattler Raid Party Network включва рейдове, които се координират в Discord. За да участваш в Discord рейд, свържи своя акаунт в Pokebattler с нов или съществуващ Discord акаунт.",
+    "correctness": "За гладка координация на рейд групите са нужни правилно треньорско име и код за приятел",
+    "friendCodeHint": "Постави кода си за приятел тук. Трябва да е 12 цифри без интервали",
+    "maxBattleRole": "Роля в Макс битка",
+    "megaPokemon": "Твоят Мега",
+    "megaAuto": "Авто (най-добър в класацията)",
+    "megaLevel": "Мега ниво",
+    "artStyle": "Изображения на Покемони",
+    "artStyleOptions": {
+      "default": "Класически",
+      "goldfish": "CaptGoldfish"
+    },
+    "hostNeedsFriendCode": "За да проведеш рейд, са нужни треньорското ти име и кодът за приятел: всеки, който се присъедини, ти изпраща покана за приятелство.",
+    "backToHosting": "Назад към провеждането"
   },
   "autoRaidPartyOptions": {
     "BATTLE_PARTY_POKEBOX": "Pokebox",
-    "BATTLE_PARTY_LEVEL_20": "Level 20",
-    "BATTLE_PARTY_LEVEL_25": "Level 25",
-    "BATTLE_PARTY_LEVEL_30": "Level 30",
-    "BATTLE_PARTY_LEVEL_35": "Level 35",
-    "BATTLE_PARTY_LEVEL_40": "Level 40",
-    "BATTLE_PARTY_LEVEL_45": "Level 45",
-    "BATTLE_PARTY_LEVEL_50": "Level 50"
+    "BATTLE_PARTY_LEVEL_20": "Ниво 20",
+    "BATTLE_PARTY_LEVEL_25": "Ниво 25",
+    "BATTLE_PARTY_LEVEL_30": "Ниво 30",
+    "BATTLE_PARTY_LEVEL_35": "Ниво 35",
+    "BATTLE_PARTY_LEVEL_40": "Ниво 40",
+    "BATTLE_PARTY_LEVEL_45": "Ниво 45",
+    "BATTLE_PARTY_LEVEL_50": "Ниво 50"
   },
   "updateSetting": {
-    "success": "User settings updated correctly",
-    "autoBattleParty": "Switching counters to your Pokebox",
+    "success": "Настройките са обновени успешно",
+    "autoBattleParty": "Контрите вече са от твоя Pokebox",
     "errors": {
-      "updateSettingGeneral": "There was an error updating your settings",
-      "friendCodeLength": "Friend code must be exactly 12 numbers long",
-      "themeSaveFailed": "Failed to save theme preference"
+      "updateSettingGeneral": "Възникна грешка при обновяването на настройките",
+      "friendCodeLength": "Кодът за приятел трябва да е точно 12 цифри",
+      "themeSaveFailed": "Темата не можа да бъде запазена"
     }
   },
   "notifications": {
     "groups": {
       "raidParty": {
-        "name": "Raid party",
-        "description": "Informs you of raids you are interested in"
+        "name": "Рейд група",
+        "description": "Информира те за рейдовете, които те интересуват"
       }
     },
     "channels": {
       "createParty": {
-        "name": "Create raid party",
-        "description": "Raid party creation by your friends."
+        "name": "Създаване на рейд група",
+        "description": "Приятелите ти създават рейд групи."
       },
       "updateParty": {
-        "name": "Update raid party",
-        "description": "Setting changes for your Raid Parties."
+        "name": "Обновяване на рейд група",
+        "description": "Промени в настройките на твоите рейд групи."
       },
       "deleteParty": {
-        "name": "Cancel raid party",
-        "description": "Raid party cancelled."
+        "name": "Отмяна на рейд група",
+        "description": "Рейд групата е отменена."
       },
       "addUser": {
-        "name": "User joined party",
-        "description": "User joined  your raid party."
+        "name": "Играч се присъедини",
+        "description": "Играч се присъедини към твоята рейд група."
       },
       "removeUser": {
-        "name": "User left party",
-        "description": "User left your raid party."
+        "name": "Играч напусна",
+        "description": "Играч напусна твоята рейд група."
       },
       "updateUser": {
-        "name": "User updated party",
-        "description": "User in your party updated their settings."
+        "name": "Играч се обнови",
+        "description": "Играч в твоята група обнови настройките си."
       },
       "kickedUser": {
-        "name": "Kicked User",
-        "description": "User was kicked from party."
+        "name": "Изхвърлен играч",
+        "description": "Играч беше изхвърлен от групата."
       },
       "raidInvitingNow": {
-        "name": "Raid Inviting",
-        "description": "Raid invites going out now"
+        "name": "Покани за рейд",
+        "description": "Поканите за рейда се изпращат сега"
       },
       "raidStartingNow": {
-        "name": "Raid Starting",
-        "description": "Raid starting now"
+        "name": "Начало на рейда",
+        "description": "Рейдът започва сега"
+      },
+      "raidMarket": {
+        "name": "Търсене и предлагане на рейдове",
+        "description": "Босове, за които трябват домакини, рейдове, за които си поискал известие, и други новини за пазара на рейдове."
       }
     },
     "liveStatus": {
       "name": "Рейдът на живо",
       "description": "Показва напредъка на вашата рейд група на заключения екран и в Dynamic Island."
-    }
+    },
+    "pausedOffline": "Спрени, докато си „Извън линия“ на страницата „Рейд“ — превключи там, за да получаваш отново известия за рейдове."
   },
   "simulationSettings": {
     "title": "Настройки на симулацията",
@@ -218,5 +235,45 @@
       "partySize": "група от {{count}}",
       "soloTechniques": "соло техники: {{count}}"
     }
+  },
+  "megaLevelOptions": {
+    "1": "Ниво 1",
+    "2": "Ниво 2",
+    "3": "Ниво 3",
+    "4": "Ниво 4"
+  },
+  "maxBattleRoleOptions": {
+    "ANY": "Всяка",
+    "DPS": "Нападател (DPS)",
+    "TANK": "Щитоносец",
+    "HEALER": "Лечител"
+  },
+  "adventureEffects": {
+    "title": "Приключенски ефекти",
+    "BEHEMOTH_BLADE": {
+      "label": "Behemoth Blade (Crowned Zacian)",
+      "description": "+10% нанесени щети в рейдове, +5% в Макс битки"
+    },
+    "BEHEMOTH_BASH": {
+      "label": "Behemoth Bash (Crowned Zamazenta)",
+      "description": "+10% защита в рейдове, +5% в Макс битки"
+    }
+  },
+  "betaProgram": {
+    "title": "Бета програма",
+    "useBetaServers": "Използвай бета сървърите",
+    "hosts": "Сега се използват {{api}} и {{auth}}",
+    "warning": "Бета сървърите получават новите функции първи и може да са по-бавни, да грешат или да не работят. Върни се към производствените, ако нещо изглежда счупено.",
+    "restartRequired": "Рестартирай приложението, за да се приложи промяната.",
+    "join": {
+      "title": "Включи се в бетата на приложението",
+      "description": "Бета версиите на приложението пристигат дни или седмици преди изданието в магазина. Това е отделно от превключвателя за сървърите по-горе.",
+      "ios": "iPhone / iPad — TestFlight",
+      "iosInstructions": "Инсталирай безплатното приложение TestFlight на Apple от App Store, после отвори поканата по-долу, натисни Accept и след това Install. TestFlight те уведомява, когато е готова нова бета версия.",
+      "android": "Android — Google Play",
+      "androidInstructions": "Отвори поканата по-долу, докато си влязъл в Google Play с акаунта, който използваш за Pokebattler, натисни Become a tester и после обнови Pokebattler от Play Store. След това Play автоматично те държи на бета версиите.",
+      "link": "Отвори поканата"
+    },
+    "unreachable": "Бета сървърите не са достъпни, затова тази сесия използва производствените. Изключи превключвателя, за да останеш на тях."
   }
 }

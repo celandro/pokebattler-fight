@@ -1,68 +1,68 @@
 {
-  "title": "Raid Advice",
+  "title": "Съвети за рейдове",
   "meta": {
-    "description": "Pokemon Go Raid Advice helps you find out which Pokemon to Power up to beat Raid Bosses and spend candy and stardust most efficiently",
+    "description": "Съветите за рейдове в Pokemon Go ти помагат да разбереш кои Покемони да подсилиш, за да победиш рейд босовете и да харчиш бонбоните и звездния прах най-ефективно",
     "image": "https://static.pokebattler.com/images/og_raid_advice.jpg"
   },
-  "linkLabel": "Raid Guide",
-  "pokeboxRequired": "Pokebattler Advice requires you to enter your Pokemon into your Pokebox to work properly. Simply log in and add your strongest Pokemon to your Pokebox to help find the best pokemon to power up.",
-  "intro": "Pokebattler Advice is a custom feature designed to help you optimize your Pokebox for specific raids. Simply select the raid boss you wish to find the best potential Pokemon to fight against it with, and enter the stardust and candy you have available to see how your Pokemon will look after they are powered up. This tool will help you decide which Pokemon will gain the most from that stardust and candy so you know how to spend it with maximum efficiency.",
-  "intro2": "After you have run a simulation, click on any Pokemon to see how much improvement you get after each Power Up. There are often breakpoints where you can stop powering your Pokemon up after you hit them to save yourself some stardust and candy! This is different than other breakpoint tools you have seen as it empirically finds breakpoints, even ones that are not obvious.",
+  "linkLabel": "Наръчник за рейда",
+  "pokeboxRequired": "За да работят съветите на Pokebattler, трябва да въведеш своите Покемони в Pokebox. Просто влез в профила си и добави най-силните си Покемони в Pokebox, за да откриеш кои е най-добре да подсилиш.",
+  "intro": "Съветите на Pokebattler са специална функция, която ти помага да оптимизираш своя Pokebox за конкретни рейдове. Избери рейд боса, срещу когото търсиш най-добрите потенциални Покемони, и въведи наличния звезден прах и бонбони, за да видиш как ще изглеждат Покемоните ти след подсилване. Този инструмент ти помага да прецениш кой Покемон ще спечели най-много от този звезден прах и бонбони, за да ги похарчиш максимално ефективно.",
+  "intro2": "След като пуснеш симулация, кликни върху който и да е Покемон, за да видиш колко се подобрява след всяко подсилване. Често има прагове, след достигането на които можеш да спреш да подсилваш Покемона и да спестиш звезден прах и бонбони! Това се различава от другите инструменти за прагове, които си виждал, защото открива праговете емпирично, дори онези, които не са очевидни.",
   "inputs": {
-    "title": "Advice Settings",
-    "subtitle": "What Do You Need Advice For?"
+    "title": "Настройки за съвети",
+    "subtitle": "За какво ти трябва съвет?"
   },
-  "buttonLabel": "Power Up Pokemon",
+  "buttonLabel": "Подсили Покемон",
   "results": {
-    "title": "Raid Advice for {{attacker}} vs {{defender}}",
+    "title": "Съвети за рейд: {{attacker}} срещу {{defender}}",
     "meta": {
-      "description": "Pokemon Go Raid Advice Results for {{attacker}} vs. {{defender}} finds the best pokemon to powerup to defeat every raid boss.",
+      "description": "Резултатите от съветите за рейдове в Pokemon Go за {{attacker}} срещу {{defender}} намират най-добрите Покемони за подсилване, с които да победиш всеки рейд бос.",
       "image": "https://static.pokebattler.com/images/og_raid_advice.jpg"
     },
-    "calculating": "Calculating Raid Advice",
+    "calculating": "Изчисляване на съветите за рейд",
     "counters": {
-      "title": "counters",
-      "subtitle": "Best Powered Up Attackers by",
-      "description": "The following analysis shows the Pokemon that have the potential to be the strongest raiders in terms of {{sort}} against {{pokemon}}.",
-      "moveSetOrderingDescription": "The move sets are ordered from hardest to raid against to the easiest, make sure to check multiple, the results can vary greatly!",
-      "chooseMovesetLabel": "Choose Moveset"
+      "title": "контри",
+      "subtitle": "Най-добри подсилени нападатели по",
+      "description": "Следният анализ показва Покемоните, които имат потенциала да бъдат най-силните в рейд по {{sort}} срещу {{pokemon}}.",
+      "moveSetOrderingDescription": "Комплектите атаки са подредени от най-трудните за рейд към най-лесните. Провери няколко, защото резултатите може да се различават много!",
+      "chooseMovesetLabel": "Избери комплект атаки"
     },
     "hardestMovesets": {
-      "title": "Most Difficult Raids",
-      "subtitle": "For {{pokemon}} by {{sort}}",
-      "tableTitle": "Hardest movesets to raid against",
-      "description": "Raid difficulty can vary greatly based on the moveset of the defending pokemon!"
+      "title": "Най-трудни рейдове",
+      "subtitle": "За {{pokemon}} по {{sort}}",
+      "tableTitle": "Най-трудни комплекти атаки за рейд",
+      "description": "Трудността на рейда може да се различава много според атаките на защитаващия Покемон!"
     },
     "analysis": {
-      "title": "About This Analysis",
-      "description": "This raid advice was based off simulating combat with a defending {{defender.pokemon}} with {{defender.cp}} CP and {{attackers}}. The simulation was run with the {{attackStrategy}} attack strategy based on the {{defenseStrategy}} simulation type. {{numSims}} simulations were performed with each possible moveset of {{defender.pokemon}} simulated against every single Pokemon with every possible moveset. The best 20 attackers with their best moveset based on {{sort}} were kept and are displayed here. You can click on any of the attackers to see the simulation that was performed and to try different movesets.",
+      "title": "За този анализ",
+      "description": "Този съвет за рейд се основава на симулирана битка със защитаващ {{defender.pokemon}} с {{defender.cp}} CP и {{attackers}}. Симулацията е пусната със стил на атака {{attackStrategy}} според типа симулация {{defenseStrategy}}. Направени са {{numSims}} симулации, като всеки възможен комплект атаки на {{defender.pokemon}} е симулиран срещу всеки Покемон с всеки възможен комплект атаки. Запазени са 20-те най-добри нападатели с най-добрия им комплект атаки по {{sort}} и са показани тук. Можеш да кликнеш върху всеки нападател, за да видиш извършената симулация и да опиташ други комплекти атаки.",
       "attackers": {
-        "byLevel": "level {{attackerLevel}} attackers",
-        "pokebox": "the custom Pokemon from user #{{userId}}'s pokebox"
+        "byLevel": "нападатели с ниво {{attackerLevel}}",
+        "pokebox": "собствените Покемони от Pokebox на потребител #{{userId}}"
       }
     },
-    "description": "Welcome to the Pokebattler raid advice for {{pokemon}}. You can find the best potential counters based on the moveset of each boss. This guide is customizable in several different ways. You can choose the attack level and attack strategy that you like to use as well as various sort options. You can also choose the amount of stardust and candies you have available."
+    "description": "Добре дошъл в съветите за рейд на Pokebattler за {{pokemon}}. Можеш да намериш най-добрите потенциални контри според атаките на всеки бос. Този наръчник може да се настройва по няколко начина. Можеш да избереш нивото на атакуващите и стила на атака, както и различни опции за сортиране. Можеш да зададеш и колко звезден прах и бонбони имаш."
   },
   "result": {
-    "title": "Raid Advice Details for {{attacker}} vs {{defender}}",
+    "title": "Подробен съвет за рейд: {{attacker}} срещу {{defender}}",
     "meta": {
-      "description": "Pokemon Go Raid Advice Details for {{attacker}} vs. {{defender}} shows breakpoints and stardust efficiency",
+      "description": "Подробностите от съветите за рейдове в Pokemon Go за {{attacker}} срещу {{defender}} показват праговете и ефективността на звездния прах",
       "image": "https://static.pokebattler.com/images/og_raid_advice_details.jpg"
     },
     "subTitle": "{{attacker}} vs. {{defender}}",
-    "description": "The result of each Power Up of a {{attacker}} vs. a {{defender}} raid boss is shown below. The results will vary based on the moves of {{defender}}.",
-    "summaryStart": "Starting Results",
-    "summaryEnd": "Powered Up Results",
-    "graphTitle": "{{yAxis}} Versus {{xAxis}}",
-    "detail": "Detailed Results For Each Power Up",
-    "back": "Back to Advice Settings",
+    "description": "По-долу е показан резултатът от всяко подсилване на {{attacker}} срещу рейд бос {{defender}}. Резултатите се различават според атаките на {{defender}}.",
+    "summaryStart": "Начални резултати",
+    "summaryEnd": "Резултати след подсилване",
+    "graphTitle": "{{yAxis}} спрямо {{xAxis}}",
+    "detail": "Подробни резултати за всяко подсилване",
+    "back": "Назад към настройките за съвети",
     "powerUpDialog": {
-      "title": "Power Up",
-      "description": "Do you want to power up {{pokemon}} {{powerUps}} times to {{cp}}?",
-      "submit": "Yes",
+      "title": "Подсили",
+      "description": "Искаш ли да подсилиш {{pokemon}} {{powerUps}} пъти до {{cp}}?",
+      "submit": "Да",
       "cancel": "No"
     }
   },
-  "raidLink": "See this result without the Power Ups",
-  "helpLink": "Watch the Raid Advice tutorial video"
+  "raidLink": "Виж този резултат без подсилванията",
+  "helpLink": "Гледай урока за съветите за рейдове"
 }

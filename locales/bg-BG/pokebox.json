@@ -1,136 +1,136 @@
 {
   "title": "Pokebox",
   "meta": {
-    "description": "Store your Pokemon Go Pokemon for custom raid results and more!"
+    "description": "Съхранявай своите Покемони от Pokemon Go за персонализирани резултати за рейдове и още!"
   },
-  "blurb": "Add your Pokemon for custom results!  You can add your Pokemon one at a time using the blue circle to the right. You also have the option of using the bulk import functionality to add Pokemon from other apps. There is a sort button in the top right to help you find your Pokemon",
+  "blurb": "Добави своите Покемони за персонализирани резултати!  Можеш да ги добавяш един по един със синия кръг вдясно. Можеш също да използваш масовия импорт, за да добавиш Покемони от други приложения. Горе вдясно има бутон за сортиране, който ти помага да намираш Покемоните си",
   "pokemonList": {
-    "title": "Your Custom Pokebox",
+    "title": "Твоят собствен Pokebox",
     "meta": {
-      "description": "Store your Pokemon Go Pokemon for custom raid results and more!"
+      "description": "Съхранявай своите Покемони от Pokemon Go за персонализирани резултати за рейдове и още!"
     },
-    "zero": "Add your Pokemon by clicking the box to the left.",
-    "zeroDescription": "If you already added Pokemon in the past, you may have logged in with a different account. Your accounts will automatically be linked if they use the same email address.",
-    "zeroHelp": "If they do not have the same email address, {{link}} with the userIds of the accounts you need to link",
-    "email": "email Pokebattler",
-    "showMore": "Show More",
+    "zero": "Добави своите Покемони, като кликнеш върху полето вляво.",
+    "zeroDescription": "Ако вече си добавял Покемони, може да си влязъл с друг акаунт. Акаунтите ти се свързват автоматично, ако използват един и същ имейл адрес.",
+    "zeroHelp": "Ако нямат един и същ имейл адрес, {{link}} с userId на акаунтите, които трябва да свържеш",
+    "email": "изпрати имейл на Pokebattler",
+    "showMore": "Покажи още",
     "filter": {
-      "label": "Filter pokemon",
-      "hint": "Enter comma separated Pokemon or Types"
+      "label": "Филтрирай Покемоните",
+      "hint": "Въведи Покемони или типове, разделени със запетая"
     }
   },
   "add": {
     "title": "Pokebox",
     "meta": {
-      "description": "Add a Pokemon to your Pokebox"
+      "description": "Добави Покемон в своя Pokebox"
     },
-    "description": "Add Pokemon",
-    "pokemon": "Choose Pokemon",
-    "pokemonSelect": "Choose Pokemon"
+    "description": "Добави Покемон",
+    "pokemon": "Избери Покемон",
+    "pokemonSelect": "Избери Покемон"
   },
   "deleteAll": {
-    "button": "Delete All",
-    "title": "Delete All",
+    "button": "Изтрий всички",
+    "title": "Изтрий всички",
     "meta": {
-      "description": "Remove a Pokemon from your Pokebox."
+      "description": "Премахни Покемон от своя Pokebox."
     },
-    "confirmation": "This will delete all Pokemon in your Pokebox, are you sure?",
-    "irreversible": "This cannot be undone!"
+    "confirmation": "Това ще изтрие всички Покемони в твоя Pokebox. Сигурен ли си?",
+    "irreversible": "Това не може да се отмени!"
   },
   "export": {
-    "button": "Bulk Export"
+    "button": "Масов експорт"
   },
   "import": {
-    "button": "Bulk Import",
-    "title": "Pokebox Import",
+    "button": "Масов импорт",
+    "title": "Импорт в Pokebox",
     "meta": {
-      "description": "Add Pokemon to your Pokebox from 3rd party programs."
+      "description": "Добави Покемони в своя Pokebox от програми на трети страни."
     },
-    "description": "Import Pokemon",
-    "parse": "Begin Import",
-    "hintText": "Many formats are supported. Make sure to include a header row.",
-    "floatingLabel": "Copy and paste your Pokemon here",
-    "reverseSort": "Reverse Sort",
+    "description": "Импортирай Покемони",
+    "parse": "Започни импорта",
+    "hintText": "Поддържат се много формати. Не забравяй да включиш ред със заглавия.",
+    "floatingLabel": "Постави своите Покемони тук",
+    "reverseSort": "Обърни подредбата",
     "table": {
-      "header": "Select the Pokemon you wish to import below",
-      "selectAll": "Select All"
+      "header": "Избери по-долу Покемоните, които искаш да импортираш",
+      "selectAll": "Избери всички"
     },
     "urlUpload": {
-      "title": "Upload from URL",
-      "description": "Import Pokemon from a URL such as Dropbox",
+      "title": "Качи от URL",
+      "description": "Импортирай Покемони от URL, например от Dropbox",
       "hintText": "https://www.dropbox.com/s/###############/scan_data.json?dl=0"
     },
     "fileUpload": {
-      "title": "Upload from File",
-      "description": "Import Pokemon from a file download such as csv"
+      "title": "Качи от файл",
+      "description": "Импортирай Покемони от изтеглен файл, например csv"
     },
     "advanced": {
-      "title": "Advanced Settings",
-      "description": "Custom support for 3rd party apps"
+      "title": "Разширени настройки",
+      "description": "Персонализирана поддръжка за приложения на трети страни"
     },
     "pasteUpload": {
-      "title": "Upload from Copy/Paste",
+      "title": "Качи с копиране и поставяне",
       "hintText": "$t(pokebox:import.hintText)",
       "description": "$t(pokebox:import.floatingLabel)"
     }
   },
   "pokeGenieImport": {
-    "button": "Poke Genie Import",
-    "title": "Poke Genie Dropbox Import",
+    "button": "Импорт от Poke Genie",
+    "title": "Импорт от Poke Genie през Dropbox",
     "meta": {
-      "description": "Add Pokemon to your Pokebox from a Poke Genie Dropbox backup."
+      "description": "Добави Покемони в своя Pokebox от архив на Poke Genie в Dropbox."
     },
-    "description": "Import Pokemon from Poke Genie Dropbox backup",
+    "description": "Импортирай Покемони от архив на Poke Genie в Dropbox",
     "hintText": "https://www.dropbox.com/s/###############/scan_data.json?dl=0",
-    "floatingLabel": "Paste dropbox shared link to scan_data.json",
-    "shinyStartLabel": "Shiny Pokemon Star (Poke Genie)",
+    "floatingLabel": "Постави споделената връзка от Dropbox към scan_data.json",
+    "shinyStartLabel": "Звезда за шайни Покемон (Poke Genie)",
     "stars": {
-      "none": "No star for shiny Pokemon",
-      "yellow": "Yellow",
-      "blue": "Blue",
-      "green": "Green",
-      "orange": "Orange",
-      "purple": "Purple"
+      "none": "Без звезда за шайни Покемони",
+      "yellow": "Жълта",
+      "blue": "Синя",
+      "green": "Зелена",
+      "orange": "Оранжева",
+      "purple": "Лилава"
     }
   },
   "update": {
     "title": "Pokebox",
     "meta": {
-      "description": "Update your Pokemon in your Pokebox"
+      "description": "Обнови Покемоните в своя Pokebox"
     },
-    "description": "Modify {{name}}"
+    "description": "Промени {{name}}"
   },
-  "loading": "Loading your Pokemon",
-  "backPokebox": "Back to Pokebox",
-  "powerUp": "Power Up",
-  "powerDown": "Power Down",
+  "loading": "Зареждане на твоите Покемони",
+  "backPokebox": "Назад към Pokebox",
+  "powerUp": "Подсили",
+  "powerDown": "Отслаби",
   "full": {
-    "title": "Pokebox Full",
-    "subtitle": "Out of Space",
-    "explanation": "You have reached the maximum number of Pokemon for your Pokebox at your current membership level. This puts you in the top 5% of Pokebattler accounts and top 0.1% of Pokebattler users! Pokebattler depends on the support of heavy users like yourself to serve high quality simulations to everyone. You can increase your Pokemon storage by subscribing to a higher level plan."
+    "title": "Pokebox е пълен",
+    "subtitle": "Няма повече място",
+    "explanation": "Достигна максималния брой Покемони в своя Pokebox за текущото ниво на членство. Това те нарежда сред горните 5% от акаунтите в Pokebattler и горните 0,1% от потребителите на Pokebattler! Pokebattler разчита на подкрепата на активни потребители като теб, за да предлага висококачествени симулации на всички. Можеш да увеличиш мястото за Покемони, като се абонираш за по-висок план."
   },
   "upgrade": {
     "title": "$t(common:upgrade)",
-    "subtitle": "This feature requires a higher subscription level",
-    "explanation": "Pokebattler is kept alive by just 0.1% of site visitors like yourself. Upgrade your account to keep Pokebattler going and to get more out of Pokebattler! Exclusive features, enhanced analysis, a larger Pokebox and more await!"
+    "subtitle": "Тази функция изисква по-високо ниво на абонамент",
+    "explanation": "Pokebattler се поддържа от само 0,1% от посетителите на сайта, като теб. Надгради акаунта си, за да продължи Pokebattler да съществува и да получиш повече от него! Чакат те ексклузивни функции, подобрен анализ, по-голям Pokebox и още!"
   },
-  "explanation": "Pokebattler Pokebox is an exciting new feature that lets you customize your Pokebattler experience based on the Pokemon you actually own! The Pokemon you add to your Pokebox can be used throughout the site. Be on the lookout for the box icon. A green icon means you are using the Pokebox, a black icon means you are not.",
+  "explanation": "Pokebox на Pokebattler е вълнуваща нова функция, която ти позволява да персонализираш Pokebattler според Покемоните, които наистина имаш! Покемоните, които добавиш в своя Pokebox, могат да се използват в целия сайт. Следи за иконата с кутията. Зелена икона означава, че използваш Pokebox, а черна - че не го използваш.",
   "delete": {
-    "title": "Delete",
+    "title": "Изтрий",
     "meta": {
-      "description": "Delete a Pokemon from your Pokebox"
+      "description": "Изтрий Покемон от своя Pokebox"
     },
-    "blurb": "You can quickly delete multiple pokemon at a time here. You can quickly clear out more space in your pokebox. Just select each pokemon you want to delete. When you are done, scroll to the bottom to find the Delete button.",
-    "button": "Bulk Delete",
+    "blurb": "Тук можеш бързо да изтриеш няколко Покемона наведнъж. Така бързо освобождаваш място в своя Pokebox. Избери всеки Покемон, който искаш да изтриеш. Когато си готов, превърти до долу, за да намериш бутона „Изтрий“.",
+    "button": "Масово изтриване",
     "bulk": {
-      "title": "Delete",
+      "title": "Изтрий",
       "meta": {
-        "description": "Bulk Delete Pokemon from your Pokebox."
+        "description": "Изтрий много Покемони наведнъж от своя Pokebox."
       },
-      "toolbarTitle": "Bulk Delete",
-      "confirmation": "This will delete {{num}} Pokemon from your Pokebox, are you sure?"
+      "toolbarTitle": "Масово изтриване",
+      "confirmation": "Това ще изтрие {{num}} Покемона от твоя Pokebox. Сигурен ли си?"
     },
-    "confirmation": "Are you sure you want to delete?",
-    "irreversible": "This cannot be undone!"
+    "confirmation": "Сигурен ли си, че искаш да изтриеш?",
+    "irreversible": "Това не може да се отмени!"
   }
 }
