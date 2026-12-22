@@ -1,6 +1,6 @@
 {
   "CREATE_PARTY": {
-    "title": "{{attackerName}} Created {{tier}} {{defender}}",
+    "title": "{{attackerName}} tworzy raid {{tier}} {{defender}}",
     "subtitle": "Drużyna raidowa #{{raidPartyId}}",
     "line1": "$t(pushNotifications:defaultBody.line1)",
     "line2": "$t(pushNotifications:defaultBody.line2)",
@@ -97,7 +97,7 @@
   "discordLine": "#{{discordChannel}} - {{discordServerName}}",
   "globalRaidNetwork": {
     "avatar": "https://static.pokebattler.com/images/pokebattler_raid_party_logo.png",
-    "username": "Pokebattler Raid Network",
+    "username": "Sieć raidów Pokebattler",
     "title": "{{discordFlag}}**{{defender}}** - {{tier}} ({{discordLanguage}})",
     "titleUnknownLanguage": "{{discordFlag}}**{{defender}}** - {{tier}}",
     "description": "Wolne miejsca: {{remoteSlotsEmoji}} - {{hostName}} ({{hostKarma}}:+1:)\n\n>>> Dołącz jednym kliknięciem w [aplikacji Pokebattler Raid Party](https://www.pokebattler.com/raidParty/{{raidPartyId}}/join) lub dołączając na stałe do serwera Discord.\n",
@@ -109,7 +109,7 @@
     },
     "field2": {
       "name": "Link do raidu na Discordzie",
-      "value": "[via {{botName}}](https://discord.com/channels/{{discordGuildId}}/{{discordChannelId}}/{{discordMessageId}})"
+      "value": "[przez {{botName}}](https://discord.com/channels/{{discordGuildId}}/{{discordChannelId}}/{{discordMessageId}})"
     },
     "field3": {
       "name": "Dołącz jednym kliknięciem",
@@ -125,9 +125,22 @@
       "icon_url": "{{botIcon}}"
     },
     "appAuthor": {
-      "name": "Pokebattler Raid Party App",
+      "name": "Aplikacja Pokebattler Raid Party",
       "icon_url": "https://static.pokebattler.com/images/pokebattler_raid_party_logo.png"
     },
-    "footer": "{{numAttackers}} Players - $t(pushNotifications:defaultBody.line2) - $t(pushNotifications:defaultBody.line3) - $t(pushNotifications:defaultBody.line4)"
+    "footer": "Gracze: {{numAttackers}} - $t(pushNotifications:defaultBody.line2) - $t(pushNotifications:defaultBody.line3) - $t(pushNotifications:defaultBody.line4)"
+  },
+  "actions": {
+    "start": "Start",
+    "open": "Otwórz",
+    "ready": "Jestem gotowy",
+    "goodHost": "Dobry host",
+    "badHost": "Zły host",
+    "upvoteAll": "Łapka w górę dla wszystkich",
+    "ratePlayers": "Oceń graczy"
+  },
+  "actionFailed": {
+    "title": "Nie udało się",
+    "body": "Kliknij, aby otworzyć drużynę raidową #{{raidPartyId}} i spróbować ponownie."
   }
 }

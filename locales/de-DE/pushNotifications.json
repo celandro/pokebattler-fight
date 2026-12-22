@@ -1,6 +1,6 @@
 {
   "CREATE_PARTY": {
-    "title": "{{attackerName}} Created {{tier}} {{defender}}",
+    "title": "{{attackerName}} hat {{tier}} {{defender}} erstellt",
     "subtitle": "Raid Party #{{raidPartyId}}",
     "line1": "$t(pushNotifications:defaultBody.line1)",
     "line2": "$t(pushNotifications:defaultBody.line2)",
@@ -128,6 +128,19 @@
       "name": "Pokebattler Raid Party App",
       "icon_url": "https://static.pokebattler.com/images/pokebattler_raid_party_logo.png"
     },
-    "footer": "{{numAttackers}} Players - $t(pushNotifications:defaultBody.line2) - $t(pushNotifications:defaultBody.line3) - $t(pushNotifications:defaultBody.line4)"
+    "footer": "{{numAttackers}} Spieler - $t(pushNotifications:defaultBody.line2) - $t(pushNotifications:defaultBody.line3) - $t(pushNotifications:defaultBody.line4)"
+  },
+  "actions": {
+    "start": "Starten",
+    "open": "Öffnen",
+    "ready": "Ich bin bereit",
+    "goodHost": "Guter Host",
+    "badHost": "Schlechter Host",
+    "upvoteAll": "Alle upvoten",
+    "ratePlayers": "Spieler bewerten"
+  },
+  "actionFailed": {
+    "title": "Das hat nicht geklappt",
+    "body": "Tippe, um Raid Party #{{raidPartyId}} zu öffnen, und versuche es erneut."
   }
 }

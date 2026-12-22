@@ -83,8 +83,8 @@
     "avatar": "https://static.pokebattler.com/images/pokebattler_raid_party_logo.png",
     "username": "Rede de Reides Pokebattler",
     "title": "{{discordFlag}}**{{defender}}** - {{tier}} ({{discordLanguage}})",
-    "description": "{{remoteSlotsEmoji}} espeços abertos - # {{raidPartyId}}\n\n>>> Participe com 1 toque usando o [Pokebattler Raid Party App] (https://www.pokebattler.com/raidParty/ {{raidPartyId}} / join) ou entrando permanentemente no servidor Discord.\n",
-    "descriptionNonDiscord": "{{remoteSlotsEmoji}} espaços abertos - #{{raidPartyId}}\n",
+    "description": "{{remoteSlotsEmoji}} vagas abertas - {{hostName}} ({{hostKarma}}:+1:)\n\n>>> Entre com 1 clique usando o [app Pokebattler Raid Party](https://www.pokebattler.com/raidParty/{{raidPartyId}}/join) ou entrando de forma permanente no servidor do Discord.\n",
+    "descriptionNonDiscord": "{{remoteSlotsEmoji}} vagas abertas - {{hostName}} ({{hostKarma}}:+1:)\n",
     "url": "https://www.pokebattler.com/raidParty/{{raidPartyId}}",
     "field1": {
       "name": "Participar do Servidor Discord",
@@ -108,7 +108,7 @@
       "icon_url": "{{botIcon}}"
     },
     "appAuthor": {
-      "name": "Pokebattler Raid Party App",
+      "name": "App Pokebattler Raid Party",
       "icon_url": "https://static.pokebattler.com/images/pokebattler_raid_party_logo.png"
     },
     "footer": "{{numAttackers}} Jogaores - $t(pushNotifications:defaultBody.line2) - $t(pushNotifications:defaultBody.line3) - $t(pushNotifications:defaultBody.line4)",
@@ -129,5 +129,18 @@
     "line2": "1. Você não enviou o convite de amizade para o anfitrião",
     "line3": "2. O nome ou o nível de treinador não corresponde às suas configurações",
     "line4": "3. O chefe é difícil demais para alguém do seu nível"
+  },
+  "actions": {
+    "start": "Começar",
+    "open": "Abrir",
+    "ready": "Estou pronto",
+    "goodHost": "Bom anfitrião",
+    "badHost": "Mau anfitrião",
+    "upvoteAll": "Votar em todos",
+    "ratePlayers": "Avaliar jogadores"
+  },
+  "actionFailed": {
+    "title": "Não deu certo",
+    "body": "Toque para abrir o Grupo de Reide #{{raidPartyId}} e tente novamente."
   }
 }

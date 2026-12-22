@@ -25,7 +25,7 @@
     "about": "Sobre esta Batalha",
     "description": "Um {{attacker.name}} de nível {{attacker.level}} com {{attacker.cp}} PC {{result}} um {{defender.name}} de nível {{defender.level}} com {{defender.cp}} PC nesta simulação de batalha. O {{attacker.name}} atacante usou {{attacker.quickMove}} como ataque rápido e {{attacker.specialMove}} como ataque carregado. O {{defender.name}} defensor usou {{defender.quickMove}} como ataque rápido e {{defender.specialMove}} como ataque carregado. A simulação de combate foi realizada com a estratégia de ataque {{strategies.attack}} usando {{strategies.dodge}} baseada numa simulação de tipo {{strategies.defense}} com clima {{weatherCondition}}. $t(common:simulation, {'count': {{numSims}}}) foram feitas para obter este resultado.",
     "help": {
-      "text": "Você pode encontrar mais informações de como estas simulações são calculadas visitando {{helpLink}}. As fontes de pesquisa sobre as batalhas de Pokémon GO podem ser encontradas em {{aboutLink}}. Pokebattler é um projeto de código aberto, fique a vontade em reportar erros ou problemas pela página {{repoLink}}.",
+      "text": "Você pode saber mais sobre como estas simulações são calculadas consultando {{helpLink}}. As referências à pesquisa de combate do Pokémon GO podem ser encontradas em {{aboutLink}}.",
       "links": {
         "repo": "Página do Projeto"
       }
@@ -45,7 +45,7 @@
     },
     "pvp": {
       "description": "O usuário {{attacker.userId}} com o time de batalha {{attacker.battlePartyId}} {{result}} o usuário {{defender.userId}} com o time de batalha {{defender.battlePartyId}} nesta simulação de batalha.  A simulação de combate foi executada com a estratégia de ataque {{strategies.attack}} usando {{strategies.dodge}} versus a estratégia de ataque {{strategies.defense}} usando {{strategies.defenseDodge}} com clima {{weatherCondition}}. $t(common:simulation, {'count': {{numSims}}}) execuções para gerar este resultado de batalha.",
-      "descriptionShields": "User {{attacker.userId}} with battle party {{attacker.battlePartyId}} {{result}} user {{defender.userId}} with battle party {{defender.battlePartyId}} in this battle simulation.  The combat simulation was run with the {{strategies.attack}} attack strategy using {{strategies.shield}} versus the {{strategies.defense}} attack strategy using {{strategies.defenseShield}}. $t(common:simulation, {'count': {{numSims}}}) performed to generate this battle result.",
+      "descriptionShields": "O usuário {{attacker.userId}} com a equipe de batalha {{attacker.battlePartyId}} {{result}} o usuário {{defender.userId}} com a equipe de batalha {{defender.battlePartyId}} nesta simulação de batalha. A simulação foi feita com a estratégia de ataque {{strategies.attack}} usando {{strategies.shield}} contra a estratégia de ataque {{strategies.defense}} usando {{strategies.defenseShield}}. Foram realizadas $t(common:simulation, {'count': {{numSims}}}) para gerar este resultado.",
       "title": "Simulação de PvP entre {{attacker.name}} vs. {{defender.name}}",
       "meta": {
         "description": "Resultados da simulação de PvP entre {{attacker.name}} vs. {{defender.name}}",
@@ -134,5 +134,174 @@
   },
   "recommended": "Recomendado",
   "runSolo": "Executar como tentativa individual",
-  "addBattleParty": "Salve esta batalha"
+  "addBattleParty": "Salve esta batalha",
+  "maxSim": {
+    "meta": {
+      "image": "https://static.pokebattler.com/images/og_raid_counters.jpg",
+      "description": "Simule Batalhas Max do Pokémon GO com sua própria equipe de batalha, atributos de chefe personalizados, curadores e protetores."
+    },
+    "slotRole": {
+      "none": "-",
+      "title": "Função"
+    },
+    "title": "Simulador de Batalha Max",
+    "description": "Simule uma Batalha Max completa. Escolha um chefe Dinamax ou Gigamax (ou defina atributos de chefe totalmente personalizados), escolha sua equipe de batalha e veja o registro completo da batalha, incluindo curas e escudos da Fase Max. Compartilhe o URL da página de resultados para compartilhar exatamente a sua simulação.",
+    "boss": {
+      "title": "Chefe Max",
+      "custom": "Atributos de chefe personalizados",
+      "customHp": "PS de chefe personalizado",
+      "customCpm": "CPM de chefe personalizado",
+      "customAtkMult": "Multiplicador de ataque personalizado",
+      "customEnergyGainMult": "Multiplicador de ganho de energia personalizado"
+    },
+    "players": "Jogadores",
+    "healers": "Ajudantes curadores",
+    "shielders": "Ajudantes protetores",
+    "maxStrategy": {
+      "title": "Estratégia de Ataques Max",
+      "POWER_ONLY": "Só Poder Max",
+      "HEAL_ONLY": "Só Cura Max",
+      "SHIELD_ONLY": "Só Escudo Max",
+      "MAX_POWER_NONE": "Sem Ataques Max"
+    },
+    "picker": {
+      "role": "Função desta posição",
+      "sortedBy": "Melhores {{role}} contra este chefe primeiro, depois por PC",
+      "sortedByCp": "Ordenado por PC (classificação indisponível)",
+      "loadingRanking": "Carregando a classificação... (até lá, ordenado por PC)",
+      "notDynamax": "Não pode usar Dinamax: não é permitido em Batalhas Max",
+      "unavailable": "Indisponível"
+    },
+    "party": {
+      "title": "Sua equipe de batalha"
+    },
+    "results": {
+      "description": "Esta simulação de Batalha Max contra {{defender.name}} foi calculada com {{numSims}} simulações de batalha completas do simulador Pokebattler, incluindo os ataques de poder, cura e escudo da Fase Max."
+    },
+    "edit": "Editar simulação",
+    "error": "Não foi possível concluir a simulação. Verifique os dados e tente novamente."
+  },
+  "soloAttempts": {
+    "attempts": {
+      "unknownSpare": "-",
+      "seed": "Semente",
+      "result": "Resultado",
+      "margin": "Margem",
+      "deaths": "Desmaios",
+      "win": "Vitória",
+      "loss": "Derrota",
+      "spare": "{{seconds}}s de sobra",
+      "hpLeft": "{{percent}} de PS restantes",
+      "showing": "Mostrando as primeiras {{shown}} de {{total}} tentativas"
+    },
+    "title": "Tentativas solo",
+    "description": "A mesma luta repetida muitas vezes. Cada tentativa é uma reide própria: o gráfico mostra quão perto cada uma chegou, e qualquer uma pode ser aberta como um registro de batalha completo.",
+    "attemptsLabel": "Tentativas",
+    "loading": "Executando as tentativas...",
+    "failed": "Não foi possível executar as tentativas agora. Mude o número de tentativas ou tente novamente.",
+    "clickHint": "Clique em uma barra ou linha para abrir essa tentativa como uma batalha única com o registro de combate completo.",
+    "notSolo": "As tentativas solo aparecem em reides solo: um Treinador, sem outros jogadores ajudando. Esta luta tem outros Treinadores.",
+    "runSolo": "Fazer esta luta solo",
+    "headline": {
+      "winRatio": "Chance de vencer uma tentativa",
+      "withinFive": "Chance de vencer em até 5 tentativas",
+      "winsLosses": "Vitórias / derrotas",
+      "attempts": "Tentativas simuladas"
+    },
+    "chart": {
+      "axis": "Derrotas: PS do chefe que restavam quando o tempo acabou. Vitórias: segundos de sobra.",
+      "axisNoSpare": "Derrotas: PS do chefe que restavam quando o tempo acabou. As vitórias aparecem em uma única barra: este resultado não informou o cronômetro da reide.",
+      "lossBin": "{{from}}-{{to}}% de PS restantes",
+      "winBin": "{{from}}-{{to}}s de sobra",
+      "winsAll": "Vitórias",
+      "tooltip": "{{attempts}} tentativas - sementes {{seeds}}",
+      "moreSeeds": "{{seeds}} +{{extra}} mais",
+      "empty": "Nenhuma tentativa"
+    },
+    "slots": {
+      "slot": "Posição",
+      "pokemon": "Pokémon",
+      "damage": "Dano total",
+      "alive": "Segundos em campo",
+      "chargeMoves": "Ataques Carregados",
+      "deaths": "Desmaios"
+    }
+  },
+  "soloTechniques": {
+    "summaryOn": "{{count}} on",
+    "title": "Técnicas avançadas de reide solo",
+    "description": "Técnicas manuais do glossário do Solo Raid Archive. Marque as que você realmente vai executar e a luta será simulada novamente com elas; o link guarda suas escolhas, então você pode compartilhá-lo. Todas vêm desativadas.",
+    "subscribersOnly": "As técnicas de reide solo são um recurso para assinantes. Assine para ativá-las.",
+    "archiveLink": "Solo Raid Archive",
+    "archiveDescription": "explica cada técnica, com clipes de exemplo.",
+    "learnMore": "Saiba mais",
+    "clearAll": "Desativar todas",
+    "summaryOff": "Tudo desativado: a simulação padrão",
+    "notSimulated": {
+      "title": "Também no arquivo, ainda não simuladas",
+      "description": "O simulador ainda não modela estas técnicas, por isso elas não podem ser ativadas."
+    },
+    "types": {
+      "CATCH_TANK": {
+        "label": "Tanque de absorção",
+        "description": "Coloque um tanque para absorver um grande ataque carregado do chefe e responda com um ataque carregado rápido usando a energia ganha."
+      },
+      "CLEAN_EXIT": {
+        "label": "Saída limpa",
+        "description": "Saia e volte durante a animação de um ataque carregado do chefe, sem desperdiçar energia nem tempo."
+      },
+      "HOT_SWAP": {
+        "label": "Troca rápida",
+        "description": "Troque para o próximo atacante assim que o atual não conseguir chegar a outro ataque carregado."
+      },
+      "HOTSWAP_CHAIN": {
+        "label": "Cadeia de trocas",
+        "description": "Passe o tanque de absorção de um atacante direto para o próximo quando o chefe usar ataques carregados em sequência."
+      },
+      "CHARGE_MOVE_BUFFER": {
+        "label": "Reserva de ataque carregado",
+        "description": "Deixe um ataque carregado preparado durante a troca para que o atacante que entra o use imediatamente."
+      },
+      "TRAILING_CATCH_TANK": {
+        "label": "Tanque de absorção final",
+        "description": "Um 6º Pokémon com ataques baratos, guardado para receber os últimos ataques carregados logo antes de reentrar."
+      },
+      "DOUBLE_CATCH_TANK": {
+        "label": "Tanque de absorção duplo",
+        "description": "Um tanque de absorção aguenta dois ataques carregados em trocas separadas e depois solta um ataque carregado pesado."
+      },
+      "SUBSTITUTE": {
+        "label": "Substituto",
+        "description": "A partir do 2º ciclo, seu atacante principal fica na posição 2 para você nunca reentrar direto em um ataque carregado letal."
+      },
+      "TICK_PERFECT_CAST": {
+        "label": "Lançamento no tick",
+        "description": "Cronometre o último toque de ataque ágil logo antes de usar o carregado para evitar o atraso da resolução de energia."
+      },
+      "REJOIN": {
+        "label": "Reentrada",
+        "description": "Uma reentrada de 6,5 a 7 segundos que usa só poções para voltar rapidamente à luta."
+      },
+      "EXECUTE": {
+        "label": "Finalização",
+        "description": "Acabe com o chefe usando um ataque carregado de animação curta ou baixo custo."
+      },
+      "COMBO_CHARGE_MOVE": {
+        "label": "Ataque carregado em combo",
+        "description": "Use um ataque carregado pequeno quando o ataque carregado do chefe que está chegando faria sua energia transbordar."
+      },
+      "ADVANCED_REJOIN": {
+        "label": "Reentrada avançada",
+        "description": "Uma reentrada de 5,5 segundos: deslize até a equipe e aproveite a animação tocando na bolsa de cura na saída."
+      },
+      "CHARGE_MOVE_DELAY": {
+        "label": "Atraso do ataque carregado",
+        "description": "Contra chefes de 1 barra, segure seu ataque carregado para forçar o chefe a usar ataques ágeis."
+      },
+      "DOUBLE_BATTLE_PARTY": {
+        "label": "Equipe de batalha dupla",
+        "description": "Duas equipes de batalha idênticas: uma reentrada a cada duas é cerca de 40% mais curta."
+      }
+    }
+  }
 }

@@ -59,5 +59,104 @@
     },
     "meta": {
         "description": "Pokebattler archivia i tuoi pokemon di Pokemon GO nel Pokedex per trovare velocemente i counters dei Raid ed altro ancora!"
+    },
+    "defaultName": "$t(user:user) #{{userId}}",
+    "subscription": {
+        "meta": {
+            "image": "https://static.pokebattler.com/images/og_user_subscription.png"
+        },
+        "confirmation": {
+            "description": "$t(user:subscription.choosePlan)"
+        },
+        "plans": {
+            "3month": {
+                "shortDiscount": "-{{discount}}%"
+            },
+            "6month": {
+                "shortDiscount": "-{{discount}}%"
+            }
+        }
+    },
+    "userSubscription": {
+        "createdAt": {
+            "value": "{{createdAt,shortdate}}"
+        },
+        "endedAt": {
+            "value": "{{endedAt,shortdate}}"
+        },
+        "currentPeriodStart": {
+            "value": "{{currentPeriodStart,shortdate}}"
+        },
+        "currentPeriodEnd": {
+            "value": "{{currentPeriodEnd,shortdate}}"
+        },
+        "trialStart": {
+            "value": "{{trialStart,shortdate}}"
+        },
+        "trialEnd": {
+            "value": "{{trialEnd,shortdate}}"
+        },
+        "lastUpdate": {
+            "value": "{{lastUpdate,shortdate}}"
+        },
+        "subscriptionPlatform": {
+            "label": "",
+            "value": "{{subscriptionPlatform}} - {{role}}"
+        },
+        "platform": {
+            "ios": {
+                "link": "https://apps.apple.com/account/subscriptions",
+                "icon": "https://static.pokebattler.com/images/pokebattler_raid_party.png",
+                "platformLink": "itms-apps://apps.apple.com/account/subscriptions"
+            },
+            "android": {
+                "platformLink": "https://play.google.com/store/account/subscriptions",
+                "link": "https://play.google.com/store/account/subscriptions",
+                "icon": "https://static.pokebattler.com/images/pokebattler_raid_party.png"
+            },
+            "stripe": {
+                "platformLink": "https://www.pokebattler.com/user/subscription",
+                "link": "https://www.pokebattler.com/user/subscription",
+                "icon": "https://static.pokebattler.com/images/pokebattler_raid_party.png"
+            },
+            "patreon": {
+                "platformLink": "https://www.patreon.com/pokebattler",
+                "link": "https://www.patreon.com/pokebattler",
+                "icon": "https://static.pokebattler.com/images/pokebattler_square.png"
+            }
+        },
+        "statuses": {
+            "canceled": {
+                "cancelled": "$t(userSubscription.statuses.canceled.description)"
+            },
+            "cancelled": {
+                "title": "$t(userSubscription.statuses.canceled.title)",
+                "description": "$t(userSubscription.statuses.canceled.description)",
+                "cancelled": "$t(userSubscription.statuses.canceled.description)"
+            }
+        }
+    },
+    "sponsor": {
+        "sponsored": {
+            "pokenav": {
+                "iconUrl": "https://pokenavbot.com/assets/images/logo.png"
+            },
+            "clembotdark": {
+                "name": "B!",
+                "iconUrl": "https://cdn.discordapp.com/app-icons/363917328880107522/2f4e04668ff5ef15d309faaec40f9418.png?size=256"
+            },
+            "pvpoke": {
+                "iconUrl": "https://pvpoke.com/img/app_192.png"
+            },
+            "nexus": {
+                "iconUrl": "https://static.pokebattler.com/images/nexus_logo.png"
+            },
+            "minpoke": {
+                "iconUrl": "https://static.pokebattler.com/images/minpokelogo.png"
+            },
+            "leekduck": {
+                "iconUrl": "https://leekduck.com/assets/img/favicon/apple-touch-icon.png"
+            }
+        }
     }
 }

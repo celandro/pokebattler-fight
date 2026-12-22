@@ -12,8 +12,8 @@
       "description": "Speichere deine Pokemon Go Pokemon für angepasste Raid Ergebnisse und mehr!"
     },
     "filter": {
-      "label": "Filter pokemon",
-      "hint": "Enter comma separated Pokemon or Types"
+      "label": "Pokémon filtern",
+      "hint": "Pokémon oder Typen durch Kommas getrennt eingeben"
     }
   },
   "add": {
@@ -57,22 +57,22 @@
     "meta": {
       "description": "Füge Pokemon aus Drittanbieter Programmen zu deiner Pokebox hinzu."
     },
-    "reverseSort": "Reverse Sort",
+    "reverseSort": "Umgekehrt sortieren",
     "urlUpload": {
-      "title": "Upload from URL",
-      "description": "Import Pokemon from a URL such as Dropbox",
+      "title": "Per URL hochladen",
+      "description": "Importiere Pokémon von einer URL, z. B. Dropbox",
       "hintText": "https://www.dropbox.com/s/###############/scan_data.json?dl=0"
     },
     "fileUpload": {
-      "title": "Upload from File",
-      "description": "Import Pokemon from a file download such as csv"
+      "title": "Aus Datei hochladen",
+      "description": "Importiere Pokémon aus einer heruntergeladenen Datei, z. B. csv"
     },
     "advanced": {
-      "title": "Advanced Settings",
-      "description": "Custom support for 3rd party apps"
+      "title": "Erweiterte Einstellungen",
+      "description": "Eigene Unterstützung für Apps von Drittanbietern"
     },
     "pasteUpload": {
-      "title": "Upload from Copy/Paste",
+      "title": "Per Kopieren/Einfügen hochladen",
       "hintText": "$t(pokebox:import.hintText)",
       "description": "$t(pokebox:import.floatingLabel)"
     }
@@ -90,7 +90,7 @@
   "full": {
     "title": "Pokebox - Kein Platz mehr",
     "explanation": "Du hast die maximale Anzahl an Pokemon für deine Pokebox auf deinem Unterstützungslevel erreicht. Das macht dich zu einem der Top 5% aller Pokebattler Accounts und Top 0.1% Pokebattler Benutzer. Pokebattler baut auf die Unterstützung von Powerusern wie dich um hochqualitative Simulationen für alle zur Verfügung zu stellen. Du kannst den Platz für deine Pokemon erhöhen indem du uns auf Patreon unterstützt oder dich mit Patreon einloggst.",
-    "subtitle": "Out of Space"
+    "subtitle": "Kein Platz mehr"
   },
   "explanation": "Pokebattler Pokebox ist ein spannendes neues Fature welches dich dein Pokebattler Erlebnis anpassen lässt basierend auf den Pokemon die du wirklich besitzt! Alle Pokemon die du deiner Pokebox hinzufügst können durch die ganze Seite hinweg benutzt werden. Schau nach dem Box Icon. Grün bedeutet, du benutzt die Pokebox, schwarz heißt du nimmst sie nicht.",
   "deleteAll": {
@@ -109,28 +109,28 @@
     "button": "Massenexport"
   },
   "pokeGenieImport": {
-    "button": "Poke Genie Import",
-    "title": "Poke Genie Dropbox Import",
+    "button": "Poke-Genie-Import",
+    "title": "Poke-Genie-Import über Dropbox",
     "meta": {
-      "description": "Add Pokemon to your Pokebox from a Poke Genie Dropbox backup."
+      "description": "Füge Pokémon aus einem Poke-Genie-Backup in Dropbox zu deiner Pokebox hinzu."
     },
-    "description": "Import Pokemon from Poke Genie Dropbox backup",
+    "description": "Importiere Pokémon aus einem Poke-Genie-Backup in Dropbox",
     "hintText": "https://www.dropbox.com/s/###############/scan_data.json?dl=0",
-    "floatingLabel": "Paste dropbox shared link to scan_data.json",
-    "shinyStartLabel": "Shiny Pokemon Star (Poke Genie)",
+    "floatingLabel": "Freigabelink aus Dropbox zu scan_data.json einfügen",
+    "shinyStartLabel": "Stern für schillernde Pokémon (Poke Genie)",
     "stars": {
-      "none": "No star for shiny Pokemon",
-      "yellow": "Yellow",
-      "blue": "Blue",
-      "green": "Green",
+      "none": "Kein Stern für schillernde Pokémon",
+      "yellow": "Gelb",
+      "blue": "Blau",
+      "green": "Grün",
       "orange": "Orange",
-      "purple": "Purple"
+      "purple": "Lila"
     }
   },
-  "powerDown": "Power Down",
+  "powerDown": "Abschwächen",
   "upgrade": {
     "title": "$t(common:upgrade)",
-    "subtitle": "This feature requires a higher subscription level",
-    "explanation": "Pokebattler is kept alive by just 0.1% of site visitors like yourself. Upgrade your account to keep Pokebattler going and to get more out of Pokebattler! Exclusive features, enhanced analysis, a larger Pokebox and more await!"
+    "subtitle": "Für diese Funktion brauchst du ein höheres Abo-Level",
+    "explanation": "Pokebattler wird von nur 0,1 % der Besucher wie dir am Leben gehalten. Upgrade dein Konto, damit Pokebattler weiterlaufen kann und du mehr aus Pokebattler herausholst! Dich erwarten exklusive Funktionen, erweiterte Analysen, eine größere Pokebox und mehr!"
   }
 }

@@ -1,3 +1,58 @@
 {
-  
+    "news": {
+        "meta": {
+            "description": "$t(pvp:news.description)",
+            "image": "https://static.pokebattler.com/images/og_news_rankings.PNG"
+        }
+    },
+    "matrix": {
+        "meta": {
+            "description": "$t(pvp:matrix.description)",
+            "image": "https://static.pokebattler.com/images/og_pvp_matrix.PNG"
+        }
+    },
+    "rankings": {
+        "meta": {
+            "image": "https://static.pokebattler.com/images/og_pvp_rankings.PNG"
+        },
+        "list": {
+            "meta": {
+                "image": "https://static.pokebattler.com/images/og_pvp_rankings.png"
+            },
+            "typeSelection": {
+                "attackers": "$t(pvp:rankings.list.typeSelection.attacker)",
+                "defenders": "$t(pvp:rankings.list.typeSelection.defender)"
+            }
+        }
+    },
+    "pokedex": {
+        "meta": {
+            "image": "https://static.pokebattler.com/images/og_pvp_pokedex.jpg"
+        },
+        "bestAttack": {
+            "subtitle": "By {{sort}}"
+        },
+        "bestDefense": {
+            "subtitle": "By {{sort}}"
+        },
+        "attackMatchups": {
+            "subtitle": "By {{sort}}"
+        },
+        "bestCounters": {
+            "subtitle": "By {{sort}}"
+        }
+    },
+    "navigation": {
+        "leagues": {
+            "COMBAT_LEAGUE_SILPH_SUNRISE_CUP": {
+                "title": "{{title}}"
+            },
+            "COMBAT_LEAGUE_SILPH_MARSH_CUP": {
+                "title": "{{title}}"
+            },
+            "COMBAT_LEAGUE_SILPH_LABYRINTH_CUP": {
+                "title": "{{title}}"
+            }
+        }
+    }
 }

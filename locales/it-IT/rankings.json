@@ -13,6 +13,18 @@
             "attacker": "Attaccante",
             "defender": "Difensore",
             "gotoRankings": "Vai a Classifica"
+        },
+        "meta": {
+            "image": "https://static.pokebattler.com/images/og_gym_rankings.jpg"
+        }
+    },
+    "list": {
+        "meta": {
+            "image": "https://static.pokebattler.com/images/og_pvp_rankings.jpg"
+        },
+        "typeSelection": {
+            "attackers": "$t(rankings:list.typeSelection.attacker)",
+            "defenders": "$t(rankings:list.typeSelection.defender)"
         }
     }
 }

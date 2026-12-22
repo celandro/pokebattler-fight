@@ -43,6 +43,13 @@
         },
         "meta": {
             "description": "Aggiungi Pokemon al tuo Pokebox da altre APP."
+        },
+        "urlUpload": {
+            "hintText": "https://www.dropbox.com/s/###############/scan_data.json?dl=0"
+        },
+        "pasteUpload": {
+            "hintText": "$t(pokebox:import.hintText)",
+            "description": "$t(pokebox:import.floatingLabel)"
         }
     },
     "update": {
@@ -83,5 +90,11 @@
     },
     "export": {
         "button": "Export di massa"
+    },
+    "pokeGenieImport": {
+        "hintText": "https://www.dropbox.com/s/###############/scan_data.json?dl=0"
+    },
+    "upgrade": {
+        "title": "$t(common:upgrade)"
     }
 }

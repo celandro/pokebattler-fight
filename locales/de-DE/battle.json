@@ -25,7 +25,7 @@
     "about": "Über diesen Kampf",
     "description": "Ein Level {{attacker.level}} {{attacker.name}} mit {{attacker.cp}} WP {{result}} einem Level {{defender.level}} {{defender.name}} mit {{defender.cp}} WP in dieser Kampfsimulation. Das angreifende {{attacker.name}} benutzte {{attacker.quickMove}} als seinen Schnell- und {{attacker.specialMove}} als seinen Spezialangriff. Das verteidigende {{defender.name}} benutzte {{defender.quickMove}} als seinen Schnell- und  {{defender.specialMove}} als seinen Spezialangriff. Die Kampfsimulation lief mit der {{strategies.attack}} Angriffsstrategie die {{strategies.dodge}} Ausweichstrategie benutzend auf Basis des {{strategies.defense}} Simulationstyps mit Wetter '{{weatherCondition}}'. $t(common:simulation, {'count': {{numSims}}}) ausgeführt, um dieses Ergebnis zu erhalten.",
     "help": {
-      "text": "Du kannst mehr darüber herausfinden, wie diese Simulationen berechnet werden, wenn du in den {{helpLink}} schaust. Referenzen zur Forschung über Pokemon-Go-Kämpfe findest du im {{aboutLink}}. Pokebattler ist ein Open-Source-Projekt, bitte hilf uns, indem du Fehler oder Probleme auf unserer {{repoLink}} einstellst.",
+      "text": "Mehr darüber, wie diese Simulationen berechnet werden, findest du hier: {{helpLink}}. Verweise auf die Forschung zum Kampfsystem von Pokémon GO findest du hier: {{aboutLink}}.",
       "links": {
         "repo": "Projektseite"
       }
@@ -45,7 +45,7 @@
     },
     "pvp": {
       "description": "Der Spieler {{attacker.userId}} mit der Kampfgruppe {{attacker.battlePartyId}} {{result}} Der Spieler {{defender.userId}} mit der Kampfgruppe {{defender.battlePartyId}} in dieser Kampfsimulation. Die Kampfsimulation lief mit der {{strategies.attack}} Angriffstrategie und nutze dabei die {{strategies.dodge}} gegen die {{strategies.defense}} Angriffsstategie benutzend auf Basis des {{strategies.defenseDodge}} mit {{weatherCondition}} Wetter. $t(common:simulation, {'count': {{numSims}}}) ausgeführt, um dieses Ergebnis zu erhalten.",
-      "descriptionShields": "User {{attacker.userId}} with battle party {{attacker.battlePartyId}} {{result}} user {{defender.userId}} with battle party {{defender.battlePartyId}} in this battle simulation.  The combat simulation was run with the {{strategies.attack}} attack strategy using {{strategies.shield}} versus the {{strategies.defense}} attack strategy using {{strategies.defenseShield}}. $t(common:simulation, {'count': {{numSims}}}) performed to generate this battle result.",
+      "descriptionShields": "Spieler {{attacker.userId}} mit der Kampfgruppe {{attacker.battlePartyId}} {{result}} Spieler {{defender.userId}} mit der Kampfgruppe {{defender.battlePartyId}} in dieser Kampfsimulation. Die Kampfsimulation lief mit der Angriffsstrategie {{strategies.attack}} und {{strategies.shield}} gegen die Angriffsstrategie {{strategies.defense}} mit {{strategies.defenseShield}}. $t(common:simulation, {'count': {{numSims}}}) ausgeführt, um dieses Ergebnis zu erhalten.",
       "title": "{{attacker.name}} gegen {{defender.name}} PvP-Simulation",
       "meta": {
         "description": "PvP-Simulator Ergebnisse für {{attacker.name}} gegen {{defender.name}}",
@@ -134,5 +134,174 @@
       "image": "https://static.pokebattler.com/images/og_pvp_simulator.jpg"
     }
   },
-  "recommended": "Empfohlen"
+  "recommended": "Empfohlen",
+  "maxSim": {
+    "meta": {
+      "image": "https://static.pokebattler.com/images/og_raid_counters.jpg",
+      "description": "Simuliere Dyna-Kämpfe aus Pokémon GO mit deiner eigenen Kampfgruppe, eigenen Boss-Werten, Heilern und Schildgebern."
+    },
+    "slotRole": {
+      "none": "-",
+      "title": "Rolle"
+    },
+    "title": "Dyna-Kampf-Simulator",
+    "description": "Simuliere einen kompletten Dyna-Kampf. Wähle einen Dynamax- oder Gigadynamax-Boss (oder lege die Boss-Werte komplett selbst fest), stelle deine Kampfgruppe zusammen und sieh dir das vollständige Kampflog samt Heilungen und Schilden der Max-Phase an. Teile die URL der Ergebnisseite, um genau deine Simulation zu teilen.",
+    "boss": {
+      "title": "Dyna-Boss",
+      "custom": "Eigene Boss-Werte",
+      "customHp": "Eigene Boss-KP",
+      "customCpm": "Eigener Boss-CPM",
+      "customAtkMult": "Eigener Angriffsmultiplikator",
+      "customEnergyGainMult": "Eigener Energiegewinn-Multiplikator"
+    },
+    "players": "Spieler",
+    "healers": "Heil-Helfer",
+    "shielders": "Schild-Helfer",
+    "maxStrategy": {
+      "title": "Dyna-Attacken-Strategie",
+      "POWER_ONLY": "Nur Max-Angriff",
+      "HEAL_ONLY": "Nur Max-Heilung",
+      "SHIELD_ONLY": "Nur Max-Schild",
+      "MAX_POWER_NONE": "Keine Dyna-Attacken"
+    },
+    "picker": {
+      "role": "Rolle für diesen Platz",
+      "sortedBy": "Zuerst die besten {{role}} für diesen Boss, dann nach WP",
+      "sortedByCp": "Nach WP sortiert (Rangliste nicht verfügbar)",
+      "loadingRanking": "Rangliste wird geladen ... (bis dahin nach WP sortiert)",
+      "notDynamax": "Kann nicht dynamaximieren – in Dyna-Kämpfen nicht erlaubt",
+      "unavailable": "Nicht verfügbar"
+    },
+    "party": {
+      "title": "Deine Kampfgruppe"
+    },
+    "results": {
+      "description": "Diese Dyna-Kampf-Simulation gegen {{defender.name}} wurde vom Pokebattler-Simulator mit {{numSims}} vollständigen Kampfsimulationen berechnet, einschließlich der Angriffs-, Heil- und Schild-Attacken der Max-Phase."
+    },
+    "edit": "Simulation bearbeiten",
+    "error": "Die Simulation konnte nicht abgeschlossen werden. Bitte prüfe deine Eingaben und versuche es erneut."
+  },
+  "soloAttempts": {
+    "attempts": {
+      "unknownSpare": "-",
+      "seed": "Seed",
+      "result": "Ergebnis",
+      "margin": "Abstand",
+      "deaths": "K.o.",
+      "win": "Sieg",
+      "loss": "Niederlage",
+      "spare": "{{seconds}} s übrig",
+      "hpLeft": "{{percent}} KP übrig",
+      "showing": "Die ersten {{shown}} von {{total}} Versuchen"
+    },
+    "title": "Solo-Versuche",
+    "description": "Derselbe Kampf, viele Male durchgespielt. Jeder Versuch ist ein eigener Raid: Das Diagramm zeigt, wie knapp es jeweils war, und jeden Versuch kannst du als vollständiges Kampflog öffnen.",
+    "attemptsLabel": "Versuche",
+    "loading": "Versuche werden durchgeführt ...",
+    "failed": "Die Versuche konnten gerade nicht durchgeführt werden. Ändere die Anzahl der Versuche oder probiere es erneut.",
+    "clickHint": "Klicke auf einen Balken oder eine Zeile, um diesen Versuch als einzelnen Kampf mit vollständigem Kampflog zu öffnen.",
+    "notSolo": "Solo-Versuche werden bei einem Solo-Raid angezeigt: ein Trainer, ohne Hilfe anderer Spieler. An diesem Kampf sind weitere Trainer beteiligt.",
+    "runSolo": "Diesen Kampf solo austragen",
+    "headline": {
+      "winRatio": "Siegchance bei einem Versuch",
+      "withinFive": "Siegchance innerhalb von 5 Versuchen",
+      "winsLosses": "Siege / Niederlagen",
+      "attempts": "Simulierte Versuche"
+    },
+    "chart": {
+      "axis": "Niederlagen: verbleibende Boss-KP bei Zeitablauf. Siege: übrige Sekunden.",
+      "axisNoSpare": "Niederlagen: verbleibende Boss-KP bei Zeitablauf. Siege werden als ein Balken angezeigt – dieses Ergebnis enthält keinen Raid-Timer.",
+      "lossBin": "{{from}}-{{to}} % KP übrig",
+      "winBin": "{{from}}-{{to}} s übrig",
+      "winsAll": "Siege",
+      "tooltip": "{{attempts}} Versuche - Seeds {{seeds}}",
+      "moreSeeds": "{{seeds}} +{{extra}} weitere",
+      "empty": "Keine Versuche"
+    },
+    "slots": {
+      "slot": "Platz",
+      "pokemon": "Pokémon",
+      "damage": "Gesamtschaden",
+      "alive": "Sekunden im Kampf",
+      "chargeMoves": "Lade-Attacken",
+      "deaths": "K.o."
+    }
+  },
+  "soloTechniques": {
+    "summaryOn": "{{count}} on",
+    "title": "Fortgeschrittene Solo-Raid-Techniken",
+    "description": "Manuelle Techniken aus dem Glossar des Solo Raid Archive. Hake an, was du wirklich ausführen wirst, und der Kampf wird damit neu simuliert; der Link speichert deine Auswahl, sodass du ihn teilen kannst. Standardmäßig sind alle aus.",
+    "subscribersOnly": "Solo-Raid-Techniken sind eine Funktion für Abonnenten. Abonniere, um sie einzuschalten.",
+    "archiveLink": "Solo Raid Archive",
+    "archiveDescription": "erklärt jede Technik mit Beispielclips.",
+    "learnMore": "Mehr erfahren",
+    "clearAll": "Alle ausschalten",
+    "summaryOff": "Alle aus: die Standardsimulation",
+    "notSimulated": {
+      "title": "Auch im Archiv, noch nicht simuliert",
+      "description": "Diese Techniken bildet der Simulator noch nicht ab, daher können sie nicht eingeschaltet werden."
+    },
+    "types": {
+      "CATCH_TANK": {
+        "label": "Fang-Tank",
+        "description": "Wechsle einen Tank ein, der eine große Lade-Attacke des Bosses abfängt, und feuere dann mit der gewonnenen Energie eine schnelle Lade-Attacke zurück."
+      },
+      "CLEAN_EXIT": {
+        "label": "Sauberer Ausstieg",
+        "description": "Verlasse den Raid und tritt während der Animation einer Lade-Attacke des Bosses neu bei, ohne Energie oder Zeit zu verlieren."
+      },
+      "HOT_SWAP": {
+        "label": "Schnellwechsel",
+        "description": "Wechsle zum nächsten Angreifer, sobald der aktuelle keine weitere Lade-Attacke mehr erreichen kann."
+      },
+      "HOTSWAP_CHAIN": {
+        "label": "Wechselkette",
+        "description": "Reiche den Fang-Tank direkt von einem Angreifer zum nächsten weiter, wenn der Boss Lade-Attacken direkt hintereinander einsetzt."
+      },
+      "CHARGE_MOVE_BUFFER": {
+        "label": "Lade-Attacken-Puffer",
+        "description": "Puffere beim Wechseln eine Lade-Attacke, damit der neue Angreifer sie sofort einsetzt."
+      },
+      "TRAILING_CATCH_TANK": {
+        "label": "Nachzügler-Fang-Tank",
+        "description": "Ein 6. Pokémon mit günstigen Attacken, das aufgespart wird, um kurz vor dem Wiedereintritt nachfolgende Lade-Attacken abzufangen."
+      },
+      "DOUBLE_CATCH_TANK": {
+        "label": "Doppelter Fang-Tank",
+        "description": "Ein Fang-Tank fängt bei getrennten Wechseln zwei Lade-Attacken ab und feuert dann eine starke Lade-Attacke."
+      },
+      "SUBSTITUTE": {
+        "label": "Ersatz",
+        "description": "Ab dem 2. Durchlauf steht dein Hauptangreifer auf Platz 2, damit du nie in eine tödliche Lade-Attacke wieder einsteigst."
+      },
+      "TICK_PERFECT_CAST": {
+        "label": "Tick-genauer Einsatz",
+        "description": "Time den letzten Tipper für die Sofort-Attacke kurz vor dem Einsatz, damit die Lade-Attacke die Verzögerung bei der Energieverrechnung vermeidet."
+      },
+      "REJOIN": {
+        "label": "Wiedereintritt",
+        "description": "Ein Wiedereintritt in 6,5-7 Sekunden, der nur Tränke nutzt, um schnell zurück in den Kampf zu kommen."
+      },
+      "EXECUTE": {
+        "label": "Finisher",
+        "description": "Besiege den Boss mit einer Lade-Attacke mit kurzer Animation oder niedrigen Kosten."
+      },
+      "COMBO_CHARGE_MOVE": {
+        "label": "Kombo-Lade-Attacke",
+        "description": "Setze eine kleine Lade-Attacke ein, wenn die kommende Lade-Attacke des Bosses deine Energie überlaufen lassen würde."
+      },
+      "ADVANCED_REJOIN": {
+        "label": "Schneller Wiedereintritt",
+        "description": "Ein Wiedereintritt in 5,5 Sekunden: Wische zum Team und überbrücke die Animation beim Verlassen mit einem Tipp auf den Heilbeutel."
+      },
+      "CHARGE_MOVE_DELAY": {
+        "label": "Lade-Attacken-Verzögerung",
+        "description": "Halte gegen Bosse mit 1-Balken-Attacken deine Lade-Attacke zurück, damit der Boss stattdessen Sofort-Attacken einsetzen muss."
+      },
+      "DOUBLE_BATTLE_PARTY": {
+        "label": "Doppelte Kampfgruppe",
+        "description": "Zwei identische Kampfgruppen: Jeder zweite Wiedereintritt ist etwa 40 % kürzer."
+      }
+    }
+  }
 }

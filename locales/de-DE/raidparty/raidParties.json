@@ -43,7 +43,7 @@
       "description2": "Wähle zuerst die Sichtbarkeit, die Raid-Stufe und den Raid-Boss und tippe auf „Spielen“. Freunde in der App können deinem Raid sofort beitreten. Bei „Global“ werden alle App-Nutzer und Discord-Server im Raid Network benachrichtigt und können nach ein paar Sekunden beitreten",
       "description3": "Wenn Spieler beitreten, wird dein Freundescode automatisch mit ihnen geteilt, und sie erfahren, dass sie dir in Pokémon GO eine Freundschaftsanfrage schicken müssen. Sobald sie das tun, werden sie als bereit markiert und du bekommst eine Push-Benachrichtigung, um deine Freundschaftsanfragen in Pokémon GO zu prüfen. Nimm die Anfragen an",
       "description4": "Letzter Schritt: Kehre zur Pokebattler Raid Party App zurück und tippe auf „Los!“, sobald du bereit bist!",
-      "advanced": "Advanced",
+      "advanced": "Erweitert",
       "advanced1": "Jetzt kennst du die Grundlagen – beim Hosten gibt es aber noch viele weitere Funktionen für Spieler, die wirklich mit Zuversicht raiden wollen",
       "advanced2": "Die Standardeinstellungen wurden für dich gewählt. Tippe auf den Bearbeiten-Button, um deinen Raid nach deinen Wünschen einzurichten.",
       "options": {
@@ -60,7 +60,7 @@
           "description": "Die Lade-Attacke des Bosses. Wenn du irgendwie weißt, dass eine Elektro-Attacke kommt, kannst du sie hier wählen"
         },
         "privacy": {
-          "label": "Privacy",
+          "label": "Sichtbarkeit",
           "description": "Beim Hosten kannst du wählen, wer beitreten darf. „Global“: alle. „Freunde“: deine Freunde. „Privat“: nur über die Raid-Party-ID"
         },
         "maxInvites": {
@@ -88,7 +88,7 @@
     "offlineHint": "Benachrichtigungen über neue Raids sind pausiert, solange du offline bist."
   },
   "raidPartyCard": {
-    "title": "{{ownerName}}'s Party",
+    "title": "Gruppe von {{ownerName}}",
     "id": "#{{id}}",
     "createdAt": "Erstellt um {{createdAt}}.",
     "globalTime": "{{globalTime}}",
@@ -210,17 +210,17 @@
   },
   "friendRaidList": {
     "title": "Raids von Freunden",
-    "tab": "Friends",
+    "tab": "Freunde",
     "subtitle": "Füge Freunde in der Pokebattler Raid App hinzu und tritt hier ihren Raids bei. Du bekommst Push-Benachrichtigungen, wenn deine Freunde raiden, und gemeinsame Freunde können globalen Raids vor anderen beitreten"
   },
   "selfRaidList": {
     "title": "Deine Raids",
-    "tab": "History",
+    "tab": "Verlauf",
     "subtitle": "Hier findest du die Raids, die du gehostet hast oder denen du beigetreten bist. Sieh sie durch, um Freunde für das Pokebattler Raid Network zu finden"
   },
-  "refresh": "Refresh",
+  "refresh": "Aktualisieren",
   "highMaxPlayers": {
-    "title": "WARNING",
+    "title": "WARNUNG",
     "description": "Inviting more than 5 remote players is quite tricky! Please make sure you know how to do it.",
     "button": "Watch how to invite 10 players!",
     "url": "https://youtube.com/shorts/Bn9kwYhm1M0"
@@ -241,10 +241,10 @@
   "raidNotStarted": "{{ownerName}} hat den Raid noch nicht gestartet",
   "countdownTitle": "Startzeit des Raids",
   "startingTime": {
-    "15": "15 seconds",
-    "30": "30 seconds",
-    "120": "2 minutes",
-    "300": "5 minutes",
+    "15": "15 Sekunden",
+    "30": "30 Sekunden",
+    "120": "2 Minuten",
+    "300": "5 Minuten",
     "default": "Startzeit wählen"
   },
   "countdownDone": "Go",
@@ -306,7 +306,7 @@
       },
       "allowed": {
         "message": "Nach dem Upgrade kannst du Raids früher beitreten – tippe zum Beitreten, sobald ⏩ erscheint!",
-        "upgrade": "Upgrade",
+        "upgrade": "Upgraden",
         "noteText": "Jeder Raid, dem du früher beitrittst, kostet dich Münzen. Bei gescheiterten Raids werden die Münzen nach 24 Stunden automatisch erstattet."
       },
       "subtitle": "So bekommst du derzeit Münzen:",
@@ -337,7 +337,7 @@
       "insufficientCoins": "Du brauchst {{moreCoins}} Münzen mehr, um deine Priorität zu erhöhen. Wir empfehlen dringend, anderen Raids beizutreten, um Karma zu sammeln, oder außerhalb der Raid-Stunden zu hosten!",
       "sortBoostTitle": "Mit Münzen die Priorität erhöhen",
       "sortBoostSubTitle": "Mit höherer Priorität stehst du weiter oben in der Liste der verfügbaren Raids, und dein Raid füllt sich schneller.",
-      "placeholder": "No Boost",
+      "placeholder": "Kein Boost",
       "option1": "Höchste Priorität",
       "option2": "Zweite Priorität",
       "option3": "Dritte Priorität"
@@ -425,7 +425,7 @@
   },
   "filterRaidForm": {
     "title": "Raid Partys filtern",
-    "apply": "Apply",
+    "apply": "Anwenden",
     "tier": "Raid-Stufe",
     "allTiers": "Alle Stufen",
     "openRole": "Freier Rollenplatz",

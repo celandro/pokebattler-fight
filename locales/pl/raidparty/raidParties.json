@@ -43,7 +43,7 @@
       "description2": "Najpierw wybierz poziom prywatności, poziom raidu i bossa, a potem kliknij Graj. Twój raid będzie od razu dostępny dla przyjaciół w aplikacji. Jeśli wybierzesz globalny, wszyscy użytkownicy aplikacji i serwery Discord w sieci raidów dostaną powiadomienie i będą mogli dołączyć po kilku sekundach",
       "description3": "Gdy gracze dołączają, Twój kod przyjaciela zostanie im automatycznie udostępniony, a oni dowiedzą się, że muszą wysłać Ci zaproszenie do znajomych w Pokémon GO. Gdy wyślą zaproszenia, zostaną oznaczeni jako gotowi, a Ty dostaniesz powiadomienie push, aby sprawdzić zaproszenia w Pokémon GO. Zaakceptuj je",
       "description4": "Ostatni krok: wróć do aplikacji Pokebattler Raid Party i gdy będziesz gotowy, kliknij Start!",
-      "advanced": "Advanced",
+      "advanced": "Zaawansowane",
       "advanced1": "Znasz już podstawy, ale hostowanie ma o wiele więcej funkcji dla graczy, którzy chcą raidować z pełną pewnością",
       "advanced2": "Ustawienia domyślne zostały wybrane za Ciebie, ale kliknij przycisk edycji, aby skonfigurować raid po swojemu.",
       "options": {
@@ -60,7 +60,7 @@
           "description": "Ruch ładowany bossa. Jeśli jakimś cudem wiesz, że nadchodzi ruch elektryczny, możesz go tu wybrać"
         },
         "privacy": {
-          "label": "Privacy",
+          "label": "Prywatność",
           "description": "Hostując drużynę, wybierasz, kto może dołączyć. Do globalnej może dołączyć każdy. Do drużyny dla przyjaciół — Twoi przyjaciele. Do prywatnej — tylko po ID drużyny raidowej"
         },
         "maxInvites": {
@@ -88,7 +88,7 @@
     "offlineHint": "Powiadomienia o tworzeniu raidów są wstrzymane, gdy jesteś offline."
   },
   "raidPartyCard": {
-    "title": "{{ownerName}}'s Party",
+    "title": "Drużyna gracza {{ownerName}}",
     "id": "#{{id}}",
     "createdAt": "Utworzono {{createdAt}}.",
     "globalTime": "{{globalTime}}",
@@ -205,22 +205,22 @@
   },
   "globalRaidList": {
     "title": "Sieć raidów Pokebattler",
-    "tab": "Global",
+    "tab": "Globalne",
     "subtitle": "Dołączaj do zdalnych raidów z całego świata! W raidach z Discorda zostaniesz dodany do raidu i przeniesiony prosto na kanał Discord, by się koordynować."
   },
   "friendRaidList": {
     "title": "Raidy przyjaciół",
-    "tab": "Friends",
+    "tab": "Przyjaciele",
     "subtitle": "Dodaj przyjaciół w aplikacji Pokebattler Raid i dołączaj tu do ich raidów. Dostaniesz powiadomienia push, gdy Twoi przyjaciele raidują, a wzajemni przyjaciele mogą dołączać do globalnych raidów przed innymi"
   },
   "selfRaidList": {
     "title": "Twoje raidy",
-    "tab": "History",
+    "tab": "Historia",
     "subtitle": "Tu znajdziesz raidy, które hostowałeś lub do których dołączyłeś. Przejrzyj je, aby znaleźć przyjaciół do dodania w Sieci raidów Pokebattler"
   },
-  "refresh": "Refresh",
+  "refresh": "Odśwież",
   "highMaxPlayers": {
-    "title": "WARNING",
+    "title": "UWAGA",
     "description": "Inviting more than 5 remote players is quite tricky! Please make sure you know how to do it.",
     "button": "Watch how to invite 10 players!",
     "url": "https://youtube.com/shorts/Bn9kwYhm1M0"
@@ -241,10 +241,10 @@
   "raidNotStarted": "{{ownerName}} jeszcze nie rozpoczął raidu",
   "countdownTitle": "Czas rozpoczęcia raidu",
   "startingTime": {
-    "15": "15 seconds",
-    "30": "30 seconds",
-    "120": "2 minutes",
-    "300": "5 minutes",
+    "15": "15 sekund",
+    "30": "30 sekund",
+    "120": "2 minuty",
+    "300": "5 minut",
     "default": "Wybierz czas rozpoczęcia"
   },
   "countdownDone": "Go",
@@ -306,7 +306,7 @@
       },
       "allowed": {
         "message": "Po ulepszeniu będziesz mógł dołączać do raidów wcześniej — kliknij, gdy pojawi się ⏩!",
-        "upgrade": "Upgrade",
+        "upgrade": "Ulepsz",
         "noteText": "Każde wcześniejsze dołączenie do raidu kosztuje. Za nieudane raidy monety zostaną automatycznie zwrócone po 24 godzinach."
       },
       "subtitle": "Obecne sposoby zdobywania monet:",
@@ -337,7 +337,7 @@
       "insufficientCoins": "Brakuje Ci {{moreCoins}} monet, aby podbić priorytet. Zdecydowanie polecamy dołączać do innych raidów, by zdobyć Karmę, albo hostować poza godzinami raidów!",
       "sortBoostTitle": "Wydaj monety, aby podbić priorytet",
       "sortBoostSubTitle": "Wyższy priorytet przesunie Cię wyżej na liście dostępnych raidów, więc Twój raid szybciej się zapełni.",
-      "placeholder": "No Boost",
+      "placeholder": "Bez boosta",
       "option1": "Najwyższy priorytet",
       "option2": "Drugi priorytet",
       "option3": "Trzeci priorytet"
@@ -409,7 +409,7 @@
         "strong": "Silna",
         "elite": "Elitarna",
         "solo": "Solo",
-        "duo": "Duo",
+        "duo": "Duet",
         "trio": "Trio",
         "upTo": "≤{{count}}"
       }
@@ -425,7 +425,7 @@
   },
   "filterRaidForm": {
     "title": "Filtruj drużyny raidowe",
-    "apply": "Apply",
+    "apply": "Zastosuj",
     "tier": "Poziom raidu",
     "allTiers": "Wszystkie poziomy",
     "openRole": "Wolne miejsce na rolę",

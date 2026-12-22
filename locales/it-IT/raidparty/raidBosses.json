@@ -1,3 +1,23 @@
 {
-
+    "advice": {
+        "colImprove": "Δ",
+        "colLevel": "Lv",
+        "colXl": "XL",
+        "vs": "vs."
+    },
+    "raidParties": "$t(raidParties:title)",
+    "multiParty": {
+        "title": "#{{id}} {{defender}}"
+    },
+    "raidPartyCard": {
+        "title": "{{defender}}",
+        "id": "$t(raidBosses:joinParty) #{{id}}"
+    },
+    "raidPartyPlayer": {
+        "title": "{{name}}",
+        "id": "#{{id}}"
+    },
+    "summary": {
+        "tabIcon": "poll"
+    }
 }

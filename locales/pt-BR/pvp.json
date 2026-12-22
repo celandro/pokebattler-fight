@@ -122,7 +122,7 @@
         "description": "Melhores Counters do Top 30"
       },
       "pokedex": {
-        "label": "Pokedex",
+        "label": "Pokédex",
         "description": "Combinações e Counters para cada Pokémon"
       }
     },
@@ -177,7 +177,7 @@
     "invalid": "{{defender}} não é considerado parte da {{league}} pelo Pokebattler. Ou seu CP é muito baixo para ser útil ou não é possível obter um que tenha um CP baixo o suficiente para se qualificar ou ele está na lista de banidos. Os resultados abaixo são apenas para entretenimento.",
     "about": {
       "title": "Sobre esta análise da Liga de Batalha PvP {{league}} de Pokémon GO",
-      "text1": "Esta análise para {{pokemon}} é baseada na simulação de combate PvP do {{league}}. A simulação de classificação foi executada usando {{shieldStrategy}} com base no tipo de simulação Monte Carlo. Todos os Pokémons possíveis com todos os movimentos possíveis foram considerados para encontrar os melhores counters para derrotar {{defender}}. Até 10 simulações foram realizadas contra cada um dos melhores movimentos para esses counters/combinações para um total de {{simulaçãoCount}} simulações. Os 30 melhores counters, bem como os resultados dos confrontos contra os defensores equilibrados da {{league}} são mostrados aqui com base em {{sort}}.",
+      "text1": "Esta análise de {{pokemon}} é baseada em simulações de combate PvP da {{league}}. A simulação de classificação foi feita usando {{shieldStrategy}}, com base no tipo de simulação Monte Carlo. Todos os Pokémon possíveis com todos os conjuntos de ataques possíveis foram considerados para encontrar os melhores counters para vencer {{defender}}. Até 10 simulações foram realizadas contra cada um dos melhores conjuntos de ataques desses counters/confrontos, num total de {{simulationCount}} simulações. Os 30 melhores counters, assim como os resultados dos confrontos contra os defensores mais completos da {{league}}, são mostrados aqui, com base em {{sort}}.",
       "text2": "Você pode clicar em qualquer um dos atacantes para ver os resultados de movimentos adicionais. A ordem de classificação pode ser alterada clicando no ícone de classificação no canto superior direito de cada resultado e selecionando o tipo de classificação de sua preferência",
       "text3": {
         "text": "Informações adicionais TBD podem ser encontradas em {{link}}",
@@ -251,19 +251,19 @@
         "intro": "A Copa Arena Silph da Temporada 3 de novembro apresenta Pokémons que são do tipo Veneno, Fantasma, Inseto, Grama ou Água, exceto Tropius, Abomasnow e Megas. A Arena Silph é um conjunto mensal de torneios da comunidade com regras diferentes a cada mês. Para obter mais informações, visite https://silph.gg/."
       },
       "COMBAT_LEAGUE_VS_SEEKER_GREAT_HALLOWEEN": {
-        "title": "{{title}}",
+        "title": "Copa de Halloween",
         "intro": "A Copa Grande Liga de Halloween a primeira copada oficial digitada pela Niantic. Apenas Pokémon do tipo Veneno, Inseto, Fantasma, Sombrio ou Fada são permitidos. Será realizado de 26 de outubro a 3 de novembro, das 18h à meia-noite."
       },
       "COMBAT_LEAGUE_VS_SEEKER_GREAT_FLYING": {
-        "title": "{{title}}",
+        "title": "Copa Voadora",
         "intro": "A Copa Grande Liga de Voadores é a segunda taça oficial da Niantic. Apenas Pokémons que podem voar são permitidos. Será realizado no dia 5 de novembro das 18h à meia-noite."
       },
       "COMBAT_LEAGUE_VS_SEEKER_GREAT_KANTO": {
-        "title": "{{title}}",
+        "title": "Copa Kanto",
         "intro": "A Copa Grande Liga de Kanto é uma Copa oficial digitada pela Niantic de 16 a 23 de novembro. Apenas Pokémons da região de Kanto com números de pokedex entre 1 e 151 são elegíveis."
       },
       "COMBAT_LEAGUE_VS_SEEKER_GREAT_HOLIDAY": {
-        "title": "{{title}}",
+        "title": "Copa de Festas",
         "intro": "A Copa Grande Liga de Férias é uma copa oficial da Niantic de 28 de dezembro a 4 de janeiro. Apenas Pokémons do tipo Normal, Grama, Elétrico, Gelo, Voador e Fantasma são elegíveis."
       },
       "COMBAT_LEAGUE_SILPH_LABYRINTH_CUP": {
@@ -275,19 +275,19 @@
         "intro": "Um formato especial da Grande Liga em que os 10 Pokémon mais populares na Liga de Batalha GO estão banidos"
       },
       "COMBAT_LEAGUE_VS_SEEKER_MASTER_PREMIER_CLASSIC": {
-        "title": "Premier Cup Classic",
-        "intro": "Pokemon GO Battle League has added Premier Cup to run at the same time as Master League. Premier Cup is like Master League but does not allow Mythical or Legendary Pokemon. It  is dominated by level 40 pseudo-legendaries with dual charge moves. This is a slightly more affordable league than Master league but is also not recommended for beginners."
+        "title": "Copa Premier Clássica",
+        "intro": "A Liga de Batalha GO adicionou a Copa Premier para acontecer ao mesmo tempo que a Liga Mestra. A Copa Premier é como a Liga Mestra, mas não permite Pokémon Míticos nem Lendários. Ela é dominada por pseudolendários de nível 40 com dois ataques carregados. É uma liga um pouco mais acessível que a Liga Mestra, mas também não é recomendada para iniciantes."
       },
       "COMBAT_LEAGUE_VS_SEEKER_ULTRA_PREMIER_CLASSIC": {
-        "title": "Ultra Premier Cup Classic",
-        "intro": "Pokemon GO Battle League has added an Ultra League version of Premier Cup to run at the same time as Ultra League. Ultra Premier Cup is like Ultra League but does not allow Mythical or Legendary Pokemon.  It is dominated by community day Pokemon with powerful legacy moves that are not available without elite TMs."
+        "title": "Copa Premier Ultra Clássica",
+        "intro": "A Liga de Batalha GO adicionou uma versão da Copa Premier para a Liga Ultra, que acontece ao mesmo tempo que ela. A Copa Premier Ultra é como a Liga Ultra, mas não permite Pokémon Míticos nem Lendários. Ela é dominada por Pokémon de Dia Comunitário com ataques legados poderosos que não podem ser obtidos sem MTs de Elite."
       },
       "COMBAT_LEAGUE_VS_SEEKER_GREAT_ELEMENT": {
-        "title": "Great League Element",
-        "intro": "A restricted cup with a maximum cp of 500."
+        "title": "Grande Liga Elemento",
+        "intro": "Uma copa restrita com PC máximo de 500."
       },
       "COMBAT_LEAGUE_VS_SEEKER_GREAT_BIDOOF": {
-        "title": "Great League Bidoof",
+        "title": "Grande Liga Bidoof",
         "intro": "Bidoof? Bidoof!"
       }
     },
@@ -298,5 +298,10 @@
       "WITH_POKEDEX_GENERATION": "Gerações",
       "NONE": "Sem Limites"
     }
+  },
+  "maintenance": {
+    "title": "O PvP está em manutenção durante o GO Fest",
+    "body": "Durante o GO Fest, nossos servidores estão focados em reides, por isso as classificações de PvP e o simulador de batalha estão temporariamente indisponíveis. Enquanto isso, para classificações de PvP, recomendamos o pvpoke.com.",
+    "cta": "Ir para pvpoke.com"
   }
 }

@@ -61,7 +61,7 @@
     },
     "title": "{{defender}} Konter",
     "description": "Dies sind deine Top 6 Konter um ein {{tier}} {{defender}} Raid Boss zu besiegen. Klicke Erstelle Raid Party oder Raid Party beitreten um Hilfe gegen diesen Boss zu erhalten.",
-    "tab": "Counters"
+    "tab": "Konter"
   },
   "roleBadge": {
     "ATTACK": "Angreifer",
@@ -78,11 +78,11 @@
   "joinPrivate": "Privater Party beitreten",
   "finishParty": "Raid beenden",
   "confirmFriend": "Freund bestätigen",
-  "remoteReady": "Remote ✅",
+  "remoteReady": "Fern ✅",
   "needsFriend": "Freundschaftsanfrage gesendet",
   "summary": {
     "title": "{{defender}}-Raid-Simulation",
-    "tab": "Summary",
+    "tab": "Übersicht",
     "tabIcon": "poll",
     "description": "Das sind deine 6 besten Konter gegen einen {{tier}}-{{defender}}-Raid-Boss. Tippe auf „Raid Party erstellen“ oder „Raid Party beitreten“, um Hilfe gegen diesen Boss zu bekommen!",
     "rejoin": "Wieder beigetreten nach {{rejoinSeconds}} s",
@@ -101,16 +101,16 @@
   },
   "combatants": {
     "title": "{{defender}}-Raid-Party",
-    "tab": "Party",
+    "tab": "Gruppe",
     "description": "Pokebattler hat den Raid-Kampf für jeden möglichen Konter 200-mal simuliert, um die Pokémon auszuwählen. Die besten 6 wurden dann 200-mal als Team simuliert. Hier siehst du die Kampfdetails eines typischen Ergebnisses."
   },
   "joinPartyDialog": {
     "title": "Party beitreten",
     "description": "Gib die Party-ID deines Freundes ein, um deine Raid-Party-Ergebnisse zu sehen",
     "partyIdPlaceholder": "Pokebattler Raid Party #",
-    "join": "Join",
-    "cancel": "Cancel",
-    "fetch": "Fetch",
+    "join": "Beitreten",
+    "cancel": "Abbrechen",
+    "fetch": "Abrufen",
     "errors": {
       "pokemonMismatch": "Raid Party {{id}} ist für {{raidPartyPokemon}}, nicht für {{pokemon}}.",
       "notFound": "Raid-Party #{{id}} wurde nicht gefunden. Prüfe den Party-Code und versuche es erneut.",
@@ -125,7 +125,7 @@
     "id": "$t(raidBosses:joinParty) #{{id}}",
     "summary": "{{numReadyPlayers}} von {{players}} Spielern sind bereit. Die Party von {{ownerName}} wurde um {{createdAt}} erstellt",
     "emptyPokebox": "Pokébox leer, Standardwerte werden verwendet",
-    "egg": "Egg",
+    "egg": "Ei",
     "maxComposition": {
       "DPS": "{{num}} ANG",
       "TANK": "{{num}} SCH",
@@ -152,8 +152,8 @@
     "time": "Kampfdauer"
   },
   "breakingNews": {
-    "from": "From",
-    "until": "Until",
+    "from": "Von",
+    "until": "Bis",
     "localTime": "Ortszeit"
   },
   "autocomplete": "Eigenen Raid-Boss wählen",

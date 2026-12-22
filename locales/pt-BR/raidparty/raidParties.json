@@ -22,7 +22,7 @@
     "errors": {
       "createRaidPartyGeneral": "O grupo de reide não pode ser criado para {{raidPartyPokemon}}",
       "updateRaidPartyGeneral": "O grupo de reide não pode ser atualizado para {{raidPartyPokemon}}",
-      "fetchRaidPartyGeneral": "O grupo de reide não pode ser encontrado para {{raidPartyPokemon}}",
+      "fetchRaidPartyGeneral": "Não foi possível encontrar o grupo de reide {{raidPartyId}}",
       "getRaidResultsGeneral": "Os resultados da reide do grupo {{raidPartyId}} não puderam ser recuperados",
       "removeUserFromRaidPartyGeneral": "Você não saiu do grupo #{{raidPartyId}}",
       "addUserToRaidPartyGeneral": "Você não entrou no grupo #{{raidPartyId}}",
@@ -52,13 +52,13 @@
     "title": "Nenhum Grupo de Reide Encontrado",
     "description": "Os grupos de reide Pokebattler trazem uma maneira rápida e fácil de saber se você vai derrotar um chefe de reide com seus amigos. Você pode criar um grupo selecionando o botão de mais azul ou nos counters de reide tocando em uma reide e depois tocando em \"Entrar no Grupo de Reide\"",
     "link": "Reides Atuais",
-    "linkTo": "Chefes de Reide"
+    "linkTo": "RaidBosses"
   },
   "noFriendRaidParty": {
     "title": "Nenhum Grupo de Reide de Amigo Encontrado",
     "description": "Adicione seus amigos ao Pokebattler Raid Party para saber quando seus amigos estão jogando e rapidamente junte-se a eles. Os amigos podem ser adicionados na lista de amigos ou nos resultados do grupo de reide.",
     "link": "Lista de Amigos",
-    "linkTo": "Amigos"
+    "linkTo": "Friends"
   },
   "refresh": "Atualizar",
   "placeholder": "Insira chefe personalizado para simular",
@@ -149,7 +149,7 @@
   },
   "raidPartySummaryCard": {
     "title": "{{defender}}",
-    "subtitle": "{{ownerName}} - #{{id}}"
+    "subtitle": "{{ownerName}}"
   },
   "raidPartyHost": {
     "title": "Dono da Reide",
@@ -191,7 +191,7 @@
     "title": "Todos os Grupo de Reide Global Estão Lotados",
     "description": "Nenhuma reide está disponível no momento. Crie sua própria para que outras pessoas participem de seu servidor Discord ou no aplicativo",
     "link": "Reides Atuais",
-    "linkTo": "Chefes de Reide"
+    "linkTo": "RaidBosses"
   },
   "globalRaidList": {
     "title": "Rede Pokebattler Raid",
@@ -215,12 +215,12 @@
   "friendRaidList": {
     "title": "Reide de Amigos",
     "subtitle": "Adicione amigos no Pokebattler Raid App e junte-se a eles! Você receberá notificações quando seus amigos estiverem em reides e quando amigos em comum possam participar de reides globais antes de outros",
-    "tab": "Friends"
+    "tab": "Amigos"
   },
   "selfRaidList": {
     "title": "Suas Reides",
     "subtitle": "As reides que você criou ou particiou estão aqui. Procure em suas reides e encontre amigos para adicionar à Rede de Reides Pokebattler",
-    "tab": "History"
+    "tab": "Histórico"
   },
   "raidPartyRejoinCard": {
     "title": "Reingressar no ataque atual",
@@ -262,7 +262,7 @@
       "insufficientCoins": "Você precisa de mais {{moreCoins}} moedas para aumentar sua prioridade. Recomendamos muito entrar em outras reides para ganhar mais Karma ou hospedar fora do horário das reides!",
       "sortBoostTitle": "Gaste moedas para aumentar a prioridade",
       "sortBoostSubTitle": "Uma prioridade maior coloca você mais acima na lista de reides disponíveis, enchendo sua reide mais rápido.",
-      "placeholder": "No Boost",
+      "placeholder": "Sem impulso",
       "option1": "Prioridade máxima",
       "option2": "Segunda prioridade",
       "option3": "Terceira prioridade"
@@ -362,7 +362,7 @@
     "pokebox": "Adicione seus Pokémon à sua Pokebox para mostrar ao anfitrião que você está usando os counters certos"
   },
   "highMaxPlayers": {
-    "title": "WARNING",
+    "title": "ATENÇÃO",
     "description": "Inviting more than 5 remote players is quite tricky! Please make sure you know how to do it.",
     "button": "Watch how to invite 10 players!",
     "url": "https://youtube.com/shorts/Bn9kwYhm1M0"
@@ -410,7 +410,7 @@
       },
       "allowed": {
         "message": "Depois do upgrade, você poderá entrar nas reides mais cedo. Toque para entrar quando o ⏩ aparecer!",
-        "upgrade": "Upgrade",
+        "upgrade": "Melhorar",
         "noteText": "Cada reide em que você entrar mais cedo tem um custo. Reides que falharem devolvem as moedas automaticamente após 24 horas."
       },
       "subtitle": "Formas atuais de ganhar moedas:",
@@ -426,7 +426,7 @@
   },
   "filterRaidForm": {
     "title": "Filtrar grupos de reide",
-    "apply": "Apply",
+    "apply": "Aplicar",
     "tier": "Nível da reide",
     "allTiers": "Todos os níveis",
     "openRole": "Vaga de função aberta",

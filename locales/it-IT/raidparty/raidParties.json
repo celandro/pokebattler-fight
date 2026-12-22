@@ -9,5 +9,66 @@
     "raidStartingIn": "Il raid inizia tra",
     "raidNetworkHelp": {
         "title": "Cos'è il Raid Network?"
+    },
+    "result": {
+        "title": "#{{id}} {{defender}}"
+    },
+    "raidPartyCard": {
+        "id": "#{{id}}",
+        "globalTime": "{{globalTime}}"
+    },
+    "raidPartySummaryCard": {
+        "title": "{{defender}}",
+        "subtitle": "{{ownerName}}"
+    },
+    "raidPartyHost": {
+        "hostInfo": "{{name}}"
+    },
+    "raidPartyPlayer": {
+        "title": "{{name}}",
+        "id": "#{{id}}"
+    },
+    "share": {
+        "title": "{{name}} #{{id}}"
+    },
+    "highMaxPlayers": {
+        "url": "https://youtube.com/shorts/Bn9kwYhm1M0"
+    },
+    "goCommand": "Go",
+    "countdownDone": "Go",
+    "raidVotingPopup": {
+        "player": {
+            "close": "$t(raidBosses:leaveParty)"
+        },
+        "host": {
+            "close": "$t(raidBosses:finishParty)"
+        },
+        "abandon": {
+            "rate": ""
+        }
+    },
+    "createRaidForm": {
+        "verified": {
+            "estimator": {
+                "upTo": "≤{{count}}"
+            }
+        }
+    },
+    "chat": {
+        "presets": {
+            "GG": "GG! 🎉"
+        }
+    },
+    "provisional": {
+        "on": "On"
+    },
+    "noRaidParty": {
+        "linkTo": "RaidBosses"
+    },
+    "noFriendRaidParty": {
+        "linkTo": "Friends"
+    },
+    "noGlobalRaidParty": {
+        "linkTo": "RaidBosses"
     }
 }

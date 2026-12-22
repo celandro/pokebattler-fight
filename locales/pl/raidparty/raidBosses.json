@@ -55,18 +55,18 @@
   "copyTrainers": "Kopiuj trenerów",
   "confirmFriend": "Potwierdź przyjaciela",
   "viewParty": "Pokaż drużynę",
-  "remote": "Remote",
-  "ready": "Local",
-  "remoteReady": "Remote ✅",
+  "remote": "Zdalnie",
+  "ready": "Lokalnie",
+  "remoteReady": "Zdalnie ✅",
   "needsFriend": "Wysłano zaproszenie do znajomych",
-  "customBoss": "Customize",
+  "customBoss": "Dostosuj",
   "actionButtonsDescription": "Zasymuluj swoją grupę raidową",
   "quickSettings": {
     "title": "Szybkie ustawienia"
   },
   "summary": {
     "title": "Symulacja raidu: {{defender}}",
-    "tab": "Summary",
+    "tab": "Podsumowanie",
     "tabIcon": "poll",
     "description": "To Twoje top 6 kontr na bossa {{defender}} ({{tier}}). Kliknij Załóż drużynę lub Dołącz do drużyny, aby uzyskać pomoc w walce z tym bossem!",
     "rejoin": "Ponowne dołączenie za {{rejoinSeconds}} s",
@@ -87,8 +87,8 @@
     "settings": {
       "suggestPokebox": "Pokébox zapewnia spersonalizowane rekomendacje raidowe"
     },
-    "title": "{{defender}} Counters",
-    "tab": "Counters",
+    "title": "Kontry na {{defender}}",
+    "tab": "Kontry",
     "description": "To Twoje top 6 kontr na bossa {{defender}} ({{tier}}). Dodaj poniżej alternatywne Pokémony do swojej drużyny!"
   },
   "roleBadge": {
@@ -101,16 +101,16 @@
   },
   "combatants": {
     "title": "Drużyna raidowa: {{defender}}",
-    "tab": "Party",
+    "tab": "Drużyna",
     "description": "Pokebattler przeprowadził 200 symulacji raidu dla każdej możliwej kontry, aby wybrać Pokémony do walki. Następnie top 6 przeszło 200 symulacji jako drużyna. Poniżej szczegóły walczących z typowego wyniku."
   },
   "joinPartyDialog": {
     "title": "Dołącz do drużyny",
     "description": "Wpisz ID drużyny znajomego, aby zobaczyć wyniki swojej drużyny raidowej",
     "partyIdPlaceholder": "Nr drużyny raidowej Pokebattler",
-    "join": "Join",
-    "cancel": "Cancel",
-    "fetch": "Fetch",
+    "join": "Dołącz",
+    "cancel": "Anuluj",
+    "fetch": "Pobierz",
     "errors": {
       "pokemonMismatch": "Drużyna raidowa {{id}} jest na {{raidPartyPokemon}}, a nie na {{pokemon}}.",
       "notFound": "Nie znaleziono drużyny raidowej #{{id}}. Sprawdź kod drużyny i spróbuj ponownie.",
@@ -125,7 +125,7 @@
     "id": "$t(raidBosses:joinParty) #{{id}}",
     "summary": "Gotowi gracze: {{numReadyPlayers}} z {{players}}. Drużyna gracza {{ownerName}} utworzona: {{createdAt}}",
     "emptyPokebox": "Pusty Pokébox, używane są domyślne",
-    "egg": "Egg",
+    "egg": "Jajko",
     "maxComposition": {
       "DPS": "{{num}} ATK",
       "TANK": "{{num}} OSŁ",
@@ -136,7 +136,7 @@
     "title": "{{name}}",
     "id": "#{{id}}",
     "addFriendCode": "Dodaj kod przyjaciela",
-    "userLevel": "Level {{level}}"
+    "userLevel": "Poziom {{level}}"
   },
   "errors": {
     "failed": "Nie udało się pobrać bossów raidów!",
@@ -152,8 +152,8 @@
     "time": "Czas walki"
   },
   "breakingNews": {
-    "from": "From",
-    "until": "Until",
+    "from": "Od",
+    "until": "Do",
     "localTime": "Czas lokalny"
   },
   "autocomplete": "Wybierz własnego bossa raidu",

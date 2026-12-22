@@ -18,7 +18,10 @@
     },
     "results": {
         "pvp": {
-            "descriptionShields": "User {{attacker.userId}} with battle party {{attacker.battlePartyId}} {{result}} user {{defender.userId}} with battle party {{defender.battlePartyId}} in this battle simulation.  The combat simulation was run with the {{strategies.attack}} attack strategy using {{strategies.shield}} versus the {{strategies.defense}} attack strategy using {{strategies.defenseShield}}. $t(common:simulation, {'count': {{numSims}}}) performed to generate this battle result."
+            "descriptionShields": "User {{attacker.userId}} with battle party {{attacker.battlePartyId}} {{result}} user {{defender.userId}} with battle party {{defender.battlePartyId}} in this battle simulation.  The combat simulation was run with the {{strategies.attack}} attack strategy using {{strategies.shield}} versus the {{strategies.defense}} attack strategy using {{strategies.defenseShield}}. $t(common:simulation, {'count': {{numSims}}}) performed to generate this battle result.",
+            "meta": {
+                "image": "https://static.pokebattler.com/images/og_pvp_simulator.jpg"
+            }
         },
         "title": {
             "base": "Risultati della battaglia: Tu",
@@ -37,7 +40,22 @@
             "win": "sconfitte",
             "lose": "è sconfitto da"
         },
-        "logTitle": "Diario del combattimento"
+        "logTitle": "Diario del combattimento",
+        "gym": {
+            "meta": {
+                "image": "https://static.pokebattler.com/gym/{{attacker.id}}/{{defender.id}}.png"
+            }
+        },
+        "explore": {
+            "columns": {
+                "attackerId": "Id"
+            }
+        },
+        "battleParty": {
+            "meta": {
+                "image": "https://static.pokebattler.com/images/og_raid_simulator.jpg"
+            }
+        }
     },
     "runAgain": "Esegui questa simulazione casuale di nuovo",
     "meta": {
@@ -46,6 +64,30 @@
     },
     "raidBattlePartyTitle": "Simulatore di sqaudra per battaglia Raid",
     "raid": {
-        "title": "Simulatore di raid"
+        "title": "Simulatore di raid",
+        "meta": {
+            "image": "https://static.pokebattler.com/images/og_raid_simulator.jpg"
+        }
+    },
+    "pvp": {
+        "meta": {
+            "image": "https://static.pokebattler.com/images/og_pvp_simulator.jpg"
+        }
+    },
+    "maxSim": {
+        "meta": {
+            "image": "https://static.pokebattler.com/images/og_raid_counters.jpg"
+        },
+        "slotRole": {
+            "none": "-"
+        }
+    },
+    "soloAttempts": {
+        "attempts": {
+            "unknownSpare": "-"
+        }
+    },
+    "soloTechniques": {
+        "summaryOn": "{{count}} on"
     }
 }

@@ -56,7 +56,7 @@
     "autoCreate": "Die Authentifizierung erstellt automatisch euren Pokebattler Account und loggt euch ein.",
     "connect": "Konto verknüpfen",
     "discord": "Mit Discord anmelden",
-    "device": "Skip",
+    "device": "Überspringen",
     "loginReason": "Melde dich an, um dein Konto geräte- und plattformübergreifend auf der Website Pokebattler.com und in Apps von Drittanbietern wie Discord-Bots zu nutzen",
     "emailReason": "Pokebattler nutzt deine E-Mail-Adresse nur zur Kontoverknüpfung und für den Support.",
     "appleUnknownError": "Die Anmeldung mit Apple konnte nicht abgeschlossen werden. Stelle sicher, dass du in den Einstellungen mit deiner Apple-ID bei iCloud angemeldet bist, und versuche es dann erneut.",
@@ -109,7 +109,7 @@
       "ROLE_SUPPORTER2": "Pokebattler Unterstützer",
       "ROLE_BASIC": "Basic",
       "ROLE_STANDARD": "Standard",
-      "ROLE_BATTLER": "Battler",
+      "ROLE_BATTLER": "Kämpfer",
       "ROLE_CHAMPION": "Champion"
     },
     "maxBattleParties": "Maximale Kampfgruppen",
@@ -119,8 +119,8 @@
     "matrixMaxType": "Matrix – max. Typen",
     "matrixMetaTypes": "Matrix – Meta-Typen",
     "hideAds": "Werbefrei",
-    "enabled": "Enabled",
-    "disabled": "Disabled",
+    "enabled": "Aktiviert",
+    "disabled": "Deaktiviert",
     "rankingByType": "Ranking-Filter nach Typ"
   },
   "meta": {
@@ -210,7 +210,7 @@
     },
     "app": {
       "description": "Pokebattler-Abos sind an dein Konto gebunden und bieten erweiterte Funktionen und detailliertere Analysen auf all deinen Geräten – in der App, im mobilen Web und am Desktop.",
-      "allDevices": "Features",
+      "allDevices": "Funktionen",
       "desktopOnly": "Funktionen nur am Desktop",
       "support": {
         "description": "Probleme mit deinem Abo? Pokebattler-Abos sind an das Konto gebunden, mit dem du beim Kauf angemeldet warst. Wende dich mit deiner alten und neuen Pokebattler-ID an den Support, um deine Konten zusammenzuführen",
@@ -233,12 +233,12 @@
     "creditCard": "Gib deine Kreditkartendaten ein",
     "paymentType": "Zahlungsart",
     "name": "Vor- und Nachname",
-    "email": "Email",
+    "email": "E-Mail",
     "line1": "Adresszeile 1",
     "line2": "Adresszeile 2",
-    "city": "City",
-    "state": "State",
-    "country": "Country",
+    "city": "Stadt",
+    "state": "Bundesland",
+    "country": "Land",
     "idealBank": "iDEAL-Bank",
     "description": "Deine Kreditkartendaten werden sicher von Stripe verarbeitet und nie an Pokebattler gesendet. Stripe wickelt deine Abos ab und teilt Pokebattler deinen Abostatus mit.",
     "multiMonth": "Spare mit einem Mehrmonats-Abo!",
@@ -252,30 +252,30 @@
       "ideal": "IDEAL"
     },
     "confirmation": {
-      "button": "Subscribe",
+      "button": "Abonnieren",
       "description": "$t(user:subscription.choosePlan)"
     },
     "plans": {
       "1month": {
-        "title": "1 month - ${{intervalCost}}/mo",
+        "title": "1 Monat - ${{intervalCost}}/Mon.",
         "subtitle": "Nach deinem {{trialPeriodDays}}-tägigen kostenlosen Test werden dir monatlich ${{cost}} berechnet.",
         "discount": "Spare mit einem Mehrmonats-Abo",
-        "shortTitle": "1 Month",
+        "shortTitle": "1 Monat",
         "monthlyPrice": "Kaufe einen einzelnen Monat. Spare mit einem Mehrmonats-Abo!"
       },
       "3month": {
-        "title": "3 months - ${{intervalCost}}/mo",
+        "title": "3 Monate - ${{intervalCost}}/Mon.",
         "subtitle": "Nach deinem {{trialPeriodDays}}-tägigen kostenlosen Test werden dir alle 3 Monate ${{cost}} berechnet.",
         "discount": "Spare {{discount}} % – {{trialPeriodDays}} Tage kostenlos testen",
-        "shortTitle": "3 Month",
+        "shortTitle": "3 Monate",
         "shortDiscount": "-{{discount}}%",
         "monthlyPrice": "Kaufe 3 Monate im Voraus für {{currency}}{{intervalCost}} pro Monat."
       },
       "6month": {
-        "title": "6 months - ${{intervalCost}}/mo",
+        "title": "6 Monate - ${{intervalCost}}/Mon.",
         "subtitle": "Nach deinem {{trialPeriodDays}}-tägigen kostenlosen Test werden dir alle 6 Monate ${{cost}} berechnet.",
         "discount": "Spare {{discount}} % – {{trialPeriodDays}} Tage kostenlos testen",
-        "shortTitle": "6 Month",
+        "shortTitle": "6 Monate",
         "shortDiscount": "-{{discount}}%",
         "monthlyPrice": "Kaufe 6 Monate im Voraus für {{currency}}{{intervalCost}} pro Monat."
       }
@@ -298,7 +298,7 @@
         "subtitle": "Die beste Abostufe für Hardcore-Spieler"
       },
       "ROLE_USER": {
-        "title": "Non-Subscriber",
+        "title": "Kein Abo",
         "subtitle": "Kostenlose Vorteile für alle Nutzer"
       },
       "ROLE_ADMIN": {
@@ -473,7 +473,7 @@
     "error": "Das Token konnte nicht erstellt werden. Bitte versuche es erneut oder kontaktiere den Support."
   },
   "sponsor": {
-    "title": "Support {{app}}",
+    "title": "{{app}} unterstützen",
     "meta": {
       "description": "Gib einen Anteil deiner Pokebattler-Mitgliedschaft an {{app}} weiter"
     },
@@ -485,11 +485,11 @@
       "description2": "Das Sponsoring kostet nichts extra und ändert die Bedingungen deines Pokebattler-Abos in keiner Weise."
     },
     "legal": {
-      "title": "Legal",
+      "title": "Rechtliches",
       "description": "Wenn du einen Drittanbieter sponserst, erlaubst du Pokebattler, öffentliche Profildaten mit diesem Drittanbieter zu teilen, darunter Nutzer-ID, Trainername und Discord-Name, sowie nicht öffentliche Daten zu Abozeiträumen und -stufen. E-Mail-Adresse und Konto-IDs werden nicht mit gesponserten Creatorn geteilt. Das Sponsoring gilt nur für Abos über Stripe, Apple und Google, nicht für Patreon-Abos."
     },
     "button": {
-      "title": "Sponsor {{name}}"
+      "title": "{{name}} sponsern"
     },
     "currentSponsored": "Du sponserst derzeit {{name}} ({{app}})",
     "notSubscribed": "Du hast Pokebattler derzeit nicht abonniert. Du musst abonnieren, um {{app}} zu unterstützen",
@@ -545,29 +545,29 @@
     }
   },
   "countryCodes": {
-    "AR": "Argentina",
-    "AU": "Australia",
-    "AT": "Austria",
-    "BE": "Belgium",
-    "BG": "Bulgaria",
-    "CA": "Canada",
-    "DK": "Denmark",
-    "FI": "Finland",
-    "FR": "France",
-    "DE": "Germany",
+    "AR": "Argentinien",
+    "AU": "Australien",
+    "AT": "Österreich",
+    "BE": "Belgien",
+    "BG": "Bulgarien",
+    "CA": "Kanada",
+    "DK": "Dänemark",
+    "FI": "Finnland",
+    "FR": "Frankreich",
+    "DE": "Deutschland",
     "HK": "Hongkong",
-    "HU": "Hungary",
-    "IE": "Ireland",
-    "IT": "Italy",
+    "HU": "Ungarn",
+    "IE": "Irland",
+    "IT": "Italien",
     "JP": "Japan",
-    "LU": "Luxembourg",
-    "NL": "Netherlands",
+    "LU": "Luxemburg",
+    "NL": "Niederlande",
     "NZ": "Neuseeland",
-    "NO": "Norway",
+    "NO": "Norwegen",
     "PT": "Portugal",
-    "ES": "Spain",
-    "SE": "Sweden",
-    "CH": "Switzerland",
+    "ES": "Spanien",
+    "SE": "Schweden",
+    "CH": "Schweiz",
     "GB": "Vereinigtes Königreich",
     "US": "Vereinigte Staaten"
   },

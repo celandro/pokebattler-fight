@@ -24,7 +24,7 @@
   "noRaidParty": {
     "title": "Nem található raid parti",
     "link": "Jelenlegi raidek",
-    "linkTo": "Raid főnök",
+    "linkTo": "RaidBosses",
     "description": "A Pokebattler Raid Party-k gyors és egyszerű módja annak, hogy megtudd hogy, tudod-e győzni a raid főnököt a barátaiddal. Raid partit úgy hozhat létre, hogy kiválasztja a kék plusz gombot, vagy a raid számlálók közül kattintson a raidre, majd a csatlakozzon a raid partihoz"
   },
   "discord": {
@@ -59,7 +59,7 @@
     "link": "Barátok listája",
     "description": "Adja hozzá barátait a Pokebattler Raid Party-hoz, hogy megtudja, mikor barátai raideznek, és gyorsan csatlakozzon a partikhoz. A barátokat fel lehet venni a Barátok listájára vagy a raid parti eredményeibe.",
     "title": "Nem található raid parti",
-    "linkTo": "Barátok"
+    "linkTo": "Friends"
   },
   "noTimeSpecified": "Nincs megadva idő",
   "refresh": "Frissítés",
@@ -87,7 +87,12 @@
       "header": "Available Global Raid",
       "line1": "Consider joining instead of hosting"
     },
-    "hostParty": "Host Party"
+    "hostParty": "Host Party",
+    "verified": {
+      "estimator": {
+        "upTo": "≤{{count}}"
+      }
+    }
   },
   "helpModal": {
     "raidNetwork": {
@@ -323,5 +328,13 @@
   "filterRaidForm": {
     "title": "Filter Raid Parties",
     "apply": "Apply"
+  },
+  "chat": {
+    "presets": {
+      "GG": "GG! 🎉"
+    }
+  },
+  "provisional": {
+    "on": "On"
   }
 }

@@ -59,7 +59,7 @@
     },
     "connect": "Połącz swoje konto",
     "discord": "Zaloguj się przez Discord",
-    "device": "Skip",
+    "device": "Pomiń",
     "loginReason": "Zaloguj się, aby korzystać z konta na wielu urządzeniach i platformach: na stronie Pokebattler.com oraz w aplikacjach zewnętrznych, takich jak boty Discord",
     "emailReason": "Pokebattler używa Twojego adresu e-mail wyłącznie do łączenia kont i obsługi klienta.",
     "appleUnknownError": "Nie udało się zalogować przez Apple. Upewnij się, że w Ustawieniach jesteś zalogowany do iCloud swoim Apple ID, i spróbuj ponownie.",
@@ -139,13 +139,13 @@
     "creditCard": "Wprowadź informacje swojej karty kredytowej",
     "paymentType": "Sposób Płatności",
     "name": "Imię i Nazwisko",
-    "email": "Email",
+    "email": "E-mail",
     "line1": "Adres, Linia 1",
     "line2": "Adres, Linia 2",
     "city": "Miasto",
     "state": "Województwo",
     "country": "Kraj",
-    "idealBank": "iDEAL Bank",
+    "idealBank": "Bank iDEAL",
     "description": "Informacje o Twojej karcie kredytowej są bezpiecznie przechowywane przez wewnętrzny system Stripa i nigdy nie wysyłane do Pokebattlera. Stripe zajmuje się subskrypcjami i przekazuje informacje na temat jej statusu do Pokebattlera.",
     "multiMonth": "Oszczędzaj dzięki wielomiesięcznemu planowi!",
     "requiresLogin": "Musisz się zalogować, by zasubskrybować",
@@ -165,14 +165,14 @@
         "title": "1 miesiąc - ${{intervalCost}}/miesiąc",
         "subtitle": "Zostaniesz obciążony ${{cost}} każdego miesiąca po twoim darmowym okresie próbnym trwającym {{trialPeriodDays}} dni.",
         "discount": "Oszczędzaj poprzez wybranie kilkumiesięcznego planu",
-        "shortTitle": "1 Month",
+        "shortTitle": "1 miesiąc",
         "monthlyPrice": "Kup jeden miesiąc. Oszczędzaj, wybierając plan wielomiesięczny!"
       },
       "3month": {
         "title": "3 miesiące - ${{intervalCost}}/miesiąc",
         "subtitle": "Zostaniesz obciążony ${{cost}} co 3 miesiące po twoim darmowym okresie próbnym trwającym {{trialPeriodDays}} dni.",
         "discount": "Oszczędź {{discount}}% - {{trialPeriodDays}} Darmowy Okres Próbny",
-        "shortTitle": "3 Month",
+        "shortTitle": "3 miesiące",
         "shortDiscount": "-{{discount}}%",
         "monthlyPrice": "Kup 3 miesiące z góry za {{currency}}{{intervalCost}} miesięcznie."
       },
@@ -180,7 +180,7 @@
         "title": "6 miesięcy - ${{intervalCost}}/miesiąc",
         "subtitle": "Zostaniesz obciążony ${{cost}} co 6 miesięcy po twoim darmowym okresie próbnym trwającym {{trialPeriodDays}} dni.",
         "discount": "Oszczędź {{discount}}% - {{trialPeriodDays}} Darmowy Okres Próbny",
-        "shortTitle": "6 Month",
+        "shortTitle": "6 miesięcy",
         "shortDiscount": "-{{discount}}%",
         "monthlyPrice": "Kup 6 miesięcy z góry za {{currency}}{{intervalCost}} miesięcznie."
       }
@@ -241,7 +241,7 @@
     },
     "app": {
       "description": "Subskrypcje Pokebattler są powiązane z Twoim kontem i dają rozszerzone funkcje oraz bardziej szczegółowe analizy na wszystkich urządzeniach: w aplikacji, w przeglądarce mobilnej i na komputerze.",
-      "allDevices": "Features",
+      "allDevices": "Funkcje",
       "desktopOnly": "Funkcje tylko na komputer",
       "support": {
         "description": "Masz problem z subskrypcją? Subskrypcje Pokebattler są powiązane z kontem, na które byłeś zalogowany w chwili zakupu. Skontaktuj się z pomocą, podając stary i nowy identyfikator Pokebattler, aby scalić konta",
@@ -309,8 +309,8 @@
     },
     "maxNumParty": "Maks. siła drużyny",
     "globalRaidHeadStartMs": "Przewaga startowa w globalnych raidach",
-    "enabled": "Enabled",
-    "disabled": "Disabled",
+    "enabled": "Włączone",
+    "disabled": "Wyłączone",
     "rankingByType": "Filtr rankingu według typów"
   },
   "userSubscription": {
@@ -451,9 +451,9 @@
     "CH": "Szwajcaria",
     "GB": "Wielka Brytania",
     "US": "Stany Zjednoczone",
-    "AR": "Argentina",
-    "BG": "Bulgaria",
-    "HU": "Hungary"
+    "AR": "Argentyna",
+    "BG": "Bułgaria",
+    "HU": "Węgry"
   },
   "lostAccess": {
     "title": "Utracony dostęp do konta albo płacisz, ale nie widzisz subskrypcji?",
@@ -505,7 +505,7 @@
     "button": "Usuń konto"
   },
   "sponsor": {
-    "title": "Support {{app}}",
+    "title": "Wesprzyj {{app}}",
     "meta": {
       "description": "Przekaż część swojego członkostwa Pokebattler na rzecz {{app}}"
     },
@@ -517,11 +517,11 @@
       "description2": "Sponsorowanie nic dodatkowo nie kosztuje i w żaden sposób nie zmienia warunków Twojej subskrypcji Pokebattler."
     },
     "legal": {
-      "title": "Legal",
+      "title": "Informacje prawne",
       "description": "Sponsorując podmiot zewnętrzny, upoważniasz Pokebattler do udostępnienia mu danych z publicznego profilu, w tym identyfikatora użytkownika, nazwy trenera i nazwy Discord, a także niepublicznych danych o datach i poziomach subskrypcji. Adres e-mail i identyfikatory kont nie są udostępniane sponsorowanym twórcom. Sponsorowanie dotyczy wyłącznie subskrypcji Stripe, Apple i Google; subskrypcje Patreon nie są objęte."
     },
     "button": {
-      "title": "Sponsor {{name}}"
+      "title": "Sponsoruj {{name}}"
     },
     "currentSponsored": "Obecnie sponsorujesz: {{name}} ({{app}})",
     "notSubscribed": "Nie masz obecnie subskrypcji Pokebattler. Aby wspierać {{app}}, musisz ją wykupić",

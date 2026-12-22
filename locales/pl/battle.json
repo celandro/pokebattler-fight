@@ -110,7 +110,7 @@
         "image": "https://static.pokebattler.com/images/og_pvp_simulator.jpg"
       },
       "description": "Użytkownik {{attacker.userId}} wraz z drużyną {{attacker.battlePartyId}} {{result}} z użytkownikiem {{defender.userId}} używającym drużyny {{defender.battlePartyId}} w tej symulacji walki. Symulacja walki została przeprowadzona z {{strategies.attack}} strategią ataku oraz {{strategies.dodge}} przeciwko {{strategies.defense}} strategii ataku oraz {{strategies.defenseDodge}}, w czasie pogody {{weatherCondition}}. $t(common:simulation, {'count': {{numSims}}}) zostało przeprowadzonych do uzyskania wyniku tej walki.",
-      "descriptionShields": "User {{attacker.userId}} with battle party {{attacker.battlePartyId}} {{result}} user {{defender.userId}} with battle party {{defender.battlePartyId}} in this battle simulation.  The combat simulation was run with the {{strategies.attack}} attack strategy using {{strategies.shield}} versus the {{strategies.defense}} attack strategy using {{strategies.defenseShield}}. $t(common:simulation, {'count': {{numSims}}}) performed to generate this battle result."
+      "descriptionShields": "Użytkownik {{attacker.userId}} z drużyną {{attacker.battlePartyId}} {{result}} użytkownika {{defender.userId}} z drużyną {{defender.battlePartyId}} w tej symulacji walki. Symulację przeprowadzono ze strategią ataku {{strategies.attack}} i {{strategies.shield}} przeciwko strategii ataku {{strategies.defense}} i {{strategies.defenseShield}}. Aby uzyskać ten wynik, wykonano $t(common:simulation, {'count': {{numSims}}})."
     },
     "help": {
       "text": "Możesz znaleźć więcej informacji na temat tego, jak przeprowadzane są te symulacje poprzez sprawdzenie {{helpLink}}. Odnośniki do badań na temat walk w Pokemon GO możesz znaleźć tu: {{aboutLink}}.",
@@ -134,5 +134,174 @@
   },
   "runAgain": "Uruchom tą losową symulację jeszcze raz ",
   "runSolo": "Uruchom jako próbę solo",
-  "addBattleParty": "Zachowaj tą drużynę"
+  "addBattleParty": "Zachowaj tą drużynę",
+  "maxSim": {
+    "meta": {
+      "image": "https://static.pokebattler.com/images/og_raid_counters.jpg",
+      "description": "Symuluj Walki Max z Pokémon GO z własną drużyną, niestandardowymi statystykami bossa, leczącymi i tarczownikami."
+    },
+    "slotRole": {
+      "none": "-",
+      "title": "Rola"
+    },
+    "title": "Symulator Walk Max",
+    "description": "Symuluj pełną Walkę Max. Wybierz bossa Dynamax lub Gigantamax (albo ustaw całkowicie własne statystyki), dobierz drużynę i zobacz pełny dziennik walki, łącznie z leczeniem i tarczami z Fazy Max. Udostępnij adres strony z wynikami, aby pokazać dokładnie swoją symulację.",
+    "boss": {
+      "title": "Boss Max",
+      "custom": "Własne statystyki bossa",
+      "customHp": "Własne HP bossa",
+      "customCpm": "Własne CPM bossa",
+      "customAtkMult": "Własny mnożnik ataku",
+      "customEnergyGainMult": "Własny mnożnik przyrostu energii"
+    },
+    "players": "Gracze",
+    "healers": "Pomocnicy leczący",
+    "shielders": "Pomocnicy z tarczami",
+    "maxStrategy": {
+      "title": "Strategia Ataków Max",
+      "POWER_ONLY": "Tylko moc Max",
+      "HEAL_ONLY": "Tylko leczenie Max",
+      "SHIELD_ONLY": "Tylko tarcza Max",
+      "MAX_POWER_NONE": "Bez Ataków Max"
+    },
+    "picker": {
+      "role": "Rola na tym miejscu",
+      "sortedBy": "Najpierw najlepsze w roli {{role}} na tego bossa, potem według CP",
+      "sortedByCp": "Posortowane według CP (ranking niedostępny)",
+      "loadingRanking": "Wczytywanie rankingu... (na razie sortowanie według CP)",
+      "notDynamax": "Nie może użyć Dynamax - niedozwolony w Walkach Max",
+      "unavailable": "Niedostępny"
+    },
+    "party": {
+      "title": "Twoja drużyna"
+    },
+    "results": {
+      "description": "Tę symulację Walki Max przeciwko {{defender.name}} obliczono na podstawie {{numSims}} pełnych symulacji walki symulatora Pokebattler, z uwzględnieniem ataków mocy, leczenia i tarczy z Fazy Max."
+    },
+    "edit": "Edytuj symulację",
+    "error": "Nie udało się ukończyć symulacji. Sprawdź wprowadzone dane i spróbuj ponownie."
+  },
+  "soloAttempts": {
+    "attempts": {
+      "unknownSpare": "-",
+      "seed": "Ziarno",
+      "result": "Wynik",
+      "margin": "Margines",
+      "deaths": "Omdlenia",
+      "win": "Wygrana",
+      "loss": "Przegrana",
+      "spare": "{{seconds}} s zapasu",
+      "hpLeft": "Zostało {{percent}} HP",
+      "showing": "Pokazano pierwsze {{shown}} z {{total}} prób"
+    },
+    "title": "Próby solo",
+    "description": "Ta sama walka rozegrana wiele razy. Każda próba to osobny raid: wykres pokazuje, jak blisko była każda z nich, a każdą możesz otworzyć jako pełny dziennik walki.",
+    "attemptsLabel": "Próby",
+    "loading": "Trwa wykonywanie prób...",
+    "failed": "Nie udało się teraz wykonać prób. Zmień liczbę prób lub spróbuj ponownie.",
+    "clickHint": "Kliknij słupek lub wiersz, aby otworzyć tę próbę jako pojedynczą walkę z pełnym dziennikiem.",
+    "notSolo": "Próby solo są pokazywane dla raidu solo: jeden Trener, bez pomocy innych graczy. W tej walce biorą udział inni Trenerzy.",
+    "runSolo": "Rozegraj tę walkę solo",
+    "headline": {
+      "winRatio": "Szansa na wygraną w jednej próbie",
+      "withinFive": "Szansa na wygraną w 5 próbach",
+      "winsLosses": "Wygrane / przegrane",
+      "attempts": "Zasymulowane próby"
+    },
+    "chart": {
+      "axis": "Przegrane: HP bossa pozostałe po upływie czasu. Wygrane: sekundy w zapasie.",
+      "axisNoSpare": "Przegrane: HP bossa pozostałe po upływie czasu. Wygrane są pokazane jako jeden słupek - ten wynik nie zawierał licznika czasu raidu.",
+      "lossBin": "Zostało {{from}}-{{to}}% HP",
+      "winBin": "{{from}}-{{to}} s zapasu",
+      "winsAll": "Wygrane",
+      "tooltip": "Próby: {{attempts}} - ziarna {{seeds}}",
+      "moreSeeds": "{{seeds}} +{{extra}} więcej",
+      "empty": "Brak prób"
+    },
+    "slots": {
+      "slot": "Miejsce",
+      "pokemon": "Pokémon",
+      "damage": "Łączne obrażenia",
+      "alive": "Sekundy w walce",
+      "chargeMoves": "Specjalne Ataki",
+      "deaths": "Omdlenia"
+    }
+  },
+  "soloTechniques": {
+    "summaryOn": "{{count}} on",
+    "title": "Zaawansowane techniki raidów solo",
+    "description": "Ręczne techniki ze słownika Solo Raid Archive. Zaznacz te, które naprawdę wykonasz, a walka zostanie zasymulowana ponownie z nimi; link zapamiętuje Twój wybór, więc możesz go udostępnić. Domyślnie wszystkie są wyłączone.",
+    "subscribersOnly": "Techniki raidów solo to funkcja dla subskrybentów. Wykup subskrypcję, aby je włączyć.",
+    "archiveLink": "Solo Raid Archive",
+    "archiveDescription": "objaśnia każdą technikę, z przykładowymi klipami.",
+    "learnMore": "Dowiedz się więcej",
+    "clearAll": "Wyłącz wszystkie",
+    "summaryOff": "Wszystko wyłączone: standardowa symulacja",
+    "notSimulated": {
+      "title": "Także w archiwum, jeszcze bez symulacji",
+      "description": "Symulator nie odwzorowuje jeszcze tych technik, więc nie można ich włączyć."
+    },
+    "types": {
+      "CATCH_TANK": {
+        "label": "Łapiący tank",
+        "description": "Wstaw tanka, by przyjął mocny Specjalny Atak bossa, a potem odpowiedz szybkim Specjalnym Atakiem dzięki zdobytej energii."
+      },
+      "CLEAN_EXIT": {
+        "label": "Czyste wyjście",
+        "description": "Wyjdź i dołącz ponownie podczas animacji Specjalnego Ataku bossa, nie tracąc energii ani czasu."
+      },
+      "HOT_SWAP": {
+        "label": "Szybka zmiana",
+        "description": "Zmień na następnego atakującego, gdy tylko obecny nie zdoła już doładować kolejnego Specjalnego Ataku."
+      },
+      "HOTSWAP_CHAIN": {
+        "label": "Łańcuch zmian",
+        "description": "Przekazuj łapanie tankiem od jednego atakującego prosto do następnego, gdy boss używa Specjalnych Ataków raz za razem."
+      },
+      "CHARGE_MOVE_BUFFER": {
+        "label": "Buforowanie ataku",
+        "description": "Zbuforuj Specjalny Atak podczas zmiany, aby wchodzący atakujący użył go od razu."
+      },
+      "TRAILING_CATCH_TANK": {
+        "label": "Końcowy łapiący tank",
+        "description": "Szósty Pokémon z tanimi atakami, trzymany po to, by przyjąć ostatnie Specjalne Ataki tuż przed ponownym dołączeniem."
+      },
+      "DOUBLE_CATCH_TANK": {
+        "label": "Podwójny łapiący tank",
+        "description": "Jeden łapiący tank przyjmuje dwa Specjalne Ataki przy osobnych zmianach, a potem używa jednego mocnego Specjalnego Ataku."
+      },
+      "SUBSTITUTE": {
+        "label": "Zastępca",
+        "description": "Od 2. cyklu Twój główny atakujący stoi na 2. miejscu, więc nigdy nie wracasz prosto pod zabójczy Specjalny Atak."
+      },
+      "TICK_PERFECT_CAST": {
+        "label": "Atak co do ticka",
+        "description": "Wymierz ostatnie stuknięcie Szybkiego Ataku tuż przed użyciem Specjalnego, aby uniknąć opóźnienia rozliczania energii."
+      },
+      "REJOIN": {
+        "label": "Ponowne dołączenie",
+        "description": "Ponowne dołączenie w 6,5-7 sekund, z użyciem samych mikstur, by szybko wrócić do walki."
+      },
+      "EXECUTE": {
+        "label": "Dobicie",
+        "description": "Wykończ bossa Specjalnym Atakiem o krótkiej animacji lub niskim koszcie."
+      },
+      "COMBO_CHARGE_MOVE": {
+        "label": "Atak w kombinacji",
+        "description": "Użyj małego Specjalnego Ataku, gdy nadchodzący Specjalny Atak bossa przepełniłby Twoją energię."
+      },
+      "ADVANCED_REJOIN": {
+        "label": "Zaawansowane dołączenie",
+        "description": "Ponowne dołączenie w 5,5 sekundy: przesuń do drużyny i zbuforuj animację stuknięciem w torbę leczenia przy wyjściu."
+      },
+      "CHARGE_MOVE_DELAY": {
+        "label": "Opóźnienie ataku",
+        "description": "Przeciwko bossom z 1 paskiem wstrzymaj Specjalny Atak, by zmusić bossa do używania Szybkich Ataków."
+      },
+      "DOUBLE_BATTLE_PARTY": {
+        "label": "Podwójna drużyna",
+        "description": "Dwie identyczne drużyny: co drugie ponowne dołączenie jest o około 40% krótsze."
+      }
+    }
+  }
 }

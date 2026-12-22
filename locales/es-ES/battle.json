@@ -91,7 +91,7 @@
         "image": "https://static.pokebattler.com/images/og_pvp_simulator.jpg"
       },
       "description": "El usuario {{attacker.userId}} con el grupo de batalla {{attacker.battlePartyId}} {{result}} al usuario {{defender.userId}} con el grupo de batalla {{defender.battlePartyId}} en esta simulación de batalla. La simulación de combate se ejecutó con la estrategia de ataque {{strategies.attack}} usando {{strategies.dodge}} contra la estrategia de ataque {{strategies.defense}} usando {{strategies.defenseDodge}} con clima {{weatherCondition}}. Se realizaron $t(common:simulation, {'count': {{numSims}}}) para generar este resultado de batalla.",
-      "descriptionShields": "User {{attacker.userId}} with battle party {{attacker.battlePartyId}} {{result}} user {{defender.userId}} with battle party {{defender.battlePartyId}} in this battle simulation.  The combat simulation was run with the {{strategies.attack}} attack strategy using {{strategies.shield}} versus the {{strategies.defense}} attack strategy using {{strategies.defenseShield}}. $t(common:simulation, {'count': {{numSims}}}) performed to generate this battle result."
+      "descriptionShields": "El usuario {{attacker.userId}} con el equipo de combate {{attacker.battlePartyId}} {{result}} al usuario {{defender.userId}} con el equipo de combate {{defender.battlePartyId}} en esta simulación de combate. La simulación se realizó con la estrategia de ataque {{strategies.attack}} usando {{strategies.shield}} contra la estrategia de ataque {{strategies.defense}} usando {{strategies.defenseShield}}. Se realizaron $t(common:simulation, {'count': {{numSims}}}) para generar este resultado."
     },
     "help": {
       "text": "Puedes obtener más información sobre la forma en que se calculan estas simulaciones consultando el {{helpLink}}. Las referencias a la investigación de combate de Pokemon Go se pueden encontrar en el {{aboutLink}}.",
@@ -134,5 +134,174 @@
   "recommended": "Recomendado",
   "runAgain": "Ejecutar esta simulación aleatoria de nuevo",
   "runSolo": "Ejecutar como intento en solitario",
-  "addBattleParty": "Guardar este grupo de batalla"
+  "addBattleParty": "Guardar este grupo de batalla",
+  "maxSim": {
+    "meta": {
+      "image": "https://static.pokebattler.com/images/og_raid_counters.jpg",
+      "description": "Simula Combates Max de Pokémon GO con tu propio equipo de combate, estadísticas de jefe personalizadas, sanadores y escuderos."
+    },
+    "slotRole": {
+      "none": "-",
+      "title": "Rol"
+    },
+    "title": "Simulador de Combates Max",
+    "description": "Simula un Combate Max completo. Elige un jefe Dinamax o Gigamax (o define estadísticas de jefe totalmente personalizadas), selecciona tu equipo de combate y consulta el registro completo del combate, incluidas las curas y escudos de la fase Max. Comparte la URL de la página de resultados para compartir exactamente tu simulación.",
+    "boss": {
+      "title": "Jefe Max",
+      "custom": "Estadísticas de jefe propias",
+      "customHp": "PS de jefe propios",
+      "customCpm": "CPM de jefe propio",
+      "customAtkMult": "Multiplicador de ataque propio",
+      "customEnergyGainMult": "Multiplicador de ganancia de energía propio"
+    },
+    "players": "Jugadores",
+    "healers": "Ayudantes sanadores",
+    "shielders": "Ayudantes escuderos",
+    "maxStrategy": {
+      "title": "Estrategia de Ataques Max",
+      "POWER_ONLY": "Solo Poder Max",
+      "HEAL_ONLY": "Solo Cura Max",
+      "SHIELD_ONLY": "Solo Escudo Max",
+      "MAX_POWER_NONE": "Sin Ataques Max"
+    },
+    "picker": {
+      "role": "Rol de este puesto",
+      "sortedBy": "Primero los mejores {{role}} contra este jefe y luego por PC",
+      "sortedByCp": "Ordenado por PC (clasificación no disponible)",
+      "loadingRanking": "Cargando la clasificación... (mientras, ordenado por PC)",
+      "notDynamax": "No puede dinamaxizarse: no se permite en Combates Max",
+      "unavailable": "No disponible"
+    },
+    "party": {
+      "title": "Tu equipo de combate"
+    },
+    "results": {
+      "description": "Esta simulación de Combate Max contra {{defender.name}} se ha calculado con {{numSims}} simulaciones completas del simulador de Pokebattler, incluidos los ataques de poder, cura y escudo de la fase Max."
+    },
+    "edit": "Editar simulación",
+    "error": "No se ha podido completar la simulación. Revisa los datos e inténtalo de nuevo."
+  },
+  "soloAttempts": {
+    "attempts": {
+      "unknownSpare": "-",
+      "seed": "Semilla",
+      "result": "Resultado",
+      "margin": "Margen",
+      "deaths": "Debilitados",
+      "win": "Victoria",
+      "loss": "Derrota",
+      "spare": "Sobran {{seconds}} s",
+      "hpLeft": "Quedan {{percent}} de PS",
+      "showing": "Mostrando los primeros {{shown}} de {{total}} intentos"
+    },
+    "title": "Intentos en solitario",
+    "description": "El mismo combate repetido muchas veces. Cada intento es una incursión independiente: el gráfico muestra lo cerca que estuvo cada uno, y puedes abrir cualquiera como registro de combate completo.",
+    "attemptsLabel": "Intentos",
+    "loading": "Ejecutando los intentos...",
+    "failed": "No se han podido ejecutar los intentos ahora mismo. Cambia el número de intentos o vuelve a probar.",
+    "clickHint": "Haz clic en una barra o una fila para abrir ese intento como un combate individual con su registro completo.",
+    "notSolo": "Los intentos en solitario se muestran para incursiones en solitario: un Entrenador, sin otros jugadores ayudando. En este combate hay más Entrenadores.",
+    "runSolo": "Hacer este combate en solitario",
+    "headline": {
+      "winRatio": "Probabilidad de ganar un intento",
+      "withinFive": "Probabilidad de ganar en 5 intentos",
+      "winsLosses": "Victorias / derrotas",
+      "attempts": "Intentos simulados"
+    },
+    "chart": {
+      "axis": "Derrotas: PS que le quedaban al jefe al acabarse el tiempo. Victorias: segundos de sobra.",
+      "axisNoSpare": "Derrotas: PS que le quedaban al jefe al acabarse el tiempo. Las victorias se muestran en una sola barra: este resultado no indicó el temporizador de la incursión.",
+      "lossBin": "Quedan {{from}}-{{to}} % de PS",
+      "winBin": "Sobran {{from}}-{{to}} s",
+      "winsAll": "Victorias",
+      "tooltip": "{{attempts}} intentos - semillas {{seeds}}",
+      "moreSeeds": "{{seeds}} +{{extra}} más",
+      "empty": "Sin intentos"
+    },
+    "slots": {
+      "slot": "Puesto",
+      "pokemon": "Pokémon",
+      "damage": "Daño total",
+      "alive": "Segundos en pie",
+      "chargeMoves": "Ataques Cargados",
+      "deaths": "Debilitados"
+    }
+  },
+  "soloTechniques": {
+    "summaryOn": "{{count}} on",
+    "title": "Técnicas avanzadas para incursiones en solitario",
+    "description": "Técnicas manuales del glosario de Solo Raid Archive. Marca las que de verdad vayas a ejecutar y el combate se volverá a simular con ellas; el enlace guarda tu selección, así que puedes compartirla. Todas están desactivadas por defecto.",
+    "subscribersOnly": "Las técnicas para incursiones en solitario son una función para suscriptores. Suscríbete para activarlas.",
+    "archiveLink": "Solo Raid Archive",
+    "archiveDescription": "explica todas las técnicas, con clips de ejemplo.",
+    "learnMore": "Más información",
+    "clearAll": "Desactivar todas",
+    "summaryOff": "Todas desactivadas: la simulación estándar",
+    "notSimulated": {
+      "title": "También en el archivo, aún sin simular",
+      "description": "El simulador todavía no modela estas técnicas, así que no se pueden activar."
+    },
+    "types": {
+      "CATCH_TANK": {
+        "label": "Tanque receptor",
+        "description": "Mete un tanque para absorber un gran ataque cargado del jefe y responde con un ataque cargado rápido usando la energía ganada."
+      },
+      "CLEAN_EXIT": {
+        "label": "Salida limpia",
+        "description": "Sal y vuelve a entrar durante la animación de un ataque cargado del jefe, sin perder energía ni tiempo."
+      },
+      "HOT_SWAP": {
+        "label": "Cambio en caliente",
+        "description": "Cambia al siguiente atacante en cuanto el actual ya no pueda llegar a otro ataque cargado."
+      },
+      "HOTSWAP_CHAIN": {
+        "label": "Cadena de cambios",
+        "description": "Encadena el tanque receptor de un atacante al siguiente cuando el jefe lanza ataques cargados seguidos."
+      },
+      "CHARGE_MOVE_BUFFER": {
+        "label": "Reserva de ataque cargado",
+        "description": "Deja preparado un ataque cargado al cambiar para que el atacante entrante lo lance de inmediato."
+      },
+      "TRAILING_CATCH_TANK": {
+        "label": "Tanque receptor final",
+        "description": "Un sexto Pokémon con ataques baratos, reservado para recibir los últimos ataques cargados justo antes de volver a entrar."
+      },
+      "DOUBLE_CATCH_TANK": {
+        "label": "Doble tanque receptor",
+        "description": "Un tanque receptor absorbe dos ataques cargados en cambios distintos y luego lanza un ataque cargado potente."
+      },
+      "SUBSTITUTE": {
+        "label": "Sustituto",
+        "description": "Desde el segundo ciclo, tu atacante principal ocupa el puesto 2 para que nunca vuelvas a entrar frente a un ataque cargado letal."
+      },
+      "TICK_PERFECT_CAST": {
+        "label": "Lanzamiento al tick",
+        "description": "Ajusta el último toque de ataque rápido justo antes de lanzar para que el ataque cargado evite el retraso de resolución de energía."
+      },
+      "REJOIN": {
+        "label": "Reingreso",
+        "description": "Un reingreso de 6,5-7 segundos que solo usa pociones para volver rápido al combate."
+      },
+      "EXECUTE": {
+        "label": "Remate",
+        "description": "Acaba con el jefe con un ataque cargado de animación corta o bajo coste."
+      },
+      "COMBO_CHARGE_MOVE": {
+        "label": "Ataque cargado combinado",
+        "description": "Lanza un ataque cargado pequeño cuando el ataque cargado que viene del jefe fuera a desbordar tu energía."
+      },
+      "ADVANCED_REJOIN": {
+        "label": "Reingreso avanzado",
+        "description": "Un reingreso de 5,5 segundos: desliza hasta el equipo y aprovecha la animación tocando la bolsa de curas al salir."
+      },
+      "CHARGE_MOVE_DELAY": {
+        "label": "Retraso del ataque cargado",
+        "description": "Contra jefes de 1 barra, guarda tu ataque cargado para obligar al jefe a usar ataques rápidos."
+      },
+      "DOUBLE_BATTLE_PARTY": {
+        "label": "Doble equipo de combate",
+        "description": "Dos equipos de combate idénticos: cada dos reingresos, uno es un 40 % más corto."
+      }
+    }
+  }
 }
