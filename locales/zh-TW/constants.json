@@ -3141,6 +3141,30 @@
       "PVP": {
         "label": "PvP",
         "description": "此策略使用 PvP 規則進行模擬。"
+      },
+      "PVP_POKE": {
+        "label": "PvPoke AI",
+        "description": "PvPoke 對戰 AI：誘盾與招式最佳化，由 Pokebattler 蒙地卡羅模擬驅動。"
+      },
+      "BAIT_NONE": {
+        "label": "PvPoke AI - 不誘盾",
+        "description": "絕不誘盾的 PvPoke 對戰 AI：永遠放出最強的特殊招式。"
+      },
+      "BAIT_17": {
+        "label": "PvPoke AI - 誘盾 17%",
+        "description": "在 17% 的模擬中誘盾的 PvPoke 對戰 AI。"
+      },
+      "BAIT_33": {
+        "label": "PvPoke AI - 誘盾 33%",
+        "description": "在 33% 的模擬中誘盾的 PvPoke 對戰 AI。"
+      },
+      "BAIT_50": {
+        "label": "PvPoke AI - 誘盾 50%",
+        "description": "在 50% 的模擬中誘盾的 PvPoke 對戰 AI。"
+      },
+      "LEGACY_RAID_STRATEGY": {
+        "label": "最佳",
+        "description": "此策略可避開一個錯誤。請參閱 https://www.reddit.com/r/TheSilphRoad/comments/1rrf4ef/_/"
       }
     },
     "dodge": {
@@ -3172,7 +3196,7 @@
         "label": "90% 閃躲",
         "description": "選擇以閃躲90%的攻擊"
       },
-      "label": "Dodge Strategy"
+      "label": "閃躲策略"
     },
     "meta": {
       "label": "招式主流",
@@ -3342,23 +3366,23 @@
       },
       "DEFENSE_RANDOM_MC_FAST": {
         "label": "蒙地卡羅 - 銅",
-        "description": "A more accurate result. 10 random simulations are run and averaged together to make one overall result. The median result based on overall rating is used for combat logs as an example. Most useful in combination with non-perfect dodge strategies."
+        "description": "更準確的結果。執行 10 次隨機模擬並平均成一個整體結果。戰鬥記錄以整體評分的中位數結果作為範例。搭配非完美閃躲策略時最實用。"
       },
       "DEFENSE_RANDOM_MC_MID": {
         "label": "蒙地卡羅 - 銀",
-        "description": "A highly accurate result. 50 random simulations are run and averaged together to make one overall result. The median result based on overall rating is used for combat logs as an example. Most useful in combination with non-perfect dodge strategies."
+        "description": "高度準確的結果。執行 50 次隨機模擬並平均成一個整體結果。戰鬥記錄以整體評分的中位數結果作為範例。搭配非完美閃躲策略時最實用。"
       },
       "DEFENSE_RANDOM_MC_EX": {
         "label": "蒙地卡羅 - 白金",
-        "description": "A special benefit for Fanatics and Champions. An excessively accurate result. 500 random simulations are run and combined together to make one overall result based on your aggregation choice. Most useful when looking at percentiles"
+        "description": "Fanatics 與 Champions 的專屬福利。極度準確的結果。執行 500 次隨機模擬，再依你選擇的彙總方式合併成一個整體結果。查看百分位數時最實用"
       },
       "DEFENSE_PATTERN": {
-        "label": "Defense Pattern - RNG",
-        "description": "An extremely predictable random number generator is used for this single simulation. This is used internally by Pokebattler for optimizing Monte Carlo simulations with random dodging"
+        "label": "防守模式 - RNG",
+        "description": "此單次模擬使用極易預測的亂數產生器。Pokebattler 內部用它來最佳化隨機閃躲的蒙地卡羅模擬"
       },
       "DEFENSE_PATTERN2": {
-        "label": "Defense Pattern",
-        "description": "A pattern of delays and attacks is used for this single simulation. This is used internally by Pokebattler for optimizing Monte-Carlo simulations without dodging"
+        "label": "防守模式",
+        "description": "此單次模擬使用固定的延遲與攻擊模式。Pokebattler 內部用它來最佳化不閃躲的蒙地卡羅模擬"
       }
     }
   },
@@ -3565,8 +3589,8 @@
       "description": "Silph 競技場第 3 賽季 10 月盃賽。"
     },
     "COMBAT_LEAGUE_VS_SEEKER_MASTER_PREMIER_CLASSIC": {
-      "label": "Premier Cup Classic",
-      "description": "3 non-legendary, non-mythical Pokemon."
+      "label": "紀念盃經典版",
+      "description": "3 隻非傳說、非幻的寶可夢。"
     },
     "COMBAT_LEAGUE_SILPH_MARSH_CUP": {
       "label": "Silph 競技場 Marsh 盃",
@@ -3579,6 +3603,10 @@
     "COMBAT_LEAGUE_SILPH_LABYRINTH_CUP": {
       "label": "Silph 競技場 Labyrinth 盃",
       "description": "Silph 競技場第 3 賽季 2 月盃賽。"
+    },
+    "COMBAT_LEAGUE_VS_SEEKER_ULTRA_PREMIER_CLASSIC": {
+      "label": "高級紀念盃經典版",
+      "description": "3 隻非傳說、非幻、CP 上限 2500 的寶可夢。"
     }
   },
   "aggregations": {
@@ -3673,6 +3701,16 @@
       "1_600000": "1.6 ×",
       "2_560000": "2.56 ×",
       "4_096000": "4.096 ×"
+    }
+  },
+  "adventureEffects": {
+    "BEHEMOTH_BLADE": {
+      "label": "巨獸斬（蒼響）",
+      "description": "團體戰傷害 +10%，極巨對戰 +5%。"
+    },
+    "BEHEMOTH_BASH": {
+      "label": "巨獸彈（藏瑪然特）",
+      "description": "團體戰防禦 +10%，極巨對戰 +5%。"
     }
   }
 }

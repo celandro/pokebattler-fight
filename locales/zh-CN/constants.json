@@ -3164,7 +3164,7 @@
   },
   "types": {
     "POKEMON_TYPE_NONE": "未知",
-    "POKEMON_TYPE_NORMAL": "Normal",
+    "POKEMON_TYPE_NORMAL": "一般",
     "POKEMON_TYPE_FIGHTING": "格鬥",
     "POKEMON_TYPE_FLYING": "飛行",
     "POKEMON_TYPE_POISON": "毒",
@@ -3182,7 +3182,7 @@
     "POKEMON_TYPE_DRAGON": "龍",
     "POKEMON_TYPE_DARK": "暗",
     "POKEMON_TYPE_FAIRY": "妖精",
-    "POKEMON_TYPE_ALL": "All"
+    "POKEMON_TYPE_ALL": "全部"
   },
   "strategies": {
     "attack": {
@@ -3221,6 +3221,30 @@
       "PVP": {
         "label": "PvP",
         "description": "This strategy uses pvp mechanices."
+      },
+      "PVP_POKE": {
+        "label": "PvPoke AI",
+        "description": "PvPoke 对战 AI：诱盾与招式优化，由 Pokebattler 蒙特卡洛模拟驱动。"
+      },
+      "BAIT_NONE": {
+        "label": "PvPoke AI - 不诱盾",
+        "description": "从不诱盾的 PvPoke 对战 AI：总是放出最强的大招。"
+      },
+      "BAIT_17": {
+        "label": "PvPoke AI - 诱盾 17%",
+        "description": "在 17% 的模拟中诱盾的 PvPoke 对战 AI。"
+      },
+      "BAIT_33": {
+        "label": "PvPoke AI - 诱盾 33%",
+        "description": "在 33% 的模拟中诱盾的 PvPoke 对战 AI。"
+      },
+      "BAIT_50": {
+        "label": "PvPoke AI - 诱盾 50%",
+        "description": "在 50% 的模拟中诱盾的 PvPoke 对战 AI。"
+      },
+      "LEGACY_RAID_STRATEGY": {
+        "label": "最优",
+        "description": "此策略可避开一个漏洞。见 https://www.reddit.com/r/TheSilphRoad/comments/1rrf4ef/_/"
       }
     },
     "dodge": {
@@ -3252,7 +3276,7 @@
         "label": "90% 閃躲",
         "description": "選擇以閃躲90%的攻擊"
       },
-      "label": "Dodge Strategy"
+      "label": "闪避策略"
     },
     "defense": {
       "DEFENSE": {
@@ -3273,113 +3297,113 @@
       },
       "DEFENSE_RANDOM_MC_FAST": {
         "label": "蒙地卡羅 - 銅",
-        "description": "A more accurate result. 10 random simulations are run and averaged together to make one overall result. The median result based on overall rating is used for combat logs as an example. Most useful in combination with non-perfect dodge strategies."
+        "description": "更准确的结果。运行 10 次随机模拟并取平均得出一个总结果。战斗记录以综合评分居中的结果作为示例。与非完美闪避策略搭配时最有用。"
       },
       "DEFENSE_RANDOM_MC_MID": {
         "label": "蒙地卡羅 - 銀",
-        "description": "A highly accurate result. 50 random simulations are run and averaged together to make one overall result. The median result based on overall rating is used for combat logs as an example. Most useful in combination with non-perfect dodge strategies."
+        "description": "高度准确的结果。运行 50 次随机模拟并取平均得出一个总结果。战斗记录以综合评分居中的结果作为示例。与非完美闪避策略搭配时最有用。"
       },
       "DEFENSE_RANDOM_MC_EX": {
         "label": "蒙地卡羅 - 白金",
-        "description": "A special benefit for Fanatics and Champions. An excessively accurate result. 500 random simulations are run and combined together to make one overall result based on your aggregation choice. Most useful when looking at percentiles"
+        "description": "Fanatic 和 Champion 会员的专属福利。极其准确的结果。运行 500 次随机模拟，再按你选择的汇总方式合并为一个总结果。查看百分位数时最有用"
       },
       "DEFENSE_PATTERN": {
-        "label": "Defense Pattern - RNG",
-        "description": "An extremely predictable random number generator is used for this single simulation. This is used internally by Pokebattler for optimizing Monte Carlo simulations with random dodging"
+        "label": "防守模式 - RNG",
+        "description": "这次单次模拟使用极易预测的随机数生成器。Pokebattler 内部用它来优化随机闪避的蒙特卡洛模拟"
       },
       "DEFENSE_PATTERN2": {
-        "label": "Defense Pattern",
-        "description": "A pattern of delays and attacks is used for this single simulation. This is used internally by Pokebattler for optimizing Monte-Carlo simulations without dodging"
+        "label": "防守模式",
+        "description": "这次单次模拟使用固定的延迟与攻击模式。Pokebattler 内部用它来优化不闪避的蒙特卡洛模拟"
       }
     },
     "meta": {
-      "label": "Move Meta",
+      "label": "招式组合范围",
       "DUAL_MOVE": {
-        "label": "All Dual Charge Moves",
-        "description": "All Pokemon use the best charge move combinations. Up to 30 movesets are returned."
+        "label": "全部双大招组合",
+        "description": "所有宝可梦使用最佳大招组合。最多返回 30 个招式组合。"
       },
       "SINGLE_MOVE": {
-        "label": "All Single Charge Moves",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 12 movesets are returned."
+        "label": "全部单大招组合",
+        "description": "所有宝可梦在不学习第二招式的情况下使用最佳大招。最多返回 12 个招式组合。"
       },
       "DUAL_MOVE_6": {
-        "label": "Dual Charge Moves - Top 6",
-        "description": "All Pokemon use the best charge move combinations. Up to 6 movesets are considered"
+        "label": "双大招 - 前 6",
+        "description": "所有宝可梦使用最佳大招组合。最多考虑 6 个招式组合"
       },
       "SINGLE_MOVE_6": {
-        "label": "Single Charge Move - Top 6 ",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 6 movesets are considered"
+        "label": "单大招 - 前 6",
+        "description": "所有宝可梦在不学习第二招式的情况下使用最佳大招。最多考虑 6 个招式组合"
       },
       "DUAL_MOVE_3": {
-        "label": "Dual Charge Moves - Top 3",
-        "description": "All Pokemon use the best charge move combinations. Up to 3 movesets are considered"
+        "label": "双大招 - 前 3",
+        "description": "所有宝可梦使用最佳大招组合。最多考虑 3 个招式组合"
       },
       "SINGLE_MOVE_3": {
-        "label": "Single Charge Move - Top 3 ",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 3 movesets are considered"
+        "label": "单大招 - 前 3",
+        "description": "所有宝可梦在不学习第二招式的情况下使用最佳大招。最多考虑 3 个招式组合"
       },
       "DUAL_MOVE_1": {
-        "label": "Top Dual Charge Moves",
-        "description": "All Pokemon use the best charge move combinations. Only the best moveset is considered"
+        "label": "最佳双大招",
+        "description": "所有宝可梦使用最佳大招组合。只考虑最佳招式组合"
       },
       "SINGLE_MOVE_1": {
-        "label": "Best Single Charge Move",
-        "description": "All Pokemon use the best charge moves without learning a second move. Only the best moveset is considered"
+        "label": "最佳单大招",
+        "description": "所有宝可梦在不学习第二招式的情况下使用最佳大招。只考虑最佳招式组合"
       },
       "CURRENT_DUAL_MOVE": {
-        "label": "Current Dual Charge Moves",
-        "description": "All Pokemon use the best charge move combinations. Up to 30 currently available movesets are returned."
+        "label": "现行双大招组合",
+        "description": "所有宝可梦使用最佳大招组合。最多返回 30 个当前可用的招式组合。"
       },
       "CURRENT_SINGLE_MOVE": {
-        "label": "Current Single Charge Moves",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 12 currently available movesets are returned."
+        "label": "现行单大招组合",
+        "description": "所有宝可梦在不学习第二招式的情况下使用最佳大招。最多返回 12 个当前可用的招式组合。"
       },
       "CURRENT_DUAL_MOVE_6": {
-        "label": "Dual Charge Moves - Current 6",
-        "description": "All Pokemon use the best charge move combinations. Up to 6currently available  movesets are considered"
+        "label": "双大招 - 现行 6",
+        "description": "所有宝可梦使用最佳大招组合。最多考虑 6 个当前可用的招式组合"
       },
       "CURRENT_SINGLE_MOVE_6": {
-        "label": "Single Charge Move - Current 6 ",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 6 currently available movesets are considered"
+        "label": "单大招 - 现行 6",
+        "description": "所有宝可梦在不学习第二招式的情况下使用最佳大招。最多考虑 6 个当前可用的招式组合"
       },
       "CURRENT_DUAL_MOVE_3": {
-        "label": "Dual Charge Moves - Current 3",
-        "description": "All Pokemon use the best charge move combinations. Up to 3 currently available movesets are considered"
+        "label": "双大招 - 现行 3",
+        "description": "所有宝可梦使用最佳大招组合。最多考虑 3 个当前可用的招式组合"
       },
       "CURRENT_SINGLE_MOVE_3": {
-        "label": "Single Charge Move - Current 3 ",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 3 currently available movesets are considered"
+        "label": "单大招 - 现行 3",
+        "description": "所有宝可梦在不学习第二招式的情况下使用最佳大招。最多考虑 3 个当前可用的招式组合"
       },
       "CURRENT_DUAL_MOVE_1": {
-        "label": "Top Current Dual Charge Moves",
-        "description": "All Pokemon use the best charge move combinations. Only the best moveset currently available is considered"
+        "label": "现行最佳双大招",
+        "description": "所有宝可梦使用最佳大招组合。只考虑当前可用的最佳招式组合"
       },
       "CURRENT_SINGLE_MOVE_1": {
-        "label": "Top Current Single Charge Move",
-        "description": "All Pokemon use the best charge moves without learning a second move. Only the best moveset currently available is considered"
+        "label": "现行最佳单大招",
+        "description": "所有宝可梦在不学习第二招式的情况下使用最佳大招。只考虑当前可用的最佳招式组合"
       }
     },
     "shield": {
-      "label": "Shield Strategy",
+      "label": "护盾策略",
       "SHIELD_RANDOM": {
-        "label": "Randomly Shield",
-        "description": "Shields once 33% of the time and twice 17% of the time"
+        "label": "随机开盾",
+        "description": "33% 的情况开一次盾，17% 的情况开两次盾"
       },
       "SHIELD_0": {
-        "label": "Never Shield",
-        "description": "Never tries to shield"
+        "label": "从不开盾",
+        "description": "从不尝试开盾"
       },
       "SHIELD_1": {
-        "label": "Shield Once",
-        "description": "Shields the first special move it can"
+        "label": "开盾一次",
+        "description": "对能挡下的第一个大招开盾"
       },
       "SHIELD_2": {
-        "label": "Shield Twice",
-        "description": "Shields the first two special moves it can"
+        "label": "开盾两次",
+        "description": "对能挡下的前两个大招开盾"
       }
     },
     "defenderShield": {
-      "label": "Defender Shield Strategy",
+      "label": "防守方护盾策略",
       "SHIELD_RANDOM": {
         "label": "$t(strategies.shield.SHIELD_RANDOM.label)",
         "description": "$t(strategies.shield.SHIELD_RANDOM.description)"
@@ -3399,45 +3423,45 @@
     },
     "max": {
       "shield": {
-        "label": "Max Shield Level",
+        "label": "极巨防壁等级",
         "MAX_SHIELD0": {
-          "label": "No Shield"
+          "label": "无护盾"
         },
         "MAX_SHIELD1": {
-          "label": "Level 1"
+          "label": "等级 1"
         },
         "MAX_SHIELD2": {
-          "label": "Level 2"
+          "label": "等级 2"
         },
         "MAX_SHIELD3": {
-          "label": "Max!"
+          "label": "满级！"
         }
       },
       "heal": {
-        "label": "Max Heal Level",
+        "label": "极巨气场等级",
         "MAX_HEAL0": {
-          "label": "No Heal"
+          "label": "无治疗"
         },
         "MAX_HEAL1": {
-          "label": "Level 1"
+          "label": "等级 1"
         },
         "MAX_HEAL2": {
-          "label": "Level 2"
+          "label": "等级 2"
         },
         "MAX_HEAL3": {
-          "label": "Max!"
+          "label": "满级！"
         }
       },
       "power": {
-        "label": "Max Power Level",
+        "label": "极巨攻击等级",
         "MAX_POWER1": {
-          "label": "Level 1"
+          "label": "等级 1"
         },
         "MAX_POWER2": {
-          "label": "Level 2"
+          "label": "等级 2"
         },
         "MAX_POWER3": {
-          "label": "Max!"
+          "label": "满级！"
         }
       }
     }
@@ -3447,61 +3471,61 @@
   "weatherConditions": {
     "NO_WEATHER": {
       "label": "極端",
-      "description": "No bonus to any Pokemon"
+      "description": "对任何宝可梦都没有加成"
     },
     "CLEAR": {
-      "label": "Sunny/Clear",
-      "description": "20% bonus to Grass, Ground and Fire attacks"
+      "label": "晴朗",
+      "description": "草、地面和火属性招式加成 20%"
     },
     "RAINY": {
-      "label": "Rainy",
-      "description": "20% bonus to Water, Electric and Bug attacks"
+      "label": "雨天",
+      "description": "水、电和虫属性招式加成 20%"
     },
     "PARTLY_CLOUDY": {
-      "label": "Partly Cloudy",
-      "description": "20% bonus to Normal and Rock attacks"
+      "label": "多云",
+      "description": "一般和岩石属性招式加成 20%"
     },
     "OVERCAST": {
-      "label": "Cloudy",
-      "description": "20% bonus to Fairy, Fighting and Poison attacks"
+      "label": "阴天",
+      "description": "妖精、格斗和毒属性招式加成 20%"
     },
     "WINDY": {
-      "label": "Windy",
-      "description": "20% bonus to Dragon, Flying and Psychic attacks"
+      "label": "强风",
+      "description": "龙、飞行和超能力属性招式加成 20%"
     },
     "SNOW": {
-      "label": "Snow",
-      "description": "20% bonus to Ice and Steel attacks"
+      "label": "下雪",
+      "description": "冰和钢属性招式加成 20%"
     },
     "FOG": {
-      "label": "Fog",
-      "description": "20% bonus to Dark and Ghost attacks"
+      "label": "起雾",
+      "description": "恶和幽灵属性招式加成 20%"
     }
   },
   "friendLevels": {
     "FRIENDSHIP_LEVEL_UNSET": {
       "label": "非朋友",
-      "description": "If you are not friends with anyone else in the raid, you get no bonus to attack."
+      "description": "如果你和团体战中的其他人都不是好友，攻击没有任何加成。"
     },
     "FRIENDSHIP_LEVEL_0": {
       "label": "新朋友",
-      "description": "If you are new friends with anyone else in the raid, you get no bonus to attack. You can only trade regular Pokemon both players already own."
+      "description": "如果你和团体战中的其他人只是新朋友，攻击没有任何加成。只能交换双方都已拥有的普通宝可梦。"
     },
     "FRIENDSHIP_LEVEL_1": {
       "label": "好朋友",
-      "description": "The maximum friend level you have with anyone at the raid. Good Friends get a 3% bonus to attack and can trade non-mythical Pokemon."
+      "description": "你在团体战中与任何人的最高好友等级。好朋友可获得 3% 攻击加成，并可交换非幻之宝可梦。"
     },
     "FRIENDSHIP_LEVEL_2": {
       "label": "給力好朋友",
-      "description": "The maximum friend level you have with anyone at the raid. Great Friends get a 5% bonus to attack, 1 extra bonus ball in raids. They can trade non-mythical Pokemon with a 20% stardust discount."
+      "description": "你在团体战中与任何人的最高好友等级。很好的朋友可获得 5% 攻击加成，团体战多 1 个奖励球。交换非幻之宝可梦享星星沙子 20% 折扣。"
     },
     "FRIENDSHIP_LEVEL_3": {
       "label": "麻吉好朋友",
-      "description": "The maximum friend level you have with anyone at the raid. Ultra Friends get a 7% bonus to attack, 2 extra bonus balls in raids. They can trade non-mythical Pokemon with a 92% stardust discount."
+      "description": "你在团体战中与任何人的最高好友等级。超级好朋友可获得 7% 攻击加成，团体战多 2 个奖励球。交换非幻之宝可梦享星星沙子 92% 折扣。"
     },
     "FRIENDSHIP_LEVEL_4": {
       "label": "正港好朋友",
-      "description": "The maximum friend level you have with anyone at the raid. Best Friends get a 10% bonus to attack and 4 extra bonus balls in raids. They can trade non-mythical Pokemon with a 96% stardust discount."
+      "description": "你在团体战中与任何人的最高好友等级。最好的朋友可获得 10% 攻击加成，团体战多 4 个奖励球。交换非幻之宝可梦享星星沙子 96% 折扣。"
     },
     "FRIENDSHIP_LEVEL_5": {
       "label": "永远的好朋友",
@@ -3511,252 +3535,262 @@
   "battlePartyTypes": {
     "COMBAT_LEAGUE_RAIDS_GYMS": {
       "description": "6隻寶可夢(不限CP)。",
-      "label": "Raids & Gyms"
+      "label": "团体战与道馆"
     },
     "COMBAT_LEAGUE_DEFAULT_GREAT": {
       "label": "超級聯盟",
-      "description": "3 Pokemon with a maximum CP of 1500."
+      "description": "3 只 CP 上限 1500 的宝可梦。"
     },
-    "label": "League",
+    "label": "联盟",
     "COMBAT_LEAGUE_DEFAULT_ULTRA": {
-      "label": "Ultra League",
-      "description": "3 Pokemon with a maximum CP of 2500."
+      "label": "高级联盟",
+      "description": "3 只 CP 上限 2500 的宝可梦。"
     },
     "COMBAT_LEAGUE_DEFAULT_MASTER": {
-      "label": "Master League",
-      "description": "3 Pokemon with no limits."
+      "label": "大师联盟",
+      "description": "3 只无任何限制的宝可梦。"
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_FLYING": {
-      "label": "Flying Cup",
-      "description": "3 Flying Pokemon with a maximum CP of 1500."
+      "label": "飞行杯",
+      "description": "3 只 CP 上限 1500 的飞行属性宝可梦。"
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_HALLOWEEN": {
-      "label": "Halloween Cup",
-      "description": "3 Pokemon of Poison, Bug, Ghost, Dark or Fairy types with a maximum CP of 1500."
+      "label": "万圣节杯",
+      "description": "3 只 CP 上限 1500 的毒、虫、幽灵、恶或妖精属性宝可梦。"
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_KANTO": {
-      "label": "Kanto Cup",
-      "description": "3 Pokemon from Gen 1 with a maximum CP of 1500."
+      "label": "关都杯",
+      "description": "3 只 CP 上限 1500 的第一世代宝可梦。"
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_HOLIDAY": {
-      "label": "Holiday Cup",
-      "description": "3 Pokemon of Normal, Grass, Electric, Ice, Flying, or Ghost types with a maximum CP of 1500."
+      "label": "节日杯",
+      "description": "3 只 CP 上限 1500 的一般、草、电、冰、飞行或幽灵属性宝可梦。"
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_REMIX": {
-      "label": "Great League - Remix",
-      "description": "10 most popular Great League Pokemon are banned with a maximum CP of 1500."
+      "label": "超级联盟 - 混战版",
+      "description": "禁用超级联盟最热门的 10 只宝可梦，CP 上限 1500。"
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_ELEMENT": {
-      "label": "Great League - Element",
-      "description": "A restricted cup with a maximum CP of 500."
+      "label": "超级联盟 - 元素",
+      "description": "CP 上限 500 的限定杯赛。"
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_BIDOOF": {
-      "label": "Great League - Bidoof",
-      "description": "Bidoof? Bidoof!"
+      "label": "超级联盟 - 大牙狸",
+      "description": "大牙狸？大牙狸！"
     },
     "COMBAT_LEAGUE_PREMIER_CUP": {
-      "label": "Premier Cup",
-      "description": "3 non-legendary, non-mythical Pokemon."
+      "label": "纪念杯",
+      "description": "3 只非传说、非幻之宝可梦。"
     },
     "COMBAT_LEAGUE_ULTRA_PREMIER_CUP": {
-      "label": "Ultra Premier Cup",
-      "description": "3 non-legendary, non-mythical Pokemon with a maximum CP of 2500."
+      "label": "高级纪念杯",
+      "description": "3 只 CP 上限 2500 的非传说、非幻之宝可梦。"
     },
     "COMBAT_LEAGUE_VS_SEEKER_MASTER_PREMIER_CLASSIC": {
-      "label": "Premier Cup Classic",
-      "description": "3 non-legendary, non-mythical Pokemon."
+      "label": "纪念杯经典版",
+      "description": "3 只非传说、非幻之宝可梦。"
     },
     "COMBAT_LEAGUE_VS_SEEKER_ULTRA_PREMIER_CLASSIC": {
-      "label": "Ultra Premier Cup Classic",
-      "description": "3 non-legendary, non-mythical Pokemon with a maximum CP of 2500."
+      "label": "高级纪念杯经典版",
+      "description": "3 只 CP 上限 2500 的非传说、非幻之宝可梦。"
     },
     "COMBAT_LEAGUE_SILPH_SUNRISE_CUP": {
-      "label": "Silph Arena Sunrise Cup",
-      "description": "The October Silph Arena Season 3 Cup tournament."
+      "label": "Silph Arena 日出杯",
+      "description": "Silph Arena 第 3 季十月杯赛。"
     },
     "COMBAT_LEAGUE_SILPH_MARSH_CUP": {
-      "label": "Silph Arena Marsh Cup",
-      "description": "The November Silph Arena Season 3 Cup tournament."
+      "label": "Silph Arena 沼泽杯",
+      "description": "Silph Arena 第 3 季十一月杯赛。"
     },
     "COMBAT_LEAGUE_SILPH_NIGHTFALL_CUP": {
-      "label": "Silph Arena Nightfall Cup",
-      "description": "The December Silph Arena Season 3 Cup tournament."
+      "label": "Silph Arena 黄昏杯",
+      "description": "Silph Arena 第 3 季十二月杯赛。"
     },
     "COMBAT_LEAGUE_SILPH_LABYRINTH_CUP": {
-      "label": "Silph Arena Labyrinth Cup",
-      "description": "The February Silph Arena Season 3 Cup tournament."
+      "label": "Silph Arena 迷宫杯",
+      "description": "Silph Arena 第 3 季二月杯赛。"
     }
   },
   "generations": {
-    "label": "Generations",
+    "label": "世代",
     "GEN_1": {
-      "label": "Gen 1"
+      "label": "第一世代"
     },
     "GEN_2": {
-      "label": "Gen 2"
+      "label": "第二世代"
     },
     "GEN_3": {
-      "label": "Gen 3"
+      "label": "第三世代"
     },
     "GEN_4": {
-      "label": "Gen 4"
+      "label": "第四世代"
     },
     "GEN_5": {
-      "label": "Gen 5"
+      "label": "第五世代"
     },
     "GEN_6": {
-      "label": "Gen 6"
+      "label": "第六世代"
     },
     "GEN_7": {
-      "label": "Gen 7"
+      "label": "第七世代"
     },
     "GEN_8": {
-      "label": "Gen 8"
+      "label": "第八世代"
     }
   },
   "sorts": {
-    "label": "Sort Order",
+    "label": "排序方式",
     "OVERALL": {
       "label": "$t(common:properties.overall)",
-      "description": "A weighted strength score"
+      "description": "加权强度评分"
     },
     "POWER": {
       "label": "$t(common:properties.power)",
-      "description": "The percent of opponents health removed within the time limit"
+      "description": "在时限内削减对手 HP 的百分比"
     },
     "WIN": {
       "label": "$t(common:properties.win)",
-      "description": "Chance of victory"
+      "description": "获胜几率"
     },
     "TIME": {
       "label": "$t(common:properties.time)",
-      "description": "Time to win assuming infinite number of Pokemon"
+      "description": "假设宝可梦数量无限时的获胜时间"
     },
     "POTIONS": {
       "label": "$t(common:properties.potions)",
-      "description": "1 point for each potion and 5 points for each revive"
+      "description": "每瓶伤药 1 分，每个复活药 5 分"
     },
     "TDO": {
       "label": "$t(common:properties.tdo)",
-      "description": "Damage done per Pokemon"
+      "description": "每只宝可梦造成的伤害"
     },
     "ESTIMATOR": {
       "label": "$t(common:properties.estimator)",
-      "description": "Approximate number of players required to win"
+      "description": "获胜大约需要的玩家人数"
     },
     "WEATHER": {
-      "label": "Weather",
-      "description": "Best in weather"
+      "label": "天气",
+      "description": "各天气下最佳"
     },
     "DODGE_SPECIALS": {
-      "label": "Dodge Specials",
-      "description": "Best when dodging"
+      "label": "闪避大招",
+      "description": "闪避时最佳"
     },
     "40+W+F": {
-      "label": "40 + Boosts",
-      "description": "Level 40, Weather, Best Friends"
+      "label": "40 + 加成",
+      "description": "40 级、天气、最好的朋友"
     }
   },
   "levels": {
-    "20": "Level 20",
-    "25": "Level 25",
-    "30": "Level 30",
-    "35": "Level 35",
-    "40": "Level 40",
-    "40+W+F": "40 + Boosts"
+    "20": "等级 20",
+    "25": "等级 25",
+    "30": "等级 30",
+    "35": "等级 35",
+    "40": "等级 40",
+    "40+W+F": "40 + 加成"
   },
   "aggregations": {
     "AVERAGE": {
-      "label": "Average",
-      "description": "Average the results of the Monte Carlo simulations together. Note: The combat log and detailed damage reports are based on the median"
+      "label": "平均",
+      "description": "对多次蒙特卡洛模拟结果取平均。注意：战斗记录和详细伤害报告以中位数为准"
     },
     "MEDIAN": {
-      "label": "Expected - 50%",
-      "description": "Order the results of the Monte Carlo simulations together by Overall Rating and return the 50th percentile."
+      "label": "预期 - 50%",
+      "description": "将蒙特卡洛模拟结果按综合评分排序，返回第 50 百分位。"
     },
     "PERCENTILE_99": {
-      "label": "Extremely lucky - 99%",
-      "description": "Order the results of the Monte Carlo simulations together by Overall Rating and return the 99th percentile."
+      "label": "超级幸运 - 99%",
+      "description": "将蒙特卡洛模拟结果按综合评分排序，返回第 99 百分位。"
     },
     "PERCENTILE_95": {
-      "label": "Very lucky - 95%",
-      "description": "Order the results of the Monte Carlo simulations together by Overall Rating and return the 95th percentile."
+      "label": "非常幸运 - 95%",
+      "description": "将蒙特卡洛模拟结果按综合评分排序，返回第 95 百分位。"
     },
     "PERCENTILE_75": {
-      "label": "Lucky - 75%",
-      "description": "Order the results of the Monte Carlo simulations together by Overall Rating and return the 75th percentile."
+      "label": "幸运 - 75%",
+      "description": "将蒙特卡洛模拟结果按综合评分排序，返回第 75 百分位。"
     },
     "PERCENTILE_25": {
-      "label": "Unlucky - 25%",
-      "description": "Order the results of the Monte Carlo simulations together by Overall Rating and return the 25th percentile."
+      "label": "不走运 - 25%",
+      "description": "将蒙特卡洛模拟结果按综合评分排序，返回第 25 百分位。"
     },
     "PERCENTILE_5": {
-      "label": "Very Unlucky - 5%",
-      "description": "Order the results of the Monte Carlo simulations together by Overall Rating and return the 5th percentile."
+      "label": "很不走运 - 5%",
+      "description": "将蒙特卡洛模拟结果按综合评分排序，返回第 5 百分位。"
     },
     "PERCENTILE_1": {
-      "label": "Extremely unlucky - 1%",
-      "description": "Order the results of the Monte Carlo simulations together by Overall Rating and return the 1st percentile."
+      "label": "极度不走运 - 1%",
+      "description": "将蒙特卡洛模拟结果按综合评分排序，返回第 1 百分位。"
     }
   },
   "autoBattlePartyTypes": {
-    "label": "Auto Raid Party",
+    "label": "自动对战队伍",
     "BATTLE_PARTY_POKEBOX": {
       "label": "Pokebox",
-      "description": "Use the best Pokemon from your Pokebox"
+      "description": "使用你 Pokebox 中最好的宝可梦"
     },
     "BATTLE_PARTY_LEVEL_20": {
-      "label": "Level 20",
-      "description": "Use the best level 20 Pokemon"
+      "label": "等级 20",
+      "description": "使用最佳的 20 级宝可梦"
     },
     "BATTLE_PARTY_LEVEL_25": {
-      "label": "Level 25",
-      "description": "Use the best level 25 Pokemon"
+      "label": "等级 25",
+      "description": "使用最佳的 25 级宝可梦"
     },
     "BATTLE_PARTY_LEVEL_30": {
-      "label": "Level 30",
-      "description": "Use the best level 30 Pokemon"
+      "label": "等级 30",
+      "description": "使用最佳的 30 级宝可梦"
     },
     "BATTLE_PARTY_LEVEL_35": {
-      "label": "Level 35",
-      "description": "Use the best level 35 Pokemon"
+      "label": "等级 35",
+      "description": "使用最佳的 35 级宝可梦"
     },
     "BATTLE_PARTY_LEVEL_40": {
-      "label": "Level 40",
-      "description": "Use the best level 40 Pokemon"
+      "label": "等级 40",
+      "description": "使用最佳的 40 级宝可梦"
     },
     "BATTLE_PARTY_LEVEL_45": {
-      "label": "Level 45",
-      "description": "Use the best level 45 Pokemon"
+      "label": "等级 45",
+      "description": "使用最佳的 45 级宝可梦"
     },
     "BATTLE_PARTY_LEVEL_50": {
-      "label": "Level 50",
-      "description": "Use the best level 50 Pokemon"
+      "label": "等级 50",
+      "description": "使用最佳的 50 级宝可梦"
     }
   },
   "privacy": {
     "PRIVATE": {
-      "label": "Private",
-      "description": "A raid that can only be joined by people who know the raid party id"
+      "label": "私密",
+      "description": "只有知道团体战队伍 ID 的人才能加入的团体战"
     },
     "FRIEND": {
-      "label": "Friend",
-      "description": "A raid for your friends to join. A push notification will be sent to your friends"
+      "label": "好友",
+      "description": "供好友加入的团体战。会向你的好友发送推送通知"
     },
     "GLOBAL": {
-      "label": "Global",
-      "description": "A raid for anyone to join"
+      "label": "公开",
+      "description": "任何人都可以加入的团体战"
     }
   },
-  "levelVsPokebox": "Level {{attackerLevel}} Attacker Vs. Pokebox {{userId}} Defenders",
+  "levelVsPokebox": "{{attackerLevel}} 级攻击方对 Pokebox {{userId}} 防守方",
   "resists": {
-    "title": "{{name}} Weaknesses in Pokemon Go",
-    "subtitle": "{{name}} is weak to {{types}} attacks",
-    "resistAlt": "{{name}} is {{resistType}} weak to {{resist}} attacks`}",
+    "title": "{{name}} 在 Pokémon GO 中的弱点",
+    "subtitle": "{{name}} 弱于{{types}}属性招式",
+    "resistAlt": "{{name}} 对{{resist}}属性招式的弱点倍率为 {{resistType}}`}",
     "types": {
       "1_600000": "1.6 ×",
       "2_560000": "2.56 ×",
       "4_096000": "4.096 ×"
+    }
+  },
+  "adventureEffects": {
+    "BEHEMOTH_BLADE": {
+      "label": "巨兽斩（苍响）",
+      "description": "团体战伤害 +10%，极巨对战 +5%。"
+    },
+    "BEHEMOTH_BASH": {
+      "label": "巨兽弹（藏玛然特）",
+      "description": "团体战防御 +10%，极巨对战 +5%。"
     }
   }
 }

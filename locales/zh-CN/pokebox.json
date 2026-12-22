@@ -7,13 +7,13 @@
     "zeroDescription": "如果您過去已經增添了寶可夢，您可能是使用了不同的帳號來登入。\n如果您使用相同的電子郵件地址，您的帳號會自動連結。",
     "email": "寫email給Pokebattler網站",
     "meta": {
-      "description": "Store your Pokemon Go Pokemon for custom raid results and more!"
+      "description": "保存你的 Pokémon GO 宝可梦，获得定制的团体战结果等功能！"
     },
-    "zeroHelp": "If they do not have the same email address, {{link}} with the userIds of the accounts you need to link",
-    "showMore": "Show More",
+    "zeroHelp": "如果它们的电子邮件地址不同，请{{link}}，并附上需要关联的账号的 userId",
+    "showMore": "显示更多",
     "filter": {
-      "label": "Filter pokemon",
-      "hint": "Enter comma separated Pokemon or Types"
+      "label": "筛选宝可梦",
+      "hint": "输入宝可梦或属性，用逗号分隔"
     }
   },
   "add": {
@@ -22,7 +22,7 @@
     "pokemon": "選擇寶可夢種類",
     "pokemonSelect": "選擇寶可夢種類",
     "meta": {
-      "description": "Add a Pokemon to your Pokebox"
+      "description": "将宝可梦添加到你的 Pokebox"
     }
   },
   "deleteAll": {
@@ -31,7 +31,7 @@
     "confirmation": "你卻定要全部刪掉，一隻不留?",
     "irreversible": "注意!刪掉之後無法復原喔!",
     "meta": {
-      "description": "Remove a Pokemon from your Pokebox."
+      "description": "从你的 Pokebox 移除宝可梦。"
     }
   },
   "import": {
@@ -41,29 +41,29 @@
       "header": "選擇你要增加到盒子裡的寶可夢",
       "selectAll": "全選"
     },
-    "button": "Bulk Import",
-    "title": "Pokebox Import",
+    "button": "批量导入",
+    "title": "Pokebox 导入",
     "meta": {
-      "description": "Add Pokemon to your Pokebox from 3rd party programs."
+      "description": "从第三方程序将宝可梦添加到你的 Pokebox。"
     },
-    "description": "Import Pokemon",
-    "parse": "Begin Import",
-    "reverseSort": "Reverse Sort",
+    "description": "导入宝可梦",
+    "parse": "开始导入",
+    "reverseSort": "反向排序",
     "urlUpload": {
-      "title": "Upload from URL",
-      "description": "Import Pokemon from a URL such as Dropbox",
+      "title": "从网址上传",
+      "description": "从 Dropbox 等网址导入宝可梦",
       "hintText": "https://www.dropbox.com/s/###############/scan_data.json?dl=0"
     },
     "fileUpload": {
-      "title": "Upload from File",
-      "description": "Import Pokemon from a file download such as csv"
+      "title": "从文件上传",
+      "description": "从下载的文件（如 csv）导入宝可梦"
     },
     "advanced": {
-      "title": "Advanced Settings",
-      "description": "Custom support for 3rd party apps"
+      "title": "高级设置",
+      "description": "对第三方应用的自定义支持"
     },
     "pasteUpload": {
-      "title": "Upload from Copy/Paste",
+      "title": "复制粘贴上传",
       "hintText": "$t(pokebox:import.hintText)",
       "description": "$t(pokebox:import.floatingLabel)"
     }
@@ -72,65 +72,65 @@
     "title": "寶可夢背包",
     "description": "{{name}}",
     "meta": {
-      "description": "Update your Pokemon in your Pokebox"
+      "description": "更新 Pokebox 中的宝可梦"
     }
   },
   "backPokebox": "回到寶可夢背包",
   "powerUp": "強化",
   "full": {
     "title": "寶可夢盒子滿了",
-    "subtitle": "Out of Space",
-    "explanation": "You have reached the maximum number of Pokemon for your Pokebox at your current membership level. This puts you in the top 5% of Pokebattler accounts and top 0.1% of Pokebattler users! Pokebattler depends on the support of heavy users like yourself to serve high quality simulations to everyone. You can increase your Pokemon storage by subscribing to a higher level plan."
+    "subtitle": "空间不足",
+    "explanation": "你已达到当前会员等级下 Pokebox 的宝可梦数量上限。这说明你属于前 5% 的 Pokebattler 账号、前 0.1% 的 Pokebattler 用户！Pokebattler 要靠像你这样的重度用户支持，才能为所有人提供高质量模拟。订阅更高等级的方案即可增加宝可梦存储空间。"
   },
   "meta": {
     "description": "存储您的Pokemon Go Pokemon，以获得自定义的突袭结果以及更多！"
   },
   "export": {
-    "button": "Bulk Export"
+    "button": "批量导出"
   },
   "pokeGenieImport": {
-    "button": "Poke Genie Import",
-    "title": "Poke Genie Dropbox Import",
+    "button": "从 Poke Genie 导入",
+    "title": "Poke Genie Dropbox 导入",
     "meta": {
-      "description": "Add Pokemon to your Pokebox from a Poke Genie Dropbox backup."
+      "description": "从 Poke Genie 的 Dropbox 备份将宝可梦添加到你的 Pokebox。"
     },
-    "description": "Import Pokemon from Poke Genie Dropbox backup",
+    "description": "从 Poke Genie 的 Dropbox 备份导入宝可梦",
     "hintText": "https://www.dropbox.com/s/###############/scan_data.json?dl=0",
-    "floatingLabel": "Paste dropbox shared link to scan_data.json",
-    "shinyStartLabel": "Shiny Pokemon Star (Poke Genie)",
+    "floatingLabel": "粘贴指向 scan_data.json 的 Dropbox 分享链接",
+    "shinyStartLabel": "异色宝可梦星标（Poke Genie）",
     "stars": {
-      "none": "No star for shiny Pokemon",
-      "yellow": "Yellow",
-      "blue": "Blue",
-      "green": "Green",
-      "orange": "Orange",
-      "purple": "Purple"
+      "none": "异色宝可梦不标星",
+      "yellow": "黄色",
+      "blue": "蓝色",
+      "green": "绿色",
+      "orange": "橙色",
+      "purple": "紫色"
     }
   },
-  "loading": "Loading your Pokemon",
-  "powerDown": "Power Down",
+  "loading": "正在加载你的宝可梦",
+  "powerDown": "降级",
   "upgrade": {
     "title": "$t(common:upgrade)",
-    "subtitle": "This feature requires a higher subscription level",
-    "explanation": "Pokebattler is kept alive by just 0.1% of site visitors like yourself. Upgrade your account to keep Pokebattler going and to get more out of Pokebattler! Exclusive features, enhanced analysis, a larger Pokebox and more await!"
+    "subtitle": "此功能需要更高的订阅等级",
+    "explanation": "Pokebattler 全靠像你这样仅占 0.1% 的访问者才得以维持。升级账号让 Pokebattler 继续运行，也能更充分地使用它！专属功能、增强分析、更大的 Pokebox 等你来体验！"
   },
-  "explanation": "Pokebattler Pokebox is an exciting new feature that lets you customize your Pokebattler experience based on the Pokemon you actually own! The Pokemon you add to your Pokebox can be used throughout the site. Be on the lookout for the box icon. A green icon means you are using the Pokebox, a black icon means you are not.",
+  "explanation": "Pokebattler Pokebox 是一项令人兴奋的新功能，让你根据实际拥有的宝可梦定制 Pokebattler 体验！添加到 Pokebox 的宝可梦可在全站使用。注意盒子图标：绿色表示正在使用 Pokebox，黑色表示未使用。",
   "delete": {
-    "title": "Delete",
+    "title": "删除",
     "meta": {
-      "description": "Delete a Pokemon from your Pokebox"
+      "description": "从你的 Pokebox 删除宝可梦"
     },
-    "blurb": "You can quickly delete multiple pokemon at a time here. You can quickly clear out more space in your pokebox. Just select each pokemon you want to delete. When you are done, scroll to the bottom to find the Delete button.",
-    "button": "Bulk Delete",
+    "blurb": "你可以在这里一次快速删除多只宝可梦，迅速腾出 Pokebox 空间。选中要删除的每只宝可梦，完成后滚动到底部找到删除按钮。",
+    "button": "批量删除",
     "bulk": {
-      "title": "Delete",
+      "title": "删除",
       "meta": {
-        "description": "Bulk Delete Pokemon from your Pokebox."
+        "description": "从你的 Pokebox 批量删除宝可梦。"
       },
-      "toolbarTitle": "Bulk Delete",
-      "confirmation": "This will delete {{num}} Pokemon from your Pokebox, are you sure?"
+      "toolbarTitle": "批量删除",
+      "confirmation": "这将从你的 Pokebox 删除 {{num}} 只宝可梦，确定吗？"
     },
-    "confirmation": "Are you sure you want to delete?",
-    "irreversible": "This cannot be undone!"
+    "confirmation": "确定要删除吗？",
+    "irreversible": "此操作无法撤销！"
   }
 }

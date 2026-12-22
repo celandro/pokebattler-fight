@@ -1,302 +1,307 @@
 {
   "news": {
-    "title": "Pokemon GO Battle League PvP News",
-    "description": "What's happening in Pokemon Go PvP right now. GO Battle League and Silph Cups are the most popular way to pvp. Pokebattler has analysis from top Pokemon Go PvP Trainers for competitive PvP. Learn from the best on how to beat your friends in head to head combat!",
+    "title": "Pokémon GO 对战联盟 PvP 新闻",
+    "description": "Pokémon GO PvP 的最新动态。GO 对战联盟和 Silph 杯是最热门的 PvP 玩法。Pokebattler 汇集顶尖 Pokémon GO PvP 训练家的分析，助你打好竞技 PvP。向高手学习如何在正面对决中击败好友！",
     "meta": {
       "description": "$t(pvp:news.description)",
       "image": "https://static.pokebattler.com/images/og_news_rankings.PNG"
     },
-    "join": "Calling all Pokemon GO Battle League PvP influencers and aspiring influencers: Get your voice heard by featuring your videos, articles, and infographics on Pokebattler.com.",
-    "joinCTA": "Contact us for details"
+    "join": "召集所有 Pokémon GO 对战联盟 PvP 达人和有志成为达人的你：在 Pokebattler.com 上展示你的视频、文章和信息图，让大家听到你的声音。",
+    "joinCTA": "联系我们了解详情"
   },
   "matrix": {
-    "title": "PvP Matrix Simulator",
-    "description": "See the results of your team of Pokemon battling an opposing team of Pokemon",
-    "loggedOut": "This feature is for logged in users only for performance reasons. It allows you to investigate every possible combination of results of two sets of pokemon. Create a free account in seconds to try this exciting new feature!",
-    "benefits": "Subscribers are able to run matrix simulations on a larger number of Pokemon and combinations of moves among other benefits.",
-    "zeroTypes": "Your subscription level does not allow for Matrix simulations by type. Upgrade today!",
+    "title": "PvP 矩阵模拟器",
+    "description": "查看你的宝可梦队伍对战对手队伍的结果",
+    "loggedOut": "出于性能原因，此功能仅限已登录用户。它让你研究两组宝可梦之间每一种组合的结果。几秒钟即可创建免费账号，体验这项令人兴奋的新功能！",
+    "benefits": "订阅者可以对更多宝可梦和招式组合运行矩阵模拟，还有其他福利。",
+    "zeroTypes": "你的订阅等级不支持按属性进行矩阵模拟。立即升级！",
     "meta": {
       "description": "$t(pvp:matrix.description)",
       "image": "https://static.pokebattler.com/images/og_pvp_matrix.PNG"
     },
-    "submit": "Calculate",
-    "swap": "Swap",
-    "copy": "Copy",
+    "submit": "计算",
+    "swap": "交换",
+    "copy": "复制",
     "results": {
-      "description": "The attackers that were chosen are shown on the left in order of {{sort}}. The matchups for each of the attackers then follow, with the best matchups first and the worst matchups last.  The numbers in the ovals are the {{sort}} for the matchup, with blue being favorable, red being unfavorable and white being an even matchup",
+      "description": "左侧按{{sort}}顺序显示所选的攻击方。随后是每个攻击方的对阵，最好的对阵在前，最差的在后。椭圆中的数字是该对阵的{{sort}}，蓝色表示有利，红色表示不利，白色表示势均力敌",
       "error": {
-        "title": "No Results Returned",
-        "description": "No pokemon matched your result. Only relavant Pokemon are covered by this tool. You likely need to change your League type or pick Pokemon closer to the maximum CP for this league."
+        "title": "没有返回结果",
+        "description": "没有符合结果的宝可梦。此工具只涵盖相关的宝可梦。你可能需要更换联盟类型，或选择 CP 更接近该联盟上限的宝可梦。"
       },
       "shared": {
-        "title": "Custom Matrix Result",
-        "subtitle": "Created on {{date}}",
-        "description": "This result was created by user #{{userId}}. You can check out different matchups by running your own free matrix simulations!",
-        "params": "Below were the parameters used to create this result. You can create your own result by logging in and running a matrix simulation"
+        "title": "自定义矩阵结果",
+        "subtitle": "创建于 {{date}}",
+        "description": "此结果由用户 #{{userId}} 创建。你可以运行自己的免费矩阵模拟来查看不同对阵！",
+        "params": "以下是生成此结果所用的参数。登录并运行矩阵模拟即可创建你自己的结果"
       },
       "share": {
-        "title": "Your Custom Matrix Result",
-        "subtitle": "Created on {{date}}",
-        "description": "This result was created by you. You can share this result with your friends who don't have Pokebattler accounts!",
-        "params": "Modify your simulation settings below to see other matchups"
+        "title": "你的自定义矩阵结果",
+        "subtitle": "创建于 {{date}}",
+        "description": "此结果由你创建。你可以分享给没有 Pokebattler 账号的好友！",
+        "params": "修改下面的模拟设置即可查看其他对阵"
       }
     },
     "params": {
-      "addPokemon": "Add Pokemon",
-      "showMoveTypes": "Show Move Types",
-      "showPokemonTypes": "Show Pokemon Types",
-      "chooseParty": "Choose Battle Party",
+      "addPokemon": "添加宝可梦",
+      "showMoveTypes": "显示招式属性",
+      "showPokemonTypes": "显示宝可梦属性",
+      "chooseParty": "选择对战队伍",
       "requiresSubscription": {
-        "title": "Maximum Matrix Size Reached",
-        "description": "Support Pokebattler for higher limits"
+        "title": "已达矩阵大小上限",
+        "description": "支持 Pokebattler 获得更高上限"
       },
       "attackerLeague": {
-        "title": "Choose Attackers",
-        "subtitle": "Matrix limits are based on your subscription",
+        "title": "选择攻击方",
+        "subtitle": "矩阵上限取决于你的订阅",
         "pokemonCategory": {
-          "title": "Choose Your Pokemon",
-          "subtitle": "{{numPokemon}}/{{maxPokemon}} Pokemon",
-          "description": "Touch a Pokemon to customize the moves or stats."
+          "title": "选择你的宝可梦",
+          "subtitle": "{{numPokemon}}/{{maxPokemon}} 只宝可梦",
+          "description": "点按宝可梦以自定义招式或数值。"
         },
         "pokemonType": {
-          "title": "Choose Your Types",
-          "subtitle": "{{numTypes}}/{{maxTypes}} Types",
-          "description": "Add all Pokemon of these types to your attackers."
+          "title": "选择你的属性",
+          "subtitle": "{{numTypes}}/{{maxTypes}} 种属性",
+          "description": "将这些属性的所有宝可梦加入你的攻击方。"
         }
       },
       "defenderLeague": {
-        "title": "Choose Defenders",
-        "subtitle": "Upgrade for larger matrix sims",
+        "title": "选择防守方",
+        "subtitle": "升级以运行更大的矩阵模拟",
         "pokemonCategory": {
-          "title": "Choose Their Pokemon",
-          "subtitle": "{{numPokemon}}/{{maxPokemon}} Pokemon",
-          "description": "Touch a Pokemon to customize the moves or stats."
+          "title": "选择对方的宝可梦",
+          "subtitle": "{{numPokemon}}/{{maxPokemon}} 只宝可梦",
+          "description": "点按宝可梦以自定义招式或数值。"
         },
         "pokemonType": {
-          "title": "Choose Their Types",
-          "subtitle": "{{numTypes}}/{{maxTypes}} Types",
-          "description": "Add all Pokemon of these types to your defenders."
+          "title": "选择对方的属性",
+          "subtitle": "{{numTypes}}/{{maxTypes}} 种属性",
+          "description": "将这些属性的所有宝可梦加入你的防守方。"
         }
       }
     }
   },
   "rankings": {
-    "title": "PvP Rankings",
-    "description": "Pokemon GO Battle League PvP Rankings of which Pokemon are the strongest.",
+    "title": "PvP 排行",
+    "description": "Pokémon GO 对战联盟 PvP 排行：哪些宝可梦最强。",
     "meta": {
-      "description": "Pokebattler's Pokemon GO Battle League PvP rankings finds the best PvP Pokemon in Pvp! Find out who is strongest in Great League, Master League, Ultra League and all the Silph Cups!",
+      "description": "Pokebattler 的 Pokémon GO 对战联盟 PvP 排行帮你找出 PvP 中最好的宝可梦！看看超级联盟、大师联盟、高级联盟和所有 Silph 杯中谁最强！",
       "image": "https://static.pokebattler.com/images/og_pvp_rankings.PNG"
     },
     "welcome": {
-      "title": "Pokemon GO Battle League PvP is upon us!",
-      "paragraph1": "Pokebattler supports both GO Battle League and Silph Arena Cups. Our Random Shield settings are a great way to quickly analyze which Pokemon have the advantage over others. But dive in to see all the different shield scenarios. ",
-      "paragraph2": "The Top 30 rankings give you an idea of what wins against the general field. The Counters rankings lets you know which Pokemon beat the Top 30 mons.  Finally, current meta and predicted meta matrix links allow you to see how the top 24 most popular Pokemon fair against a short list of meta Pokemon.  Pokemon GO Battle League PVP is very complex but these rankings should get you started!",
-      "closing": "We hope you are as excited as we are about what PvP brings to Pokemon Go. We hope these lists help guide you to building a strong team. Pokebattler will continue working on providing more refined lists and additional PvP features as time goes on.",
-      "link": "Older Silph Cup Rankings"
+      "title": "Pokémon GO 对战联盟 PvP 来了！",
+      "paragraph1": "Pokebattler 支持 GO 对战联盟和 Silph Arena 杯赛。随机护盾设置能快速分析哪些宝可梦更占优势，但也别忘了深入查看各种护盾情况。",
+      "paragraph2": "前 30 排行让你了解哪些宝可梦能胜过大多数对手；打手排行告诉你哪些宝可梦能击败前 30 名。最后，当前环境和预测环境的矩阵链接让你看到最热门的 24 只宝可梦对阵一小批环境宝可梦的表现。Pokémon GO 对战联盟 PvP 非常复杂，但这些排行应该能帮你入门！",
+      "closing": "希望你和我们一样期待 PvP 为 Pokémon GO 带来的一切，也希望这些榜单能帮你组建强力队伍。Pokebattler 会持续努力，提供更精细的榜单和更多 PvP 功能。",
+      "link": "较早的 Silph 杯排行"
     },
     "old": {
-      "title": "Old Silph Cups!",
-      "paragraph1": "Silph Leagues are in person Pokemon Go PvP tournaments with rules that rotate each season. They have different rules each month and the Pokemon that are the best changes quite a bit month to month!",
-      "paragraph2": "Below are the older Silph Leagues that Pokebattler still supports",
-      "closing": "Silph Leagues are a lot of fun! Hope these old Silph Cup rankings help you see what types of Pokemon can be the best given different rules",
-      "link": "Current Pokemon GO Pvp Rankings"
+      "title": "往届 Silph 杯！",
+      "paragraph1": "Silph 联盟是线下的 Pokémon GO PvP 赛事，规则每季轮换。每个月规则不同，最强宝可梦的名单月月变化很大！",
+      "paragraph2": "以下是 Pokebattler 仍支持的较早 Silph 联盟",
+      "closing": "Silph 联盟非常好玩！希望这些往届 Silph 杯排行能帮你了解在不同规则下哪类宝可梦最强",
+      "link": "当前的 Pokémon GO PvP 排行"
     },
     "buttons": {
-      "attacker": "Well Rounded",
-      "defender": "Counters",
-      "gotoRankings": "Go to Ranking",
+      "attacker": "全能型",
+      "defender": "打手",
+      "gotoRankings": "前往排行",
       "predicted": {
-        "label": "Predicted Meta",
-        "description": "Matrix Analysis of the Top Tier Pokemon "
+        "label": "预测环境",
+        "description": "顶级宝可梦的矩阵分析"
       },
       "current": {
-        "label": "Current Meta",
-        "description": "Matrix Analysis of the Top Tier Pokemon "
+        "label": "当前环境",
+        "description": "顶级宝可梦的矩阵分析"
       },
       "defenders": {
-        "label": "Top 30",
-        "description": "Toughest Pokemon To Beat Overall"
+        "label": "前 30",
+        "description": "综合最难击败的宝可梦"
       },
       "attackers": {
-        "label": "Counters",
-        "description": "Best Counters to the Top 30"
+        "label": "打手",
+        "description": "前 30 名的最佳打手"
       },
       "pokedex": {
-        "label": "Pokedex",
-        "description": "Matchups and Counters to every Pokemon"
+        "label": "图鉴",
+        "description": "每只宝可梦的对阵与打手"
       }
     },
     "featured": {
       "title": {
-        "attacker": "Avg Combat Stats Vs. Top 30 Well Rounded Pokemon",
-        "defender": "Avg Combat Stats Vs. All Possible Pokemon"
+        "attacker": "对前 30 只全能型宝可梦的平均战斗数据",
+        "defender": "对所有可能宝可梦的平均战斗数据"
       },
-      "deepLink": "See more details for {{pokemon}}"
+      "deepLink": "查看 {{pokemon}} 的更多详情"
     },
     "list": {
-      "title": "PvP {{league}} Rankings - {{typeSelection}}",
-      "titleBar": "PvP {{league}} Rankings",
-      "subtitle": "Top 30 {{typeSelection}}",
+      "title": "PvP {{league}}排行 - {{typeSelection}}",
+      "titleBar": "PvP {{league}}排行",
+      "subtitle": "前 30 {{typeSelection}}",
       "meta": {
-        "description": "See The Pokemon GO {{typeSelection}} For {{league}} PvP With Pokebattler's Custom Simulation Based PvP Rankings!",
+        "description": "用 Pokebattler 基于自定义模拟的 PvP 排行，查看 Pokémon GO {{league}} PvP 的{{typeSelection}}！",
         "image": "https://static.pokebattler.com/images/og_pvp_rankings.png"
       },
       "descriptions": {
-        "title": "About these Rankings",
-        "text": "This PvP {{type}} ranking is based off simulating combat with {{league}} Pokemon. The ranking simulation was run with the {{strategies.attack}} attack strategy. $t(common:simulation, {'count': {{numSims}}}) performed with {{details}}.",
-        "help1": "You can click on any of the Pokemon below to see the results for different movesets or click the grouping icon second from the right in the top right to see them ungrouped. Sort order can be changed by clicking the top right sort icon and selecting the type of sort you prefer.",
-        "helpAlert": "Don't have all these moves? Change the Move Meta above to see non-dual and non-tm rankings!",
-        "attackers": "counters",
-        "defenders": "well rounded",
+        "title": "关于这些排行",
+        "text": "这份 PvP {{type}}排行基于使用{{league}}宝可梦的模拟战斗。排名模拟采用{{strategies.attack}}攻击策略。在{{details}}的基础上$t(common:simulation, {'count': {{numSims}}})。",
+        "help1": "点击下面任意宝可梦可查看不同招式组合的结果，或点击右上角右数第二个分组图标取消分组显示。点击右上角排序图标并选择想要的排序方式即可更改排序。",
+        "helpAlert": "没有这些招式？在上面更改招式组合范围，即可查看非双大招和无需招式学习器的排行！",
+        "attackers": "打手",
+        "defenders": "全能型",
         "details": {
-          "attackers": "every currently available Pokemon with every possible moveset simulated against the top 30 well rounded Pokemon with every possible moveset. The best 30 counters with their best moveset based on {{sort}} with all Pokemon who each {{shieldStrategy}} were kept and are displayed here.",
-          "defenders": "each possible moveset simulated against Pokemon with every possible moveset. The results of all possible combats were averaged and the best 30 well rounded Pokemon with their best moveset based on {{sort}} with all Pokemon who each {{shieldStrategy}} were kept and are displayed here."
+          "attackers": "将每只当前可获得的宝可梦（包含所有可能的招式组合）与前 30 只全能型宝可梦（包含所有可能的招式组合）进行模拟。按{{sort}}保留并在此显示最佳 30 个打手及其最佳招式组合，所有宝可梦均{{shieldStrategy}}",
+          "defenders": "将每种可能的招式组合与宝可梦的所有招式组合进行模拟。对所有战斗结果取平均，按{{sort}}保留并在此显示最佳 30 只全能型宝可梦及其最佳招式组合，所有宝可梦均{{shieldStrategy}}"
         }
       },
-      "loading": "Generating {{type}} ranking results. Many millions of simulations were required to perform this analysis but the results will be soon. Please do not reload your browser.",
+      "loading": "正在生成{{type}}排行结果。本分析需要数百万次模拟，结果很快就好。请不要刷新浏览器。",
       "typeSelection": {
-        "label": "Ranking Type",
-        "attacker": "Counters",
-        "defender": "Well Rounded",
+        "label": "排行类型",
+        "attacker": "打手",
+        "defender": "全能型",
         "attackers": "$t(pvp:rankings.list.typeSelection.attacker)",
         "defenders": "$t(pvp:rankings.list.typeSelection.defender)"
       },
       "settings": {
-        "level": "Pokemon Levels"
+        "level": "宝可梦等级"
       }
     }
   },
   "pokedex": {
-    "title": "{{league}} Pokedex",
+    "title": "{{league}}图鉴",
     "meta": {
-      "description": "Pokemon GO Battle League {{league}} Pokedex is a customizable guide to what Pokemon counter {{defender}} and what Pokemon {{defender}} has the best attack matchups against in PVP.",
+      "description": "Pokémon GO 对战联盟{{league}}图鉴是一份可自定义的指南，告诉你在 PvP 中哪些宝可梦克制 {{defender}}，以及 {{defender}} 对哪些宝可梦的进攻对阵最有利。",
       "image": "https://static.pokebattler.com/images/og_pvp_pokedex.jpg"
     },
-    "intro": "Welcome to the Pokebattler Pokemon Go Battle League PvP Pokedex for {{defender}}. You can find {{defender}}'s best PvP movesets as well as their matchups against the most common defenders in {{league}}. You can also find the best counters to {{defender}} as well as the moves that help defend best against those counters. Feel free to change the options below to see the effect of different combat situations or to change the ordering to your liking. As always, the results on this page are generated by the Pokebattler Pokemon Go PvP Simulator. You can drill down to any individual simulation by simply clicking on the image of the pokemon opponent",
-    "loading": "Generating detailed PvP analysis for {{defender}}. More than a million simulations are required to generate this page. It won't take long though.",
-    "invalid": "{{defender}} is not considered part of {{league}} by Pokebattler. Either its CP is too low to be useful or it is not possible to obtain one that has a low enough CP to qualify or it is in the ban list. The results below are for entertainment value only.",
+    "intro": "欢迎查看 {{defender}} 的 Pokebattler Pokémon GO 对战联盟 PvP 图鉴。这里可以找到 {{defender}} 最佳的 PvP 招式组合，以及它对{{league}}中最常见防守方的对阵。还能找到对付 {{defender}} 的最佳打手，以及抵挡这些打手最有效的招式。随意调整下面的选项，看看不同战斗情况的影响，或按你喜欢的方式排序。和往常一样，本页结果由 Pokebattler 的 Pokémon GO PvP 模拟器生成。点击对手宝可梦的图片即可深入查看任意一场模拟",
+    "loading": "正在为 {{defender}} 生成详细 PvP 分析。生成此页面需要超过一百万次模拟，不过不会花太久。",
+    "invalid": "Pokebattler 不把 {{defender}} 视为{{league}}的一员：要么它的 CP 太低派不上用场，要么无法获得 CP 低到符合资格的个体，要么它在禁用名单中。以下结果仅供娱乐。",
     "about": {
-      "title": "About this Pokemon GO Battle League PvP {{league}} Analysis",
-      "text1": "This analysis for {{pokemon}} is based off simulating {{league}} PvP combat. The ranking simulation was run using {{shieldStrategy}} based on the Monte Carlo simulation type. Every possible Pokemon with every possible moveset was considered to find the best counters to beat {{defender}}. Up to 10 simulations were performed against each of the best movesets for those counters/matchups for a total of {{simulationCount}} simulations. The best 30 counters as well as the results of the matchups against the {{league}} well rounded defenders is shown here based on {{sort}} are displayed here.",
-      "text2": "You can click on any of the attackers to see the results of additional movesets. Sort order can be changed by clicking the sort icon in the top right of each result and selecting the type of sort you prefer",
+      "title": "关于本 Pokémon GO 对战联盟 PvP {{league}}分析",
+      "text1": "对 {{pokemon}} 的这份分析基于{{league}} PvP 战斗模拟。排名模拟采用{{shieldStrategy}}，以蒙特卡洛模拟类型为基础。考虑了所有可能的宝可梦和招式组合，以找出击败 {{defender}} 的最佳打手。针对这些打手/对阵的每个最佳招式组合进行了最多 10 次模拟，共 {{simulationCount}} 次模拟。这里按{{sort}}显示最佳 30 个打手，以及对阵{{league}}全能型防守方的结果。",
+      "text2": "点击任意攻击方即可查看其他招式组合的结果。点击每个结果右上角的排序图标并选择想要的排序方式，即可更改排序",
       "text3": {
-        "text": "TBD Additional information can be found in the {{link}}",
-        "link": "help section"
+        "text": "待定：更多信息请参阅{{link}}",
+        "link": "帮助页面"
       }
     },
     "bestAttack": {
-      "title": "Best General Movesets",
+      "title": "最佳通用招式组合",
       "subtitle": "By {{sort}}",
-      "rankingTitle": "Avg Combat Stats Vs. Well Rounded Defenders"
+      "rankingTitle": "对全能型防守方的平均战斗数据"
     },
     "bestDefense": {
-      "title": "Best Defensive Movesets",
+      "title": "最佳防守招式组合",
       "subtitle": "By {{sort}}",
-      "rankingTitle": "Avg Combat Stats of Top 6 Counters Vs {{defender}} "
+      "rankingTitle": "前 6 名打手对阵 {{defender}} 的平均战斗数据"
     },
     "attackMatchups": {
-      "title": "General Matchups",
+      "title": "通用对阵",
       "subtitle": "By {{sort}}",
-      "text": "Below you can find the matchups for {{defender}} versus the most well rounded {{league}} opponents. This ranking show the best matchups in terms of {{sort}} first."
+      "text": "下面是 {{defender}} 对阵{{league}}中最全能对手的对阵。本排行按{{sort}}将最好的对阵排在最前。"
     },
     "bestCounters": {
-      "title": "{{defender}} Counters",
+      "title": "{{defender}} 打手",
       "subtitle": "By {{sort}}",
-      "text": "The best counters for {{defender}} in {{league}} are below. You will find the best counters in terms of {{sort}} at the top of this list. These Pokemon might not be great in general but they are the best for defeating {{defender}} "
+      "text": "以下是{{league}}中对付 {{defender}} 的最佳打手。按{{sort}}衡量最好的打手排在列表顶部。这些宝可梦在一般情况下未必出色，但它们最适合击败 {{defender}}"
     }
   },
   "rankingTypes": {
-    "label": "Ranking Type",
+    "label": "排行类型",
     "attackers": {
-      "label": "Counters",
-      "description": "The best counters against the top 30 well rounded Pokemon"
+      "label": "打手",
+      "description": "对付前 30 只全能型宝可梦的最佳打手"
     },
     "defenders": {
-      "label": "Well Rounded",
-      "description": "The top 30 well rounded Pokemon against every possible opponent and moveset"
+      "label": "全能型",
+      "description": "面对所有可能的对手和招式组合时排名前 30 的全能型宝可梦"
     }
   },
   "articles": {
-    "title": "Latest PvP News!",
-    "subtitle": "Articles and Videos From Top PvP Players"
+    "title": "最新 PvP 消息！",
+    "subtitle": "顶尖 PvP 玩家的文章与视频"
   },
   "navigation": {
     "leagues": {
       "COMBAT_LEAGUE_DEFAULT_GREAT": {
-        "title": "Great League",
-        "intro": "Pokemon GO Battle League begins each season with Great League. It is mostly free of legendaries and has a wide array of possible Pokemon. It is dominated by low attack defensive Pokemon like Galarian Stunfisk and Azumarill."
+        "title": "超级联盟",
+        "intro": "Pokémon GO 对战联盟每个赛季从超级联盟开始。这里几乎没有传说宝可梦，可选的宝可梦种类很多。主宰者是低攻高防的宝可梦，如伽勒尔泥巴鱼和玛力露丽。"
       },
       "COMBAT_LEAGUE_DEFAULT_ULTRA": {
-        "title": "Ultra League",
-        "intro": "Pokemon GO Battle League continues with Ultra League second in each season. Ultra league is a Pokemon Go PvP format that favors defensive heavy hitters such as Giratina and Cresselia. Most competitive Pokemon are expensive to power up but there are some lower stardust options."
+        "title": "高级联盟",
+        "intro": "Pokémon GO 对战联盟每个赛季第二个阶段是高级联盟。高级联盟这一 Pokémon GO PvP 赛制偏好防守型重炮手，如骑拉帝纳和克雷色利亚。大多数有竞争力的宝可梦强化成本很高，但也有一些省星星沙子的选择。"
       },
       "COMBAT_LEAGUE_DEFAULT_MASTER": {
-        "title": "Master League",
-        "intro": "Pokemon GO Battle League will then have Master League third in each season. Master League is a Pokemon Go PvP format without any limits and is dominated by level 40 defensive Legendaries and dragon types with dual charge moves. This is a very expensive league to be competitive in and is not recommended for beginners."
+        "title": "大师联盟",
+        "intro": "Pokémon GO 对战联盟每个赛季第三个阶段是大师联盟。大师联盟是没有任何限制的 Pokémon GO PvP 赛制，由 40 级、拥有双大招的防守型传说宝可梦和龙属性宝可梦主宰。想在这个联盟里有竞争力花费非常大，不建议新手参加。"
       },
       "COMBAT_LEAGUE_PREMIER_CUP": {
-        "title": "Premier Cup",
-        "intro": "Pokemon GO Battle League has added Premier Cup to run at the same time as Master League. Premier Cup is like Master League but does not allow Mythical or Legendary Pokemon. It  is dominated by level 40 pseudo-legendaries with dual charge moves. This is a slightly more affordable league than Master league but is also not recommended for beginners."
+        "title": "纪念杯",
+        "intro": "Pokémon GO 对战联盟新增了纪念杯，与大师联盟同时进行。纪念杯类似大师联盟，但不允许幻之和传说宝可梦。由 40 级、拥有双大招的准传说宝可梦主宰。这个联盟比大师联盟稍微省一些，但同样不建议新手参加。"
       },
       "COMBAT_LEAGUE_ULTRA_PREMIER_CUP": {
-        "title": "Ultra Premier Cup",
-        "intro": "Pokemon GO Battle League has added an Ultra League version of Premier Cup to run at the same time as Ultra League. Ultra Premier Cup is like Ultra League but does not allow Mythical or Legendary Pokemon.  It is dominated by community day Pokemon with powerful legacy moves that are not available without elite TMs."
+        "title": "高级纪念杯",
+        "intro": "Pokémon GO 对战联盟新增了高级联盟版纪念杯，与高级联盟同时进行。高级纪念杯类似高级联盟，但不允许幻之和传说宝可梦。由社区日宝可梦主宰，它们拥有没有厉害招式学习器就无法获得的强力传承招式。"
       },
       "COMBAT_LEAGUE_VS_SEEKER_MASTER_PREMIER_CLASSIC": {
-        "title": "Premier Cup Classic",
-        "intro": "Pokemon GO Battle League has added Premier Cup to run at the same time as Master League. Premier Cup is like Master League but does not allow Mythical or Legendary Pokemon. It  is dominated by level 40 pseudo-legendaries with dual charge moves. This is a slightly more affordable league than Master league but is also not recommended for beginners."
+        "title": "纪念杯经典版",
+        "intro": "Pokémon GO 对战联盟新增了纪念杯，与大师联盟同时进行。纪念杯类似大师联盟，但不允许幻之和传说宝可梦。由 40 级、拥有双大招的准传说宝可梦主宰。这个联盟比大师联盟稍微省一些，但同样不建议新手参加。"
       },
       "COMBAT_LEAGUE_VS_SEEKER_ULTRA_PREMIER_CLASSIC": {
-        "title": "Ultra Premier Cup Classic",
-        "intro": "Pokemon GO Battle League has added an Ultra League version of Premier Cup to run at the same time as Ultra League. Ultra Premier Cup is like Ultra League but does not allow Mythical or Legendary Pokemon.  It is dominated by community day Pokemon with powerful legacy moves that are not available without elite TMs."
+        "title": "高级纪念杯经典版",
+        "intro": "Pokémon GO 对战联盟新增了高级联盟版纪念杯，与高级联盟同时进行。高级纪念杯类似高级联盟，但不允许幻之和传说宝可梦。由社区日宝可梦主宰，它们拥有没有厉害招式学习器就无法获得的强力传承招式。"
       },
       "COMBAT_LEAGUE_VS_SEEKER_GREAT_REMIX": {
-        "title": "Great League Remix",
-        "intro": "A special form of Great League with the 10 most popular Pokemon for Pokemon GO Battle League have been banned"
+        "title": "超级联盟混战版",
+        "intro": "超级联盟的特别版本，禁用了 Pokémon GO 对战联盟中最热门的 10 只宝可梦"
       },
       "COMBAT_LEAGUE_VS_SEEKER_GREAT_ELEMENT": {
-        "title": "Great League Element",
-        "intro": "A restricted cup with a maximum cp of 500."
+        "title": "超级联盟元素杯",
+        "intro": "CP 上限 500 的限定杯赛。"
       },
       "COMBAT_LEAGUE_VS_SEEKER_GREAT_BIDOOF": {
-        "title": "Great League Bidoof",
-        "intro": "Bidoof? Bidoof!"
+        "title": "超级联盟大牙狸杯",
+        "intro": "大牙狸？大牙狸！"
       },
       "COMBAT_LEAGUE_SILPH_SUNRISE_CUP": {
         "title": "{{title}}",
-        "intro": "The Silph Arena Season 3 cup for October featuring Pokemon that are Flying, Grass, Fire, Ground or Normal types that are not Rock types, or Megas. The Silph Arena is a monthly set of community tournaments that has different rules each month.  For more information, visit https://silph.gg/."
+        "intro": "The Silph Arena 第 3 季十月杯赛，参赛宝可梦须为飞行、草、火、地面或一般属性，且不含岩石属性和超级宝可梦。The Silph Arena 是每月举办的社区赛事，每月规则不同。详情请访问 https://silph.gg/."
       },
       "COMBAT_LEAGUE_SILPH_MARSH_CUP": {
         "title": "{{title}}",
-        "intro": "The Silph Arena Season 3 cup for November featuring Pokemon that are Poison, Ghost, Bug, Grass or Water types except for Tropius, Abomasnow and Megas. The Silph Arena is a monthly set of community tournaments that has different rules each month.  For more information, visit https://silph.gg/."
+        "intro": "The Silph Arena 第 3 季十一月杯赛，参赛宝可梦须为毒、幽灵、虫、草或水属性，热带龙、暴雪王和超级宝可梦除外。The Silph Arena 是每月举办的社区赛事，每月规则不同。详情请访问 https://silph.gg/."
       },
       "COMBAT_LEAGUE_SILPH_LABYRINTH_CUP": {
         "title": "{{title}}",
-        "intro": "The Silph Arena Season 3 cup for February requiring all Pokemon be of different types, and banning the strongest Pokemon. The Silph Arena is a monthly set of community tournaments that has different rules each month.  For more information, visit https://silph.gg/."
+        "intro": "The Silph Arena 第 3 季二月杯赛，要求所有宝可梦属性互不相同，并禁用最强的宝可梦。The Silph Arena 是每月举办的社区赛事，每月规则不同。详情请访问 https://silph.gg/."
       },
       "COMBAT_LEAGUE_VS_SEEKER_GREAT_HALLOWEEN": {
-        "title": "Halloween Cup",
-        "intro": "The Great League Halloween Cup is the first official typed cup from Niantic. Only Pokemon that are Poison, Bug, Ghost, Dark or Fairy type are allowed. It will be held from October 26th to November 3rd from 6pm til midnight."
+        "title": "万圣节杯",
+        "intro": "超级联盟万圣节杯是 Niantic 首个官方属性限定杯赛。只允许毒、虫、幽灵、恶或妖精属性的宝可梦。举办时间为 10 月 26 日至 11 月 3 日的下午 6 点至午夜。"
       },
       "COMBAT_LEAGUE_VS_SEEKER_GREAT_FLYING": {
-        "title": "Flying Cup",
-        "intro": "The Great League Flying Cup is the second official typed cup from Niantic. Only Pokemon that can fly are allowed It will be held on November 5th from 6pm til midnight."
+        "title": "飞行杯",
+        "intro": "超级联盟飞行杯是 Niantic 第二个官方属性限定杯赛。只允许会飞的宝可梦。将于 11 月 5 日下午 6 点至午夜举行。"
       },
       "COMBAT_LEAGUE_VS_SEEKER_GREAT_KANTO": {
-        "title": "Kanto Cup",
-        "intro": "The Great League Kanto Cup is an official typed cup from Niantic from November 16 to November 23. Only Kanto region Pokemon with pokedex numbers between 1 and 151 are eligible."
+        "title": "关都杯",
+        "intro": "超级联盟关都杯是 Niantic 官方限定杯赛，时间为 11 月 16 日至 11 月 23 日。只有图鉴编号 1 到 151 的关都地区宝可梦可以参加。"
       },
       "COMBAT_LEAGUE_VS_SEEKER_GREAT_HOLIDAY": {
-        "title": "Holiday Cup",
-        "intro": "The Great League Holiday Cup is an official typed cup from Niantic from December 28 to January 4. Only Pokemon that are Normal, Grass, Electric, Ice, Flying, and Ghost types are eligible."
+        "title": "节日杯",
+        "intro": "超级联盟节日杯是 Niantic 官方属性限定杯赛，时间为 12 月 28 日至 1 月 4 日。只有一般、草、电、冰、飞行和幽灵属性的宝可梦可以参加。"
       }
     },
     "pokemonCondition": {
-      "WITH_POKEMON_CP_LIMIT": "Max CP",
-      "WITH_POKEMON_TYPE": "Pokemon Types",
-      "WITH_POKEMON_CATEGORY": "Category",
-      "WITH_POKEDEX_GENERATION": "Generations",
-      "NONE": "No Limits"
+      "WITH_POKEMON_CP_LIMIT": "CP 上限",
+      "WITH_POKEMON_TYPE": "宝可梦属性",
+      "WITH_POKEMON_CATEGORY": "类别",
+      "WITH_POKEDEX_GENERATION": "世代",
+      "NONE": "无限制"
     }
+  },
+  "maintenance": {
+    "title": "GoFest 期间 PvP 维护中",
+    "body": "GoFest 期间我们将服务器集中用于团体战，因此 PvP 排行和对战模拟器暂时无法使用。在此期间，查看 PvP 排行推荐使用 pvpoke.com。",
+    "cta": "前往 pvpoke.com"
   }
 }

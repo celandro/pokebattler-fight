@@ -1,51 +1,51 @@
 {
   "title": "Pokebox",
-  "addPokemon": "Add Pokemon",
+  "addPokemon": "添加宝可梦",
   "errors": {
-    "failed": "Couldn't load Pokebox"
+    "failed": "无法加载 Pokebox"
   },
   "add": {
-    "title": "New Pokemon",
-    "failed": "Could not add this pokemon",
-    "full": "Your pokebox is full. Subscribe for more server storage",
-    "autocomplete": "Enter Pokemon Name Or Type"
+    "title": "新宝可梦",
+    "failed": "无法添加这只宝可梦",
+    "full": "你的 Pokebox 已满。订阅可获得更多服务器存储空间",
+    "autocomplete": "输入宝可梦名称或属性"
   },
   "edit": {
-    "title": "Edit Pokemon",
-    "full": "Your pokebox is overflowing. Resubscribe or delete excess Pokemon",
-    "failed": "Sadly editing this pokemon failed"
+    "title": "编辑宝可梦",
+    "full": "你的 Pokebox 超出容量了。请重新订阅或删除多余的宝可梦",
+    "failed": "很遗憾，编辑这只宝可梦失败"
   },
   "delete": {
-    "title": "Delete Pokemon",
-    "failed": "Sadly deleting this pokemon failed"
+    "title": "删除宝可梦",
+    "failed": "很遗憾，删除这只宝可梦失败"
   },
   "bulkImport": {
-    "title": "Bulk Import Pokemon",
-    "failed": "Sadly bulk importing pokemon failed",
-    "selectAll": "Select All",
-    "clearSelection": "Clear Selection",
-    "importNPokemon": "Import {{count}}/{{total}}",
-    "beginImport": "Begin Import",
-    "paste": "Paste",
+    "title": "批量导入宝可梦",
+    "failed": "很遗憾，批量导入宝可梦失败",
+    "selectAll": "全选",
+    "clearSelection": "清除选择",
+    "importNPokemon": "导入 {{count}}/{{total}}",
+    "beginImport": "开始导入",
+    "paste": "粘贴",
     "errors": {
-      "parse": "Pasted data was not a supported format. Please make sure to include a header row.",
-      "pokemonId": "$t(common:pokemon) is not valid.",
-      "quickMove": "$t(pokeform.quickMove.label) is not valid.",
-      "cinematicMove": "$t(pokeform.cinematicMove.label) is not valid.",
-      "cinematicMove2": "$t(pokeform.cinematicMove2.label) is not valid.",
-      "level": "$t(pokeform.level.label) is not  is not a number between 1 and 41",
-      "individualAttack": "$t(pokeform.individualAttack.label) is not a number between 0 and 15.",
-      "individualDefense": "$t(pokeform.individualDefense.label) is not a number between 0 and 15",
-      "individualStamina": "$t(pokeform.individualStamina.label) is not a number between 0 and 15",
-      "cp": "$t(pokeform.cp.label) is not a number"
+      "parse": "粘贴的数据格式不受支持。请确保包含标题行。",
+      "pokemonId": "$t(common:pokemon)无效。",
+      "quickMove": "$t(pokeform.quickMove.label)无效。",
+      "cinematicMove": "$t(pokeform.cinematicMove.label)无效。",
+      "cinematicMove2": "$t(pokeform.cinematicMove2.label)无效。",
+      "level": "$t(pokeform.level.label)不是 1 到 41 之间的数字",
+      "individualAttack": "$t(pokeform.individualAttack.label)不是 0 到 15 之间的数字。",
+      "individualDefense": "$t(pokeform.individualDefense.label)不是 0 到 15 之间的数字",
+      "individualStamina": "$t(pokeform.individualStamina.label)不是 0 到 15 之间的数字",
+      "cp": "$t(pokeform.cp.label)不是数字"
     }
   },
   "bulkDelete": {
-    "title": "Bulk Delete Pokemon",
-    "failed": "Sadly bulk deleting pokemon failed",
-    "selectAll": "Select All",
-    "clearSelection": "Clear Selection",
-    "deleteNPokemon": "Delete {{count}} pokemon"
+    "title": "批量删除宝可梦",
+    "failed": "很遗憾，批量删除宝可梦失败",
+    "selectAll": "全选",
+    "clearSelection": "清除选择",
+    "deleteNPokemon": "删除 {{count}} 只宝可梦"
   },
   "pokeform": {
     "cp": {
@@ -53,35 +53,35 @@
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "nickname": {
-      "label": "Nickname",
+      "label": "昵称",
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "quickMove": {
-      "label": "Quick Move",
+      "label": "小招",
       "placeholder": "$t(common:placeholders.dropdown.required)"
     },
     "cinematicMove": {
-      "label": "Charge Move",
+      "label": "大招",
       "placeholder": "$t(common:placeholders.dropdown.required)"
     },
     "cinematicMove2": {
-      "label": "Second Charge Move",
+      "label": "第二大招",
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "individualAttack": {
-      "label": "Attack",
+      "label": "攻击",
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "individualDefense": {
-      "label": "Defense",
+      "label": "防御",
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "individualStamina": {
-      "label": "Stamina",
+      "label": "体力",
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "level": {
-      "label": "Level",
+      "label": "等级",
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "submit": {
@@ -91,17 +91,36 @@
       "label": "$t(common:save)"
     },
     "megaLevel": {
-      "placeholder": "$t(common:placeholders.dropdown.optional)"
+      "placeholder": "$t(common:placeholders.dropdown.optional)",
+      "label": "超级等级"
+    },
+    "megaFormLevel": {
+      "label": "{{form}} 等级"
     }
   },
   "poketile": {
     "cp": "$t(cp)",
-    "temporary": "Saving to server"
+    "temporary": "正在保存到服务器"
   },
   "noPokemon": {
-    "title": "No Pokemon Found",
-    "clearFilter": "Clear Search Filter",
-    "description": "Pokebattler Raid Party requires you to add your best Pokemon in order to find the best counters! The more you add, the more accurate the raid party suggestions will be!",
-    "addPokemon": "The fastest way to add Pokemon is by clicking the plus button on the boss counters page. You can also add Pokemon one by one or by using the bulk import functionality."
+    "title": "没有找到宝可梦",
+    "clearFilter": "清除搜索筛选",
+    "description": "Pokebattler Raid Party 需要你添加最好的宝可梦，才能找出最佳打手！添加得越多，团体战队伍建议就越准确！",
+    "addPokemon": "添加宝可梦最快的方法是点击头目打手页面上的加号按钮。你也可以逐只添加，或使用批量导入功能。"
+  },
+  "verify": {
+    "title": "验证",
+    "helpBody": "选择要验证的宝可梦，复制搜索字符串，粘贴到 Pokémon GO 的宝可梦盒子搜索栏，对结果截图后在此上传。验证需要 {{coins}} 硬币，有效期 {{days}} 天——有效期内重新扫描免费。",
+    "helpBodyVerified": "你的账号已通过验证。选择宝可梦、复制搜索字符串、在 Pokémon GO 中对筛选后的盒子截图并上传——验证有效期内重新扫描免费。",
+    "copySearchString": "复制搜索",
+    "searchStringCopied": "搜索字符串已复制——粘贴到 Pokémon GO 的盒子搜索栏，然后截图。",
+    "numSelected": "已选 {{count}} 只",
+    "clearSelection": "清除",
+    "uploadButton": "上传截图并验证（{{count}}）",
+    "noPermission": "需要照片图库权限才能上传截图。",
+    "success": "已验证 {{count}} 只宝可梦！✓",
+    "noneMatched": "服务器无法在该截图中匹配任何所选宝可梦。请清除昵称、确保 CP 可见后重试。",
+    "notEnoughCoins": "硬币不足，无法验证。",
+    "failed": "验证失败，请重试。"
   }
 }

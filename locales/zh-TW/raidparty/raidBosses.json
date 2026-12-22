@@ -61,7 +61,8 @@
     "cancel": "取消",
     "fetch": "取得",
     "errors": {
-      "pokemonMismatch": "對戰小隊 {{id}} 的頭目為 {{raidPartyPokemon}}，而非 {{pokemon}}。"
+      "pokemonMismatch": "對戰小隊 {{id}} 的頭目為 {{raidPartyPokemon}}，而非 {{pokemon}}。",
+      "notFound": "找不到對戰小隊 #{{id}}。請檢查小隊代碼後再試一次。"
     }
   },
   "multiParty": {
@@ -72,7 +73,12 @@
     "id": "$t(raidBosses:joinParty) #{{id}}",
     "summary": "{{players}} 位玩家中有 {{numReadyPlayers}} 位已就緒。{{ownerName}} 的小隊已建立於 {{createdAt}}",
     "emptyPokebox": "空的寶可夢盒子，使用預設寶可夢",
-    "egg": "蛋"
+    "egg": "蛋",
+    "maxComposition": {
+      "DPS": "{{num}} 攻",
+      "TANK": "{{num}} 盾",
+      "HEALER": "{{num}} 治"
+    }
   },
   "raidPartyPlayer": {
     "title": "{{name}}",
@@ -103,6 +109,51 @@
     "colImprove": "Δ",
     "colLevel": "Lv",
     "colXl": "XL",
-    "vs": "vs."
+    "vs": "vs.",
+    "analyzeCta": "分析目前的團體戰",
+    "analyzeHint": "用你的 Pokebox 對照目前全部 {{count}} 場團體戰。",
+    "analyzing": "正在分析你的 Pokebox……",
+    "apply": "套用",
+    "biggestTop6": "前 6 隻寶可夢的最大提升：Estimator {{pct}}%",
+    "budgetHint": "建議會依此預算重新計算。",
+    "budgetTitle": "可用於強化的資源",
+    "candy": "糖果",
+    "colCandy": "糖果",
+    "colDust": "沙子",
+    "colEstimator": "Est",
+    "colNow": "現在",
+    "current": "目前",
+    "detailError": "無法載入這隻寶可夢的強化建議。",
+    "detailFootnote2": "點一列選擇目標等級，再按套用。Δ = 相較目前的 Estimator 變化；成本為累計值。",
+    "detailNone": "沒有可用的強化步驟。",
+    "detailTitle": "強化建議",
+    "excludeFuture": "排除未來的團體戰",
+    "filterHint": "套用於「目前團體戰」與「我的寶可夢」分頁。",
+    "filterTitle": "篩選團體戰",
+    "ifMaxed": "若強化",
+    "ifPoweredUp": "強化後",
+    "noBox": "將寶可夢加入你的 Pokebox，即可取得個人化建議。",
+    "noRaids": "目前沒有可提供建議的團體戰。",
+    "none": "你的 Pokebox 中沒有可對付此頭目的剋星。",
+    "perMonHint": "依你的寶可夢在目前團體戰中名列首選剋星的次數排名。點擊查看名次與強化建議。",
+    "processing": "處理強化提升中 {{done}}/{{total}}……",
+    "progress": "正在分析 {{total}} 場團體戰中的第 {{done}} 場……",
+    "progressImprove": "計算強化提升中 {{done}}/{{total}}……",
+    "rankN": "第 {{n}} 名",
+    "stardust": "星星沙子",
+    "tabPerBoss": "目前團體戰",
+    "tabPerMon": "我的寶可夢",
+    "tabPickBoss": "分析",
+    "title": "團體戰建議",
+    "topFor": "{{total}} 場團體戰中有 {{n}} 場的首選剋星",
+    "xlCandy": "糖果XL"
+  },
+  "roleBadge": {
+    "ATTACK": "攻擊手",
+    "DPS": "攻擊手",
+    "TANK": "護盾手",
+    "SHIELD": "護盾手",
+    "HEAL": "治療手",
+    "HEALER": "治療手"
   }
 }

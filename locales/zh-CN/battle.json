@@ -31,9 +31,9 @@
     "description": "戰鬥模擬的結果為{{attacker.level}}級CP{{attacker.cp}}的{{attacker.name}}{{result}} {{defender.level}}級CP{{defender.cp}}的{{defender.name}}.挑戰者 {{attacker.name}}使用的小招{{attacker.quickMove}}及大招{{attacker.specialMove}}.道館防守方{{defender.name}}的小招是{{defender.quickMove}}及大招{{defender.specialMove}}.這場模擬採用的攻擊策略為{{strategies.attack}}，閃躲策略為 {{strategies.dodge}}，防守方防守策略為{{strategies.defense}}，天氣為{{weatherCondition}}. 戰鬥結果是計算$t(common:simulation, {'count': {{numSims}}})次的模擬平均值。",
     "battleParty": {
       "description": "模擬結果為玩家{{attacker.userId}}使用戰鬥小組「{{attacker.battlePartyId}}」 {{result}} CP {{defender.cp}}的 {{defender.tier}}星{{defender.name}}。本次模擬採用攻擊策略 {{strategies.attack}} 閃躲策略{{strategies.dodge}} 以及防守策略{{strategies.defense}}，天氣為{{weatherCondition}}。戰鬥結果是計算$t(common:simulation, {'count': {{numSims}}})次的模擬平均值。",
-      "title": "{{attacker.name}} vs. {{defender.name}} Raid Simulation",
+      "title": "{{attacker.name}} 对 {{defender.name}} 团体战模拟",
       "meta": {
-        "description": "Raid simulator results for {{attacker.name}} vs. {{defender.name}} with {{defender.quickMove}} and {{defender.specialMove}}",
+        "description": "{{attacker.name}} 对 {{defender.name}}（{{defender.quickMove}} 和 {{defender.specialMove}}）的团体战模拟结果",
         "image": "https://static.pokebattler.com/images/og_raid_simulator.jpg"
       }
     },
@@ -45,10 +45,10 @@
     },
     "pvp": {
       "description": "模擬結果為玩家{{attacker.userId}}使用戰鬥小組「{{attacker.battlePartyId}}」 {{result}} 防守方{{defender.userId}}的戰鬥小組「{{defender.battlePartyId}}」。本次模擬進攻方採用的攻擊策略為 {{strategies.attack}} 閃躲策略{{strategies.dodge}} ，而防守方的防守策略{{strategies.defense}}攻擊策略為{{strategies.defenseDodge}} ，天氣為{{weatherCondition}}。戰鬥結果是計算$t(common:simulation, {'count': {{numSims}}})次的模擬平均值。",
-      "descriptionShields": "User {{attacker.userId}} with battle party {{attacker.battlePartyId}} {{result}} user {{defender.userId}} with battle party {{defender.battlePartyId}} in this battle simulation.  The combat simulation was run with the {{strategies.attack}} attack strategy using {{strategies.shield}} versus the {{strategies.defense}} attack strategy using {{strategies.defenseShield}}. $t(common:simulation, {'count': {{numSims}}}) performed to generate this battle result.",
-      "title": "{{attacker.name}} vs. {{defender.name}} PvP Simulation",
+      "descriptionShields": "在本次对战模拟中，使用对战队伍 {{attacker.battlePartyId}} 的用户 {{attacker.userId}} {{result}}使用对战队伍 {{defender.battlePartyId}} 的用户 {{defender.userId}}。模拟采用 {{strategies.attack}} 攻击策略搭配 {{strategies.shield}}，对阵 {{strategies.defense}} 攻击策略搭配 {{strategies.defenseShield}}。此对战结果由$t(common:simulation, {'count': {{numSims}}})得出。",
+      "title": "{{attacker.name}} 对 {{defender.name}} PvP 模拟",
       "meta": {
-        "description": "PvP simulator results for {{attacker.name}} vs. {{defender.name}}",
+        "description": "{{attacker.name}} 对 {{defender.name}} 的 PvP 模拟结果",
         "image": "https://static.pokebattler.com/images/og_pvp_simulator.jpg"
       }
     },
@@ -77,39 +77,39 @@
         "moveType": "技能類型",
         "attacker": "攻擊方",
         "defender": "防守方",
-        "actor": "Actor"
+        "actor": "行动方"
       },
-      "select": "Chart Type",
+      "select": "图表类型",
       "pivotTypes": {
         "damageByTrainer": {
-          "title": "Damage by Trainer",
-          "description": "Damage output by each trainer is shown here."
+          "title": "各训练家伤害",
+          "description": "这里显示每位训练家造成的伤害。"
         },
         "damageByPokemon": {
-          "title": "Damage by Pokemon",
-          "description": "Damage output for each of your Pokemon is shown here."
+          "title": "各宝可梦伤害",
+          "description": "这里显示你每只宝可梦造成的伤害。"
         },
         "dpsByPokemon": {
-          "title": "DPS by Pokemon",
-          "description": "DPS for each of your Pokemon is shown here."
+          "title": "各宝可梦 DPS",
+          "description": "这里显示你每只宝可梦的 DPS。"
         },
         "damageByGroup": {
-          "title": "Damage by Group",
-          "description": "Damage output for each Group by Pokemon is shown."
+          "title": "各组伤害",
+          "description": "这里按宝可梦显示每组造成的伤害。"
         },
         "custom": {
-          "title": "Custom Analysis",
-          "description": "You can perform advanced analysis here! This works best on desktop or in landscape mode."
+          "title": "自定义分析",
+          "description": "你可以在这里做高级分析！在电脑或横屏模式下效果最佳。"
         }
       }
     },
     "assistants": {
-      "title": "Extra Trainers Feature",
-      "both": "The results below include {{numExplicit}} additional trainers and {{numRandom}} random level additional battle parties level 30-40.  This is intended to simulate a realistic raid combat outcome with multiple trainers. The win% above shows the chance to win before your battle party faints if you have these additional people helping you. Often rejoining in this scenario will allow you to win. The power, time to win, potions and overall rating are all based on what your own battle party of 6 can do and does not include the other battle parties. This page will eventually show much more information - only the combat log is complete at this time. There is also be a better interface for selecting how many trainers and additional battle parties helping you on the ",
-      "explicit": "The results below include {{numExplicit}} additional trainers.  This is intended to simulate a realistic actual combat scenario.  The win% above shows the chance to win before your battle party faints if you have these additional people helping you. Often rejoining in this scenario will make you win. The power, time to win, potions and overall rating are all based on what your entire battle party of 6 can do. This page will eventually show much more information only the combat log is complete at this time. There is also be a better UI for selecting how many and which battle parties are helping you on the",
-      "random": "The results below include {{numRandom}} random additional battle parties between levels 30-40. This is intended to simulate a realistic raid combat outcome with multiple trainers. The win% above shows the chance to win before your battle party faints if you have these additional people helping you. Often rejoining in this scenario will allow you to win. The power, time to win, potions and overall rating are all based on what your own battle party of 6 can do and does not include the other battle parties. This page will eventually show much more information - only the combat log is complete at this time. ",
-      "link": "raid simulation page.",
-      "name": "Assistant"
+      "title": "额外训练家功能",
+      "both": "以下结果包含 {{numExplicit}} 位额外训练家和 {{numRandom}} 支 30-40 级的随机额外对战队伍。这是为了模拟多名训练家参与的真实团体战结果。上方的胜率表示在这些人帮助下，你的对战队伍全部濒死前获胜的几率。这种情况下重新加入通常就能获胜。强度、获胜时间、伤药和综合评分都只基于你自己的 6 只宝可梦队伍，不包含其他对战队伍。本页面以后会显示更多信息，目前只有战斗记录是完整的。选择帮助你的训练家和额外对战队伍数量的界面也会更好，请前往",
+      "explicit": "以下结果包含 {{numExplicit}} 位额外训练家。这是为了模拟真实的实战场景。上方的胜率表示在这些人帮助下，你的对战队伍全部濒死前获胜的几率。这种情况下重新加入通常就能获胜。强度、获胜时间、伤药和综合评分都基于你整支 6 只宝可梦对战队伍的表现。本页面以后会显示更多信息，目前只有战斗记录是完整的。选择帮助你的对战队伍数量和类型的界面也会更好，请前往",
+      "random": "以下结果包含 {{numRandom}} 支 30-40 级的随机额外对战队伍。这是为了模拟多名训练家参与的真实团体战结果。上方的胜率表示在这些人帮助下，你的对战队伍全部濒死前获胜的几率。这种情况下重新加入通常就能获胜。强度、获胜时间、伤药和综合评分都只基于你自己的 6 只宝可梦队伍，不包含其他对战队伍。本页面以后会显示更多信息，目前只有战斗记录是完整的。",
+      "link": "团体战模拟页面。",
+      "name": "协助者"
     }
   },
   "runAgain": "重新模擬",
@@ -128,27 +128,180 @@
   "pvp": {
     "title": "PVP模擬器",
     "meta": {
-      "description": "Pokebattler PvP Simulator lets you battle your friends Pokemon to see how comes out on top with the World's #1 Most accurate simulator.",
+      "description": "Pokebattler PvP 模拟器让你与好友的宝可梦对战，用全球第一精准的模拟器看看谁能胜出。",
       "image": "https://static.pokebattler.com/images/og_pvp_simulator.jpg"
     }
   },
   "recommended": "推薦",
-  "runSolo": "Run as solo attempt",
-  "addBattleParty": "Save this battle party",
+  "runSolo": "以单人挑战运行",
+  "addBattleParty": "保存此对战队伍",
   "maxSim": {
     "meta": {
-      "image": "https://static.pokebattler.com/images/og_raid_counters.jpg"
+      "image": "https://static.pokebattler.com/images/og_raid_counters.jpg",
+      "description": "使用自己的对战队伍、自定义头目能力值、治疗手和护盾手，模拟 Pokémon GO 极巨对战。"
     },
     "slotRole": {
-      "none": "-"
-    }
+      "none": "-",
+      "title": "角色"
+    },
+    "title": "极巨对战模拟器",
+    "description": "模拟一场完整的极巨对战。选择极巨化或超极巨化头目（或完全自定义头目能力值），选择你的对战队伍，查看包含极巨阶段治疗和护盾的完整战斗记录。分享结果页面的网址即可分享你的同一场模拟。",
+    "boss": {
+      "title": "极巨头目",
+      "custom": "自定义头目能力值",
+      "customHp": "自定义头目 HP",
+      "customCpm": "自定义头目 CPM",
+      "customAtkMult": "自定义攻击倍率",
+      "customEnergyGainMult": "自定义能量获取倍率"
+    },
+    "players": "玩家",
+    "healers": "治疗协助者",
+    "shielders": "护盾协助者",
+    "maxStrategy": {
+      "title": "极巨招式策略",
+      "POWER_ONLY": "只用极巨攻击",
+      "HEAL_ONLY": "只用极巨气场",
+      "SHIELD_ONLY": "只用极巨防壁",
+      "MAX_POWER_NONE": "不用极巨招式"
+    },
+    "picker": {
+      "role": "此位置的角色",
+      "sortedBy": "优先显示最适合对付该头目的{{role}}，再按 CP 排序",
+      "sortedByCp": "按 CP 排序（排名不可用）",
+      "loadingRanking": "正在加载排名…（加载完成前按 CP 排序）",
+      "notDynamax": "无法极巨化——不能参加极巨对战",
+      "unavailable": "不可用"
+    },
+    "party": {
+      "title": "你的对战队伍"
+    },
+    "results": {
+      "description": "这场对阵 {{defender.name}} 的极巨对战模拟由 Pokebattler 模拟器通过 {{numSims}} 次完整对战模拟计算得出，包含极巨阶段的攻击、治疗和护盾招式。"
+    },
+    "edit": "编辑模拟",
+    "error": "无法完成模拟。请检查输入内容后重试。"
   },
   "soloAttempts": {
     "attempts": {
-      "unknownSpare": "-"
+      "unknownSpare": "-",
+      "seed": "种子",
+      "result": "结果",
+      "margin": "余量",
+      "deaths": "濒死",
+      "win": "胜",
+      "loss": "负",
+      "spare": "剩 {{seconds}} 秒",
+      "hpLeft": "剩 {{percent}} HP",
+      "showing": "显示 {{total}} 次挑战中的前 {{shown}} 次"
+    },
+    "title": "单人挑战",
+    "description": "同一场战斗运行多次。每次挑战都是一场独立的团体战：图表显示每次离胜利有多近，任意一次都能打开完整的战斗记录。",
+    "attemptsLabel": "挑战次数",
+    "loading": "正在运行挑战…",
+    "failed": "暂时无法运行挑战。请更改挑战次数或重试。",
+    "clickHint": "点击柱形或行，即可将该次挑战作为带完整战斗记录的单场对战打开。",
+    "notSolo": "单人挑战仅在单人团体战中显示：一名训练家，没有其他玩家协助。这场战斗中还有其他训练家。",
+    "runSolo": "单人进行此战斗",
+    "headline": {
+      "winRatio": "单次挑战获胜几率",
+      "withinFive": "5 次内获胜几率",
+      "winsLosses": "胜 / 负",
+      "attempts": "模拟挑战次数"
+    },
+    "chart": {
+      "axis": "失败：时间耗尽时头目剩余的 HP。获胜：剩余秒数。",
+      "axisNoSpare": "失败：时间耗尽时头目剩余的 HP。胜利合并为一根柱形——此结果未返回团体战计时。",
+      "lossBin": "剩 {{from}}-{{to}}% HP",
+      "winBin": "剩 {{from}}-{{to}} 秒",
+      "winsAll": "胜利",
+      "tooltip": "{{attempts}} 次挑战 - 种子 {{seeds}}",
+      "moreSeeds": "{{seeds}} 另有 {{extra}} 个",
+      "empty": "没有挑战"
+    },
+    "slots": {
+      "slot": "位置",
+      "pokemon": "宝可梦",
+      "damage": "总伤害",
+      "alive": "存活秒数",
+      "chargeMoves": "大招",
+      "deaths": "濒死"
     }
   },
   "soloTechniques": {
-    "summaryOn": "{{count}} on"
+    "summaryOn": "{{count}} on",
+    "title": "进阶单人团体战技巧",
+    "description": "来自 Solo Raid Archive 术语表的手动技巧。勾选你实际会执行的技巧，战斗就会带着这些技巧重新模拟；链接会保留你的选择，方便分享。默认全部关闭。",
+    "subscribersOnly": "单人团体战技巧是订阅者功能。订阅即可开启。",
+    "archiveLink": "Solo Raid Archive",
+    "archiveDescription": "讲解每一种技巧，并附有示例视频。",
+    "learnMore": "了解更多",
+    "clearAll": "全部关闭",
+    "summaryOff": "全部关闭：标准模拟",
+    "notSimulated": {
+      "title": "存档中还有、尚未支持模拟",
+      "description": "模拟器尚未支持这些技巧，因此无法开启。"
+    },
+    "types": {
+      "CATCH_TANK": {
+        "label": "接招坦克",
+        "description": "换上坦克承受首领的强力大招，再用获得的能量放出大招回击。"
+      },
+      "CLEAN_EXIT": {
+        "label": "干净退场",
+        "description": "在首领释放大招的动画期间退出并重新加入，不浪费任何能量或时间。"
+      },
+      "HOT_SWAP": {
+        "label": "快速换人",
+        "description": "当前攻击手攒不够下一次大招时，立即切换到下一只。"
+      },
+      "HOTSWAP_CHAIN": {
+        "label": "连续换人接招",
+        "description": "当首领连续释放大招时，一只接一只直接换人接招。"
+      },
+      "CHARGE_MOVE_BUFFER": {
+        "label": "大招缓冲",
+        "description": "换人时预输入大招，让上场的攻击手立即释放。"
+      },
+      "TRAILING_CATCH_TANK": {
+        "label": "殿后接招坦克",
+        "description": "第 6 只带低能耗招式的宝可梦，专门在重新加入前接住最后的大招。"
+      },
+      "DOUBLE_CATCH_TANK": {
+        "label": "双重接招坦克",
+        "description": "一只接招坦克分两次换上承受两发大招，再放出一发重击大招。"
+      },
+      "SUBSTITUTE": {
+        "label": "替身",
+        "description": "从第 2 轮起，主力攻击手放在第 2 位，避免重新加入时正好撞上致命大招。"
+      },
+      "TICK_PERFECT_CAST": {
+        "label": "精准帧释放",
+        "description": "在释放前一刻点出最后一次小招，让大招避开能量结算延迟。"
+      },
+      "REJOIN": {
+        "label": "重新加入",
+        "description": "只使用伤药，6.5-7 秒内快速重返战斗。"
+      },
+      "EXECUTE": {
+        "label": "收割",
+        "description": "用动画短或能量消耗低的大招解决首领。"
+      },
+      "COMBO_CHARGE_MOVE": {
+        "label": "连携大招",
+        "description": "当首领即将打出的大招会让你能量溢出时，先放一个小消耗大招。"
+      },
+      "ADVANCED_REJOIN": {
+        "label": "进阶重新加入",
+        "description": "5.5 秒重新加入：滑到队伍界面，退出时点伤药包以缓冲动画。"
+      },
+      "CHARGE_MOVE_DELAY": {
+        "label": "延后放大招",
+        "description": "对付单格能量首领时，保留大招，迫使首领使用小招。"
+      },
+      "DOUBLE_BATTLE_PARTY": {
+        "label": "双对战队伍",
+        "description": "两支完全相同的对战队伍：每隔一次的重新加入约缩短 40%。"
+      }
+    }
   }
 }

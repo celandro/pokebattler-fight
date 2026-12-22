@@ -1,67 +1,68 @@
 {
-  "title": "Raid Bosses",
-  "selectWeather": "Pick weather",
-  "countersTitle": "Your Counters",
-  "createParty": "Host Party",
-  "loadParty": "View Raid Party #{{id}}",
+  "title": "团体战头目",
+  "selectWeather": "选择天气",
+  "countersTitle": "你的打手",
+  "createParty": "创建队伍",
+  "loadParty": "查看团体战队伍 #{{id}}",
   "raidParties": "$t(raidParties:title)",
-  "joinParty": "Join Party",
-  "joinPrivate": "Join Private Party",
-  "leaveParty": "Leave Party",
-  "finishParty": "Finish Raid",
-  "copyTrainers": "Copy Trainers",
-  "confirmFriend": "Confirm Friend",
-  "viewParty": "View Party",
-  "remote": "Remote",
-  "ready": "Local",
-  "remoteReady": "Remote ✅",
-  "needsFriend": "Friend Invite Sent",
-  "customBoss": "Customize",
-  "actionButtonsDescription": "Simulate your raid party group",
+  "joinParty": "加入队伍",
+  "joinPrivate": "加入私密队伍",
+  "leaveParty": "退出队伍",
+  "finishParty": "结束团体战",
+  "copyTrainers": "复制训练家",
+  "confirmFriend": "确认好友",
+  "viewParty": "查看队伍",
+  "remote": "远程",
+  "ready": "现场",
+  "remoteReady": "远程 ✅",
+  "needsFriend": "已发送好友邀请",
+  "customBoss": "自定义",
+  "actionButtonsDescription": "模拟你的团体战队伍",
   "quickSettings": {
-    "title": "Quick Settings"
+    "title": "快速设置"
   },
   "summary": {
-    "title": "{{defender}} Raid Simulation",
-    "tab": "Summary",
+    "title": "{{defender}} 团体战模拟",
+    "tab": "概要",
     "tabIcon": "poll",
-    "description": "These are your top 6 counters to defeat a {{tier}} {{defender}} raid boss. Click Create RaidParty or Join Raid Party to get help vs. this boss!",
-    "rejoin": "Rejoined in {{rejoinSeconds}}s",
+    "description": "这是你对付 {{tier}} {{defender}} 团体战头目的前 6 名打手。点击“创建团体战队伍”或“加入团体战队伍”寻求帮助！",
+    "rejoin": "{{rejoinSeconds}} 秒后重新加入",
     "settings": {
-      "suggestPokebox": "Once you get a hang of things, you should tweak your settings to use your Pokebox which you can quickly fill on the alternative tab",
-      "BATTLE_PARTY_LEVEL_20": "Using best level 20 counters. This is a great default setting to get started.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_25": "Using best level 25 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_30": "Using best level 30 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_35": "Using best level 35 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_40": "Using best level 40 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_45": "Using best level 45 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_50": "Using best level 50 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_POKEBOX": "Using your best counters. Don't see what you have here? Add Pokemon in your Pokebox which you can quickly fill on the counters tab"
+      "suggestPokebox": "熟悉之后，建议调整设置改用你的 Pokebox，可以在另一个标签页快速添加",
+      "BATTLE_PARTY_LEVEL_20": "使用最佳的 20 级打手。这是很适合入门的默认设置。$t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_25": "使用最佳的 25 级打手。$t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_30": "使用最佳的 30 级打手。$t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_35": "使用最佳的 35 级打手。$t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_40": "使用最佳的 40 级打手。$t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_45": "使用最佳的 45 级打手。$t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_50": "使用最佳的 50 级打手。$t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_POKEBOX": "使用你最好的打手。看不到你拥有的宝可梦？请将它们添加到 Pokebox，可以在打手标签页快速添加"
     },
-    "emptyPokebox": "Custom results will be here after you add Pokemon to your Pokebox. Try adding pokemon that you have on the 3rd tab."
+    "emptyPokebox": "将宝可梦添加到 Pokebox 后，这里会显示定制结果。试着在第 3 个标签页添加你拥有的宝可梦。"
   },
   "counters": {
     "settings": {
       "suggestPokebox": "Pokebox 提供自定义团体战推荐"
     },
-    "title": "{{defender}} Counters",
-    "tab": "Counters",
-    "description": "These are your top 6 counters to defeat a {{tier}} {{defender}} raid boss. Add alternative Pokemon to your party below!"
+    "title": "{{defender}} 打手",
+    "tab": "打手",
+    "description": "这是你对付 {{tier}} {{defender}} 团体战头目的前 6 名打手。在下面把备选宝可梦加入你的队伍！"
   },
   "combatants": {
-    "title": "{{defender}} Raid Party",
-    "tab": "Party",
-    "description": "Pokebattler performed 200 simulations of the raid battle for each possible counter to choose which Pokemon to use. The top 6 were then run in 200 simulations as a party. The following is the combatant details from a typical result."
+    "title": "{{defender}} 团体战队伍",
+    "tab": "队伍",
+    "description": "Pokebattler 对每个可能的打手进行了 200 次团体战模拟，以选择使用哪些宝可梦。然后将前 6 名作为队伍进行 200 次模拟。以下是一次典型结果中的参战者详情。"
   },
   "joinPartyDialog": {
-    "title": "Join Party",
-    "description": "Enter your friend's party id to see your raid party results",
+    "title": "加入队伍",
+    "description": "输入好友的队伍 ID 查看你的团体战队伍结果",
     "partyIdPlaceholder": "Pokebattler Raid Party #",
-    "join": "Join",
-    "cancel": "Cancel",
-    "fetch": "Fetch",
+    "join": "加入",
+    "cancel": "取消",
+    "fetch": "获取",
     "errors": {
-      "pokemonMismatch": "Raid Party {{id}} is for {{raidPartyPokemon}} not {{pokemon}}."
+      "pokemonMismatch": "团体战队伍 {{id}} 是针对 {{raidPartyPokemon}} 的，不是 {{pokemon}}。",
+      "notFound": "找不到团体战队伍 #{{id}}。请检查队伍代码后重试。"
     }
   },
   "multiParty": {
@@ -70,39 +71,89 @@
   "raidPartyCard": {
     "title": "{{defender}}",
     "id": "$t(raidBosses:joinParty) #{{id}}",
-    "summary": "{{numReadyPlayers}} out of {{players}} players are ready. {{ownerName}}'s party was created at {{createdAt}}",
-    "emptyPokebox": "Empty Pokebox, Using Defaults",
-    "egg": "Egg"
+    "summary": "{{players}} 位玩家中有 {{numReadyPlayers}} 位已准备。{{ownerName}} 的队伍创建于 {{createdAt}}",
+    "emptyPokebox": "Pokebox 为空，使用默认值",
+    "egg": "蛋",
+    "maxComposition": {
+      "DPS": "{{num}} 攻",
+      "TANK": "{{num}} 盾",
+      "HEALER": "{{num}} 疗"
+    }
   },
   "raidPartyPlayer": {
     "title": "{{name}}",
     "id": "#{{id}}",
-    "addFriendCode": "Add Friend Code",
-    "userLevel": "Level {{level}}"
+    "addFriendCode": "添加好友代码",
+    "userLevel": "等级 {{level}}"
   },
   "errors": {
-    "failed": "Failed to get raid bosses!",
-    "party": "Failed to find optimal party",
-    "rankings": "Failed to retrieve attacker rankings"
+    "failed": "获取团体战头目失败！",
+    "party": "未能找到最优队伍",
+    "rankings": "获取打手排名失败"
   },
   "chips": {
     "estimator": "Players Needed",
-    "power": "Group Damage",
-    "deaths": "Pokemon Faints",
-    "tdo": "Damage Dealt",
-    "win": "Chance To Win",
-    "time": "Combat Time"
+    "power": "团队伤害",
+    "deaths": "宝可梦濒死",
+    "tdo": "造成伤害",
+    "win": "胜率",
+    "time": "战斗时间"
   },
   "breakingNews": {
-    "from": "From",
-    "until": "Until",
-    "localTime": "Local Time"
+    "from": "从",
+    "until": "到",
+    "localTime": "当地时间"
   },
-  "autocomplete": "Choose Custom Raid Boss",
+  "autocomplete": "选择自定义团体战头目",
   "advice": {
     "colImprove": "Δ",
     "colLevel": "Lv",
     "colXl": "XL",
-    "vs": "vs."
+    "vs": "vs.",
+    "analyzeCta": "分析当前团体战",
+    "analyzeHint": "用你的 Pokebox 对照全部 {{count}} 个当前团体战。",
+    "analyzing": "正在分析你的 Pokebox…",
+    "apply": "应用",
+    "biggestTop6": "前 6 只宝可梦的最大提升：Estimator {{pct}}%",
+    "budgetHint": "建议会按此预算重新计算。",
+    "budgetTitle": "可用于强化的资源",
+    "candy": "糖果",
+    "colCandy": "糖果",
+    "colDust": "沙子",
+    "colEstimator": "Est",
+    "colNow": "现在",
+    "current": "当前",
+    "detailError": "无法加载这只宝可梦的强化建议。",
+    "detailFootnote2": "点按一行选择目标等级，然后点应用。Δ = 相对当前的 Estimator 变化；花费为累计值。",
+    "detailNone": "没有可用的强化步骤。",
+    "detailTitle": "强化建议",
+    "excludeFuture": "排除未来团体战",
+    "filterHint": "应用于“当前团体战”和“我的宝可梦”标签页。",
+    "filterTitle": "筛选团体战",
+    "ifMaxed": "若强化",
+    "ifPoweredUp": "强化后",
+    "noBox": "将宝可梦添加到你的 Pokebox，即可获得个性化建议。",
+    "noRaids": "目前没有可提供建议的团体战。",
+    "none": "你的 Pokebox 里没有可用于对付该头目的打手。",
+    "perMonHint": "按你的宝可梦在多少个当前团体战中位列最佳打手排序。点按查看名次和强化建议。",
+    "processing": "正在处理强化提升 {{done}}/{{total}}…",
+    "progress": "正在分析团体战 {{done}}/{{total}}…",
+    "progressImprove": "正在计算强化提升 {{done}}/{{total}}…",
+    "rankN": "第 {{n}} 名",
+    "stardust": "星星沙子",
+    "tabPerBoss": "当前团体战",
+    "tabPerMon": "我的宝可梦",
+    "tabPickBoss": "分析",
+    "title": "团体战建议",
+    "topFor": "在 {{total}} 个团体战中有 {{n}} 个是最佳打手",
+    "xlCandy": "糖果XL"
+  },
+  "roleBadge": {
+    "ATTACK": "攻击手",
+    "DPS": "攻击手",
+    "TANK": "护盾手",
+    "SHIELD": "护盾手",
+    "HEAL": "治疗手",
+    "HEALER": "治疗手"
   }
 }

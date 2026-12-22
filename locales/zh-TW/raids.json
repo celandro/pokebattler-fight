@@ -9,7 +9,8 @@
   "breakingNews": {
     "title": "快訊",
     "subtitle": "熱門團體戰",
-    "header": "$t(constants:pokemon.{{pokemonId}}) 剋星"
+    "header": "$t(constants:pokemon.{{pokemonId}}) 剋星",
+    "maxLink": "目前的極巨對戰"
   },
   "articles": {
     "title": "最新團體戰新聞！",
@@ -116,9 +117,9 @@
       "intro": "目前的超級團戰最適合獲取超級能量以強化最強寶可夢！常見 6-10 名 30-40 級玩家，少數達人可 2-5 人完成。"
     },
     "RAID_LEVEL_PRIMAL": {
-      "title": "Primal Tier",
-      "subtitle": "Primal Raid",
-      "intro": "Primal raids feature Primal Reversion pokemon and are among the most difficult raids available. They are typically done with groups of 6-10 level 30-40 players."
+      "title": "原始回歸階級",
+      "subtitle": "原始團體戰",
+      "intro": "原始團體戰的頭目是原始回歸寶可夢，是最困難的團體戰之一。通常由 6-10 名 30-40 級玩家組隊挑戰。"
     },
     "RAID_LEVEL_ULTRA_BEAST": {
       "title": "究極異獸",
@@ -384,6 +385,36 @@
       "title": "未來超極巨化 6.5 星",
       "subtitle": "困難小隊超極巨化戰鬥",
       "intro": "這些超極巨化 6.5 星戰鬥尚未在遊戲中。將來可能在特殊活動中出現。"
+    },
+    "RAID_LEVEL_MEGA_ENHANCED_4": {
+      "title": "超級 Mega 階級",
+      "subtitle": "超級 Mega 團體戰",
+      "intro": "超級 Mega 團體戰為 7 星團體戰。其機制仍在積極研究中，隨著更多資料獲得驗證，假設可能會改變。"
+    },
+    "RAID_LEVEL_MEGA_ENHANCED_5": {
+      "title": "超級 Mega 傳說階級",
+      "subtitle": "超級 Mega 傳說團體戰",
+      "intro": "超級 Mega 傳說團體戰（7 星）有 12 層護盾，護盾存在時頭目無敵。只有超級寶可夢能破盾並造成傷害，因此必須帶超級寶可夢——原始回歸寶可夢無法破盾，所有團體戰結果中均排除。"
+    },
+    "RAID_LEVEL_MEGA_ENHANCED_4_LEGACY": {
+      "title": "舊版超級 Mega 階級",
+      "subtitle": "超級 Mega 團體戰",
+      "intro": "這些超級 Mega 團體戰已不再出現於團體戰中。"
+    },
+    "RAID_LEVEL_MEGA_ENHANCED_5_LEGACY": {
+      "title": "舊版超級 Mega 傳說階級",
+      "subtitle": "超級 Mega 傳說團體戰",
+      "intro": "這些超級 Mega 傳說團體戰已不再出現於團體戰中。"
+    },
+    "RAID_LEVEL_MEGA_ENHANCED_4_FUTURE": {
+      "title": "未來超級 Mega 階級",
+      "subtitle": "超級 Mega 團體戰",
+      "intro": "這些超級 Mega 團體戰尚未在遊戲中推出。"
+    },
+    "RAID_LEVEL_MEGA_ENHANCED_5_FUTURE": {
+      "title": "未來超級 Mega 傳說階級",
+      "subtitle": "超級 Mega 傳說團體戰",
+      "intro": "這些超級 Mega 傳說團體戰尚未在遊戲中推出。"
     }
   },
   "custom": {
@@ -430,6 +461,14 @@
       "description": "多虧訂閱者的支持，我們能針對未知配招提供更準確的結果。訂閱者可獲得更大的寶可夢盒子、在所有配招上更高的準確度與更多功能。",
       "link": "看看訂閱能得到哪些好處",
       "thanks": "感謝你的支持！"
+    },
+    "superMegaWarning": {
+      "title": "超級 Mega 團體戰注意事項",
+      "invulnerable": "狂暴階段中，只要頭目還有任何護盾就是無敵的——在所有護盾被擊破前，任何寶可夢都無法傷到牠。",
+      "shieldBreaking": "只有真正超級進化寶可夢的特殊招式能擊破護盾，且每位玩家每次狂暴最多只能擊破一層。不能使用原始回歸寶可夢：原始固拉多和原始蓋歐卡無法破盾，因此已從建議剋星中排除。",
+      "playersNeeded": "自 7 月 11 日起，超級超夢團體戰需要 10 名使用超級寶可夢的玩家才能破盾。",
+      "megaMewtwoX": "例外：超級超夢X 使用爆裂拳會擊破兩層護盾，而不是一層。",
+      "research": "請到 Pokebattler Raid Party Discord 的研究頻道分享團體戰記錄與發現："
     }
   },
   "raidAttackers": {
@@ -437,7 +476,44 @@
     "meta": {
       "description": "Pokémon GO 最強的 {{type}} {{move}} 團體戰攻擊者是 {{top1}}、{{top2}}、{{top3}}、{{top4}}、{{top5}} 和 {{top6}}。使用 Pokebattler 找出最佳攻擊者！"
     },
-    "details": "攻擊者整體評分的演算法：等級 40、無好友與無天氣加成、依估算值排序。第一名 5 分、第二名 4 分、第四名 3 分、第八名 2 分、第十六名 1 分。傳說/超級 10 倍、三星 4 倍、一星 0 倍加權。"
+    "details": "攻擊者整體評分的演算法：等級 40、無好友與無天氣加成、依估算值排序。第一名 5 分、第二名 4 分、第四名 3 分、第八名 2 分、第十六名 1 分。傳說/超級 10 倍、三星 4 倍、一星 0 倍加權。",
+    "pokemonTypeFilterLabel": "寶可夢屬性",
+    "moveTypeFilterLabel": "招式屬性",
+    "filterHints": {
+      "pokemonType": "任一屬性欄相符即可",
+      "moveType": "一般招式或特殊招式其中之一須為此屬性"
+    },
+    "pageTitles": {
+      "all": "Pokémon GO 最佳團體戰攻擊手",
+      "pokemon": "Pokémon GO 最佳{{typeNamePokemon}}屬性團體戰攻擊手",
+      "move": "使用{{typeNameMove}}屬性招式的最佳團體戰攻擊手",
+      "both": "使用{{typeNameMove}}屬性招式的最佳{{typeNamePokemon}}屬性團體戰攻擊手"
+    },
+    "intros": {
+      "all": "綜合各團體戰頭目，Pokémon GO 最佳團體戰攻擊手為 {{top1}}、{{top2}}、{{top3}}、{{top4}}、{{top5}} 和 {{top6}}。",
+      "pokemon": "Pokémon GO 最佳{{typeNamePokemon}}屬性團體戰攻擊手為 {{top1}}、{{top2}}、{{top3}}、{{top4}}、{{top5}} 和 {{top6}}。",
+      "move": "Pokémon GO 使用{{typeNameMove}}屬性招式的最佳團體戰攻擊手為 {{top1}}、{{top2}}、{{top3}}、{{top4}}、{{top5}} 和 {{top6}}。",
+      "both": "Pokémon GO 使用{{typeNameMove}}屬性招式的最佳{{typeNamePokemon}}屬性團體戰攻擊手為 {{top1}}、{{top2}}、{{top3}}、{{top4}}、{{top5}} 和 {{top6}}。"
+    },
+    "seo": {
+      "titles": {
+        "all": "Pokémon GO 最佳團體戰攻擊手（全屬性）| Pokebattler",
+        "pokemon": "Pokémon GO 最佳{{typeNamePokemon}}屬性團體戰攻擊手 | Pokebattler",
+        "move": "使用{{typeNameMove}}屬性招式的最佳團體戰攻擊手 | Pokémon GO | Pokebattler",
+        "both": "使用{{typeNameMove}}屬性招式的最佳{{typeNamePokemon}}屬性團體戰攻擊手 | Pokebattler"
+      },
+      "descriptions": {
+        "all": "Pokémon GO 團體戰攻擊手排名（不限屬性）。熱門首選包括 {{top1}}、{{top2}}、{{top3}}、{{top4}}、{{top5}} 和 {{top6}}。在 Pokebattler 依分數、對賽或 Estimator 比較。",
+        "pokemon": "Pokémon GO 團體戰攻擊手，篩選{{typeNamePokemon}}屬性寶可夢（任一屬性欄）。重點推薦：{{top1}}、{{top2}}、{{top3}}、{{top4}}、{{top5}}、{{top6}}。獨立頁面——與招式屬性排名不同。",
+        "move": "Pokémon GO 團體戰攻擊手，至少擁有一個{{typeNameMove}}屬性的一般招式或特殊招式。重點推薦：{{top1}}、{{top2}}、{{top3}}、{{top4}}、{{top5}}、{{top6}}。獨立頁面——與寶可夢屬性排名不同。",
+        "both": "Pokémon GO {{typeNamePokemon}}屬性團體戰攻擊手搭配{{typeNameMove}}屬性招式。重點推薦：{{top1}}、{{top2}}、{{top3}}、{{top4}}、{{top5}}、{{top6}}。同時依寶可夢屬性與招式屬性篩選。"
+      }
+    },
+    "superMega": {
+      "helpTitle": "如何打贏超級 Mega 團體戰",
+      "helpBody": "超級 Mega 頭目會在戰鬥中途狂暴並展開護盾。護盾存在時頭目無敵，只有真正超級進化寶可夢的特殊招式能造成傷害（例如超級烈空坐——原始固拉多、原始蓋歐卡等原始回歸寶可夢不算）。在小隊最後一格帶一隻超級寶可夢，頭目狂暴時牠會自動換上，用特殊招式擊破護盾。原始回歸與非超級寶可夢仍能造成大量傷害，但無法破盾，因此約有 12 層護盾的幻之超級 Mega 頭目，需要一個約 12 人以上、且每人都帶超級寶可夢的滿員等候室。",
+      "primalNote": "注意：建議剋星清單不含原始回歸寶可夢。原始回歸寶可夢傷害很高，但無法擊破超級 Mega 頭目的護盾——只有真正的超級進化寶可夢可以。"
+    }
   },
   "raidAttackerDetails": {
     "title": "{{attackerName}} 攻擊者分析",
@@ -572,7 +648,9 @@
     }
   },
   "battle": {
-    "resultLink": "以對戰小隊查看此結果"
+    "resultLink": "以對戰小隊查看此結果",
+    "soloAttemptsLink": "用首選剋星模擬單人挑戰",
+    "soloTechniquesLink": "進階單人團體戰技巧"
   },
   "helpLink": "觀看團體戰教學影片",
   "silph": {
@@ -581,22 +659,133 @@
   },
   "guides": {
     "meta": {
-      "image": "https://static.pokebattler.com/images/professor_geekbeek_generic.jpg"
+      "image": "https://static.pokebattler.com/images/professor_geekbeek_generic.jpg",
+      "description": "取得 Geekbeak 教授的 Pokémon GO 團體戰指南。這些圖解指南用最佳剋星與策略，幫你做好對付團體戰頭目的準備！"
     },
     "author": {
       "meta": {
-        "image": "https://static.pokebattler.com/images/professor_geekbeek_generic.jpg"
-      }
+        "image": "https://static.pokebattler.com/images/professor_geekbeek_generic.jpg",
+        "description": "來自 Geekbeak 教授的 Pokémon GO 團體戰指南！這些圖解指南用最佳剋星與策略，幫你做好對付團體戰頭目的準備！"
+      },
+      "name": "Geekbeak 教授",
+      "title": "Geekbeak 教授的團體戰指南"
+    },
+    "title": "指南",
+    "subTitle": "Geekbeak 教授的 Pokémon GO 團體戰指南",
+    "articles": {
+      "title": "Pokémon GO 團體戰指南",
+      "subtitle": "Geekbeak 教授的圖解團體戰指南"
     }
   },
   "max": {
     "meta": {
-      "image": "https://static.pokebattler.com/images/og_raid_counters.jpg"
+      "image": "https://static.pokebattler.com/images/og_raid_counters.jpg",
+      "description": "尋找 Pokémon GO 極巨化與超極巨化極巨對戰剋星。使用世界第一的自訂極巨對戰指南，取得最佳攻擊手、治療手與護盾手。"
     },
     "boss": {
       "meta": {
-        "image": "https://static.pokebattler.com/images/og_raid_counters.jpg"
-      }
+        "image": "https://static.pokebattler.com/images/og_raid_counters.jpg",
+        "description": "使用世界第一的自訂極巨對戰指南，找出 Pokémon GO 中 {{pokemon}} 極巨對戰的最佳剋星、治療手與護盾手。"
+      },
+      "title": "{{pokemon}} 極巨對戰剋星（{{tier}}）",
+      "intro": "以下是 {{pokemon}} 極巨對戰的最佳剋星。在下方選擇攻擊手、防守手、充能手、治療手或護盾手角色，查看適合你隊伍的頂尖寶可夢，再點進去看完整的自訂剋星清單。",
+      "rankings": {
+        "attack": {
+          "label": "攻擊手",
+          "description": "極巨階段高傷害"
+        },
+        "charge": {
+          "label": "防守手",
+          "description": "充能量表、承受攻擊"
+        },
+        "meterCharge": {
+          "label": "充能手",
+          "description": "充能快、撐得過範圍招"
+        },
+        "heal": {
+          "label": "治療手",
+          "description": "治療隊伍"
+        },
+        "shield": {
+          "label": "護盾手",
+          "description": "護盾與挑釁"
+        },
+        "party": {
+          "label": "等候室",
+          "description": "組一個 4 位訓練家的等候室並模擬對戰。"
+        }
+      },
+      "counters": {
+        "attack": "{{pokemon}} 最佳攻擊手",
+        "charge": "{{pokemon}} 最佳防守手",
+        "meterCharge": "{{pokemon}} 最佳充能手",
+        "heal": "{{pokemon}} 最佳治療手",
+        "shield": "{{pokemon}} 最佳護盾手"
+      },
+      "party": {
+        "title": "{{pokemon}} 極巨對戰等候室",
+        "description": "極巨對戰等候室最多 4 位訓練家，每人帶 3 隻寶可夢：攻擊型帶 2 隻充能手和 1 隻攻擊手，防禦型帶 2 隻防守手和 1 隻攻擊手，治療型帶 1 隻治療手和 2 隻防守手，護盾型帶 3 隻護盾手。選擇你和其他訓練家的角色——或將某個位置設為「無」以組成較小的等候室——然後看看整個等候室對上 {{pokemon}} 的表現。",
+        "roles": {
+          "attack": "攻擊型",
+          "defensive": "防禦型",
+          "heal": "治療型",
+          "shield": "護盾型",
+          "none": "無"
+        },
+        "slotRoles": {
+          "attack": "攻擊手",
+          "charge": "防守手",
+          "meter_charge": "充能手",
+          "shield": "護盾手",
+          "heal": "治療手"
+        },
+        "slotHints": {
+          "attack": "僅極巨階段上場",
+          "charge": "累積極巨量表",
+          "meter_charge": "快速填滿極巨量表",
+          "shield": "保護隊伍",
+          "heal": "治療隊伍"
+        },
+        "you": "你",
+        "trainer": "訓練家 {{number}}",
+        "yourRole": "你的角色",
+        "theirRole": "對方角色",
+        "lobbyNote": "其他訓練家會依你指定的角色，以通用隊伍模擬。",
+        "swapNote": "充能手能快速填滿極巨量表並撐過兩次範圍攻擊；防守手充能較慢，但能在場上撐更久。攻擊手只在極巨階段換上，之後再換下。",
+        "teamUnavailable": "目前無法為這個頭目挑選{{role}}隊伍。",
+        "teamFailed": "無法載入{{role}}隊伍。請再試一次。",
+        "error": "無法模擬此等候室。請稍後再試。",
+        "openSimulator": "在極巨對戰模擬器中自訂",
+        "viewLog": "查看戰鬥記錄",
+        "emptySeat": "這個位置沒有人。",
+        "genericFallback": "通用推薦",
+        "alternatives": "更換",
+        "unavailable": "目前無法為你組出對付這個頭目的隊伍。請稍後再試。",
+        "retry": "重試",
+        "tankUptime": "護盾手上場時間"
+      },
+      "pokeboxToggle": "使用我的 Pokebox",
+      "fullCounters": "查看完整的 {{pokemon}} 剋星清單"
+    },
+    "title": "極巨對戰剋星",
+    "linkLabel": "極巨對戰剋星",
+    "raidsLink": "目前的團體戰",
+    "breakingNews": {
+      "title": "極巨對戰快訊",
+      "subtitle": "正在進行或一週內開始的極巨對戰"
+    },
+    "intro": "極巨對戰登場！用世界上最準確的自訂 Pokémon GO 極巨對戰指南，找出最能剋制極巨化與超極巨化頭目的寶可夢。只要在下方選擇極巨對戰頭目，就能看到各種配招的最佳剋星！",
+    "current": {
+      "title": "目前的極巨對戰",
+      "description": "目前出現在能量點的極巨化與超極巨化頭目。"
+    },
+    "upcoming": {
+      "title": "即將到來的極巨對戰",
+      "description": "即將出現在能量點的極巨化與超極巨化頭目。"
+    },
+    "legacy": {
+      "title": "過往的極巨對戰",
+      "description": "過去曾出現在能量點的極巨化與超極巨化頭目。"
     }
   }
 }

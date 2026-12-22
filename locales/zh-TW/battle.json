@@ -39,8 +39,8 @@
   "results": {
     "title": {
       "base": "對戰結果：你",
-      "win": "$t(battle:results.title.base) 勝利！",
-      "lose": "$t(battle:results.title.base) 失敗！"
+      "win": "$t(results.title.base) 勝利！",
+      "lose": "$t(results.title.base) 失敗！"
     },
     "about": "對戰詳情",
     "description": "對戰模擬的結果為 {{attacker.level}} 級CP {{attacker.cp}} 的 {{attacker.name}} {{result}} {{defender.level}} 級CP {{defender.cp}} 的 {{defender.name}}。攻擊方 {{attacker.name}} 使用的一般招式為 {{attacker.quickMove}}，特殊招式為 {{attacker.specialMove}}。道館防守方使用的一般招式為 {{defender.name}}的小招是{{defender.quickMove}}，特殊招式為{{defender.specialMove}}。這場模擬採用的攻擊策略為 {{strategies.attack}}，閃躲策略為 {{strategies.dodge}}，防守方防守策略為 {{strategies.defense}}，天氣為 {{weatherCondition}}。戰鬥結果是計算$t(common:simulation, {'count': {{numSims}}})次的模擬平均值。",
@@ -110,7 +110,7 @@
         "image": "https://static.pokebattler.com/images/og_pvp_simulator.jpg"
       },
       "description": "模擬結果為玩家 {{attacker.userId}} 使用的戰鬥小組 {{attacker.battlePartyId}} {{result}} 防守方 {{defender.userId}} 的戰鬥小組 {{defender.battlePartyId}}。本次模擬攻擊方採用的攻擊策略為 {{strategies.attack}}，閃躲策略為 {{strategies.dodge}} ，而防守方的防守策略為 {{strategies.defense}}，攻擊策略為 {{strategies.defenseDodge}}，天氣為 {{weatherCondition}}。戰鬥結果是計算$t(common:simulation, {'count': {{numSims}}})次的模擬平均值。",
-      "descriptionShields": "User {{attacker.userId}} with battle party {{attacker.battlePartyId}} {{result}} user {{defender.userId}} with battle party {{defender.battlePartyId}} in this battle simulation.  The combat simulation was run with the {{strategies.attack}} attack strategy using {{strategies.shield}} versus the {{strategies.defense}} attack strategy using {{strategies.defenseShield}}. $t(common:simulation, {'count': {{numSims}}}) performed to generate this battle result."
+      "descriptionShields": "在這場對戰模擬中，使用對戰小隊 {{attacker.battlePartyId}} 的使用者 {{attacker.userId}} {{result}}使用對戰小隊 {{defender.battlePartyId}} 的使用者 {{defender.userId}}。模擬戰鬥時，採用 {{strategies.attack}} 攻擊策略搭配 {{strategies.shield}}，對上 {{strategies.defense}} 攻擊策略搭配 {{strategies.defenseShield}}。此對戰結果由$t(common:simulation, {'count': {{numSims}}})產生。"
     },
     "help": {
       "text": "{{helpLink}}中對於對戰模擬是如何計算有詳細的說明。如果你想多了解本遊戲和對戰相關的研究資料，請參閱{{aboutLink}}。",
@@ -137,18 +137,171 @@
   "addBattleParty": "儲存此對戰小隊",
   "maxSim": {
     "meta": {
-      "image": "https://static.pokebattler.com/images/og_raid_counters.jpg"
+      "image": "https://static.pokebattler.com/images/og_raid_counters.jpg",
+      "description": "使用自己的對戰小隊、自訂頭目能力值、治療手與護盾手，模擬 Pokémon GO 極巨對戰。"
     },
     "slotRole": {
-      "none": "-"
-    }
+      "none": "-",
+      "title": "角色"
+    },
+    "title": "極巨對戰模擬器",
+    "description": "模擬一場完整的極巨對戰。選擇極巨化或超極巨化頭目（或完全自訂頭目能力值）、選擇你的對戰小隊，查看包含極巨階段治療與護盾的完整戰鬥記錄。分享結果頁面的網址，即可分享你的同一場模擬。",
+    "boss": {
+      "title": "極巨頭目",
+      "custom": "自訂頭目能力值",
+      "customHp": "自訂頭目 HP",
+      "customCpm": "自訂頭目 CPM",
+      "customAtkMult": "自訂攻擊倍率",
+      "customEnergyGainMult": "自訂能量獲得倍率"
+    },
+    "players": "玩家",
+    "healers": "治療協助者",
+    "shielders": "護盾協助者",
+    "maxStrategy": {
+      "title": "極巨招式策略",
+      "POWER_ONLY": "僅用極巨攻擊",
+      "HEAL_ONLY": "僅用極巨治療",
+      "SHIELD_ONLY": "僅用極巨防壁",
+      "MAX_POWER_NONE": "不用極巨招式"
+    },
+    "picker": {
+      "role": "此位置的角色",
+      "sortedBy": "先顯示最適合對付此頭目的{{role}}，再依 CP 排序",
+      "sortedByCp": "依 CP 排序（無法取得排名）",
+      "loadingRanking": "排名載入中……（載入前依 CP 排序）",
+      "notDynamax": "無法極巨化——不能參加極巨對戰",
+      "unavailable": "無法使用"
+    },
+    "party": {
+      "title": "你的對戰小隊"
+    },
+    "results": {
+      "description": "這場對上 {{defender.name}} 的極巨對戰模擬，是由 Pokebattler 模擬器經 {{numSims}} 次完整對戰模擬計算得出，包含極巨階段的攻擊、治療與護盾招式。"
+    },
+    "edit": "編輯模擬",
+    "error": "無法完成模擬。請檢查你輸入的內容後再試一次。"
   },
   "soloAttempts": {
     "attempts": {
-      "unknownSpare": "-"
+      "unknownSpare": "-",
+      "seed": "種子",
+      "result": "結果",
+      "margin": "差距",
+      "deaths": "瀕死",
+      "win": "勝",
+      "loss": "敗",
+      "spare": "剩 {{seconds}} 秒",
+      "hpLeft": "剩 {{percent}} HP",
+      "showing": "顯示 {{total}} 次挑戰中的前 {{shown}} 次"
+    },
+    "title": "單人挑戰",
+    "description": "同一場戰鬥執行多次。每次挑戰都是一場獨立的團體戰：圖表顯示每次離勝利有多近，任何一次都可以開啟完整的戰鬥記錄。",
+    "attemptsLabel": "挑戰次數",
+    "loading": "挑戰執行中……",
+    "failed": "目前無法執行挑戰。請更改挑戰次數或再試一次。",
+    "clickHint": "點擊長條或列，即可將該次挑戰開啟為附完整戰鬥記錄的單場對戰。",
+    "notSolo": "單人挑戰僅在單人團體戰顯示：一位訓練家，沒有其他玩家協助。這場戰鬥中還有其他訓練家。",
+    "runSolo": "以單人進行此戰鬥",
+    "headline": {
+      "winRatio": "單次挑戰獲勝機率",
+      "withinFive": "5 次內獲勝機率",
+      "winsLosses": "勝 / 敗",
+      "attempts": "模擬挑戰次數"
+    },
+    "chart": {
+      "axis": "敗北：時間到時頭目剩餘的 HP。勝利：剩餘的秒數。",
+      "axisNoSpare": "敗北：時間到時頭目剩餘的 HP。勝利以單一長條顯示——此結果未回報團體戰計時器。",
+      "lossBin": "剩 {{from}}-{{to}}% HP",
+      "winBin": "剩 {{from}}-{{to}} 秒",
+      "winsAll": "勝利",
+      "tooltip": "{{attempts}} 次挑戰 - 種子 {{seeds}}",
+      "moreSeeds": "{{seeds}} 另有 {{extra}} 個",
+      "empty": "沒有挑戰"
+    },
+    "slots": {
+      "slot": "位置",
+      "pokemon": "寶可夢",
+      "damage": "總傷害",
+      "alive": "存活秒數",
+      "chargeMoves": "特殊招式",
+      "deaths": "瀕死"
     }
   },
   "soloTechniques": {
-    "summaryOn": "{{count}} on"
+    "summaryOn": "{{count}} on",
+    "title": "進階單人團體戰技巧",
+    "description": "取自 Solo Raid Archive 詞彙表的手動技巧。勾選你實際會執行的技巧，系統就會以這些技巧重新模擬戰鬥；連結會保留你的選擇，方便分享。預設全部關閉。",
+    "subscribersOnly": "單人團體戰技巧是訂閱者功能。訂閱即可開啟。",
+    "archiveLink": "Solo Raid Archive",
+    "archiveDescription": "說明每一種技巧，並附有示範影片。",
+    "learnMore": "瞭解更多",
+    "clearAll": "全部關閉",
+    "summaryOff": "全部關閉：標準模擬",
+    "notSimulated": {
+      "title": "存檔中另有、尚未支援模擬",
+      "description": "模擬器尚未支援這些技巧，因此無法開啟。"
+    },
+    "types": {
+      "CATCH_TANK": {
+        "label": "接招坦",
+        "description": "換上坦克寶可夢吸收頭目的強力特殊招式，再用獲得的能量回敬一發特殊招式。"
+      },
+      "CLEAN_EXIT": {
+        "label": "乾淨退場",
+        "description": "在頭目施放特殊招式的動畫期間離開並重新進入，不浪費任何能量或時間。"
+      },
+      "HOT_SWAP": {
+        "label": "即時替換",
+        "description": "當前攻擊方無法再累積到下一次特殊招式時，立刻換下一隻。"
+      },
+      "HOTSWAP_CHAIN": {
+        "label": "連續接招換人",
+        "description": "當頭目連續施放特殊招式時，一隻接一隻地直接接招換人。"
+      },
+      "CHARGE_MOVE_BUFFER": {
+        "label": "特殊招式緩衝",
+        "description": "換人時預先輸入特殊招式，讓上場的攻擊方立刻施放。"
+      },
+      "TRAILING_CATCH_TANK": {
+        "label": "殿後接招坦",
+        "description": "第 6 隻帶低成本招式的寶可夢，留到重新進入前接住最後的特殊招式。"
+      },
+      "DOUBLE_CATCH_TANK": {
+        "label": "雙重接招坦",
+        "description": "一隻接招坦分兩次換上吸收兩發特殊招式，再放出一發重擊特殊招式。"
+      },
+      "SUBSTITUTE": {
+        "label": "替身",
+        "description": "從第 2 輪起，主力攻擊方放在第 2 位，避免重新進入時正好吃到致命的特殊招式。"
+      },
+      "TICK_PERFECT_CAST": {
+        "label": "精準幀施放",
+        "description": "在施放前一刻點下最後一次一般招式，讓特殊招式避開能量結算延遲。"
+      },
+      "REJOIN": {
+        "label": "重新進入",
+        "description": "僅使用傷藥、耗時 6.5-7 秒的重新進入，快速回到戰鬥。"
+      },
+      "EXECUTE": {
+        "label": "收尾",
+        "description": "用動畫短或能量消耗低的特殊招式解決頭目。"
+      },
+      "COMBO_CHARGE_MOVE": {
+        "label": "連段特殊招式",
+        "description": "當頭目即將打出的特殊招式會讓你能量溢出時，先放一發低消耗的特殊招式。"
+      },
+      "ADVANCED_REJOIN": {
+        "label": "進階重新進入",
+        "description": "5.5 秒的重新進入：滑動到隊伍畫面，離開時點傷藥包以緩衝動畫。"
+      },
+      "CHARGE_MOVE_DELAY": {
+        "label": "延後特殊招式",
+        "description": "對付單格能量的頭目時，保留你的特殊招式，迫使頭目改用一般招式。"
+      },
+      "DOUBLE_BATTLE_PARTY": {
+        "label": "雙重對戰小隊",
+        "description": "兩支完全相同的對戰小隊：每隔一次的重新進入約縮短 40%。"
+      }
+    }
   }
 }

@@ -82,7 +82,9 @@
     "title": "{{ownerName}} 的小隊",
     "id": "#{{id}}",
     "createdAt": "建立於 {{createdAt}}",
-    "globalTime": "{{globalTime}}"
+    "globalTime": "{{globalTime}}",
+    "verifiedRaidNote": "✓ 認證團體戰——此處所有訓練家的對戰小隊都通過伺服器驗證。",
+    "verifiedRaidMegaNote": "✓ 認證團體戰——需使用已驗證的小隊，且每支小隊必須包含一隻超級或原始寶可夢。"
   },
   "raidPartySummaryCard": {
     "title": "{{defender}}",
@@ -155,7 +157,17 @@
       "getUserRaidPartiesGeneral": "無法取得對戰小隊",
       "addUserToRaidPartyGone": "對戰小隊 #{{raidPartyId}} 已完成",
       "addUserToRaidPartyFull": "對戰小隊 #{{raidPartyId}} 已滿",
-      "addUserToRaidPartyGlobal": "對戰小隊 #{{raidPartyId}} 尚未開放加入，請等待倒數計時"
+      "addUserToRaidPartyGlobal": "對戰小隊 #{{raidPartyId}} 尚未開放加入，請等待倒數計時",
+      "addUserToRaidPartyNotEnoughCoins": "你的硬幣不足，無法加入這場 Karma Boost 團體戰。取得更多硬幣即可加入。",
+      "addUserToRaidPartyAccountNotVerified": "這是認證團體戰——請先用 Pokebox 截圖驗證你的帳號（Pokebox → 驗證）。",
+      "addUserToRaidPartyPartyNotVerified": "這是認證團體戰——你對戰小隊中的每隻寶可夢都必須通過驗證。請到 Pokebox → 驗證。",
+      "addUserToRaidPartyMegaRequired": "主揪要求此認證團體戰的對戰小隊中必須有超級或原始寶可夢。",
+      "addUserToRaidPartyEstimatorTooHigh": "你的對戰小隊未達此認證團體戰的強度要求。請帶更強（且已驗證）的攻擊手。",
+      "createRaidPartyNotEnoughCoins": "你的硬幣不足，無法主揪這場 Karma Boost 團體戰。取得更多硬幣即可主揪。",
+      "createRaidPartyPrecondition": "無法以這些設定開設此團體戰。請將應用程式更新到最新版本後再試一次。",
+      "addUserToRaidPartyRoleSlotFull": "此團體戰的該角色已滿——請選其他角色或「任意」。",
+      "createRaidPartyCompositionConflict": "這些角色名額不適用於此團體戰。請調整攻擊手／護盾手／治療手人數後再試一次。",
+      "updateRaidPartyCompositionConflict": "無法移除訓練家已佔用的角色名額。請改為新增名額，或等他們離開。"
     }
   },
   "share": {
@@ -292,7 +304,8 @@
       "rewards1": "• 評 👍 或 👎 ：+1 枚硬幣",
       "rewards2": "• 收到 👍 ：+5 枚硬幣",
       "maximumGain": "每場團體戰最多得到 30 （主持人）或 6 （參與者）枚硬幣",
-      "noteText": "收到 👎 不會扣硬幣，但會扣業力。讓世界變得更美好，業力會顯示給其他使用者看"
+      "noteText": "收到 👎 不會扣硬幣，但會扣業力。讓世界變得更美好，業力會顯示給其他使用者看",
+      "surgeNote": "⚡ 尖峰定價：此頭目需求很高，目前提早加入的費用高於平常的 {{base}} 硬幣。取消的團體戰會自動退款。"
     }
   },
   "hostForm": {
@@ -321,20 +334,161 @@
     "hostParty": "建立小隊",
     "verified": {
       "estimator": {
-        "upTo": "≤{{count}}"
+        "upTo": "≤{{count}}",
+        "any": "不限",
+        "relaxed": "寬鬆",
+        "strong": "強力",
+        "elite": "菁英",
+        "solo": "單人",
+        "duo": "雙人",
+        "trio": "三人"
+      },
+      "selectLabel": "認證團體戰",
+      "helpBody": "認證團體戰只接受帳號與對戰小隊已用真實 Pokémon GO 截圖驗證的訓練家，所以每個人帶的都是自己真正擁有的寶可夢。主揪需花少量硬幣；通過驗證的訓練家免費加入。",
+      "enableLabel": "要求訓練家通過驗證",
+      "requireMegaLabel": "要求每支小隊都有超級或原始寶可夢",
+      "hostCost": "主揪這場認證團體戰需 {{coins}} 硬幣。",
+      "insufficientCoins": "你還需要 {{moreCoins}} 硬幣才能主揪認證團體戰。",
+      "hostNotVerified": "主揪也必須通過驗證。用截圖驗證你自己的 Pokebox，即可解鎖認證團體戰。",
+      "verifyNowCta": "驗證我的 Pokebox",
+      "estimatorLabel": "加入所需的小隊強度",
+      "estimatorHelp": "門檻越嚴格，只有越強的對戰小隊能加入——你自己也必須達到門檻。"
+    },
+    "noRaidsForTier": "此階級沒有可用的團體戰",
+    "notInScheduleWarning": "這隻寶可夢不在目前的團體戰時間表中。伺服器可能會將此團體戰限定為僅限好友。",
+    "karmaWarning": {
+      "title": "警告：優先度低",
+      "description": "目前有優先度更高的主揪。建議改為加入他們的團體戰。"
+    },
+    "superMega": {
+      "helpTitle": "如何打贏超級 Mega 團體戰",
+      "helpBody": "超級 Mega 頭目會在戰鬥中途狂暴並展開護盾。護盾存在時頭目無敵，只有真正的超級進化寶可夢的特殊招式能造成傷害（例如超級烈空坐——原始固拉多、原始蓋歐卡等原始回歸寶可夢不算）。把超級寶可夢放在隊伍最後一格，頭目狂暴時牠會自動換上，用特殊招式擊破護盾。原始回歸與非超級寶可夢仍能造成大量傷害，但無法破盾，因此約有 12 層護盾的幻之超級 Mega 頭目，需要一個約 12 人以上、且每人都帶超級寶可夢的滿員等候室。",
+      "megaSlotWarning": {
+        "title": "把超級寶可夢放在最後一格",
+        "description": "只有真正的超級進化寶可夢能擊破此頭目的護盾。請把超級寶可夢放在隊伍最後一格——原始回歸與非超級寶可夢無法破盾。"
       }
+    },
+    "karmaBoost": {
+      "selectLabel": "Karma Boost",
+      "helpTitle": "Karma Boost 團體戰",
+      "helpBody": "Karma Boost 團體戰讓每個人在該場團體戰獲得額外 karma——Super Karma 為 2 倍，Mega Karma 為 5 倍。主揪需支付硬幣，每位加入的玩家也要付硬幣，因此你只會和其他有投入、有經驗的訓練家一起打。這些團體戰會顯示在應用程式中，但絕不會分享到 Discord 或機器人網路。",
+      "none": "不使用 Karma Boost",
+      "superTitle": "Super Karma（2 倍）",
+      "megaTitle": "Mega Karma（5 倍）",
+      "hostCost": "主揪需 {{coins}} 硬幣",
+      "joinCost": "加入需 {{coins}} 硬幣，可得 {{multiplier}} 倍 karma",
+      "confirmJoinTitle": "Karma Boost 團體戰",
+      "confirmJoin": "加入這場 {{multiplier}} 倍 Karma Boost 團體戰需要 {{coins}} 硬幣。你將在該場團體戰獲得 {{multiplier}} 倍 karma。要繼續嗎？",
+      "insufficientCoins": "你還需要 {{moreCoins}} 硬幣才能主揪這場 Karma Boost 團體戰。看廣告、完成團體戰或購買硬幣包即可獲得硬幣。",
+      "insufficientCoinsJoin": "你還需要 {{moreCoins}} 硬幣才能加入這場 Karma Boost 團體戰。",
+      "getCoins": "取得硬幣"
+    },
+    "maxRoles": {
+      "title": "等候室角色",
+      "helpBody": "極巨對戰等候室可容納 4 位訓練家。保持開啟「任意角色」讓所有人加入，或為攻擊手、護盾手與治療手保留名額。",
+      "anyRoles": "任意角色",
+      "DPS": {
+        "label": "攻擊手",
+        "description": "帶你最強的 3 隻攻擊手。快速造成傷害並累積極巨能量。"
+      },
+      "TANK": {
+        "label": "護盾手",
+        "description": "帶耐打的寶可夢。先極巨化，用極巨防壁保護隊友。"
+      },
+      "HEALER": {
+        "label": "治療手",
+        "description": "帶幸福蛋等高 HP 的輔助寶可夢。用極巨氣場讓隊伍撐下去。"
+      },
+      "slotTotal": "{{max}} 位訓練家中的 {{total}} 位"
+    },
+    "yourRole": {
+      "title": "你的角色",
+      "subtitle": "選擇你在此等候室扮演的角色。它會儲存為你日後極巨對戰的預設值。"
+    },
+    "demand": {
+      "shortageTitle": "⚡ 現在急需主揪！",
+      "shortageBody": "有 {{count}} 位訓練家在等這個頭目——你的團體戰很快就會滿員，在熱潮中主揪可獲得雙倍 karma。",
+      "shortageBodyGeneric": "有訓練家在等這個頭目——你的團體戰很快就會滿員，在熱潮中主揪可獲得額外 karma。",
+      "glutBody": "🌊 目前此頭目有很多開放中的等候室。加入快滿的團體戰可能比新開一場更快。"
     }
   },
   "filterRaidForm": {
     "title": "篩選對戰小隊",
-    "apply": "套用"
+    "apply": "套用",
+    "tier": "團體戰階級",
+    "allTiers": "所有階級",
+    "openRole": "有空缺角色",
+    "anyRole": "任意角色"
   },
   "chat": {
     "presets": {
-      "GG": "GG! 🎉"
-    }
+      "GG": "GG! 🎉",
+      "READY": "我準備好了！✅",
+      "LETS_GO": "出發！🚀",
+      "WAITING_FOR_INVITE": "還在等好友邀請 ⏳",
+      "INVITE_SENT": "已送出邀請 ✉️",
+      "FRIEND_REQUEST_SENT": "已送出好友申請 🤝",
+      "ONE_MORE_INVITE_WAVE": "還有一波邀請要發 🌊",
+      "JOINING_NOW": "正在加入 🏃",
+      "SORRY_HAVE_TO_LEAVE": "抱歉，我得先離開了 😢",
+      "THANKS": "謝謝！🙏"
+    },
+    "costHint": "預設訊息每則 1 硬幣——會翻譯成每位訓練家的語言。",
+    "notEnoughCoins": "傳送聊天訊息需要硬幣。打團體戰即可獲得，或前往商店。"
   },
   "provisional": {
-    "on": "On"
+    "on": "On",
+    "estimateUpdating": "估算值，更新中",
+    "estimateUpdatingDescription": "部分玩家的剋星仍在模擬中。這是依預設設定得出的估算值，會自動更新。",
+    "servedTitle": "你的設定模擬期間，先以預設設定估算",
+    "setting": "{{label}}：{{served}}（要求 {{requested}}）",
+    "off": "關閉",
+    "default": "預設",
+    "fields": {
+      "autoBattleParty": "小隊",
+      "weatherCondition": "天氣",
+      "friendLevel": "好友等級",
+      "strategy": "策略",
+      "dodgeStrategy": "閃躲",
+      "sort": "排序",
+      "includeLegendary": "傳說寶可夢",
+      "includeShadow": "暗影寶可夢",
+      "includeMegas": "超級寶可夢",
+      "numParty": "小隊數",
+      "primalAssistants": "原始回歸協助者",
+      "adventureEffects": "冒險能力"
+    }
+  },
+  "demandChip": {
+    "shortage": "🔥 需求高",
+    "glut": "🧊 供應充足"
+  },
+  "hostingToggle": {
+    "online": "上線",
+    "offline": "離線",
+    "offlineHint": "離線時會暫停開團通知。"
+  },
+  "notifications": {
+    "banner": "開啟推播通知，即時與你的小隊協調團體戰。",
+    "enable": "開啟"
+  },
+  "joinMaxRole": {
+    "title": "選擇你的角色",
+    "subtitle": "主揪可能會為每個角色保留等候室名額。選擇你要扮演的角色——或選「任意」補上缺的位置。",
+    "join": "加入團體戰",
+    "DPS": {
+      "description": "帶你最強的 3 隻攻擊手。快速造成傷害並累積極巨能量。"
+    },
+    "TANK": {
+      "description": "帶耐打的寶可夢。先極巨化，用極巨防壁保護隊友。"
+    },
+    "HEALER": {
+      "description": "帶幸福蛋等高 HP 的輔助寶可夢。用極巨氣場讓隊伍撐下去。"
+    }
+  },
+  "wants": {
+    "notifyMe": "🔔 有人主揪這個頭目時通知我",
+    "notifyMeSet": "✅ 有人主揪這個頭目時會通知你",
+    "limitReached": "你設定的團體戰通知已達上限。"
   }
 }

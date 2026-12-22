@@ -5808,7 +5808,209 @@
     },
     "zh-TW": {
         "constants.json": [
-            "[\"moves\", \"CHILLING_WATER\"]"
+            "[\"moves\", \"CHILLING_WATER\"]",
+            "[\"strategies\", \"attack\", \"PVP\", \"label\"]",
+            "[\"strategies\", \"attack\", \"PVP_POKE\", \"label\"]"
+        ],
+        "battle.json": [
+            "[\"soloTechniques\", \"archiveLink\"]"
+        ],
+        "common.json": [
+            "[\"properties\", \"dps\"]",
+            "[\"properties\", \"dpe\"]",
+            "[\"properties\", \"eps\"]",
+            "[\"pvp\"]",
+            "[\"menu\", \"index\"]",
+            "[\"menu\", \"social\", \"reddit\"]",
+            "[\"menu\", \"social\", \"facebook\"]",
+            "[\"menu\", \"social\", \"twitter\"]",
+            "[\"menu\", \"social\", \"instagram\"]",
+            "[\"errors\", \"url\"]"
+        ],
+        "help.json": [
+            "[\"pages\", \"pokebox\", \"title\"]",
+            "[\"pages\", \"patreon\", \"title\"]",
+            "[\"definitions\", \"sort\", \"options[4]\", \"label\"]"
+        ],
+        "pushNotifications.json": [
+            "[\"globalRaidNetwork\", \"field1NonDiscord\", \"value\"]",
+            "[\"globalRaidNetwork\", \"appAuthor\", \"name\"]"
+        ],
+        "raidparty/about.json": [
+            "[\"dev\", \"gluestackToasts\", \"title\"]",
+            "[\"about\", \"pokebattler\", \"title\"]"
+        ],
+        "raidparty/dashboard.json": [
+            "[\"title\"]"
+        ],
+        "raidparty/friends.json": [
+            "[\"add\", \"friendId\"]"
+        ],
+        "raidparty/pokeplans.json": [
+            "[\"nav\", \"title\"]",
+            "[\"screen\", \"title\"]"
+        ],
+        "raidparty/raidAttackers.json": [
+            "[\"sorts\", \"ESTIMATOR_ASC\"]",
+            "[\"detailSorts\", \"ESTIMATOR_ASC\"]",
+            "[\"columns\", \"estimator\"]"
+        ],
+        "raidparty/raidBosses.json": [
+            "[\"advice\", \"colEstimator\"]"
+        ],
+        "raidparty/raidParties.json": [
+            "[\"createRaidForm\", \"karmaBoost\", \"selectLabel\"]"
+        ],
+        "raidparty/settings.json": [
+            "[\"form\", \"artStyleOptions\", \"goldfish\"]",
+            "[\"betaProgram\", \"join\", \"android\"]"
+        ],
+        "raids.json": [
+            "[\"raidParty\", \"download\", \"android\", \"title\"]",
+            "[\"raidParty\", \"download\", \"ios\", \"title\"]",
+            "[\"infographics\", \"authors\", \"captgoldfish\", \"name\"]",
+            "[\"infographics\", \"authors\", \"captgoldfish\", \"button\", \"title\"]",
+            "[\"infographics\", \"authors\", \"jace\", \"name\"]",
+            "[\"infographics\", \"authors\", \"jace\", \"button\", \"title\"]",
+            "[\"silph\", \"link\"]"
+        ],
+        "user.json": [
+            "[\"account\", \"providers\", \"google\"]",
+            "[\"account\", \"providers\", \"apple\"]",
+            "[\"account\", \"providers\", \"facebook\"]",
+            "[\"account\", \"providers\", \"discord\"]",
+            "[\"account\", \"providers\", \"patreon\"]",
+            "[\"subscription\", \"paymentTypes\", \"iban\"]",
+            "[\"roles\", \"role\", \"ROLE_PATREON\"]",
+            "[\"sponsor\", \"sponsored\", \"pokenav\", \"name\"]",
+            "[\"sponsor\", \"sponsored\", \"pokenav\", \"app\"]",
+            "[\"sponsor\", \"sponsored\", \"clembotdark\", \"app\"]",
+            "[\"sponsor\", \"sponsored\", \"pvpoke\", \"name\"]",
+            "[\"sponsor\", \"sponsored\", \"pvpoke\", \"app\"]",
+            "[\"sponsor\", \"sponsored\", \"nexus\", \"name\"]",
+            "[\"sponsor\", \"sponsored\", \"nexus\", \"app\"]",
+            "[\"sponsor\", \"sponsored\", \"minpoke\", \"name\"]",
+            "[\"sponsor\", \"sponsored\", \"minpoke\", \"app\"]",
+            "[\"sponsor\", \"sponsored\", \"leekduck\", \"name\"]",
+            "[\"sponsor\", \"sponsored\", \"leekduck\", \"app\"]"
+        ]
+    },
+    "zh-CN": {
+        "battle.json": [
+            "[\"soloTechniques\", \"archiveLink\"]"
+        ],
+        "common.json": [
+            "[\"properties\", \"estimator\"]",
+            "[\"properties\", \"dpe\"]",
+            "[\"properties\", \"eps\"]",
+            "[\"pvp\"]",
+            "[\"menu\", \"index\"]",
+            "[\"menu\", \"social\", \"reddit\"]",
+            "[\"menu\", \"social\", \"twitter\"]",
+            "[\"menu\", \"social\", \"youtube\"]",
+            "[\"menu\", \"social\", \"instagram\"]",
+            "[\"menu\", \"mainMenu\", \"pokebox\"]",
+            "[\"errors\", \"url\"]"
+        ],
+        "constants.json": [
+            "[\"strategies\", \"attack\", \"PVP\", \"label\"]",
+            "[\"strategies\", \"attack\", \"PVP_POKE\", \"label\"]",
+            "[\"autoBattlePartyTypes\", \"BATTLE_PARTY_POKEBOX\", \"label\"]"
+        ],
+        "help.json": [
+            "[\"pages\", \"pokebox\", \"title\"]",
+            "[\"pages\", \"patreon\", \"title\"]",
+            "[\"definitions\", \"sort\", \"options[4]\", \"label\"]"
+        ],
+        "pushNotifications.json": [
+            "[\"globalRaidNetwork\", \"username\"]",
+            "[\"globalRaidNetwork\", \"field1NonDiscord\", \"value\"]",
+            "[\"globalRaidNetwork\", \"appAuthor\", \"name\"]"
+        ],
+        "raidparty/about.json": [
+            "[\"dev\", \"gluestackToasts\", \"title\"]",
+            "[\"about\", \"pokebattler\", \"title\"]"
+        ],
+        "raidparty/dashboard.json": [
+            "[\"title\"]"
+        ],
+        "raidparty/friends.json": [
+            "[\"add\", \"friendId\"]"
+        ],
+        "raidparty/partyGeneralResults.json": [
+            "[\"tdo\"]",
+            "[\"estimator\"]"
+        ],
+        "raidparty/pokebox.json": [
+            "[\"title\"]"
+        ],
+        "raidparty/pokeplans.json": [
+            "[\"nav\", \"title\"]",
+            "[\"screen\", \"title\"]"
+        ],
+        "raidparty/raidAttackers.json": [
+            "[\"sorts\", \"ESTIMATOR_ASC\"]",
+            "[\"detailSorts\", \"ESTIMATOR_ASC\"]",
+            "[\"columns\", \"estimator\"]"
+        ],
+        "raidparty/raidBosses.json": [
+            "[\"advice\", \"colEstimator\"]",
+            "[\"joinPartyDialog\", \"partyIdPlaceholder\"]"
+        ],
+        "raidparty/raidParties.json": [
+            "[\"helpModal\", \"raidNetwork\", \"title\"]",
+            "[\"globalRaidList\", \"title\"]",
+            "[\"createRaidForm\", \"karmaBoost\", \"selectLabel\"]"
+        ],
+        "raidparty/settings.json": [
+            "[\"form\", \"karma\"]",
+            "[\"form\", \"artStyleOptions\", \"goldfish\"]",
+            "[\"autoRaidPartyOptions\", \"BATTLE_PARTY_POKEBOX\"]",
+            "[\"betaProgram\", \"join\", \"ios\"]",
+            "[\"betaProgram\", \"join\", \"android\"]"
+        ],
+        "raids.json": [
+            "[\"raidParty\", \"title\"]",
+            "[\"raidParty\", \"result\", \"title\"]",
+            "[\"raidParty\", \"download\", \"android\", \"title\"]",
+            "[\"raidParty\", \"download\", \"ios\", \"title\"]",
+            "[\"raidPartyResult\", \"title\"]",
+            "[\"infographics\", \"authors\", \"captgoldfish\", \"name\"]",
+            "[\"infographics\", \"authors\", \"captgoldfish\", \"button\", \"title\"]",
+            "[\"infographics\", \"authors\", \"jace\", \"name\"]",
+            "[\"infographics\", \"authors\", \"jace\", \"button\", \"title\"]",
+            "[\"silph\", \"link\"]"
+        ],
+        "user.json": [
+            "[\"account\", \"providers\", \"google\"]",
+            "[\"account\", \"providers\", \"apple\"]",
+            "[\"account\", \"providers\", \"facebook\"]",
+            "[\"account\", \"providers\", \"discord\"]",
+            "[\"account\", \"providers\", \"patreon\"]",
+            "[\"subscription\", \"paymentTypes\", \"iban\"]",
+            "[\"subscription\", \"paymentTypes\", \"ideal\"]",
+            "[\"subscription\", \"products\", \"ROLE_FAN\", \"title\"]",
+            "[\"subscription\", \"products\", \"ROLE_SUPPORTER\", \"title\"]",
+            "[\"subscription\", \"products\", \"ROLE_PATREON\", \"title\"]",
+            "[\"subscription\", \"products\", \"ROLE_FANATIC\", \"title\"]",
+            "[\"subscription\", \"products\", \"ROLE_SUPPORTER2\", \"title\"]",
+            "[\"roles\", \"role\", \"ROLE_FAN\"]",
+            "[\"roles\", \"role\", \"ROLE_PATREON\"]",
+            "[\"roles\", \"role\", \"ROLE_FANATIC\"]",
+            "[\"roles\", \"role\", \"ROLE_SUPPORTER2\"]",
+            "[\"roles\", \"role\", \"ROLE_BATTLER\"]",
+            "[\"roles\", \"role\", \"ROLE_CHAMPION\"]",
+            "[\"sponsor\", \"sponsored\", \"pokenav\", \"name\"]",
+            "[\"sponsor\", \"sponsored\", \"pokenav\", \"app\"]",
+            "[\"sponsor\", \"sponsored\", \"clembotdark\", \"app\"]",
+            "[\"sponsor\", \"sponsored\", \"pvpoke\", \"name\"]",
+            "[\"sponsor\", \"sponsored\", \"pvpoke\", \"app\"]",
+            "[\"sponsor\", \"sponsored\", \"nexus\", \"name\"]",
+            "[\"sponsor\", \"sponsored\", \"nexus\", \"app\"]",
+            "[\"sponsor\", \"sponsored\", \"minpoke\", \"name\"]",
+            "[\"sponsor\", \"sponsored\", \"minpoke\", \"app\"]",
+            "[\"sponsor\", \"sponsored\", \"leekduck\", \"name\"]",
+            "[\"sponsor\", \"sponsored\", \"leekduck\", \"app\"]"
         ]
     }
 }

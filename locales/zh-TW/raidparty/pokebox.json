@@ -91,7 +91,11 @@
       "label": "$t(common:save)"
     },
     "megaLevel": {
-      "placeholder": "$t(common:placeholders.dropdown.optional)"
+      "placeholder": "$t(common:placeholders.dropdown.optional)",
+      "label": "超級等級"
+    },
+    "megaFormLevel": {
+      "label": "{{form}} 等級"
     }
   },
   "poketile": {
@@ -103,5 +107,20 @@
     "clearFilter": "清除搜尋條件",
     "description": "Pokebattler Raid Party 需要你新增最強的寶可夢，才能找到最佳剋星！新增越多，建議越準確！",
     "addPokemon": "最快新增方式是到頭目剋星頁面點擊加號。你也可以逐一新增或使用批次匯入功能。"
+  },
+  "verify": {
+    "title": "驗證",
+    "helpBody": "選擇要驗證的寶可夢，複製搜尋字串，貼到 Pokémon GO 的寶可夢盒搜尋欄，將結果截圖後在這裡上傳。驗證需要 {{coins}} 硬幣，效期 {{days}} 天——效期內重新掃描免費。",
+    "helpBodyVerified": "你的帳號已通過驗證。選擇寶可夢、複製搜尋字串、在 Pokémon GO 中將篩選後的寶可夢盒截圖並上傳——驗證有效期間重新掃描免費。",
+    "copySearchString": "複製搜尋",
+    "searchStringCopied": "已複製搜尋字串——貼到 Pokémon GO 的寶可夢盒搜尋欄，然後截圖。",
+    "numSelected": "已選 {{count}} 隻",
+    "clearSelection": "清除",
+    "uploadButton": "上傳截圖並驗證（{{count}}）",
+    "noPermission": "需要相片庫權限才能上傳截圖。",
+    "success": "已驗證 {{count}} 隻寶可夢！✓",
+    "noneMatched": "伺服器無法在該截圖中比對到任何所選的寶可夢。請清除暱稱、確認 CP 清楚可見後再試一次。",
+    "notEnoughCoins": "硬幣不足，無法驗證。",
+    "failed": "驗證失敗，請再試一次。"
   }
 }

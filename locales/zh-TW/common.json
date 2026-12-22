@@ -70,7 +70,15 @@
   "unavailable": "不可用",
   "rejoin": {
     "label": "重進時間",
-    "default": "永不"
+    "default": "永不",
+    "never": "永不",
+    "defaultSuffix": "（預設）",
+    "techniques": "單人團體戰技巧",
+    "techniqueOptions": {
+      "REJOIN": "重新進入（7 秒）",
+      "ADVANCED_REJOIN": "進階重新進入（5.5 秒）",
+      "DOUBLE_BATTLE_PARTY": "雙重對戰小隊（每隔一次的重新進入快 40%）"
+    }
   },
   "stats": {
     "attack": "攻擊",
@@ -134,13 +142,25 @@
     "points": "分數",
     "matchups": "對賽",
     "avg_estimator": "平均估算",
-    "dynamaxEnergy": "極巨能量"
+    "dynamaxEnergy": "極巨能量",
+    "total_heal": "總治療量",
+    "total_shield": "總護盾量",
+    "heal_rating": "治療評分",
+    "shield_rating": "護盾評分",
+    "tank_rating": "護盾評分",
+    "survival": "生存",
+    "attack_rating": "攻擊評分",
+    "tank": "護盾評分",
+    "charger": "防守評分",
+    "meter_charge": "充能評分",
+    "spread_survival": "可撐過 2 次範圍招",
+    "survives_to_enrage": "可撐到狂暴",
+    "survival_time": "生存時間"
   },
   "sectionLinks": {
     "help": "說明區",
     "about": "關於區"
   },
-  "simulation": "已執行一次模擬",
   "simulation_plural": "已執行 {{count, commas}} 次模擬",
   "chooseMovesetLabel": "選擇招式組合",
   "choosePokemonLabel": "選擇寶可夢",
@@ -171,7 +191,6 @@
   "upgrade": "升級你的帳號",
   "trainer": "訓練家",
   "trainers": "訓練家",
-  "mega": "超級",
   "megas": "超級",
   "more": "更多",
   "pokemon": "寶可夢",
@@ -221,7 +240,9 @@
     "subscriptionCardUpdateFailure": "無法更新付款資訊",
     "calculating": "仍在計算中，已花費 {{elapsed}} 秒。",
     "clipboard": "已複製！可直接貼上",
-    "share": "分享給朋友"
+    "share": "分享給朋友",
+    "simulationTimeout": "模擬花費的時間比預期長。請一分鐘後再試，屆時可能已完成。",
+    "simulationFailed": "模擬失敗。請一分鐘後再試。"
   },
   "share": {
     "title": "來看看這個 Pokebattler 頁面！",
@@ -313,7 +334,9 @@
       "subscription": "訂閱",
       "attackers": "攻擊手",
       "raidNetworkDiscords": "團體戰網路",
-      "infographics": "資訊圖表"
+      "infographics": "資訊圖表",
+      "guides": "指南",
+      "max": "極巨對戰"
     },
     "description": {
       "gym": "道館戰模擬、圖鑑與排行",
@@ -327,7 +350,8 @@
       "help": "教學、條款與定義",
       "account": "新增寶可夢到你的寶可夢盒子與對戰小隊，客製化 Pokebattler",
       "profiles": "找找你的朋友在寶可夢盒子裡有哪些寶可夢",
-      "more": "公告、文章、翻譯、聯絡我們等"
+      "more": "公告、文章、翻譯、聯絡我們等",
+      "max": "極巨化與超極巨化對戰的最佳剋星與模擬"
     },
     "tooltip": {
       "gym": "道館對戰模擬、圖鑑、攻擊手與防守者排行等",
@@ -381,5 +405,52 @@
   "legacyDate": "{{legacyDate,shortDate}}",
   "from": "開始",
   "until": "結束",
-  "localTime": "本地時間"
+  "localTime": "本地時間",
+  "adventureEffects": {
+    "title": "冒險能力",
+    "description": "啟用中的冒險能力。巨獸斬（蒼響）：團體戰傷害 +10%，極巨對戰 +5%。巨獸彈（藏瑪然特）：團體戰防禦 +10%，極巨對戰 +5%。"
+  },
+  "simulation": {
+    "starting": "開始模擬……",
+    "running": "模擬中……",
+    "eta": "模擬中……約 {{eta}} 秒",
+    "busy": "系統忙碌，重試中……"
+  },
+  "mega": {
+    "title": "你的超級寶可夢",
+    "description": "選擇由哪一隻超級寶可夢帶領以你的 Pokebox 組成的對戰小隊。「自動」會保留排名最高的超級寶可夢。開啟糖果加成後，會優先列出與頭目屬性相同的超級寶可夢——讓牠超級進化，捕捉頭目時可獲得額外糖果。",
+    "auto": "自動（排名最佳）",
+    "candyFirst": "🍬 糖果加成優先"
+  },
+  "megaLevel": {
+    "title": "超級等級",
+    "description": "戰鬥中超級寶可夢的超級等級。超級等級 2-4 會強化超級寶可夢專屬的「+」特殊招式。預設使用最高的 4 級。",
+    "options": {
+      "1": "超級等級 1",
+      "2": "超級等級 2",
+      "3": "超級等級 3",
+      "4": "超級等級 4（預設）"
+    }
+  },
+  "partyGrid": {
+    "title": "選擇寶可夢",
+    "addPokemon": "新增寶可夢",
+    "pokebox": "我的 Pokebox",
+    "generic": "自訂寶可夢",
+    "choosePokemon": "選擇寶可夢",
+    "use": "使用寶可夢",
+    "edit": "編輯",
+    "remove": "移除",
+    "moveLeft": "左移",
+    "moveRight": "右移",
+    "saveToPokebox": "儲存至 Pokebox",
+    "savedToPokebox": "已儲存至 Pokebox！",
+    "loginPrompt": "登入即可從你的 Pokebox 挑選寶可夢。你仍可用自訂寶可夢組隊。",
+    "pokeboxEmpty": "你的 Pokebox 中沒有極巨化寶可夢。",
+    "savePartyName": "對戰小隊名稱",
+    "saveParty": "儲存為對戰小隊",
+    "savePartyLogin": "登入即可儲存此小隊",
+    "savePartyPokeboxOnly": "請先將每隻自訂寶可夢儲存至 Pokebox，再儲存小隊。",
+    "customParty": "或組一支自訂小隊——免登入："
+  }
 }

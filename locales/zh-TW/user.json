@@ -23,7 +23,9 @@
     "success": {
       "title": "登入成功",
       "fromApi": "$t(login.success.title)！請稍候"
-    }
+    },
+    "appleUnknownError": "無法完成 Apple 登入。請確認已在「設定」中以 Apple ID 登入 iCloud，然後再試一次。",
+    "incomplete": "登入未完成。請點登入按鈕再試一次。"
   },
   "link": {
     "shortTitle": "連結帳號",
@@ -260,8 +262,10 @@
       "verification": "無法驗證交易！請聯絡 admin@pokebattler.com",
       "store": "連線商店時發生錯誤",
       "restore": "無法恢復交易！請聯絡 admin@pokebattler.com",
-      "transactionRestore": "無法套用交易。請用原始帳號登入或聯絡 admin@pokebattler.com"
-    }
+      "transactionRestore": "無法套用交易。請用原始帳號登入或聯絡 admin@pokebattler.com",
+      "differentAccount": "此筆購買屬於另一個 Pokebattler 帳號，因此未予恢復。"
+    },
+    "pending": "你的付款尚在處理中。完成後將自動套用你的購買。"
   },
   "roles": {
     "title": "帳號資訊",
@@ -461,7 +465,12 @@
         "iconUrl": "https://static.pokebattler.com/images/minpokelogo.png"
       },
       "leekduck": {
-        "iconUrl": "https://leekduck.com/assets/img/favicon/apple-touch-icon.png"
+        "iconUrl": "https://leekduck.com/assets/img/favicon/apple-touch-icon.png",
+        "description": "LeekDuck.com 是查詢 Pokémon GO 活動時間表、團體戰頭目清單、調查任務與蛋池的首選來源",
+        "quote": "很高興能與 Pokebattler 合作！你的訂閱幫助 LeekDuck 的活動指南與工具持續免費提供給每位訓練家。",
+        "thanks": "感謝你贊助 LeekDuck！你的支持讓活動指南得以持續推出。",
+        "name": "LeekDuck",
+        "app": "LeekDuck.com"
       }
     }
   },
@@ -491,5 +500,80 @@
     "CH": "瑞士",
     "GB": "英國",
     "US": "美國"
+  },
+  "ads": {
+    "watchToEarn": "觀看廣告可獲得 {{coins}} 硬幣",
+    "rewardPending": "正在為你入帳硬幣……",
+    "rewardGranted": "你獲得了 {{coins}} 硬幣！",
+    "notReady": "目前還沒有可播放的廣告。請稍後再試。",
+    "failed": "無法顯示廣告。請稍後再試。",
+    "primer": {
+      "title": "Pokebattler 現在有廣告了",
+      "body1": "隨著社群成長，Pokebattler 的伺服器成本大幅增加。我們加入廣告來分擔費用，讓 Pokebattler 持續運作。",
+      "body2": "在下一個畫面，iOS 會詢問是否允許追蹤。同意後我們能顯示更相關的廣告——收益更高，有助於讓 Pokebattler 持續運作並免費提供給大家。你隨時可以在「設定 > 隱私權與安全性 > 追蹤」中變更。",
+      "continue": "繼續"
+    }
+  },
+  "coinHistory": {
+    "title": "硬幣紀錄",
+    "recent": "最近的交易",
+    "empty": "尚無交易。",
+    "loading": "載入中……",
+    "types": {
+      "earnedAds": "觀看廣告",
+      "payment": "購買硬幣",
+      "refund": "退款",
+      "incomingVote": "收到一票",
+      "outgoingVote": "投出一票",
+      "joinEarly": "提早加入團體戰",
+      "hostBoost": "加成團體戰"
+    }
+  },
+  "store": {
+    "coins": {
+      "title": "購買硬幣",
+      "description": "硬幣可解鎖團體戰主揪加成等功能。獲得讚或觀看廣告即可免費賺取。購買硬幣包支持本應用程式。越大包折扣越多！",
+      "bonus": "贈送 {{percent}}%",
+      "save": "省 {{percent}}%",
+      "unavailable": "目前無法取得硬幣包。請稍後再試。",
+      "purchaseComplete": "已新增 {{coins}} 硬幣！",
+      "disclosure": "硬幣是僅供 Pokebattler Raid Party 內使用的消耗性虛擬貨幣。硬幣沒有金錢價值、不可退款，也無法兌換現金。"
+    }
+  },
+  "account": {
+    "title": "你的帳號",
+    "email": "電子郵件",
+    "noEmail": "沒有電子郵件",
+    "linkedAccounts": "已連結的帳號",
+    "linked": "已連結",
+    "notLinked": "未連結",
+    "noneLinked": "此帳號尚未連結任何登入方式。請在下方連結一個，以免換裝置時遺失你的 Pokebox。",
+    "providers": {
+      "google": "Google",
+      "apple": "Apple",
+      "facebook": "Facebook",
+      "discord": "Discord",
+      "patreon": "Patreon",
+      "device": "僅限此裝置"
+    }
+  },
+  "mcp": {
+    "title": "Claude MCP 存取",
+    "subtitle": "在你自己的 Claude 中使用 Pokebattler 模擬",
+    "description": "訂閱者可以將 Claude（Claude Code 或 Claude Desktop）直接連接到 Pokebattler 的對戰模擬器。向 Claude 詢問團體戰剋星、戰鬥模擬、招式組合與屬性相剋——由本網站相同的引擎提供。",
+    "generateButton": "產生 MCP 權杖",
+    "tokenLabel": "你的 MCP 權杖",
+    "commandLabel": "Claude Code 設定指令",
+    "geminiCommandLabel": "Gemini CLI 設定指令",
+    "codexConfigLabel": "OpenAI Codex 設定——加入 ~/.codex/config.toml",
+    "expires": "此權杖有效期限至",
+    "keepSecret": "請像密碼一樣妥善保管——任何取得此權杖的人都能使用你的訂閱。產生新權杖即可取代它。",
+    "subscribePrompt": "Standard 以上的訂閱包含 MCP 存取。",
+    "error": "無法產生權杖。請再試一次或聯絡客服。"
+  },
+  "lostAccess": {
+    "title": "無法登入帳號，或已付款卻看不到訂閱？",
+    "description": "如果你過去訂閱過但這裡什麼都沒顯示，或再也無法登入訂閱時使用的電子郵件或帳號，我們可以幫你找回——在向銀行提出爭議前，請先寄電子郵件給我們。請附上收據上的任何資訊（收據編號、發票號碼或信用卡末 4 碼），我們會找到你的訂閱，並將它移到你目前的帳號、取消或退款。我們通常在 24 小時內回覆。",
+    "emailSubject": "幫我找回我的 Pokebattler 帳號或訂閱"
   }
 }

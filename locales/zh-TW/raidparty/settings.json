@@ -32,7 +32,8 @@
       "system": "需要重新啟動應用程式"
     },
     "artStyleWarnings": {
-      "default": ""
+      "default": "",
+      "goldfish": "部分寶可夢提供風格化圖像"
     },
     "disclaimerText": "連線遇到問題？請電郵至 admin@pokebattler.com 並提供你的兩個 Pokebattler 使用者編號",
     "raidCounterSettings": "團體戰剋星設定",
@@ -40,12 +41,23 @@
     "friendCode": "好友代碼",
     "discordConnect": "Pokebattler Raid Party Network 包含由 Discord 協調的團體戰。要加入 Discord 中的團體戰，請將你的 Pokebattler 帳號連結至新或既有的 Discord 帳號。",
     "correctness": "正確的訓練家名稱與好友代碼可讓團體戰協調更順暢",
-    "friendCodeHint": "在此貼上你的好友代碼。應為 12 位數字，不含空格"
+    "friendCodeHint": "在此貼上你的好友代碼。應為 12 位數字，不含空格",
+    "maxBattleRole": "極巨對戰角色",
+    "megaPokemon": "你的超級寶可夢",
+    "megaAuto": "自動（排名最佳）",
+    "megaLevel": "超級等級",
+    "artStyle": "寶可夢圖像",
+    "artStyleOptions": {
+      "default": "經典",
+      "goldfish": "CaptGoldfish"
+    },
+    "hostNeedsFriendCode": "主揪需要你的訓練家名稱和好友代碼：每位加入的人都會向你發送好友邀請。",
+    "backToHosting": "返回主揪"
   },
   "autoRaidPartyOptions": {
     "BATTLE_PARTY_POKEBOX": "寶可夢盒子",
     "BATTLE_PARTY_LEVEL_20": "等級 20",
-    "BATTLE_PARTY_LEVEL_25": "等級 25",  
+    "BATTLE_PARTY_LEVEL_25": "等級 25",
     "BATTLE_PARTY_LEVEL_30": "等級 30",
     "BATTLE_PARTY_LEVEL_35": "等級 35",
     "BATTLE_PARTY_LEVEL_40": "等級 40",
@@ -104,12 +116,17 @@
       "raidStartingNow": {
         "name": "團體戰開始",
         "description": "團體戰現在開始"
+      },
+      "raidMarket": {
+        "name": "團體戰供需",
+        "description": "需要主揪的頭目、你要求通知的團體戰，以及其他團體戰市場動態。"
       }
     },
     "liveStatus": {
       "name": "團體戰即時狀態",
       "description": "在鎖定畫面和動態島上顯示團體戰隊伍的進度。"
-    }
+    },
+    "pausedOffline": "你在團體戰頁面處於離線狀態，通知已暫停——在該頁切換開關即可恢復團體戰通知。"
   },
   "simulationSettings": {
     "title": "模擬設定",
@@ -218,5 +235,45 @@
       "partySize": "{{count}}人小隊",
       "soloTechniques": "{{count}}項單人技巧"
     }
+  },
+  "megaLevelOptions": {
+    "1": "等級 1",
+    "2": "等級 2",
+    "3": "等級 3",
+    "4": "等級 4"
+  },
+  "maxBattleRoleOptions": {
+    "ANY": "任意",
+    "DPS": "攻擊手（DPS）",
+    "TANK": "護盾手",
+    "HEALER": "治療手"
+  },
+  "adventureEffects": {
+    "title": "冒險能力",
+    "BEHEMOTH_BLADE": {
+      "label": "巨獸斬（劍之王蒼響）",
+      "description": "團體戰傷害 +10%，極巨對戰 +5%"
+    },
+    "BEHEMOTH_BASH": {
+      "label": "巨獸彈（盾之王藏瑪然特）",
+      "description": "團體戰防禦 +10%，極巨對戰 +5%"
+    }
+  },
+  "betaProgram": {
+    "title": "Beta 計畫",
+    "useBetaServers": "使用 Beta 伺服器",
+    "hosts": "目前使用 {{api}} 和 {{auth}}",
+    "warning": "Beta 伺服器會最先取得新功能，但可能較慢、有誤或離線。若發現異常，請切回正式伺服器。",
+    "restartRequired": "重新啟動應用程式以套用此變更。",
+    "join": {
+      "title": "加入應用程式 Beta 版",
+      "description": "Beta 版應用程式會比商店正式版早幾天或幾週推出。這與上方的伺服器開關是分開的。",
+      "ios": "iPhone／iPad — TestFlight",
+      "iosInstructions": "從 App Store 安裝 Apple 的免費 TestFlight 應用程式，然後開啟下方邀請並點「接受」，再點「安裝」。有新的 Beta 版本時 TestFlight 會通知你。",
+      "android": "Android — Google Play",
+      "androidInstructions": "以你用於 Pokebattler 的帳號登入 Google Play，開啟下方邀請，點「成為測試人員」，然後從 Play 商店更新 Pokebattler。之後 Play 會自動讓你保持在 Beta 版。",
+      "link": "開啟邀請"
+    },
+    "unreachable": "無法連上 Beta 伺服器，因此本次使用正式伺服器。關閉開關即可維持使用正式伺服器。"
   }
 }

@@ -3,7 +3,7 @@
   "linkLabel": "團體戰導引",
   "inputs": {
     "title": "你需要哪方面的建議？",
-    "subtitle": "What Do You Need Advice For?"
+    "subtitle": "你需要哪方面的建议？"
   },
   "buttonLabel": "強化寶可夢",
   "results": {
@@ -13,8 +13,8 @@
       "title": "剋星",
       "moveSetOrderingDescription": "頭目配招是從最難打到最容易的順序排列。提醒雖然是同一個頭目，但是遇到不同的配招，適合的打手可能完全不同。",
       "chooseMovesetLabel": "頭目的配招",
-      "subtitle": "Best Powered Up Attackers by",
-      "description": "The following analysis shows the Pokemon that have the potential to be the strongest raiders in terms of {{sort}} against {{pokemon}}."
+      "subtitle": "强化后的最佳攻击手，依据",
+      "description": "以下分析列出了在对战 {{pokemon}} 时，按 {{sort}} 衡量最有潜力成为最强团体战打手的宝可梦。"
     },
     "hardestMovesets": {
       "title": "頭目各種配招的挑戰難度",
@@ -28,13 +28,13 @@
         "byLevel": "等級{{attackerLevel}}攻擊者",
         "pokebox": "#{{userId}}的寶可夢盒子中的定制化寶可夢"
       },
-      "description": "This raid advice was based off simulating combat with a defending {{defender.pokemon}} with {{defender.cp}} CP and {{attackers}}. The simulation was run with the {{attackStrategy}} attack strategy based on the {{defenseStrategy}} simulation type. {{numSims}} simulations were performed with each possible moveset of {{defender.pokemon}} simulated against every single Pokemon with every possible moveset. The best 20 attackers with their best moveset based on {{sort}} were kept and are displayed here. You can click on any of the attackers to see the simulation that was performed and to try different movesets."
+      "description": "本团体战建议基于模拟对战：防守方为 CP {{defender.cp}} 的 {{defender.pokemon}}，以及{{attackers}}。模拟采用{{attackStrategy}}攻击策略，模拟类型为{{defenseStrategy}}。针对 {{defender.pokemon}} 的每种招式组合，与每一只宝可梦的每种招式组合进行了 {{numSims}} 次模拟。这里保留并显示按{{sort}}排序、招式组合最佳的前 20 名攻击手。点击任意攻击手即可查看所做的模拟，并尝试不同的招式组合。"
     },
     "meta": {
-      "description": "Pokemon Go Raid Advice Results for {{attacker}} vs. {{defender}} finds the best pokemon to powerup to defeat every raid boss.",
+      "description": "{{attacker}} 对战 {{defender}} 的 Pokémon GO 团体战建议结果：找出击败各个团体战头目最值得强化的宝可梦。",
       "image": "https://static.pokebattler.com/images/og_raid_advice.jpg"
     },
-    "description": "Welcome to the Pokebattler raid advice for {{pokemon}}. You can find the best potential counters based on the moveset of each boss. This guide is customizable in several different ways. You can choose the attack level and attack strategy that you like to use as well as various sort options. You can also choose the amount of stardust and candies you have available."
+    "description": "欢迎查看 {{pokemon}} 的 Pokebattler 团体战建议。你可以根据每个头目的招式组合找到最有潜力的打手。本指南可以多种方式自定义：选择你想用的攻击等级和攻击策略，以及各种排序方式。你还可以设置自己拥有的星星沙子和糖果数量。"
   },
   "pokeboxRequired": "Pokebattler Advice 需要你輸入寶可夢。登入並加入你最強的寶可夢到 Pokebox，我們會協助你找到最合適強化的寶可夢。",
   "result": {
@@ -43,26 +43,26 @@
     "graphTitle": "{{yAxis}} vs. {{xAxis}}",
     "detail": "每次強化對應的結果",
     "back": "回到 Advice 設定",
-    "title": "Raid Advice Details for {{attacker}} vs {{defender}}",
+    "title": "{{attacker}} 对战 {{defender}} 的团体战建议详情",
     "meta": {
-      "description": "Pokemon Go Raid Advice Details for {{attacker}} vs. {{defender}} shows breakpoints and stardust efficiency",
+      "description": "{{attacker}} 对战 {{defender}} 的 Pokémon GO 团体战建议详情：显示临界点和星星沙子效率",
       "image": "https://static.pokebattler.com/images/og_raid_advice_details.jpg"
     },
     "subTitle": "{{attacker}} vs. {{defender}}",
-    "description": "The result of each Power Up of a {{attacker}} vs. a {{defender}} raid boss is shown below. The results will vary based on the moves of {{defender}}.",
+    "description": "下面显示 {{attacker}} 对战团体战头目 {{defender}} 时每次强化的结果。结果会随 {{defender}} 的招式而变化。",
     "powerUpDialog": {
-      "title": "Power Up",
-      "description": "Do you want to power up {{pokemon}} {{powerUps}} times to {{cp}}?",
-      "submit": "Yes",
+      "title": "强化",
+      "description": "要把 {{pokemon}} 强化 {{powerUps}} 次到 {{cp}} 吗？",
+      "submit": "是",
       "cancel": "No"
     }
   },
   "raidLink": "看強化前的結果",
   "helpLink": "看 Raid Advice 教學影片",
   "meta": {
-    "description": "Pokemon Go Raid Advice helps you find out which Pokemon to Power up to beat Raid Bosses and spend candy and stardust most efficiently",
+    "description": "Pokémon GO 团体战建议帮你找出该强化哪些宝可梦来击败团体战头目，让糖果和星星沙子花得最划算",
     "image": "https://static.pokebattler.com/images/og_raid_advice.jpg"
   },
-  "intro": "Pokebattler Advice is a custom feature designed to help you optimize your Pokebox for specific raids. Simply select the raid boss you wish to find the best potential Pokemon to fight against it with, and enter the stardust and candy you have available to see how your Pokemon will look after they are powered up. This tool will help you decide which Pokemon will gain the most from that stardust and candy so you know how to spend it with maximum efficiency.",
-  "intro2": "After you have run a simulation, click on any Pokemon to see how much improvement you get after each Power Up. There are often breakpoints where you can stop powering your Pokemon up after you hit them to save yourself some stardust and candy! This is different than other breakpoint tools you have seen as it empirically finds breakpoints, even ones that are not obvious."
+  "intro": "Pokebattler 建议是一项专属功能，帮你针对特定团体战优化 Pokebox。只需选择你要对付的团体战头目，找出最有潜力的对战宝可梦，再输入你拥有的星星沙子和糖果，就能看到强化后宝可梦的表现。这个工具能帮你判断哪些宝可梦从这些星星沙子和糖果中收益最大，让你花得最高效。",
+  "intro2": "运行模拟后，点击任意宝可梦即可查看每次强化能带来多少提升。往往存在一些临界点，达到之后就可以停止强化，省下一些星星沙子和糖果！这和你见过的其他临界点工具不同，因为它是通过实测找出临界点的，连那些不明显的也能发现。"
 }

@@ -3,8 +3,8 @@
     "title": "排行",
     "welcome": {
       "title": "歡迎來到Pokebattler 排行 2.0版",
-      "paragraph1": "Welcome to the new, state of the art personalized rankings section of Pokebattler. Unlike other sites, you get to choose exactly what combination of settings you wish to build your own customized rankings! This site is extremely customizable, allowing you to choose your attacker level, defender level, attack strategy, dodge strategy, sort and grouping options.",
-      "paragraph2": "This page works by running over 30,000,000 combat simulations for each ranking setting. This covers every single possible combination of attacker, attacker move, defender and defender moves for your chosen setting. There are hundreds of thousands of different combinations of settings to choose from for both attacker and defender rankings! Feel free to try different ones until you get what you like."
+      "paragraph1": "欢迎来到 Pokebattler 全新的、最先进的个性化排行板块。与其他网站不同，你可以自由选择任意设置组合，打造专属的自定义排行！本站可定制性极强，你可以选择攻击方等级、防守方等级、攻击策略、闪避策略、排序和分组选项。",
+      "paragraph2": "本页为每种排行设置运行超过 30,000,000 次战斗模拟。这涵盖了你所选设置下攻击方、攻击方招式、防守方和防守方招式的每一种可能组合。攻击方和防守方排行都有数十万种不同的设置组合可选！尽管多试几种，直到找到你喜欢的。"
     },
     "recommendations": {
       "title": "設定建議",
@@ -12,13 +12,13 @@
         "link1": "預設攻擊排行",
         "link2": "低等級閃招攻擊者",
         "link3": "40級戰鬥",
-        "text": "A good starting point for most players is the {{link1}}. It assumes a level 25 attacker and simulates attacking a hard level 30 gym. I like to use my attacks as soon as I can and try and dodge the specials. The results may surprise you. You can also try some fun things like {{link2}} or {{link3}}."
+        "text": "对大多数玩家来说，{{link1}} 是个不错的起点。它假设攻击方为 25 级，模拟进攻难打的 30 级道馆。我喜欢能放招就放招，并尽量闪避大招。结果可能会让你意外。你也可以试试 {{link2}} 或 {{link3}} 这类有趣的设置。"
       },
       "paragraph2": {
         "link1": "預設防守排行",
         "link2": "30級全閃躲防守排行",
         "link3": "高等級對戰",
-        "text": "For those looking on what defenders are difficult to beat with an underleveled defender try the {{link1}}. It assumes a level 25 attacker and simulates defending with a level 30 pokemon. You can also try and make things a bit more fair with {{link2}} or {{link3}}."
+        "text": "想知道用等级偏低的攻击方很难打败哪些防守方的玩家，可以试试 {{link1}}。它假设攻击方为 25 级，模拟对手用 30 级宝可梦防守。你也可以用 {{link2}} 或 {{link3}} 让对局公平一点。"
       }
     },
     "buttons": {
@@ -27,7 +27,7 @@
       "gotoRankings": "前往排行"
     },
     "meta": {
-      "description": "Pokebattler's Pokemon Go Gym Rankings are the world's #1 most accurate, showing the top attackers and defenders for gyms based on your preferences.",
+      "description": "Pokebattler 的 Pokémon GO 道馆排行是全球最准确的，按你的偏好展示道馆的最佳攻击手和防守方。",
       "image": "https://static.pokebattler.com/images/og_gym_rankings.jpg"
     }
   },
@@ -37,14 +37,14 @@
       "title": "關於這些排行",
       "attackers": "攻擊方",
       "defenders": "防守方",
-      "text": "This {{type}} ranking is based off simulating combat with level {{levels.attacker}} attackers battling level {{levels.defender}} defenders. The ranking simulation was run with the {{strategies.attack}} attack strategy using {{strategies.dodge}} based on the $t(constants:strategies.defense.DEFENSE_RANDOM_MC.label) simulation type. $t(common:simulation, {'count': {{numSims}}}) performed with {{details}}.",
-      "textPokeboxAttackers": "This {{type}} ranking is based off simulating combat with trainer {{userId}}'s attackers battling level {{levels.defender}} defenders. The ranking simulation was run with the {{strategies.attack}} attack strategy using {{strategies.dodge}} based on the $t(constants:strategies.defense.DEFENSE_RANDOM_MC.label) simulation type. $t(common:simulation, {'count': {{numSims}}}) performed with {{details}}.",
-      "textPokeboxDefenders": "This {{type}} ranking is based off simulating combat with level {{levels.attacker}} attackers battling trainer {{userId}}'s defenders. The ranking simulation was run with the {{strategies.attack}} attack strategy using {{strategies.dodge}} based on the $t(constants:strategies.defense.DEFENSE_RANDOM_MC.label) simulation type. $t(common:simulation, {'count': {{numSims}}}) performed with {{details}}.",
-      "help1": "You can click on any of the {{type}} to see the results for different movesets or click the grouping icon second from the right in the top right to see them ungrouped. Sort order can be changed by clicking the top right sort icon and selecting the type of sort you prefer.",
-      "help2": "Additional information regarding these advanced ranking simulations can be found in the {{link}}.",
+      "text": "本{{type}}排行基于 {{levels.attacker}} 级攻击方对战 {{levels.defender}} 级防守方的战斗模拟。排行模拟采用{{strategies.attack}}攻击策略，使用{{strategies.dodge}}，基于 $t(constants:strategies.defense.DEFENSE_RANDOM_MC.label) 模拟类型。$t(common:simulation, {'count': {{numSims}}}) 针对{{details}}进行。",
+      "textPokeboxAttackers": "本{{type}}排行基于训练家 {{userId}} 的攻击方对战 {{levels.defender}} 级防守方的战斗模拟。排行模拟采用{{strategies.attack}}攻击策略，使用{{strategies.dodge}}，基于 $t(constants:strategies.defense.DEFENSE_RANDOM_MC.label) 模拟类型。$t(common:simulation, {'count': {{numSims}}}) 针对{{details}}进行。",
+      "textPokeboxDefenders": "本{{type}}排行基于 {{levels.attacker}} 级攻击方对战训练家 {{userId}} 的防守方的战斗模拟。排行模拟采用{{strategies.attack}}攻击策略，使用{{strategies.dodge}}，基于 $t(constants:strategies.defense.DEFENSE_RANDOM_MC.label) 模拟类型。$t(common:simulation, {'count': {{numSims}}}) 针对{{details}}进行。",
+      "help1": "点击任意{{type}}可查看不同招式组合的结果，或点击右上角从右数第二个分组图标查看不分组的结果。点击右上角的排序图标并选择喜欢的排序方式即可更改排序。",
+      "help2": "关于这些高级排行模拟的更多信息请见 {{link}}。",
       "details": {
-        "attackers": "each fully evolved pokemon attacker with every possible moveset simulated against the best 30 defenders with every possible moveset with the Expected strategy. The best 30 attackers with their best moveset based on {{sort}} were kept and are displayed here.",
-        "defenders": "each possible moveset simulated against attackers with every possible moveset with the expected strategy. The worst 6 counters for each pokemon were found and used to determine the best 30 defenders with their best moveset based on {{sort}} were kept and are displayed here."
+        "attackers": "每只最终进化的宝可梦攻击方以所有可能的招式组合，对抗最强的 30 个防守方的所有招式组合（采用期望值策略）进行模拟。按{{sort}}保留最佳招式组合下的前 30 名攻击方并显示在此。",
+        "defenders": "每种招式组合对抗所有可能招式组合的攻击方进行模拟（采用期望值策略）。找出每只宝可梦最弱的 6 个克制对象，并据此按{{sort}}确定最佳招式组合下的前 30 名防守方，显示在此。"
       }
     },
     "typeSelection": {
@@ -57,19 +57,19 @@
       "level": "寶可夢等級"
     },
     "meta": {
-      "description": "Pokebattler's Pokemon Go {{typeSelection}} are customizable based on level of attacker, level of defender, dodging ability and more!",
+      "description": "Pokebattler 的 Pokémon GO {{typeSelection}}可按攻击方等级、防守方等级、闪避能力等进行定制！",
       "image": "https://static.pokebattler.com/images/og_pvp_rankings.jpg"
     },
-    "loading": "Generating {{type}} ranking results. Many millions of simulations were required to perform this analysis but the results will be soon",
+    "loading": "正在生成{{type}}排行结果。此分析需要数百万次模拟，结果很快就好",
     "featured": {
-      "title": "Rank {{rank}}"
+      "title": "第 {{rank}} 名"
     }
   },
   "featured": {
     "title": {
       "attacker": "與最佳30位防守者的對戰數據",
       "defender": "與6位最強對手的平均對戰數據",
-      "raid": "Avg Combat Stats Vs. {{pokemon}}"
+      "raid": "对阵 {{pokemon}} 的平均战斗数据"
     },
     "deepLink": "詳情請見"
   }

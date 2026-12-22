@@ -13,11 +13,13 @@
     "patreon": "使用Patreon賬號登入",
     "patreonDescription": "Pokebattler现在支持 Stripe订阅啦！我們強烈建議Patreon訂閱者遷移到新的訂閱計劃來。所在國家不支持Stripe或是希望通過Paypal付款的用戶可以繼續使用Patreon。",
     "autoCreate": "認證會自動建立你的 Pokebattler 帳號並登入",
-    "connect": "Connect Your Account",
-    "discord": "Log in with Discord",
-    "device": "Skip",
-    "loginReason": "Log in to enable cross device and platform functionality for your account on the Pokebattler.com website and with third party apps such as discord bots",
-    "emailReason": "Pokebattler uses your email address for account linking and customer support purposes only."
+    "connect": "关联你的账号",
+    "discord": "使用 Discord 登录",
+    "device": "跳过",
+    "loginReason": "登录后，你的账号即可在 Pokebattler.com 网站及 Discord 机器人等第三方应用上实现跨设备、跨平台功能",
+    "emailReason": "Pokebattler 仅将你的电子邮箱地址用于账号关联和客户支持。",
+    "appleUnknownError": "无法完成 Apple 登录。请确认你已在“设置”中用 Apple ID 登录 iCloud，然后重试。",
+    "incomplete": "登录未完成。请点击登录按钮重试。"
   },
   "details": {
     "welcome": "歡迎",
@@ -31,40 +33,40 @@
     "back": "回到登入頁面",
     "button": "登出",
     "meta": {
-      "description": "You have successfully logged out of Pokebattler."
+      "description": "你已成功退出 Pokebattler。"
     },
-    "connectAccount": "Connect Account"
+    "connectAccount": "关联账号"
   },
   "roles": {
     "title": "帳號資訊",
-    "heading": "Current Benefits",
-    "description": "Contribute to Pokebattler for premium benefits including a larger Pokebox and an ad free experience. Pokebattler is only possible by the generous support of people just like you, contributing to the increasing server costs of hosting this site.",
-    "maxPokemon": "Max Pokemon",
-    "maxBattleParties": "Max Battle Parties",
-    "maxNumParty": "Max Party Power Size",
-    "globalRaidHeadStartMs": "Global Raid Head Start",
-    "quality": "Simulation Quality",
-    "thanks": "Thank you for supporting Pokebattler! Your contributions are greatly appreciated.",
-    "support": "Support Pokebattler",
-    "matrixMaxPokemon": "Matrix - Max Pokemon",
-    "matrixMaxType": "Matrix - Max Types",
-    "matrixMetaTypes": "Matrix - Meta Types",
-    "hideAds": "Ad Free Experience",
-    "enabled": "Enabled",
-    "disabled": "Disabled",
-    "rankingByType": "Ranking Filter By Types",
+    "heading": "当前权益",
+    "description": "支持 Pokebattler 即可获得高级权益，包括更大的 Pokebox 和无广告体验。Pokebattler 的存在离不开像你这样的用户慷慨支持，分担本站不断增长的服务器成本。",
+    "maxPokemon": "宝可梦上限",
+    "maxBattleParties": "对战队伍上限",
+    "maxNumParty": "团队力量最大人数",
+    "globalRaidHeadStartMs": "公开团体战抢先时间",
+    "quality": "模拟质量",
+    "thanks": "感谢你支持 Pokebattler！非常感谢你的贡献。",
+    "support": "支持 Pokebattler",
+    "matrixMaxPokemon": "矩阵 - 宝可梦上限",
+    "matrixMaxType": "矩阵 - 属性上限",
+    "matrixMetaTypes": "矩阵 - 环境属性",
+    "hideAds": "无广告体验",
+    "enabled": "已启用",
+    "disabled": "未启用",
+    "rankingByType": "按属性筛选排行",
     "role": {
-      "ROLE_USER": "Pokebattler User",
-      "ROLE_ADMIN": "Pokebattler Admin",
+      "ROLE_USER": "Pokebattler 用户",
+      "ROLE_ADMIN": "Pokebattler 管理员",
       "ROLE_FAN": "Pokebattler Fan",
-      "ROLE_SUPPORTER": "Pokebattler Supporter (Legacy)",
+      "ROLE_SUPPORTER": "Pokebattler Supporter（旧版）",
       "ROLE_PATREON": "Pokebattler Patreon",
       "ROLE_FANATIC": "Pokebattler Fanatic",
-      "ROLE_CONTEST": "Pokebattler Contest Winner",
-      "ROLE_PATREON_USER": "Pokebattler Patreon User",
+      "ROLE_CONTEST": "Pokebattler 比赛获胜者",
+      "ROLE_PATREON_USER": "Pokebattler Patreon 用户",
       "ROLE_SUPPORTER2": "Pokebattler Supporter",
-      "ROLE_BASIC": "Basic",
-      "ROLE_STANDARD": "Standard",
+      "ROLE_BASIC": "基础",
+      "ROLE_STANDARD": "标准",
       "ROLE_BATTLER": "Battler",
       "ROLE_CHAMPION": "Champion"
     }
@@ -74,15 +76,15 @@
   },
   "loggedIn": {
     "title": "公開資料",
-    "description": "You have successfully logged in. Fill out your trainer information below, then click on the Pokebox to add your Pokemon for custom results. Then create Battle Parties for use for custom raid results.",
+    "description": "你已成功登录。在下面填写训练家信息，然后点击 Pokebox 添加宝可梦以获得定制结果。接着创建对战队伍，用于自定义团体战结果。",
     "meta": {
-      "description": "Store your Pokemon Go User Info and Pokemon."
+      "description": "保存你的 Pokémon GO 用户信息和宝可梦。"
     },
-    "profileButton": "Your Profile",
+    "profileButton": "你的个人资料",
     "discordLink": {
-      "instructions": "To link your discord account, log out and log back in using the discord login option and the email address tied to this account.",
-      "linkAccounts": "Link your Discord account to this Pokebattler account to enable the Pokebattler Raid Network",
-      "error": "Having issues linking? Email admin@pokebattler.com both of your Pokebattler user ids."
+      "instructions": "要关联 Discord 账号，请退出登录，然后用 Discord 登录方式和与本账号绑定的电子邮箱地址重新登录。",
+      "linkAccounts": "将你的 Discord 账号关联到此 Pokebattler 账号，以启用 Pokebattler Raid Network",
+      "error": "关联遇到问题？请把你的两个 Pokebattler 用户 ID 发邮件至 admin@pokebattler.com。"
     }
   },
   "settings": {
@@ -90,274 +92,276 @@
   },
   "defaultName": "$t(user:user) #{{userId}}",
   "link": {
-    "shortTitle": "Connect Accounts",
-    "title": "Connect Your Social Logins",
-    "description": "You can link your Pokebattler account with multiple login methods. When you perform this action, the account you attempt to link to will be merged into the current account. Make sure you are logged in with the account you wish to keep!",
-    "google": "Connect Google Account",
-    "facebook": "Connect Facebook Account",
-    "discord": "Connect Discord Account",
-    "patreon": "Connect Patreon Account",
-    "allLinked": "Wow! You have linked all your accounts. Congratulations on becoming a Pokebattler Account Master!",
+    "shortTitle": "关联账号",
+    "title": "关联你的社交账号登录",
+    "description": "你可以将 Pokebattler 账号与多种登录方式关联。执行此操作时，你尝试关联的账号会合并到当前账号。请确认你登录的是想保留的账号！",
+    "google": "关联 Google 账号",
+    "facebook": "关联 Facebook 账号",
+    "discord": "关联 Discord 账号",
+    "patreon": "关联 Patreon 账号",
+    "allLinked": "哇！你已关联所有账号。恭喜成为 Pokebattler 账号大师！",
     "success": {
-      "title": "Account Linked Successfully"
+      "title": "账号关联成功"
     }
   },
   "raidParty": {
-    "title": "Raid Party Settings",
-    "description": "Settings for the Pokebattler Raid Party App."
+    "title": "Raid Party 设置",
+    "description": "Pokebattler Raid Party 应用的设置。"
   },
   "delete": {
-    "title": "Remove your Pokebattler account",
-    "privacy": "Pokebattler protects your privacy. The only personal data collected for your account is your email address. We only use the email address for account support and linking accounts, never for spam emails. ",
-    "description": "Not using your account and never coming back? You can delete your account from the Pokebattler servers. This will NOT affect your actual Pokemon Go account because we aren't Niantic",
-    "confirmation": "Account removal is permanent and can not be undone! Are you sure?",
-    "success": "Your account has been successfully deleted. You can recreate an empty account by logging back in again.",
-    "back": "Back to Pokebattler",
-    "button": "Delete Account"
+    "title": "删除你的 Pokebattler 账号",
+    "privacy": "Pokebattler 保护你的隐私。你的账号收集的唯一个人数据是电子邮箱地址。我们仅将该邮箱地址用于账号支持和账号关联，绝不用于发送垃圾邮件。",
+    "description": "不再使用账号、也不打算回来？你可以从 Pokebattler 服务器删除账号。这不会影响你实际的 Pokémon GO 账号，因为我们不是 Niantic",
+    "confirmation": "删除账号是永久性的，无法撤销！确定吗？",
+    "success": "你的账号已成功删除。重新登录即可再次创建一个空账号。",
+    "back": "返回 Pokebattler",
+    "button": "删除账号"
   },
   "subscribed": {
-    "title": "Thank You For Your Support",
+    "title": "感谢你的支持",
     "meta": {
-      "description": "Pokebattler is made free to use for all through the generous subscriptions of people just like you! Your subscription disables advertisements and unlocks powerful features to help you beat that raid boss or your friends in pvp!"
+      "description": "正是像你这样的用户慷慨订阅，Pokebattler 才能免费供所有人使用！订阅会关闭广告，并解锁强大功能，帮你击败团体战头目或在 PvP 中赢过朋友！"
     },
-    "patreon": "Patreon subscribers are encouraged to switch to the Stripe based options below for lower prices and better support.  You may email admin@pokebattler.com to receive a coupon applied to your subscription when you switch. Coupon amount will be based on your remaining Patreon subscription. Users in countries Stripe does not support such as Brazil and Mexico as well as users who wish to pay using Paypal should continue using Patreon.",
-    "chooseProduct": "Change Your Subscription",
-    "currentSubscription": "Current Subscription Information",
-    "choosePlan": "Choose Your Plan",
-    "purchase": "Update Your Duration",
-    "currentPlan": "Current Plan",
-    "chargeAmount": "You will be immediately charged a prorated amount of ${{chargeAmount}} immediately. The full amount will be charged at the beginning of each billing cycle.",
+    "patreon": "建议 Patreon 订阅者改用下面基于 Stripe 的选项，价格更低、支持更好。切换时可发邮件至 admin@pokebattler.com 领取用于订阅的优惠券。优惠券金额取决于你剩余的 Patreon 订阅。Stripe 不支持的国家/地区（如巴西和墨西哥）的用户，以及希望用 Paypal 付款的用户，应继续使用 Patreon。",
+    "chooseProduct": "更改订阅",
+    "currentSubscription": "当前订阅信息",
+    "choosePlan": "选择方案",
+    "purchase": "更改订阅时长",
+    "currentPlan": "当前方案",
+    "chargeAmount": "将立即按比例向你收取 ${{chargeAmount}}。全额会在每个账单周期开始时收取。",
     "duringTrial": {
-      "button": "Change Subscription",
-      "description": "During your trial, you may change your subscription freely"
+      "button": "更改订阅",
+      "description": "试用期间可以自由更改订阅"
     },
     "upgradeSubscription": {
-      "button": "Upgrade Subscription",
-      "description": "Upgrade your subscription immediately."
+      "button": "升级订阅",
+      "description": "立即升级订阅。"
     },
     "downgradeSubscription": {
-      "button": "Downgrade Subscription",
-      "description": "Downgrade your subscription at the end of your current subscription."
+      "button": "降级订阅",
+      "description": "在当前订阅到期时降级。"
     },
     "changeCreditCard": {
-      "title": "Change Your Payment Information",
-      "button": "Update Information"
+      "title": "更改付款信息",
+      "button": "更新信息"
     }
   },
   "subscription": {
-    "title": "Subscribe to Pokebattler",
+    "title": "订阅 Pokebattler",
     "meta": {
-      "description": "Pokebattler is made free to use for all through the generous subscriptions of people just like you! Subscribing disables advertisements and unlocks powerful features to help you beat that raid boss or your friends in pvp!",
+      "description": "正是像你这样的用户慷慨订阅，Pokebattler 才能免费供所有人使用！订阅会关闭广告，并解锁强大功能，帮你击败团体战头目或在 PvP 中赢过朋友！",
       "image": "https://static.pokebattler.com/images/og_user_subscription.png"
     },
     "app": {
-      "description": "Pokebattler subscriptions are connected to your account and provide enhanced functionality and more detailed analytics across all your devices, app, mobile web and desktop.",
-      "allDevices": "Features",
-      "desktopOnly": "Desktop Only Features",
+      "description": "Pokebattler 订阅与你的账号绑定，在你所有设备（应用、手机网页和电脑）上提供增强功能和更详细的分析。",
+      "allDevices": "功能",
+      "desktopOnly": "仅限电脑版的功能",
       "support": {
-        "description": "Having problems with your subscription?  Pokebattler subscriptions are connected to the account you were logged in with at purchase time. Contact support with your old and new Pokebattler ids to merge your accounts",
-        "restorePurchases": "Restore Purchases",
-        "contactSupport": "Contact Support"
+        "description": "订阅遇到问题？Pokebattler 订阅绑定购买时登录的账号。请带上新旧 Pokebattler ID 联系客服合并账号",
+        "restorePurchases": "恢复购买",
+        "contactSupport": "联系客服"
       },
       "restore": {
-        "begin": "Reprocessing transactions",
-        "complete": "Reprocessing complete",
-        "noneFound": "No prior purchases on this Apple Id"
+        "begin": "正在重新处理交易",
+        "complete": "处理完成",
+        "noneFound": "此 Apple ID 没有以往购买记录"
       },
-      "freeTrial": "Your account will be charged after the free trial period ends. You may cancel your subscription before the free trial ends to avoid any charges."
+      "freeTrial": "免费试用期结束后将向你的账户收费。在免费试用结束前取消订阅即可避免任何费用。"
     },
-    "paymentRequest": "One Click Subscribe",
-    "paymentRequestDescription": "One Click Subscribe is supported on most mobile devices. You can also choose to enter in your information below instead",
-    "currentProduct": "Current Benefits",
-    "chooseProduct": "Choose Your Plan",
-    "choosePlan": "Choose Your Duration",
-    "purchase": "Start Your Free Trial!",
-    "creditCard": "Enter your credit card information",
-    "paymentType": "Payment Type",
-    "name": "First and Last Name",
-    "email": "Email",
-    "line1": "Address Line 1",
-    "line2": "Address Line 2",
-    "city": "City",
-    "state": "State",
-    "country": "Country",
-    "idealBank": "iDEAL Bank",
-    "description": "Your credit card information is securely handled by Stripe and never sent to Pokebattler. Stripe processes your subscriptions and informs Pokebattler of your subscription status.",
-    "multiMonth": "Save with a multi month plan!",
-    "requiresLogin": "You Must Log In To Subscribe",
-    "ibanDescription": "By providing your IBAN and confirming this payment, you are authorizing Pokebattler.com and Stripe, our payment service provider, to send instructions to your bank to debit your account and your bank to debit your account in accordance with those instructions. You are entitled to a refund from your bank under the terms and conditions of your agreement with your bank. A refund must be claimed within 8 weeks starting from the date on which your account was debited.",
-    "notNeccessary": "The following fields are usually not required. You only need to fill these out if your payment is declined.",
-    "freeTrial": "{{trialPeriodDays}} Day Free Trial",
+    "paymentRequest": "一键订阅",
+    "paymentRequestDescription": "大多数移动设备支持一键订阅。你也可以改为在下面填写信息",
+    "currentProduct": "当前权益",
+    "chooseProduct": "选择方案",
+    "choosePlan": "选择时长",
+    "purchase": "开始免费试用！",
+    "creditCard": "输入信用卡信息",
+    "paymentType": "付款方式",
+    "name": "姓名",
+    "email": "电子邮箱",
+    "line1": "地址第 1 行",
+    "line2": "地址第 2 行",
+    "city": "城市",
+    "state": "州/省",
+    "country": "国家/地区",
+    "idealBank": "iDEAL 银行",
+    "description": "你的信用卡信息由 Stripe 安全处理，绝不会发送给 Pokebattler。Stripe 处理你的订阅并将订阅状态告知 Pokebattler。",
+    "multiMonth": "选多月方案更省钱！",
+    "requiresLogin": "必须登录才能订阅",
+    "ibanDescription": "提供 IBAN 并确认此次付款，即表示你授权 Pokebattler.com 和我们的支付服务提供商 Stripe 向你的银行发送从你账户扣款的指令，并授权你的银行按照这些指令从你账户扣款。根据你与银行协议的条款和条件，你有权向银行要求退款。退款必须在账户扣款之日起 8 周内提出。",
+    "notNeccessary": "以下字段通常无需填写。仅当付款被拒绝时才需要填写。",
+    "freeTrial": "{{trialPeriodDays}} 天免费试用",
     "paymentTypes": {
-      "creditCard": "Credit Card",
+      "creditCard": "信用卡",
       "iban": "IBAN",
       "ideal": "IDEAL"
     },
     "confirmation": {
-      "button": "Subscribe",
+      "button": "订阅",
       "description": "$t(user:subscription.choosePlan)"
     },
     "plans": {
       "1month": {
-        "title": "1 month - ${{intervalCost}}/mo",
-        "subtitle": "You will be charged ${{cost}} each month after your {{trialPeriodDays}} day free trial.",
-        "discount": "Save by selecting a multi month plan",
-        "shortTitle": "1 Month",
-        "monthlyPrice": "Buy a single month. Save by selecting a multi month plan!"
+        "title": "1 个月 - 每月 ${{intervalCost}}",
+        "subtitle": "{{trialPeriodDays}} 天免费试用后，每月向你收取 ${{cost}}。",
+        "discount": "选多月方案更省钱",
+        "shortTitle": "1 个月",
+        "monthlyPrice": "购买单月。选多月方案更省钱！"
       },
       "3month": {
-        "title": "3 months - ${{intervalCost}}/mo",
-        "subtitle": "You will be charged ${{cost}} every 3 months after your {{trialPeriodDays}} day free trial.",
-        "discount": "Save {{discount}}% - {{trialPeriodDays}} Day Free Trial",
-        "shortTitle": "3 Month",
+        "title": "3 个月 - 每月 ${{intervalCost}}",
+        "subtitle": "{{trialPeriodDays}} 天免费试用后，每 3 个月向你收取 ${{cost}}。",
+        "discount": "节省 {{discount}}% - {{trialPeriodDays}} 天免费试用",
+        "shortTitle": "3 个月",
         "shortDiscount": "-{{discount}}%",
-        "monthlyPrice": "Buy 3 months upfront for {{currency}}{{intervalCost}} per month."
+        "monthlyPrice": "预付 3 个月，每月 {{currency}}{{intervalCost}}。"
       },
       "6month": {
-        "title": "6 months - ${{intervalCost}}/mo",
-        "subtitle": "You will be charged ${{cost}} every 6 months after your {{trialPeriodDays}} day free trial.",
-        "discount": "Save {{discount}}% - {{trialPeriodDays}} Day Free Trial",
-        "shortTitle": "6 Month",
+        "title": "6 个月 - 每月 ${{intervalCost}}",
+        "subtitle": "{{trialPeriodDays}} 天免费试用后，每 6 个月向你收取 ${{cost}}。",
+        "discount": "节省 {{discount}}% - {{trialPeriodDays}} 天免费试用",
+        "shortTitle": "6 个月",
         "shortDiscount": "-{{discount}}%",
-        "monthlyPrice": "Buy 6 months upfront for {{currency}}{{intervalCost}} per month."
+        "monthlyPrice": "预付 6 个月，每月 {{currency}}{{intervalCost}}。"
       }
     },
     "products": {
       "ROLE_BASIC": {
-        "title": "Basic Plan",
-        "subtitle": "An affordable subscription that provides great value"
+        "title": "基础方案",
+        "subtitle": "价格实惠、超值的订阅"
       },
       "ROLE_STANDARD": {
-        "title": "Standard Plan",
-        "subtitle": "Recommended subscription level for most players"
+        "title": "标准方案",
+        "subtitle": "推荐大多数玩家订阅的等级"
       },
       "ROLE_BATTLER": {
-        "title": "Battler Plan",
-        "subtitle": "A higher tier for more analytical players"
+        "title": "Battler 方案",
+        "subtitle": "适合注重分析的玩家的更高级别"
       },
       "ROLE_CHAMPION": {
-        "title": "Champion Plan",
-        "subtitle": "The best subscription level for the hard core player"
+        "title": "Champion 方案",
+        "subtitle": "硬核玩家的最佳订阅等级"
       },
       "ROLE_USER": {
-        "title": "Non-Subscriber",
-        "subtitle": "Free benefits for all users"
+        "title": "非订阅者",
+        "subtitle": "所有用户的免费权益"
       },
       "ROLE_ADMIN": {
-        "title": "Pokebattler Admin",
-        "subtitle": "You could subscribe but it would be a downgrade"
+        "title": "Pokebattler 管理员",
+        "subtitle": "你可以订阅，不过那等于降级"
       },
       "ROLE_FAN": {
         "title": "Patreon Fan",
-        "subtitle": "If you subscribe below, please remember to cancel your Patreon donations"
+        "subtitle": "如果在下面订阅，请记得取消你的 Patreon 捐助"
       },
       "ROLE_SUPPORTER": {
         "title": "Patreon Supporter",
-        "subtitle": "If you subscribe below, please remember to cancel your Patreon donations"
+        "subtitle": "如果在下面订阅，请记得取消你的 Patreon 捐助"
       },
       "ROLE_PATREON": {
         "title": "Patreon Patreon",
-        "subtitle": "If you subscribe below, please remember to cancel your Patreon donations"
+        "subtitle": "如果在下面订阅，请记得取消你的 Patreon 捐助"
       },
       "ROLE_FANATIC": {
         "title": "Patreon Fanatic",
-        "subtitle": "If you subscribe below, please remember to cancel your Patreon donations"
+        "subtitle": "如果在下面订阅，请记得取消你的 Patreon 捐助"
       },
       "ROLE_CONTEST": {
-        "title": "Contest Winner",
-        "subtitle": "Equivalent to a Champion plan below"
+        "title": "比赛获胜者",
+        "subtitle": "相当于下面的 Champion 方案"
       },
       "ROLE_PATREON_USER": {
-        "title": "Patreon User",
-        "subtitle": "Notice: Your level will revert to a non-subscriber soon"
+        "title": "Patreon 用户",
+        "subtitle": "注意：你的等级即将恢复为非订阅者"
       },
       "ROLE_SUPPORTER2": {
         "title": "Patreon Supporter",
-        "subtitle": "If you subscribe below, please remember to cancel your Patreon donations"
+        "subtitle": "如果在下面订阅，请记得取消你的 Patreon 捐助"
       }
     },
     "upsell": {
-      "rankingByType": "Subscribers have access to ranking features that are too expensive to give to everyone including party power, ranking by type and primal boosts!",
-      "premium": "Premium ranking features"
+      "rankingByType": "订阅者可使用成本过高、无法向所有人开放的排行功能，包括团队力量、按属性排行和原始回归加成！",
+      "premium": "高级排行功能"
     },
     "transaction": {
-      "start": "Processing subscription",
-      "verify": "Upgrading your account",
-      "confirm": "Account successfully upgraded",
-      "complete": "Thank you for your support",
-      "restore": "Restoring your subscriptions. This may take some time"
+      "start": "正在处理订阅",
+      "verify": "正在升级你的账号",
+      "confirm": "账号升级成功",
+      "complete": "感谢你的支持",
+      "restore": "正在恢复你的订阅。可能需要一些时间"
     },
     "error": {
-      "playLogin": "Could not complete transaction. Please log in to Google Play and try again",
-      "unknown": "Could not complete transaction! Please contact admin@pokebattler.com",
-      "cancelled": "Subscription cancelled",
-      "verification": "Could not verify transaction! Please contact admin@pokebattler.com",
-      "store": "Error connecting to store",
-      "restore": "Could not restore transactions! Please contact admin@pokebattler.com",
-      "transactionRestore": "Can not apply transaction. Please log in on original account or contact admin@pokebattler.com"
-    }
+      "playLogin": "无法完成交易。请登录 Google Play 后重试",
+      "unknown": "无法完成交易！请联系 admin@pokebattler.com",
+      "cancelled": "订阅已取消",
+      "verification": "无法验证交易！请联系 admin@pokebattler.com",
+      "store": "连接商店出错",
+      "restore": "无法恢复交易！请联系 admin@pokebattler.com",
+      "transactionRestore": "无法应用交易。请登录原账号或联系 admin@pokebattler.com",
+      "differentAccount": "这笔购买属于另一个 Pokebattler 账号，因此未恢复。"
+    },
+    "pending": "你的付款正在处理中。完成后购买内容会自动生效。"
   },
   "userSubscription": {
     "createdAt": {
-      "label": "Created At",
+      "label": "创建时间",
       "value": "{{createdAt,shortdate}}"
     },
     "endedAt": {
-      "label": "Ended At",
+      "label": "结束时间",
       "value": "{{endedAt,shortdate}}"
     },
     "currentPeriodStart": {
-      "label": "Current Period Start",
+      "label": "当前周期开始",
       "value": "{{currentPeriodStart,shortdate}}"
     },
     "currentPeriodEnd": {
-      "label": "Current Period End",
+      "label": "当前周期结束",
       "value": "{{currentPeriodEnd,shortdate}}"
     },
     "trialStart": {
-      "label": "Trial Start",
+      "label": "试用开始",
       "value": "{{trialStart,shortdate}}"
     },
     "trialEnd": {
-      "label": "Trial End",
+      "label": "试用结束",
       "value": "{{trialEnd,shortdate}}"
     },
     "lastUpdate": {
-      "label": "Last Update",
+      "label": "最后更新",
       "value": "{{lastUpdate,shortdate}}"
     },
     "subscriptionPlatform": {
       "label": "",
       "value": "{{subscriptionPlatform}} - {{role}}"
     },
-    "planId": "Plan Id",
-    "cancel": "Cancel Your Subscription",
-    "renew": "Renew Your Subscription",
+    "planId": "方案 ID",
+    "cancel": "取消订阅",
+    "renew": "续订",
     "platform": {
       "ios": {
-        "title": "App Store Subscription",
-        "manageSubscription": "Manage this App Store subscription ",
+        "title": "App Store 订阅",
+        "manageSubscription": "管理此 App Store 订阅 ",
         "platformLink": "itms-apps://apps.apple.com/account/subscriptions",
         "link": "https://apps.apple.com/account/subscriptions",
         "icon": "https://static.pokebattler.com/images/pokebattler_raid_party.png"
       },
       "android": {
-        "title": "Play Store Subscription",
-        "manageSubscription": "Manage this Play Store subscription",
+        "title": "Play 商店订阅",
+        "manageSubscription": "管理此 Play 商店订阅",
         "platformLink": "https://play.google.com/store/account/subscriptions",
         "link": "https://play.google.com/store/account/subscriptions",
         "icon": "https://static.pokebattler.com/images/pokebattler_raid_party.png"
       },
       "stripe": {
-        "title": "Website Subscription",
-        "manageSubscription": "Manage this Stripe subscription on the website.",
+        "title": "网站订阅",
+        "manageSubscription": "请在网站上管理此 Stripe 订阅。",
         "platformLink": "https://www.pokebattler.com/user/subscription",
         "link": "https://www.pokebattler.com/user/subscription",
         "icon": "https://static.pokebattler.com/images/pokebattler_raid_party.png"
       },
       "patreon": {
-        "title": "Patreon Subscription",
-        "manageSubscription": "Manage this Patreon subscription",
+        "title": "Patreon 订阅",
+        "manageSubscription": "管理此 Patreon 订阅",
         "platformLink": "https://www.patreon.com/pokebattler",
         "link": "https://www.patreon.com/pokebattler",
         "icon": "https://static.pokebattler.com/images/pokebattler_square.png"
@@ -365,30 +369,30 @@
     },
     "statuses": {
       "trialing": {
-        "title": "Free Trial Period",
-        "description": "Your Pokebattler subscription comes with a trial period to allow you the option to cancel with no charge if you are not happy with the service.",
-        "cancelled": "Your Pokebattler subscription was cancelled. Why not try us again?"
+        "title": "免费试用期",
+        "description": "你的 Pokebattler 订阅附带试用期，如果对服务不满意，可以免费取消。",
+        "cancelled": "你的 Pokebattler 订阅已取消。要不要再试试我们？"
       },
       "active": {
-        "title": "Active Membership",
-        "description": "Your Pokebattler membership is started.  Your membership is set to renew at {{currentPeriodEnd}}",
-        "cancelled": "Your Pokebattler membership will cancel as of {{currentPeriodEnd}}. Please continue to enjoy your subscription until then!"
+        "title": "会员有效",
+        "description": "你的 Pokebattler 会员已开始。会员将于 {{currentPeriodEnd}} 续订",
+        "cancelled": "你的 Pokebattler 会员将于 {{currentPeriodEnd}} 取消。在此之前请继续享受订阅！"
       },
       "incomplete": {
-        "title": "Incomplete Membership",
-        "description": "Your Pokebattler membership requires action by you to complete.  You need to confirm your subscription with your payment provider."
+        "title": "会员未完成",
+        "description": "你的 Pokebattler 会员需要你操作才能完成。你需要向支付服务商确认订阅。"
       },
       "incomplete_expired": {
-        "title": "Incomplete Membership",
-        "description": "Your Pokebattler membership required action by you to complete but that time has passed. You will need to subscribe again."
+        "title": "会员未完成",
+        "description": "你的 Pokebattler 会员此前需要你操作才能完成，但时限已过。需要重新订阅。"
       },
       "past_due": {
-        "title": "Past Due Membership",
-        "description": "Your Pokebattler membership did not go through.  You will need to update your payment information and subscribe again"
+        "title": "会员逾期",
+        "description": "你的 Pokebattler 会员付款未成功。需要更新付款信息并重新订阅"
       },
       "canceled": {
-        "title": "Canceled Membership",
-        "description": "Your Pokebattler membership was canceled.  Your last membership date was {{currentPeriodEnd}}.",
+        "title": "会员已取消",
+        "description": "你的 Pokebattler 会员已取消。最后的会员日期是 {{currentPeriodEnd}}。",
         "cancelled": "$t(userSubscription.statuses.canceled.description)"
       },
       "cancelled": {
@@ -399,97 +403,177 @@
     }
   },
   "sponsor": {
-    "title": "Support {{app}}",
+    "title": "支持 {{app}}",
     "meta": {
-      "description": "Assign a percentage of your Pokebattler membership to {{app}}"
+      "description": "将你的 Pokebattler 会员费按一定比例分给 {{app}}"
     },
-    "description": "Pokebattler now offers a way to sponsor selected Pokebattler partners who provide valuable services for the community. Pokebattler hopes you consider supporting these creators to help keep the community alive and thriving",
-    "cancel": "Cancel Sponsorship",
+    "description": "Pokebattler 现在提供赞助指定 Pokebattler 合作伙伴的方式，他们为社区提供宝贵的服务。Pokebattler 希望你考虑支持这些创作者，让社区保持活力、蓬勃发展",
+    "cancel": "取消赞助",
     "how": {
-      "title": "How it works",
-      "description": "If you choose to sponsor a creator, they will receive a percentage of your subscription before any taxes, fees or discounts.  The higher your subscription level, the higher the percentage.  At the beginning of each month, Pokebattler cuts a check to each creator based on the active subscriptions for the month.  The creators are provided a list of sponsors along with a portion of their public profile information and subscription level.",
-      "description2": "This sponsorship does not cost anything extra and  does not change the terms of your Pokebattler subscription in any way."
+      "title": "运作方式",
+      "description": "如果你选择赞助某位创作者，对方将获得你订阅费（扣除任何税费、手续费或折扣之前）的一定比例。订阅等级越高，比例越高。每月初，Pokebattler 根据当月有效订阅向每位创作者开具支票。创作者会收到赞助者名单，以及其公开资料的部分信息和订阅等级。",
+      "description2": "赞助不会产生任何额外费用，也不会以任何方式改变你的 Pokebattler 订阅条款。"
     },
     "legal": {
-      "title": "Legal",
-      "description": "Sponsoring a 3rd party authorizes Pokebattler to share public profile data with that third party including user id, trainer name and discord name as well as non-public data regarding subscription dates and levels. Email address and account ids are not shared with sponsored creators. Sponsorship applies to Stripe, Apple and Google subscriptions only, Patreon subscriptions are not included."
+      "title": "法律条款",
+      "description": "赞助第三方即授权 Pokebattler 向该第三方分享公开资料数据（包括用户 ID、训练家名称和 Discord 名称），以及有关订阅日期和等级的非公开数据。电子邮箱地址和账号 ID 不会分享给受赞助的创作者。赞助仅适用于 Stripe、Apple 和 Google 订阅，不包括 Patreon 订阅。"
     },
     "button": {
-      "title": "Sponsor {{name}}"
+      "title": "赞助 {{name}}"
     },
-    "currentSponsored": "Currently Sponsoring {{name}} ({{app}})",
-    "notSubscribed": "You are not currently subscribed to Pokebattler. You will need to subscribe in order to support {{app}}",
+    "currentSponsored": "当前赞助 {{name}}（{{app}}）",
+    "notSubscribed": "你目前没有订阅 Pokebattler。需要订阅才能支持 {{app}}",
     "sponsored": {
       "pokenav": {
-        "description": "PokeNav is a Pokemon Go Discord Bot for raiding, trading and more. It provides Pokebattler counters and raid parties to Discord servers",
-        "quote": "Sponsoring PokeNav helps support its development and cover it's ongoing costs",
-        "thanks": "Thank you for sponsoring PokeNav! Your contribution helps cover its ongoing costs and development.",
+        "description": "PokeNav 是用于团体战、交换等的 Pokémon GO Discord 机器人。它向 Discord 服务器提供 Pokebattler 打手和团体战队伍",
+        "quote": "赞助 PokeNav 有助于支持其开发并分担持续成本",
+        "thanks": "感谢赞助 PokeNav！你的贡献帮助分担其持续成本和开发。",
         "name": "IVpips",
         "app": "Pokenav",
         "iconUrl": "https://pokenavbot.com/assets/images/logo.png"
       },
       "clembotdark": {
-        "description": "Clembot Dark is a Pokemon Go Discord Bot for raiding",
-        "quote": "Pokebattler is an amazing resource to all your answers related to raiding (customizable per user). Pokebattler integration with Clembot is aimed to bring all that information on discord servers as well, so excited!",
-        "thanks": "Thank you so much for supporting Clembot.",
+        "description": "Clembot Dark 是用于团体战的 Pokémon GO Discord 机器人",
+        "quote": "Pokebattler 是解答一切团体战问题的绝佳资源（可按用户定制）。Clembot 接入 Pokebattler 旨在把这些信息也带到 Discord 服务器，太期待了！",
+        "thanks": "非常感谢你支持 Clembot。",
         "name": "B!",
         "app": "Clembot Dark",
         "iconUrl": "https://cdn.discordapp.com/app-icons/363917328880107522/2f4e04668ff5ef15d309faaec40f9418.png?size=256"
       },
       "pvpoke": {
-        "description": "Pvpoke is open-source tool for simulating, ranking, and building teams for Pokemon GO PvP (player versus player) battles",
-        "quote": "I'm very excited to partner with Pokebattler to help bring the best of battle simulation! With a Pokebattler subscription, you'll be able to store hundreds of your PvP Pokemon to analyze on Pokebattler and PvPoke.com.",
-        "thanks": "Thanks so much for subscribing and for your support for PvPoke! I'll see you in the arena!",
+        "description": "Pvpoke 是用于 Pokémon GO PvP（玩家对战）模拟、排行和组队的开源工具",
+        "quote": "非常高兴与 Pokebattler 合作，一起带来最好的对战模拟！订阅 Pokebattler 后，你可以存储数百只 PvP 宝可梦，在 Pokebattler 和 PvPoke.com 上分析。",
+        "thanks": "非常感谢订阅以及对 PvPoke 的支持！竞技场见！",
         "name": "Matt",
         "app": "PvPoke.com",
         "iconUrl": "https://pvpoke.com/img/app_192.png"
       },
       "nexus": {
-        "description": "Nexus is a discord bot for coordinating raids, trades and getting useful information for Pokémon Go",
-        "quote": "By sponsoring Nexus you are helping to cover costs as the application grows",
-        "thanks": "Thank you for sponsoring Nexus! You make it possible to keep the bot up and running",
+        "description": "Nexus 是一个用于协调团体战、交换以及获取 Pokémon GO 实用信息的 Discord 机器人",
+        "quote": "赞助 Nexus，即可帮助分担应用发展过程中的成本",
+        "thanks": "感谢赞助 Nexus！是你让机器人得以持续运行",
         "name": "10Criz",
         "app": "Nexus",
         "iconUrl": "https://static.pokebattler.com/images/nexus_logo.png"
       },
       "minpoke": {
-        "description": "Minpoke is a Pokémon Go website that provides is a discord bot for coordinating raids, trades and getting useful information for Pokémon Go",
-        "quote": "By sponsoring Minpoke you are helping to cover costs as the application grows",
-        "thanks": "Thank you for sponsoring Minpoke! You make it possible to keep the website up and running",
+        "description": "Minpoke 是一个 Pokémon GO 网站，提供用于协调团体战、交换以及获取 Pokémon GO 实用信息的 Discord 机器人",
+        "quote": "赞助 Minpoke，即可帮助分担应用发展过程中的成本",
+        "thanks": "感谢赞助 Minpoke！是你让网站得以持续运行",
         "name": "Minpoke",
         "app": "Minpoke",
         "iconUrl": "https://static.pokebattler.com/images/minpokelogo.png"
       },
       "leekduck": {
-        "iconUrl": "https://leekduck.com/assets/img/favicon/apple-touch-icon.png"
+        "iconUrl": "https://leekduck.com/assets/img/favicon/apple-touch-icon.png",
+        "description": "LeekDuck.com 是获取 Pokémon GO 活动日程、团体战头目列表、调查任务和蛋池的首选来源",
+        "quote": "很高兴与 Pokebattler 携手！你的订阅帮助 LeekDuck 的活动指南和工具对每位训练家保持免费。",
+        "thanks": "感谢赞助 LeekDuck！你的支持让活动指南持续更新。",
+        "name": "LeekDuck",
+        "app": "LeekDuck.com"
       }
     }
   },
   "countryCodes": {
-    "AR": "Argentina",
-    "AU": "Australia",
-    "AT": "Austria",
-    "BE": "Belgium",
-    "BG": "Bulgaria",
-    "CA": "Canada",
-    "DK": "Denmark",
-    "FI": "Finland",
-    "FR": "France",
-    "DE": "Germany",
-    "HK": "Hong Kong",
-    "HU": "Hungary",
-    "IE": "Ireland",
-    "IT": "Italy",
-    "JP": "Japan",
-    "LU": "Luxembourg",
-    "NL": "Netherlands",
-    "NZ": "New Zealand",
-    "NO": "Norway",
-    "PT": "Portugal",
-    "ES": "Spain",
-    "SE": "Sweden",
-    "CH": "Switzerland",
-    "GB": "United Kingdom",
-    "US": "United States"
+    "AR": "阿根廷",
+    "AU": "澳大利亚",
+    "AT": "奥地利",
+    "BE": "比利时",
+    "BG": "保加利亚",
+    "CA": "加拿大",
+    "DK": "丹麦",
+    "FI": "芬兰",
+    "FR": "法国",
+    "DE": "德国",
+    "HK": "中国香港",
+    "HU": "匈牙利",
+    "IE": "爱尔兰",
+    "IT": "意大利",
+    "JP": "日本",
+    "LU": "卢森堡",
+    "NL": "荷兰",
+    "NZ": "新西兰",
+    "NO": "挪威",
+    "PT": "葡萄牙",
+    "ES": "西班牙",
+    "SE": "瑞典",
+    "CH": "瑞士",
+    "GB": "英国",
+    "US": "美国"
+  },
+  "ads": {
+    "watchToEarn": "看广告赚 {{coins}} 硬币",
+    "rewardPending": "正在发放硬币…",
+    "rewardGranted": "你赚到了 {{coins}} 硬币！",
+    "notReady": "广告还没准备好。请稍后重试。",
+    "failed": "无法显示广告。请稍后再试。",
+    "primer": {
+      "title": "Pokebattler 现在有广告了",
+      "body1": "随着社区壮大，Pokebattler 的服务器成本大幅增加。我们添加了广告来分担费用，让 Pokebattler 持续运行。",
+      "body2": "在下一个画面，iOS 会询问是否允许跟踪。选择允许能让我们展示更相关的广告——收入更高，有助于 Pokebattler 持续运行并对所有人免费。你可以随时在“设置”>“隐私与安全性”>“跟踪”中更改。",
+      "continue": "继续"
+    }
+  },
+  "coinHistory": {
+    "title": "硬币记录",
+    "recent": "最近交易",
+    "empty": "还没有交易。",
+    "loading": "加载中…",
+    "types": {
+      "earnedAds": "观看广告",
+      "payment": "购买硬币",
+      "refund": "退款",
+      "incomingVote": "收到评价",
+      "outgoingVote": "给出评价",
+      "joinEarly": "提前加入团体战",
+      "hostBoost": "提升团体战优先级"
+    }
+  },
+  "store": {
+    "coins": {
+      "title": "购买硬币",
+      "description": "硬币可解锁团体战房主提升等功能。收到点赞或观看广告即可免费获得。购买硬币包支持本应用。更大的包折扣更大！",
+      "bonus": "赠送 {{percent}}%",
+      "save": "节省 {{percent}}%",
+      "unavailable": "硬币包目前不可用。请稍后再试。",
+      "purchaseComplete": "已添加 {{coins}} 硬币！",
+      "disclosure": "硬币是仅可在 Pokebattler Raid Party 内使用的消耗型虚拟货币。硬币没有任何金钱价值，不可退款，也不能兑换现金。"
+    }
+  },
+  "account": {
+    "title": "你的账号",
+    "email": "电子邮箱",
+    "noEmail": "没有登记邮箱",
+    "linkedAccounts": "已关联账号",
+    "linked": "已关联",
+    "notLinked": "未关联",
+    "noneLinked": "该账号尚未关联任何登录方式。在下面关联一个，换设备时才不会丢失你的 Pokebox。",
+    "providers": {
+      "google": "Google",
+      "apple": "Apple",
+      "facebook": "Facebook",
+      "discord": "Discord",
+      "patreon": "Patreon",
+      "device": "仅此设备"
+    }
+  },
+  "mcp": {
+    "title": "Claude MCP 访问",
+    "subtitle": "在你自己的 Claude 中使用 Pokebattler 模拟",
+    "description": "订阅者可以把 Claude（Claude Code 或 Claude Desktop）直接连接到 Pokebattler 的对战模拟器。向 Claude 询问团体战打手、战斗模拟、招式组合和属性克制——由与本站相同的引擎驱动。",
+    "generateButton": "生成 MCP 令牌",
+    "tokenLabel": "你的 MCP 令牌",
+    "commandLabel": "Claude Code 设置命令",
+    "geminiCommandLabel": "Gemini CLI 设置命令",
+    "codexConfigLabel": "OpenAI Codex 设置——添加到 ~/.codex/config.toml",
+    "expires": "此令牌有效期至",
+    "keepSecret": "请像对待密码一样保管——任何拿到此令牌的人都能使用你的订阅。生成新令牌即可替换它。",
+    "subscribePrompt": "标准及以上订阅包含 MCP 访问权限。",
+    "error": "无法生成令牌。请重试或联系客服。"
+  },
+  "lostAccess": {
+    "title": "无法访问账号，或者付了费却看不到订阅？",
+    "description": "如果你以前订阅过但这里什么都没显示，或者无法再登录订阅时使用的邮箱或账号，我们可以帮你找到——在向银行提出争议之前请先给我们发邮件。附上收据上的任何信息（收据编号、发票编号或银行卡后 4 位），我们会找到你的订阅并将其转到当前账号、取消或退款。我们通常在 24 小时内回复。",
+    "emailSubject": "帮我找回我的 Pokebattler 账号或订阅"
   }
 }

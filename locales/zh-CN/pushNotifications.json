@@ -1,14 +1,14 @@
 {
   "CREATE_PARTY": {
-    "title": "{{attackerName}} Created {{tier}} {{defender}}",
-    "subtitle": "Raid Party #{{raidPartyId}}",
+    "title": "{{attackerName}} 创建了 {{tier}} {{defender}}",
+    "subtitle": "团体战队伍 #{{raidPartyId}}",
     "line1": "$t(pushNotifications:defaultBody.line1)",
     "line2": "$t(pushNotifications:defaultBody.line2)",
     "line3": "$t(pushNotifications:defaultBody.line3)",
     "line4": "$t(pushNotifications:defaultBody.line4)"
   },
   "ADD_USER": {
-    "title": "{{attackerName}} Joined {{defender}} Raid",
+    "title": "{{attackerName}} 加入了 {{defender}} 团体战",
     "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
     "line1": "$t(pushNotifications:defaultBody.line1)",
     "line2": "$t(pushNotifications:defaultBody.line2)",
@@ -16,7 +16,7 @@
     "line4": "$t(pushNotifications:defaultBody.line4)"
   },
   "REMOVE_USER": {
-    "title": "{{attackerName}} Left {{defender}} Raid",
+    "title": "{{attackerName}} 离开了 {{defender}} 团体战",
     "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
     "line1": "$t(pushNotifications:defaultBody.line1)",
     "line2": "$t(pushNotifications:defaultBody.line2)",
@@ -24,7 +24,7 @@
     "line4": "$t(pushNotifications:defaultBody.line4)"
   },
   "UPDATE_USER": {
-    "title": "{{defender}} Raid Party Update",
+    "title": "{{defender}} 团体战队伍更新",
     "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
     "line1": "$t(pushNotifications:defaultBody.line1)",
     "line2": "$t(pushNotifications:defaultBody.line2)",
@@ -32,7 +32,7 @@
     "line4": "$t(pushNotifications:defaultBody.line4)"
   },
   "UPDATE_PARTY": {
-    "title": "{{defender}} Raid Party Update",
+    "title": "{{defender}} 团体战队伍更新",
     "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
     "line1": "$t(pushNotifications:defaultBody.line1)",
     "line2": "$t(pushNotifications:defaultBody.line2)",
@@ -40,7 +40,7 @@
     "line4": "$t(pushNotifications:defaultBody.line4)"
   },
   "UPDATE_PRIVACY": {
-    "title": "{{defender}} Raid Party Global",
+    "title": "{{defender}} 团体战队伍已公开",
     "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
     "line1": "$t(pushNotifications:defaultBody.line1)",
     "line2": "$t(pushNotifications:defaultBody.line2)",
@@ -48,51 +48,51 @@
     "line4": "$t(pushNotifications:defaultBody.line4)"
   },
   "RAID_STARTING": {
-    "title": "{{defender}} Raid Starting In {{timeUntilRaidSeconds}} Seconds",
-    "subtitle": "Look for the invite in game",
+    "title": "{{defender}} 团体战将在 {{timeUntilRaidSeconds}} 秒后开始",
+    "subtitle": "请留意游戏内的邀请",
     "line1": "$t(pushNotifications:defaultBody.line1)",
     "line2": "$t(pushNotifications:defaultBody.line2)",
     "line3": "$t(pushNotifications:defaultBody.line3)",
     "line4": "$t(pushNotifications:defaultBody.line4)"
   },
   "RAID_STARTING_NOW": {
-    "title": "Raid Starting Now!",
-    "subtitle": "Look for the invite in game",
+    "title": "团体战现在开始！",
+    "subtitle": "请留意游戏内的邀请",
     "line1": "",
     "line2": "",
     "line3": "",
     "line4": ""
   },
   "RAID_INVITING_NOW": {
-    "title": "Send Raid Invites Now!",
+    "title": "现在发送团体战邀请！",
     "subtitle": "",
-    "line1": "First copy trainer names with the Copy Trainers Button in the Pokebattler Raid Party App",
-    "line2": "Then in Pokemon Go, join the raid, click invite friends, paste the trainer names",
+    "line1": "先用 Pokebattler Raid Party 应用中的“复制训练家”按钮复制训练家名称",
+    "line2": "然后在 Pokémon GO 中加入团体战，点击邀请好友，粘贴训练家名称",
     "line3": "",
     "line4": ""
   },
   "RAID_DONE": {
-    "title": "{{defender}} Raid Complete",
+    "title": "{{defender}} 团体战结束",
     "subtitle": "",
-    "line1": "Thanks for raiding with Pokebattler Raid Party",
+    "line1": "感谢使用 Pokebattler Raid Party 打团体战",
     "line2": "",
     "line3": "",
     "line4": ""
   },
   "KICKED_USER": {
-    "title": "You have been kicked from the {{defender}} raid",
-    "subtitle": "The host has removed you.",
-    "line1": "Hosts can remove you for a variety of reasons. The most common are:",
-    "line2": "1. You have not sent the friend invite to the host",
-    "line3": "2. Trainer name or level does not match your settings",
-    "line4": "3. The boss is too difficult for someone of your level"
+    "title": "你已被移出 {{defender}} 团体战",
+    "subtitle": "房主已将你移除。",
+    "line1": "房主移除成员的原因有很多，最常见的是：",
+    "line2": "1. 你没有向房主发送好友邀请",
+    "line3": "2. 训练家名称或等级与你的设置不符",
+    "line4": "3. 以你的等级来说，这个头目太难了"
   },
   "defaultBody": {
     "subtitle": "{{tier}} {{defender}} #{{raidPartyId}}",
-    "line1": "{{numReadyAttackers}} of {{numAttackers}} players ready",
-    "line2": "{{winPercent}}% Chance to Win",
-    "line3": "{{powerPercent}}% Group Damage",
-    "line4": "{{estimator}} Players Needed"
+    "line1": "{{numReadyAttackers}}/{{numAttackers}} 位玩家已准备",
+    "line2": "胜率 {{winPercent}}%",
+    "line3": "团队伤害 {{powerPercent}}%",
+    "line4": "需要 {{estimator}} 位玩家"
   },
   "discordLine": "#{{discordChannel}} - {{discordServerName}}",
   "globalRaidNetwork": {
@@ -100,23 +100,23 @@
     "username": "Pokebattler Raid Network",
     "title": "{{discordFlag}}**{{defender}}** - {{tier}} ({{discordLanguage}})",
     "titleUnknownLanguage": "{{discordFlag}}**{{defender}}** - {{tier}}",
-    "description": "{{remoteSlotsEmoji}} slots open - {{hostName}} ({{hostKarma}}:+1:)\n\n>>> 1-Click Join using the [Pokebattler Raid Party App](https://www.pokebattler.com/raidParty/{{raidPartyId}}/join) or by permanently joining the Discord server.\n",
-    "descriptionNonDiscord": "{{remoteSlotsEmoji}} slots open - {{hostName}} ({{hostKarma}}:+1:)\n",
+    "description": "{{remoteSlotsEmoji}} 个空位 - {{hostName}}（{{hostKarma}}:+1:）\n\n>>> 使用 [Pokebattler Raid Party 应用](https://www.pokebattler.com/raidParty/{{raidPartyId}}/join) 一键加入，或永久加入 Discord 服务器。\n",
+    "descriptionNonDiscord": "{{remoteSlotsEmoji}} 个空位 - {{hostName}}（{{hostKarma}}:+1:）\n",
     "url": "https://www.pokebattler.com/raidParty/{{raidPartyId}}",
     "field1": {
-      "name": "Join Discord Server",
+      "name": "加入 Discord 服务器",
       "value": "[{{discordGuildName}}]({{discordGuildInviteUrl}})"
     },
     "field2": {
-      "name": "Discord Raid Link",
-      "value": "[via {{botName}}](https://discord.com/channels/{{discordGuildId}}/{{discordChannelId}}/{{discordMessageId}})"
+      "name": "Discord 团体战链接",
+      "value": "[通过 {{botName}}](https://discord.com/channels/{{discordGuildId}}/{{discordChannelId}}/{{discordMessageId}})"
     },
     "field3": {
-      "name": "1-Click Join",
-      "value": "[via Pokebattler Raid Network](https://www.pokebattler.com/raidParty/{{raidPartyId}}/join)"
+      "name": "一键加入",
+      "value": "[通过 Pokebattler Raid Network](https://www.pokebattler.com/raidParty/{{raidPartyId}}/join)"
     },
     "field1NonDiscord": {
-      "name": "Only available in app",
+      "name": "仅限应用内使用",
       "value": "[Pokebattler Raid Party App](https://www.pokebattler.com/raidParty/{{raidPartyId}}/join)"
     },
     "thumbnail": "{{pokemonIcon}}",
@@ -128,6 +128,19 @@
       "name": "Pokebattler Raid Party App",
       "icon_url": "https://static.pokebattler.com/images/pokebattler_raid_party_logo.png"
     },
-    "footer": "{{numAttackers}} Players - $t(pushNotifications:defaultBody.line2) - $t(pushNotifications:defaultBody.line3) - $t(pushNotifications:defaultBody.line4)"
+    "footer": "{{numAttackers}} 位玩家 - $t(pushNotifications:defaultBody.line2) - $t(pushNotifications:defaultBody.line3) - $t(pushNotifications:defaultBody.line4)"
+  },
+  "actions": {
+    "start": "开始",
+    "open": "打开",
+    "ready": "我准备好了",
+    "goodHost": "好房主",
+    "badHost": "差房主",
+    "upvoteAll": "给所有人点赞",
+    "ratePlayers": "评价玩家"
+  },
+  "actionFailed": {
+    "title": "操作未成功",
+    "body": "点击打开团体战队伍 #{{raidPartyId}} 后重试。"
   }
 }

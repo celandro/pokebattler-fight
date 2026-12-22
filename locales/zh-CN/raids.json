@@ -22,7 +22,7 @@
         "pokebox": "#{{userId}}的寶可夢盒子中的定制化寶可夢"
       },
       "description": "該團體戰分析是關於{{defender.cp}} CP的防禦方{{defender.pokemon}}和攻擊方 {{attackers}}的模擬結果。模擬是根據{{attackStrategy}}攻擊策略和{{defenseStrategy}}防禦策略執行的。針對防禦方{{defender.pokemon}}的所有技能組合和所有寶可夢的所有技能組合總計進行了{{numSims}}次模擬。最好的30個進攻方已經依據 {{sort}}排序並展示如下。您可以點擊任意一個攻擊方查看模擬情況並嘗試不同的技能組合。",
-      "numParty": "Party power is complicated to simulate, the results below are estimates."
+      "numParty": "团队力量模拟起来很复杂，以下结果为估算值。"
     },
     "title": "{{defender}} 打手",
     "calculating": "團戰模擬中",
@@ -37,7 +37,15 @@
     },
     "description": "Pokebattler的{{pokemon}}團體戰應對指南旨在幫你選擇你最好的打手擊敗 {{pokemon}}。你可以通過信息圖表和攻略文章來選擇總體上最好的打手來擊敗{{pokemon}}。你也可以使用自定義工具選擇所有的寶可夢進行模擬或者使用你寶可夢盒子裏的寶可夢進行模擬來獲得只爲你專屬定制的模擬結果。 ",
     "related": {
-      "title": "Related Counters"
+      "title": "相关打手"
+    },
+    "superMegaWarning": {
+      "title": "超级 Mega 团体战警告",
+      "invulnerable": "在狂暴阶段，只要头目还有护盾就处于无敌状态——护盾全部击破前，任何宝可梦都无法伤害它。",
+      "shieldBreaking": "只有真正超级进化宝可梦的大招能击破护盾，每次狂暴每位玩家最多击破一层。不能使用原始回归宝可梦：原始固拉多和原始盖欧卡无法破盾，因此已从推荐打手中排除。",
+      "playersNeeded": "截至 7 月 11 日，超级超梦团体战需要 10 名使用超级宝可梦的玩家才能击破护盾。",
+      "megaMewtwoX": "例外：超级超梦X使用爆裂拳可一次击破两层护盾，而非一层。",
+      "research": "请在 Pokebattler Raid Party 的 Discord 研究频道分享团体战记录和发现："
     }
   },
   "title": "團體戰應對指南",
@@ -45,7 +53,7 @@
     "common": {
       "boss": "頭目",
       "raidTier": "團戰難度",
-      "difficulty": "Difficulty"
+      "difficulty": "难度"
     },
     "RAID_LEVEL_1": {
       "subtitle": "單人挑戰難度: 容易",
@@ -122,42 +130,42 @@
       "subtitle": "傳說級寶可夢團戰（HP加成）",
       "intro": "這些是之前出現過但是目前已經下架的團體戰頭目。未來還是有可能在某些活動中回歸。"
     },
-    "raidTier": "Raid Tier",
-    "guessTier": "Guess Tier",
+    "raidTier": "团体战星级",
+    "guessTier": "预测星级",
     "RAID_LEVEL_NEWS": {
-      "title": "News",
-      "subtitle": "Scheduled Raids",
-      "intro": "Currently scheduled Pokemon Go raids."
+      "title": "资讯",
+      "subtitle": "预定团体战",
+      "intro": "当前已排期的 Pokémon GO 团体战。"
     },
     "RAID_LEVEL_BREAKING_NEWS": {
-      "title": "News",
-      "subtitle": "Scheduled Raids",
-      "intro": "Currently scheduled Pokemon Go raids."
+      "title": "资讯",
+      "subtitle": "预定团体战",
+      "intro": "当前已排期的 Pokémon GO 团体战。"
     },
     "RAID_LEVEL_REMOTE": {
-      "title": "Remote",
-      "subtitle": "Multi-person raids",
-      "intro": "Difficult Pokemon Go raids, designed for 2 or more players."
+      "title": "远程",
+      "subtitle": "多人团体战",
+      "intro": "难度较高的 Pokémon GO 团体战，为 2 名或以上玩家设计。"
     },
     "RAID_LEVEL_MAX": {
-      "title": "Max",
-      "subtitle": "In person Dynamax and Gigantamax Raids raids",
-      "intro": "Very difficult max battles you can only fight with Max Pokemon that reward Max Pokemon"
+      "title": "极巨",
+      "subtitle": "现场极巨化与超极巨化团体战",
+      "intro": "非常困难的极巨对战，只能用极巨宝可梦挑战，奖励极巨宝可梦"
     },
     "RAID_LEVEL_SHADOW": {
-      "title": "Shadow",
-      "subtitle": "In person shadow raids",
-      "intro": "More difficult raids that reward Shadow Pokemon"
+      "title": "暗影",
+      "subtitle": "现场暗影团体战",
+      "intro": "难度更高的团体战，奖励暗影宝可梦"
     },
     "RAID_LEVEL_LOCAL": {
-      "title": "Local",
-      "subtitle": "Local raids",
-      "intro": "Easy Pokemon Go raids, designed to be defeated by a single player."
+      "title": "现场",
+      "subtitle": "现场团体战",
+      "intro": "简单的 Pokémon GO 团体战，单人即可击败。"
     },
     "RAID_LEVEL_ALL_RAIDS": {
-      "title": "Raids",
-      "subtitle": "Standard raids",
-      "intro": "The original Pokemon Go raids, uses a standard raid pass or remote raid pass."
+      "title": "团体战",
+      "subtitle": "标准团体战",
+      "intro": "最初的 Pokémon GO 团体战，使用普通团体战入场券或远程团体战入场券。"
     },
     "RAID_LEVEL_MEGAS": {
       "title": "Mega",
@@ -170,244 +178,276 @@
       "intro": "除Mega外的所有标准团战。"
     },
     "RAID_LEVEL_4_5": {
-      "title": "Tier 4.5",
-      "subtitle": "Easy Legendary Raid",
-      "intro": "Tier 4.5 raids are easier versions of legendary bosses intended at groups of 2-4 level 30-40 players. They are typically seen during short duration events."
+      "title": "4.5 星",
+      "subtitle": "简单传说团体战",
+      "intro": "4.5 星团体战是传说头目的简化版，适合 2-4 名 30-40 级玩家组队。通常出现在短期活动中。"
     },
     "RAID_LEVEL_MEGA": {
-      "title": "Mega Tier",
-      "subtitle": "Easy Mega Raid",
-      "intro": "The current mega raids are the best way to obtain mega energy to power up the strongest pokemon! They are often done with groups of 2-3 level 30-40 players. "
+      "title": "超级团体战",
+      "subtitle": "简单超级团体战",
+      "intro": "当前的超级团体战是获取超级能量、强化最强宝可梦的最佳途径！通常由 2-3 名 30-40 级玩家组队完成。"
     },
     "RAID_LEVEL_MEGA_5": {
-      "title": "Mega Legendary Tier",
-      "subtitle": "Mega Legendary Raid",
-      "intro": "The current mega raids are the best way to obtain mega energy to power up the strongest pokemon! They are often done with groups of 6-10 level 30-40 players. Some intrepid experts have done some of these raids with as few as 2-5 players."
+      "title": "传说超级团体战",
+      "subtitle": "传说超级团体战",
+      "intro": "当前的超级团体战是获取超级能量、强化最强宝可梦的最佳途径！通常由 6-10 名 30-40 级玩家组队完成。一些无畏的高手曾以仅 2-5 人完成过其中部分团体战。"
     },
     "RAID_LEVEL_PRIMAL": {
-      "title": "Primal Tier",
-      "subtitle": "Primal Raid",
-      "intro": "Primal raids feature Primal Reversion pokemon and are among the most difficult raids available. They are typically done with groups of 6-10 level 30-40 players."
+      "title": "原始团体战",
+      "subtitle": "原始团体战",
+      "intro": "原始团体战出现原始回归宝可梦，是难度最高的团体战之一。通常由 6-10 名 30-40 级玩家组队完成。"
     },
     "RAID_LEVEL_ULTRA_BEAST": {
-      "title": "Ultra Beast Tier",
-      "subtitle": "Ultra Beast Raid",
-      "intro": "Ultra Beast raids are equivalent to the legendary tier in difficulty"
+      "title": "究极异兽团体战",
+      "subtitle": "究极异兽团体战",
+      "intro": "究极异兽团体战的难度相当于传说团体战"
     },
     "RAID_LEVEL_ELITE": {
-      "title": "Elite Tier",
-      "subtitle": "Elite Raid - Bonus Hp",
-      "intro": "These raids have bonus hp and stats compared to Tier 5 raids.   These are in person raids typically done with groups of 6-12 players."
+      "title": "精英团体战",
+      "subtitle": "精英团体战 - 额外 HP",
+      "intro": "与 5 星团体战相比，这类团体战的 HP 和能力值更高。它们是现场团体战，通常由 6-12 名玩家组队完成。"
     },
     "RAID_LEVEL_1_SHADOW": {
-      "title": "Shadow Tier 1",
-      "subtitle": "Easy Shadow Raid",
-      "intro": "Shadow Tier 1 raids are fairly easy to defeat by yourself. A level 20 player with imperfect pokemon should be able to beat this by themselves. These raids are a good way to collect candy for pokemon that are not common in your area."
+      "title": "暗影 1 星",
+      "subtitle": "简单暗影团体战",
+      "intro": "暗影 1 星团体战单人很容易击败。20 级、宝可梦个体值不完美的玩家应该也能独自打赢。这类团体战是收集本地不常见宝可梦糖果的好办法。"
     },
     "RAID_LEVEL_3_SHADOW": {
-      "title": "Shadow Tier 3",
-      "subtitle": "Easy Group Shadow Raid",
-      "intro": "Shadow Tier 3 raids are targeted at groups of 2 level 30-40 players. They can be soloed by a level 40+ player with a little luck and perfect play with awesome Pokemon."
+      "title": "暗影 3 星",
+      "subtitle": "简单组队暗影团体战",
+      "intro": "暗影 3 星团体战面向 2 名 30-40 级玩家组队。40 级以上玩家带上优秀的宝可梦、操作完美并加一点运气，也可以单挑。"
     },
     "RAID_LEVEL_5_SHADOW": {
-      "title": "Shadow Tier 5",
-      "subtitle": "Shadow Legendary Raid",
-      "intro": "Shadow Legendary raids are extremely difficult but are the best way to obtain strong pokemon! They are in person only raids that are often done with groups of 5-10 level 30-50 players. Some intrepid experts have done some of these raids with as few as 2-3 players. The Campfire feature is a great way to find other players for these very difficult raids"
+      "title": "暗影 5 星",
+      "subtitle": "暗影传说团体战",
+      "intro": "暗影传说团体战极其困难，但是获得强力宝可梦的最佳途径！它们是仅限现场的团体战，通常由 5-10 名 30-50 级玩家组队完成。一些无畏的高手曾以仅 2-3 人完成过其中部分团体战。Campfire 功能是为这些高难团体战寻找队友的好办法"
     },
     "RAID_LEVEL_1_MAX": {
-      "title": "Max Tier 1",
-      "subtitle": "Easy Dynamax Max Battle",
-      "intro": "Max Tier 1 Dynamax raids are fairly easy to defeat by yourself but you can only use Dynamax pokemon. A level 20 player with imperfect pokemon should be able to beat this by themselves. These raids are a good way to begin your dynamax pokemon collection."
+      "title": "极巨 1 星",
+      "subtitle": "简单极巨化对战",
+      "intro": "1 星极巨化团体战单人很容易击败，但只能使用极巨化宝可梦。20 级、宝可梦个体值不完美的玩家应该也能独自打赢。这类团体战是开始收集极巨化宝可梦的好办法。"
     },
     "RAID_LEVEL_2_MAX": {
-      "title": "Max Tier 2",
-      "subtitle": "Difficult Dynamax Max Battle",
-      "intro": "Max Tier 2 Dynamax raids are possible to defeat by yourself but you can only use Dynamax pokemon. A level 20 player with imperfect evolved pokemon should be able to beat this by themselves. These raids are a good way to begin your dynamax pokemon collection."
+      "title": "极巨 2 星",
+      "subtitle": "高难极巨化对战",
+      "intro": "2 星极巨化团体战可以单人击败，但只能使用极巨化宝可梦。20 级、拥有个体值不完美的已进化宝可梦的玩家应该也能独自打赢。这类团体战是开始收集极巨化宝可梦的好办法。"
     },
     "RAID_LEVEL_3_MAX": {
-      "title": "Max Tier 3",
-      "subtitle": "Easy Group Dynamax Max Battle",
-      "intro": "Max Tier 3 Dynamax raids are targeted at groups of 2-4 in person level 30-40 players with 3x lvl 30-40 powered up Dynamax Pokemon. They can typically be soloed by a level 40+ player with dodging and awesome Pokemon."
+      "title": "极巨 3 星",
+      "subtitle": "简单组队极巨化对战",
+      "intro": "3 星极巨化团体战面向 2-4 名现场 30-40 级玩家组队，每人带 3 只强化到 30-40 级的极巨化宝可梦。40 级以上玩家配合闪避和优秀的宝可梦，通常也能单挑。"
     },
     "RAID_LEVEL_4_MAX": {
-      "title": "Max Event Tier 4",
-      "subtitle": "Event Dynamax Group Max Battle",
-      "intro": "Max Tier 4 Event Dynamax battles are found in special events! They are in person only raids that are often done with groups of 2-4 level 30-50 players. The Campfire feature is a great way to find other players for these very difficult raids"
+      "title": "活动极巨 4 星",
+      "subtitle": "活动组队极巨化对战",
+      "intro": "4 星活动极巨化对战会出现在特别活动中！它们是仅限现场的团体战，通常由 2-4 名 30-50 级玩家组队完成。Campfire 功能是为这些高难团体战寻找队友的好办法"
     },
     "RAID_LEVEL_5_MAX": {
-      "title": "Legendary Max Tier 5",
-      "subtitle": "Group Legendary Max Battle",
-      "intro": "Max Tier 5 Legendary battles are difficult but are the best way to obtain strong Dynamax Pokemon! They are in person only raids that are often done with groups of 2-8 level 30-50 players. The Campfire feature is a great way to find other players for these very difficult raids"
+      "title": "传说极巨 5 星",
+      "subtitle": "组队传说极巨对战",
+      "intro": "5 星传说极巨对战很难，但是获得强力极巨化宝可梦的最佳途径！它们是仅限现场的团体战，通常由 2-8 名 30-50 级玩家组队完成。Campfire 功能是为这些高难团体战寻找队友的好办法"
     },
     "RAID_LEVEL_6_MAX": {
-      "title": "G-Max Tier 6",
-      "subtitle": "Group Gigantamax Max Battle",
-      "intro": "Max Tier 6 Gigantamax battles are difficult but are the source of  Gigantamax Pokemon! They are in person only raids that are often done with groups of 5-20 level 30-40 players. The Campfire feature is a great way to find other players for these very difficult raids"
+      "title": "超极巨 6 星",
+      "subtitle": "组队超极巨化对战",
+      "intro": "6 星超极巨化对战很难，但它是超极巨化宝可梦的来源！它们是仅限现场的团体战，通常由 5-20 名 30-40 级玩家组队完成。Campfire 功能是为这些高难团体战寻找队友的好办法"
     },
     "RAID_LEVEL_6_5_MAX": {
-      "title": "G-Max Tier 6.5",
-      "subtitle": "Difficult Group Gigantamax Max Battle",
-      "intro": "Max Tier 6.5 Gigantamax battles are even more difficult! They are in person only raids that are often done with groups of 10-30 level 30-40 players. The Campfire feature is a great way to find other players for these very difficult raids"
+      "title": "超极巨 6.5 星",
+      "subtitle": "高难组队超极巨化对战",
+      "intro": "6.5 星超极巨化对战更加困难！它们是仅限现场的团体战，通常由 10-30 名 30-40 级玩家组队完成。Campfire 功能是为这些高难团体战寻找队友的好办法"
     },
     "RAID_LEVEL_4_5_LEGACY": {
-      "title": "Legacy Tier 4.5",
-      "subtitle": "Easy Legendary Raid",
-      "intro": "These are previously seen easy legendary raid bosses."
+      "title": "往期 4.5 星",
+      "subtitle": "简单传说团体战",
+      "intro": "这些是以前出现过的简单传说团体战头目。"
     },
     "RAID_LEVEL_MEGA_LEGACY": {
-      "title": "Legacy Mega Tier",
-      "subtitle": "Easy Mega Raid",
-      "intro": "These mega raids are no longer available in raids."
+      "title": "往期超级团体战",
+      "subtitle": "简单超级团体战",
+      "intro": "这些超级团体战已不在团体战中出现。"
     },
     "RAID_LEVEL_MEGA_5_LEGACY": {
-      "title": "Legacy Legendary Mega Tier",
-      "subtitle": "Mega Raid",
-      "intro": "These legendary mega raids are no longer available in raids."
+      "title": "往期传说超级团体战",
+      "subtitle": "超级团体战",
+      "intro": "这些传说超级团体战已不在团体战中出现。"
     },
     "RAID_LEVEL_ULTRA_BEAST_LEGACY": {
-      "title": "Legacy Ultra Beast Tier",
-      "subtitle": "Ultra Beast Raid",
-      "intro": "Ultra Beast raids have been datamined but information is not currently available. Current assumption is they are equivalent to the mega legendary tier in difficulty"
+      "title": "往期究极异兽团体战",
+      "subtitle": "究极异兽团体战",
+      "intro": "究极异兽团体战的数据已被解包，但目前尚无信息。现阶段假设其难度相当于传说超级团体战"
     },
     "RAID_LEVEL_ELITE_LEGACY": {
-      "title": "Legacy Elite Tier",
-      "subtitle": "Elite Raid - Bonus Hp",
-      "intro": "These elite raids have been available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "往期精英团体战",
+      "subtitle": "精英团体战 - 额外 HP",
+      "intro": "这些精英团体战过去出现过，但目前不在团体战轮换中。将来可能因特别活动回归。"
     },
     "RAID_LEVEL_1_SHADOW_LEGACY": {
-      "title": "Legacy Shadow Tier 1",
-      "subtitle": "Easy Shadow Raid",
-      "intro": "These Shadow Tier 1 raids  were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "往期暗影 1 星",
+      "subtitle": "简单暗影团体战",
+      "intro": "这些暗影 1 星团体战过去出现过，但目前不在团体战轮换中。将来可能因特别活动回归。"
     },
     "RAID_LEVEL_3_SHADOW_LEGACY": {
-      "title": "Legacy Shadow Tier 3",
-      "subtitle": "Easy Group Shadow Raid",
-      "intro": "These Shadow Tier 3 raids were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "往期暗影 3 星",
+      "subtitle": "简单组队暗影团体战",
+      "intro": "这些暗影 3 星团体战过去出现过，但目前不在团体战轮换中。将来可能因特别活动回归。"
     },
     "RAID_LEVEL_5_SHADOW_LEGACY": {
-      "title": "Legacy Shadow Tier 5",
-      "subtitle": "Shadow Legendary Raid",
-      "intro": "These Shadow Legendary raids  were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "往期暗影 5 星",
+      "subtitle": "暗影传说团体战",
+      "intro": "这些暗影传说团体战过去出现过，但目前不在团体战轮换中。将来可能因特别活动回归。"
     },
     "RAID_LEVEL_1_MAX_LEGACY": {
-      "title": "Legacy Max Tier 1",
-      "subtitle": "Easy Max Dynamax Battle",
-      "intro": "These Max Tier 1 Dynamax battles  were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "往期极巨 1 星",
+      "subtitle": "简单极巨化对战",
+      "intro": "这些 1 星极巨化对战过去出现过，但目前不在团体战轮换中。将来可能因特别活动回归。"
     },
     "RAID_LEVEL_2_MAX_LEGACY": {
-      "title": "Legacy Max Tier 2",
-      "subtitle": "Difficult Dynamax Max Battle",
-      "intro": "These Max Tier 2 Dynamax battles  were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "往期极巨 2 星",
+      "subtitle": "高难极巨化对战",
+      "intro": "这些 2 星极巨化对战过去出现过，但目前不在团体战轮换中。将来可能因特别活动回归。"
     },
     "RAID_LEVEL_3_MAX_LEGACY": {
-      "title": "Legacy Max Tier 3",
-      "subtitle": "Easy Group Dynamax Max Battle",
-      "intro": "These Max Tier 3 Dynamax battles were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "往期极巨 3 星",
+      "subtitle": "简单组队极巨化对战",
+      "intro": "这些 3 星极巨化对战过去出现过，但目前不在团体战轮换中。将来可能因特别活动回归。"
     },
     "RAID_LEVEL_4_MAX_LEGACY": {
-      "title": "Legacy Max Event Tier 4",
-      "subtitle": "Event Dynamax Group Max Battle",
-      "intro": "Max Tier 4 Event Dynamax battles are found in special events! They are in person only raids that are often done with groups of 4-8 level 30-50 players. The Campfire feature is a great way to find other players for these very difficult raids"
+      "title": "往期活动极巨 4 星",
+      "subtitle": "活动组队极巨化对战",
+      "intro": "4 星活动极巨化对战会出现在特别活动中！它们是仅限现场的团体战，通常由 4-8 名 30-50 级玩家组队完成。Campfire 功能是为这些高难团体战寻找队友的好办法"
     },
     "RAID_LEVEL_5_MAX_LEGACY": {
-      "title": "Legacy Max Tier 5",
-      "subtitle": "Legendary Group Dynamax Max Battle",
-      "intro": "These Legendaary Max Tier 5 Dynamax battles were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "往期极巨 5 星",
+      "subtitle": "传说组队极巨化对战",
+      "intro": "这些 5 星传说极巨化对战过去出现过，但目前不在团体战轮换中。将来可能因特别活动回归。"
     },
     "RAID_LEVEL_6_MAX_LEGACY": {
-      "title": "Legacy G-Max Tier 6",
-      "subtitle": "Group Gigantamax Max Battle",
-      "intro": "These Tier 6 Gigantamax battles were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "往期超极巨 6 星",
+      "subtitle": "组队超极巨化对战",
+      "intro": "这些 6 星超极巨化对战过去出现过，但目前不在团体战轮换中。将来可能因特别活动回归。"
     },
     "RAID_LEVEL_6_5_MAX_LEGACY": {
-      "title": "Legacy Difficult G-Max Tier 6.5",
-      "subtitle": "Difficult Group Gigantamax Max Battle",
-      "intro": "These Tier 6.5 Gigantamax battles were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "往期高难超极巨 6.5 星",
+      "subtitle": "高难组队超极巨化对战",
+      "intro": "这些 6.5 星超极巨化对战过去出现过，但目前不在团体战轮换中。将来可能因特别活动回归。"
     },
     "RAID_LEVEL_4_5_FUTURE": {
-      "title": "Future Tier 4.5",
-      "subtitle": "Easy Legendary Raid",
-      "intro": "These are  easy legendary raid bosses that are not in the game yet. Their stats and moves are still subject to change"
+      "title": "未来 4.5 星",
+      "subtitle": "简单传说团体战",
+      "intro": "这些是尚未进入游戏的简单传说团体战头目。其能力值和招式仍可能变动"
     },
     "RAID_LEVEL_6_FUTURE": {
-      "title": "Future Tier 6",
-      "subtitle": "Legendary Raid - Bonus Hp",
-      "intro": "These legendary raids with bonus hp are not in the game yet! Their stats and moves are still subject to change."
+      "title": "未来 6 星",
+      "subtitle": "传说团体战 - 额外 HP",
+      "intro": "这些带额外 HP 的传说团体战尚未进入游戏！其能力值和招式仍可能变动。"
     },
     "RAID_LEVEL_ELITE_FUTURE": {
-      "title": "Future Elite Tier",
-      "subtitle": "Elite Raid - Bonus Hp",
-      "intro": "These elite raids are not in the game yet! Their stats and moves are still subject to change."
+      "title": "未来精英团体战",
+      "subtitle": "精英团体战 - 额外 HP",
+      "intro": "这些精英团体战尚未进入游戏！其能力值和招式仍可能变动。"
     },
     "RAID_LEVEL_MEGA_FUTURE": {
-      "title": "Future Mega Tier",
-      "subtitle": "Mega Raid",
-      "intro": "These mega raids are not in the game yet."
+      "title": "未来超级团体战",
+      "subtitle": "超级团体战",
+      "intro": "这些超级团体战尚未进入游戏。"
     },
     "RAID_LEVEL_MEGA_5_FUTURE": {
-      "title": "Future Mega Legendary Tier",
-      "subtitle": "Mega Legendary Raid",
-      "intro": "These mega legendary raids are not in the game yet."
+      "title": "未来传说超级团体战",
+      "subtitle": "传说超级团体战",
+      "intro": "这些传说超级团体战尚未进入游戏。"
     },
     "RAID_LEVEL_ULTRA_BEAST_FUTURE": {
-      "title": "Future Ultra Beast Tier",
-      "subtitle": "Ultra Beast Raid",
-      "intro": "Ultra Beast raids have been datamined but information is not currently available. They are equivalent to the mega legendary tier in difficulty"
+      "title": "未来究极异兽团体战",
+      "subtitle": "究极异兽团体战",
+      "intro": "究极异兽团体战的数据已被解包，但目前尚无信息。其难度相当于传说超级团体战"
     },
     "RAID_LEVEL_1_SHADOW_FUTURE": {
-      "title": "Future Shadow Tier 1",
-      "subtitle": "Easy Shadow Raid",
-      "intro": "These Shadow Tier 1 raids are not in the game yet. They may appear in the future for special events."
+      "title": "未来暗影 1 星",
+      "subtitle": "简单暗影团体战",
+      "intro": "这些暗影 1 星团体战尚未进入游戏。将来可能在特别活动中出现。"
     },
     "RAID_LEVEL_3_SHADOW_FUTURE": {
-      "title": "Future Shadow Tier 3",
-      "subtitle": "Easy Group Shadow Raid",
-      "intro": "These Shadow Tier 3 raids are not in the game yet. They may appear in the future for special events."
+      "title": "未来暗影 3 星",
+      "subtitle": "简单组队暗影团体战",
+      "intro": "这些暗影 3 星团体战尚未进入游戏。将来可能在特别活动中出现。"
     },
     "RAID_LEVEL_5_SHADOW_FUTURE": {
-      "title": "Future Shadow Tier 5",
-      "subtitle": "Shadow Legendary Raid",
-      "intro": "These Shadow Tier 5 raids are not in the game yet. They may appear in the future for special events."
+      "title": "未来暗影 5 星",
+      "subtitle": "暗影传说团体战",
+      "intro": "这些暗影 5 星团体战尚未进入游戏。将来可能在特别活动中出现。"
     },
     "RAID_LEVEL_1_MAX_FUTURE": {
-      "title": "Future Max Tier 1",
-      "subtitle": "Easy Dynamax Max Battle",
-      "intro": "These Max Tier 1 Dynamax battles are not in the game yet. They may appear in the future for special events."
+      "title": "未来极巨 1 星",
+      "subtitle": "简单极巨化对战",
+      "intro": "这些 1 星极巨化对战尚未进入游戏。将来可能在特别活动中出现。"
     },
     "RAID_LEVEL_2_MAX_FUTURE": {
-      "title": "Future Max Tier 2",
-      "subtitle": "Difficult Dynamax Max Battle",
-      "intro": "These Max Tier 2 Dynamax battles are not in the game yet. They may appear in the future for special events."
+      "title": "未来极巨 2 星",
+      "subtitle": "高难极巨化对战",
+      "intro": "这些 2 星极巨化对战尚未进入游戏。将来可能在特别活动中出现。"
     },
     "RAID_LEVEL_3_MAX_FUTURE": {
-      "title": "Future Max Tier 3",
-      "subtitle": "Easy Dynamax Group Max Battle",
-      "intro": "These Max Tier 3 Dynamax battles are not in the game yet. They may appear in the future for special events."
+      "title": "未来极巨 3 星",
+      "subtitle": "简单组队极巨化对战",
+      "intro": "这些 3 星极巨化对战尚未进入游戏。将来可能在特别活动中出现。"
     },
     "RAID_LEVEL_4_MAX_FUTURE": {
-      "title": "Future Max Event Tier 4",
-      "subtitle": "Event Dynamax Group Max Battle",
-      "intro": "These Max Tier 4 Dynamax battles that are found in special events! They are in person only raids that are often done with groups of 2-8 level 30-50 players. The Campfire feature is a great way to find other players for these very difficult raids"
+      "title": "未来活动极巨 4 星",
+      "subtitle": "活动组队极巨化对战",
+      "intro": "这些出现在特别活动中的 4 星极巨化对战！它们是仅限现场的团体战，通常由 2-8 名 30-50 级玩家组队完成。Campfire 功能是为这些高难团体战寻找队友的好办法"
     },
     "RAID_LEVEL_5_MAX_FUTURE": {
-      "title": "Future Legendary Max Tier 5",
-      "subtitle": "Difficult Group Legendary Max Battle",
-      "intro": "These Max Tier 5 Legendary battles are not in the game yet. They may appear in the future for special events."
+      "title": "未来传说极巨 5 星",
+      "subtitle": "高难组队传说极巨对战",
+      "intro": "这些 5 星传说极巨对战尚未进入游戏。将来可能在特别活动中出现。"
     },
     "RAID_LEVEL_6_MAX_FUTURE": {
-      "title": "Future G-Max Tier 6",
-      "subtitle": "Difficult Group Gigantamax Max Battle",
-      "intro": "These Max Tier 6 Gigantamax battles are not in the game yet. They may appear in the future for special events."
+      "title": "未来超极巨 6 星",
+      "subtitle": "高难组队超极巨化对战",
+      "intro": "这些 6 星超极巨化对战尚未进入游戏。将来可能在特别活动中出现。"
     },
     "RAID_LEVEL_6_5_MAX_FUTURE": {
-      "title": "Future G-Max Tier 6.5",
-      "subtitle": "Difficult Group Gigantamax Max Battle",
-      "intro": "These Max Tier 6 Gigantamax battles are not in the game yet. They may appear in the future for special events."
+      "title": "未来超极巨 6.5 星",
+      "subtitle": "高难组队超极巨化对战",
+      "intro": "这些 6 星超极巨化对战尚未进入游戏。将来可能在特别活动中出现。"
+    },
+    "RAID_LEVEL_MEGA_ENHANCED_4": {
+      "title": "超级 Mega 团体战",
+      "subtitle": "超级 Mega 团体战",
+      "intro": "超级 Mega 团体战为 7 星团体战。其机制仍在积极研究中，随着更多数据得到验证，相关假设可能会改变。"
+    },
+    "RAID_LEVEL_MEGA_ENHANCED_5": {
+      "title": "超级 Mega 传说团体战",
+      "subtitle": "超级 Mega 传说团体战",
+      "intro": "超级 Mega 传说团体战（7 星）有 12 层护盾，护盾存在时头目无敌。只有超级宝可梦能破盾并造成伤害，因此必须带超级宝可梦——原始回归宝可梦无法破盾，已从所有团体战结果中排除。"
+    },
+    "RAID_LEVEL_MEGA_ENHANCED_4_LEGACY": {
+      "title": "往期超级 Mega 团体战",
+      "subtitle": "超级 Mega 团体战",
+      "intro": "这些超级 Mega 团体战已不在团体战中出现。"
+    },
+    "RAID_LEVEL_MEGA_ENHANCED_5_LEGACY": {
+      "title": "往期超级 Mega 传说团体战",
+      "subtitle": "超级 Mega 传说团体战",
+      "intro": "这些超级 Mega 传说团体战已不在团体战中出现。"
+    },
+    "RAID_LEVEL_MEGA_ENHANCED_4_FUTURE": {
+      "title": "未来超级 Mega 团体战",
+      "subtitle": "超级 Mega 团体战",
+      "intro": "这些超级 Mega 团体战尚未进入游戏。"
+    },
+    "RAID_LEVEL_MEGA_ENHANCED_5_FUTURE": {
+      "title": "未来超级 Mega 传说团体战",
+      "subtitle": "超级 Mega 传说团体战",
+      "intro": "这些超级 Mega 传说团体战尚未进入游戏。"
     }
   },
   "intro": "寶可夢頭目團戰模擬功能上線了!使用最準確的頭目團戰計算模擬找出你手上最佳的戰鬥陣容。選擇想挑戰的寶可夢頭目看看各種頭目招式組合的最佳攻擊手!",
   "battle": {
-    "resultLink": "模擬這個戰鬥小隊的對戰結果"
+    "resultLink": "模擬這個戰鬥小隊的對戰結果",
+    "soloAttemptsLink": "用最强打手模拟单挑",
+    "soloTechniquesLink": "进阶单挑团体战技巧"
   },
   "helpLink": "觀看團戰模擬功能影片介紹",
   "custom": {
@@ -439,7 +479,8 @@
   "breakingNews": {
     "title": "快訊",
     "subtitle": "熱門團體戰",
-    "header": "$t(constants:pokemon.{{pokemonId}}) Counters"
+    "header": "$t(constants:pokemon.{{pokemonId}}) 打手",
+    "maxLink": "当前极巨对战"
   },
   "pokebox": {
     "login": "Pokebattler團體戰指南可以只針對你寶可夢盒子中有的寶可夢來進行分析。登陸，添加你的寶可夢到寶可夢盒子，然後你就可以在你擁有的最佳寶可夢打手和全局最佳打手中切換了。",
@@ -455,22 +496,59 @@
     "FRIEND": "這次計算沒有返回結果。是不是您的朋友還沒有添加任何寶可夢到他的寶可夢盒子？不如換一個訓練家試試。"
   },
   "articles": {
-    "title": "Latest Raid News!",
-    "subtitle": "Articles and Videos About Pokemon Go Raids From Top Players And Researchers"
+    "title": "最新团体战资讯！",
+    "subtitle": "顶尖玩家和研究者撰写的 Pokémon GO 团体战文章与视频"
   },
   "guide": {
-    "title": "Pokebattler $t(constants:pokemon.{{pokemonId}}) Raid Counter Guides",
-    "subtitle": "How To Defeat $t(constants:pokemon.{{pokemonId}}) in Pokemon Go",
-    "infographicDownload": "Download $t(constants:pokemon.{{pokemonId}}) Infographic",
-    "infographicDownloadButton": "Download High Resolution Infographic",
-    "article": "Read The Full $t(constants:pokemon.{{pokemonId}}) Raid Counter Guide Below"
+    "title": "Pokebattler $t(constants:pokemon.{{pokemonId}}) 团体战打手指南",
+    "subtitle": "如何在 Pokémon GO 中击败 $t(constants:pokemon.{{pokemonId}})",
+    "infographicDownload": "下载 $t(constants:pokemon.{{pokemonId}}) 信息图",
+    "infographicDownloadButton": "下载高清信息图",
+    "article": "阅读下方完整的 $t(constants:pokemon.{{pokemonId}}) 团体战打手指南"
   },
   "raidAttackers": {
-    "title": "Best Raid Attackers Pokemon GO - {{type}} {{move}} | Pokebattler",
+    "title": "Pokémon GO 最佳团体战攻击手 - {{type}} {{move}} | Pokebattler",
     "meta": {
       "description": "The best Pokemon Go {{type}} {{move}} raid attackers are {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}} & {{top6}}. Find the best attackers for all raid bosses with Pokebattler!"
     },
-    "details": "Attackers are aggregated using a ranking algorithm that gives points based on performance, at level 40 with no friend or weather boost ordered by estimator. 5 points are given for a first place showing, 4 points for a second place, 3 points for a fourth place, 2 points for an 8th place, 1 point for a 16th place. Points are then weighted by the tier, (10x for tier 5/mega, 4x for tier 3 and 0x for tier 1)"
+    "details": "攻击手使用按表现给分的排名算法汇总，条件为 40 级、无好友或天气加成、按 Estimator 排序。第一名得 5 分，第二名 4 分，第四名 3 分，第八名 2 分，第十六名 1 分。分数再按星级加权（5 星/超级 10 倍，3 星 4 倍，1 星 0 倍）",
+    "pokemonTypeFilterLabel": "宝可梦属性",
+    "moveTypeFilterLabel": "招式属性",
+    "filterHints": {
+      "pokemonType": "任一属性栏位匹配即可",
+      "moveType": "小招或大招须有一个为该属性"
+    },
+    "pageTitles": {
+      "all": "Pokémon GO 最佳团体战攻击手",
+      "pokemon": "Pokémon GO 最佳{{typeNamePokemon}}属性团体战攻击手",
+      "move": "使用{{typeNameMove}}属性招式的最佳团体战攻击手",
+      "both": "使用{{typeNameMove}}属性招式的最佳{{typeNamePokemon}}属性团体战攻击手"
+    },
+    "intros": {
+      "all": "综合各团体战头目，Pokémon GO 最佳团体战攻击手是{{top1}}、{{top2}}、{{top3}}、{{top4}}、{{top5}}和{{top6}}。",
+      "pokemon": "Pokémon GO 最佳{{typeNamePokemon}}属性团体战攻击手是{{top1}}、{{top2}}、{{top3}}、{{top4}}、{{top5}}和{{top6}}。",
+      "move": "Pokémon GO 中使用{{typeNameMove}}属性招式的最佳团体战攻击手是{{top1}}、{{top2}}、{{top3}}、{{top4}}、{{top5}}和{{top6}}。",
+      "both": "Pokémon GO 中使用{{typeNameMove}}属性招式的最佳{{typeNamePokemon}}属性团体战攻击手是{{top1}}、{{top2}}、{{top3}}、{{top4}}、{{top5}}和{{top6}}。"
+    },
+    "seo": {
+      "titles": {
+        "all": "Pokémon GO 最佳团体战攻击手（全部属性） | Pokebattler",
+        "pokemon": "Pokémon GO 最佳{{typeNamePokemon}}属性团体战攻击手 | Pokebattler",
+        "move": "使用{{typeNameMove}}属性招式的最佳团体战攻击手 | Pokémon GO | Pokebattler",
+        "both": "使用{{typeNameMove}}属性招式的最佳{{typeNamePokemon}}属性团体战攻击手 | Pokebattler"
+      },
+      "descriptions": {
+        "all": "不限属性的 Pokémon GO 团体战攻击手排行。热门之选包括{{top1}}、{{top2}}、{{top3}}、{{top4}}、{{top5}}和{{top6}}。在 Pokebattler 上按分数、对阵或 Estimator 比较。",
+        "pokemon": "筛选{{typeNamePokemon}}属性宝可梦（任一属性栏位）的 Pokémon GO 团体战攻击手。亮点：{{top1}}、{{top2}}、{{top3}}、{{top4}}、{{top5}}、{{top6}}。独立页面——与按招式属性的排行不同。",
+        "move": "至少拥有一个{{typeNameMove}}属性小招或大招的 Pokémon GO 团体战攻击手。亮点：{{top1}}、{{top2}}、{{top3}}、{{top4}}、{{top5}}、{{top6}}。独立页面——与按宝可梦属性的排行不同。",
+        "both": "拥有{{typeNameMove}}属性招式的 Pokémon GO {{typeNamePokemon}}属性团体战攻击手。亮点：{{top1}}、{{top2}}、{{top3}}、{{top4}}、{{top5}}、{{top6}}。同时按宝可梦属性和招式属性筛选。"
+      }
+    },
+    "superMega": {
+      "helpTitle": "如何打赢超级 Mega 团体战",
+      "helpBody": "超级 Mega 头目会在战斗中途狂暴并展开护盾。护盾存在时头目无敌，只有真正超级进化宝可梦的大招能造成伤害（例如超级烈空坐——原始固拉多、原始盖欧卡等原始回归宝可梦不算）。在队伍最后一位带一只超级宝可梦，头目狂暴时它会自动换上，用大招击破护盾。原始回归和非超级宝可梦仍能造成大量伤害，但无法破盾，因此拥有约 12 层护盾的幻之超级 Mega 头目，需要约 12 人以上、且每人都带超级宝可梦的满员等候室。",
+      "primalNote": "注意：推荐打手列表不含原始回归宝可梦。原始回归宝可梦伤害很高，但无法击破超级 Mega 头目的护盾——只有真正的超级进化宝可梦可以。"
+    }
   },
   "raidAttackerDetails": {
     "title": "{{attackerName}} Raid Attacker Analysis",
@@ -479,101 +557,101 @@
       "title": "Raid Attacker - {{attackerName}} {{move1Name}} {{move2Name}}",
       "description": "The best raid bosses for {{attackerName}} to defeat in Pokemon Go using {{move1Name}} and {{move2Name}} are {{counter1}}, {{counter2}}, {{counter3}}, {{counter4}}, {{counter5}} & {{counter6}}. Find the best raid bosses for {{attackerName}} to defeat in Pokemon Go using {{move1Name}} and {{move2Name}}. Find out exactly how useful {{attackerName}} is in Pokemon Go raids!"
     },
-    "availableMoves": "Available Moves",
-    "counters": "Counters"
+    "availableMoves": "可用招式",
+    "counters": "打手"
   },
   "raidParty": {
     "title": "Pokebattler Raid Party",
     "meta": {
-      "description": "Pokebattler Raid Party v1.0 is here!  Designed to help you raid with confidence and minimal effort to defeat those raid bosses the first try. Pokebattler Raid Party App was created by Pokebattler.com to help organize and promote Pokemon Go raids by providing key features that are not provided by the game.",
+      "description": "Pokebattler Raid Party v1.0 来了！旨在帮你轻松自信地打团体战，一次击败头目。Pokebattler Raid Party 应用由 Pokebattler.com 打造，提供游戏中没有的关键功能，帮助组织和推广 Pokémon GO 团体战。",
       "image": "https://static.pokebattler.com/images/pokebattler_raid_party.png"
     },
     "result": {
       "title": "Pokebattler Raid Party #{{raidPartyId}}",
-      "info": "Pokebattler Raid Party is currently only available in app form. Website version coming soon! To see this raid party, simply download the app, login and reload this page.",
-      "deepLink": "If you have the app installed, this page should automatically open the app. On IOS, you may need to open this link in Safari and pull down the page for the open in Pokebattler Raid Party to appear.",
-      "deepLink2": "If you are having trouble, you can manually join raid party #{{raidPartyId}}."
+      "info": "Pokebattler Raid Party 目前仅有应用版。网页版即将推出！要查看这个团体战队伍，下载应用、登录并重新加载本页即可。",
+      "deepLink": "如果已安装应用，本页应会自动打开应用。在 iOS 上，你可能需要用 Safari 打开此链接并下拉页面，才会出现“在 Pokebattler Raid Party 中打开”。",
+      "deepLink2": "如果遇到问题，可以手动加入团体战队伍 #{{raidPartyId}}。"
     },
     "download": {
-      "installation": "Download the Pokebattler Raid Party App for your device",
+      "installation": "为你的设备下载 Pokebattler Raid Party 应用",
       "android": {
         "title": "Android",
-        "subtitle": "Download from the Play Store"
+        "subtitle": "从 Play 商店下载"
       },
       "ios": {
         "title": "iOS",
-        "subtitle": "Download from the Apple App Store"
+        "subtitle": "从 Apple App Store 下载"
       }
     },
     "screenshots": {
-      "title": "Prepare for remote raids with friends",
-      "description": "Here are just a few of the features in the Pokebattler Raid Party App. Additional functionality is being added rapidly, download the app to see the newest features"
+      "title": "和好友一起备战远程团体战",
+      "description": "这里只是 Pokebattler Raid Party 应用的部分功能。新功能正在快速增加，下载应用查看最新功能"
     }
   },
   "raidPartyResult": {
     "title": "Pokebattler Raid Party #{{raidPartyId}}",
     "meta": {
-      "description": "Join the Pokebattler Raid Party #{{raidPartyId}} to see if your group will win. Download the app and raid with confidence with just one click!",
+      "description": "加入 Pokebattler Raid Party #{{raidPartyId}}，看看你们能否获胜。下载应用，一键自信打团！",
       "image": "https://static.pokebattler.com/images/pokebattler_raid_party.png"
     },
-    "info": "Pokebattler Raid Party is currently only available in app form. Website version coming soon! To see this raid party, simply download the app, login and reload this page.",
-    "deepLink": "If you have the app installed, this page should automatically open the app. On IOS, you may need to open this link in Safari and pull down the page for the open in Pokebattler Raid Party to appear.",
-    "deepLink2": "If you are having trouble, you can manually join raid party #{{raidPartyId}}.",
-    "deepLink3": "Discord users: You will need to change your Discord settings for Browser to open in Safari or Chrome",
-    "customLink": "Open in App"
+    "info": "Pokebattler Raid Party 目前仅有应用版。网页版即将推出！要查看这个团体战队伍，下载应用、登录并重新加载本页即可。",
+    "deepLink": "如果已安装应用，本页应会自动打开应用。在 iOS 上，你可能需要用 Safari 打开此链接并下拉页面，才会出现“在 Pokebattler Raid Party 中打开”。",
+    "deepLink2": "如果遇到问题，可以手动加入团体战队伍 #{{raidPartyId}}。",
+    "deepLink3": "Discord 用户：需要在 Discord 设置中将浏览器改为用 Safari 或 Chrome 打开",
+    "customLink": "在应用中打开"
   },
   "raidNetworkDiscords": {
-    "title": "Raid Network",
-    "info": "Discord servers in the Pokebattler Raid Network are available to join in the Pokebattler Raid Party app if they do not fill up. You can join their servers directly to fill raids sooner!",
-    "join": "Have a raiding discord and interested in joining the Pokebattler Raid Network? Join the Pokebattler Raid App discord and ping an admin",
-    "discordLink": "Go to {{guildName}} Discord server",
+    "title": "团体战网络",
+    "info": "Pokebattler Raid Network 中的 Discord 服务器团体战如果没有满员，可在 Pokebattler Raid Party 应用中加入。你也可以直接加入他们的服务器，更快凑满团体战！",
+    "join": "有团体战 Discord，想加入 Pokebattler Raid Network？加入 Pokebattler Raid App 的 Discord 并 @ 管理员",
+    "discordLink": "前往 {{guildName}} 的 Discord 服务器",
     "properties": {
-      "activeRaidersCount": "Avg Raiders",
-      "raidsCreated": "# Raids",
-      "yesterday": "Yesterday",
-      "lastWeek": "Last Week",
-      "lastMonth": "Last Month",
-      "lastYear": "Last Year",
-      "country": "Country",
-      "language": "Language",
+      "activeRaidersCount": "平均人数",
+      "raidsCreated": "团体战数",
+      "yesterday": "昨天",
+      "lastWeek": "上周",
+      "lastMonth": "上月",
+      "lastYear": "去年",
+      "country": "国家/地区",
+      "language": "语言",
       "name": "$t(common:name)"
     }
   },
   "infographics": {
-    "title": "Infographics",
-    "subTitle": "Pokemon Go Raid Counter Infographics",
+    "title": "信息图",
+    "subTitle": "Pokémon GO 团体战打手信息图",
     "meta": {
-      "description": "Get your Pokemon Go Raid Infographics from CaptGoldfish and JaceMakings. These infographics are intended for new players and do not include megas or shadow. These raid counters will help you beat the raid boss with the fewest number of trainers!",
+      "description": "获取 CaptGoldfish 和 JaceMakings 制作的 Pokémon GO 团体战信息图。这些信息图面向新手，不含超级和暗影宝可梦。这些团体战打手能帮你用最少的训练家击败头目！",
       "image": "https://static.pokebattler.com/images/og_raid_counters.jpg"
     },
     "articles": {
-      "title": "Pokemon Go Raid Infographics",
-      "subtitle": "High quality counters with hand drawn graphics"
+      "title": "Pokémon GO 团体战信息图",
+      "subtitle": "高质量打手，手绘图形"
     },
     "authors": {
       "captgoldfish": {
         "name": "CaptGoldfish",
         "link": "https://twitter.com/CaptGoldfish",
-        "title": "CaptGoldfish's Raid Counter Infographics",
+        "title": "CaptGoldfish 的团体战打手信息图",
         "button": {
           "title": "CaptGoldfish",
-          "subtitle": "Hand drawn Pokemon Go raid boss infographics designed for portrait mode"
+          "subtitle": "为竖屏设计的手绘 Pokémon GO 团体战头目信息图"
         },
         "meta": {
-          "description": "Pokemon Go Raid Infographics from CaptGoldfish! These infographics are intended for new players and do not include megas or shadow. These raid counters will help you beat the raid boss with the fewest number of trainers!",
+          "description": "CaptGoldfish 的 Pokémon GO 团体战信息图！这些信息图面向新手，不含超级和暗影宝可梦。这些团体战打手能帮你用最少的训练家击败头目！",
           "image": "https://static.pokebattler.com/CaptGoldfish/icon.png"
         }
       },
       "jace": {
         "name": "Jace",
         "link": "https://twitter.com/JaceMakings",
-        "title": "Jace's Raid Counter Infographics",
+        "title": "Jace 的团体战打手信息图",
         "button": {
           "title": "Jace",
-          "subtitle": "High quality Pokemon Go raid boss infographics designed for landscape mode"
+          "subtitle": "为横屏设计的高质量 Pokémon GO 团体战头目信息图"
         },
         "meta": {
-          "description": "Pokemon Go Raid Infographics from Jace! These infographics are intended for new players and do not include megas or shadow. These raid counters will help you beat the raid boss with the fewest number of trainers!",
+          "description": "Jace 的 Pokémon GO 团体战信息图！这些信息图面向新手，不含超级和暗影宝可梦。这些团体战打手能帮你用最少的训练家击败头目！",
           "image": "https://static.pokebattler.com/graphics/Jace.jpg"
         }
       }
@@ -581,22 +659,133 @@
   },
   "guides": {
     "meta": {
-      "image": "https://static.pokebattler.com/images/professor_geekbeek_generic.jpg"
+      "image": "https://static.pokebattler.com/images/professor_geekbeek_generic.jpg",
+      "description": "获取 Geekbeak 教授的 Pokémon GO 团体战指南。这些图解指南用最佳打手和策略帮你备战团体战头目！"
     },
     "author": {
       "meta": {
-        "image": "https://static.pokebattler.com/images/professor_geekbeek_generic.jpg"
-      }
+        "image": "https://static.pokebattler.com/images/professor_geekbeek_generic.jpg",
+        "description": "Geekbeak 教授的 Pokémon GO 团体战指南！这些图解指南用最佳打手和策略帮你备战团体战头目！"
+      },
+      "name": "Geekbeak 教授",
+      "title": "Geekbeak 教授的团体战指南"
+    },
+    "title": "指南",
+    "subTitle": "Geekbeak 教授的 Pokémon GO 团体战指南",
+    "articles": {
+      "title": "Pokémon GO 团体战指南",
+      "subtitle": "Geekbeak 教授的图解团体战指南"
     }
   },
   "max": {
     "meta": {
-      "image": "https://static.pokebattler.com/images/og_raid_counters.jpg"
+      "image": "https://static.pokebattler.com/images/og_raid_counters.jpg",
+      "description": "查找 Pokémon GO 极巨化和超极巨化极巨对战打手。借助全球第一的定制极巨对战指南，找到最佳攻击手、治疗手和护盾手。"
     },
     "boss": {
       "meta": {
-        "image": "https://static.pokebattler.com/images/og_raid_counters.jpg"
-      }
+        "image": "https://static.pokebattler.com/images/og_raid_counters.jpg",
+        "description": "借助全球第一的定制极巨对战指南，找到 Pokémon GO 中 {{pokemon}} 极巨对战的最佳打手、治疗手和护盾手。"
+      },
+      "title": "{{pokemon}} 极巨对战打手（{{tier}}）",
+      "intro": "这里是 {{pokemon}} 极巨对战的最佳打手。在下面选择攻击手、防守手、充能手、治疗手或护盾手角色，查看适合队伍的顶尖宝可梦，再点进去查看完整的定制打手列表。",
+      "rankings": {
+        "attack": {
+          "label": "攻击手",
+          "description": "极巨阶段高伤害"
+        },
+        "charge": {
+          "label": "防守手",
+          "description": "攒能量，扛伤害"
+        },
+        "meterCharge": {
+          "label": "充能手",
+          "description": "快速攒能量，扛得住范围攻击"
+        },
+        "heal": {
+          "label": "治疗手",
+          "description": "治疗队伍"
+        },
+        "shield": {
+          "label": "护盾手",
+          "description": "护盾与吸引攻击"
+        },
+        "party": {
+          "label": "等候室",
+          "description": "组建 4 名训练家的等候室并进行对战模拟。"
+        }
+      },
+      "counters": {
+        "attack": "{{pokemon}} 最佳攻击手",
+        "charge": "{{pokemon}} 最佳防守手",
+        "meterCharge": "{{pokemon}} 最佳充能手",
+        "heal": "{{pokemon}} 最佳治疗手",
+        "shield": "{{pokemon}} 最佳护盾手"
+      },
+      "party": {
+        "title": "{{pokemon}} 极巨对战等候室",
+        "description": "一个极巨对战等候室最多 4 位训练家，每人带 3 只宝可梦：攻击手带 2 只充能手和 1 只攻击手，防守型训练家带 2 只防守手和 1 只攻击手，治疗手带 1 只治疗手和 2 只防守手，护盾手带 3 只护盾手。选择你和其他训练家的角色——或将某个位置设为“无”以缩小等候室——然后查看整个等候室对付 {{pokemon}} 的表现。",
+        "roles": {
+          "attack": "攻击手",
+          "defensive": "防守型",
+          "heal": "治疗手",
+          "shield": "护盾手",
+          "none": "无"
+        },
+        "slotRoles": {
+          "attack": "攻击手",
+          "charge": "防守手",
+          "meter_charge": "充能手",
+          "shield": "护盾手",
+          "heal": "治疗手"
+        },
+        "slotHints": {
+          "attack": "仅极巨阶段",
+          "charge": "积攒极巨能量",
+          "meter_charge": "快速填满极巨能量槽",
+          "shield": "为队伍提供护盾",
+          "heal": "治疗队伍"
+        },
+        "you": "你",
+        "trainer": "训练家 {{number}}",
+        "yourRole": "你的角色",
+        "theirRole": "对方的角色",
+        "lobbyNote": "其他训练家按你给他们的角色以通用队伍模拟。",
+        "swapNote": "充能手能快速填满极巨能量槽并扛住两次范围攻击；防守手充能较慢，但在场时间更久。攻击手只在极巨阶段换上，之后换下。",
+        "teamUnavailable": "目前无法为该头目挑选{{role}}队伍。",
+        "teamFailed": "无法加载{{role}}队伍。请重试。",
+        "error": "无法模拟该等候室。请稍后再试。",
+        "openSimulator": "在极巨对战模拟器中自定义",
+        "viewLog": "查看战斗记录",
+        "emptySeat": "此位置无人。",
+        "genericFallback": "通用推荐",
+        "alternatives": "更换",
+        "unavailable": "目前无法为该头目组建你的队伍。请稍后重试。",
+        "retry": "重试",
+        "tankUptime": "护盾手在场时间"
+      },
+      "pokeboxToggle": "使用我的 Pokebox",
+      "fullCounters": "查看完整的 {{pokemon}} 打手列表"
+    },
+    "title": "极巨对战打手",
+    "linkLabel": "极巨对战打手",
+    "raidsLink": "当前团体战",
+    "breakingNews": {
+      "title": "极巨对战资讯",
+      "subtitle": "正在进行或一周内开始的极巨对战"
+    },
+    "intro": "极巨对战来了！借助全球最准确的定制 Pokémon GO 极巨对战指南，找出最能克制极巨化和超极巨化头目的宝可梦。在下面选择一个极巨对战头目，即可查看每种招式组合的最佳打手！",
+    "current": {
+      "title": "当前极巨对战",
+      "description": "当前出现在能量点的极巨化和超极巨化头目。"
+    },
+    "upcoming": {
+      "title": "即将到来的极巨对战",
+      "description": "即将出现在能量点的极巨化和超极巨化头目。"
+    },
+    "legacy": {
+      "title": "往期极巨对战",
+      "description": "过去出现在能量点的极巨化和超极巨化头目。"
     }
   }
 }

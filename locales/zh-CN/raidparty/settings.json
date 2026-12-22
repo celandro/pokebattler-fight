@@ -1,115 +1,132 @@
 {
-  "title": "Settings",
+  "title": "设置",
   "form": {
-    "playerName": "Trainer Name",
-    "playerLevel": "Level",
-    "playerFaction": "Faction",
+    "playerName": "训练家名称",
+    "playerLevel": "等级",
+    "playerFaction": "队伍",
     "autoRaidParty": "Auto Raid Party",
-    "discordUsername": "Discord Username",
-    "language": "Language",
-    "title": "Global Raid Setup",
-    "subtitle": "Required player information",
-    "basics": "Basics",
-    "includeShadow": "Shadow",
-    "includeLegendary": "Legendary",
-    "includeMegas": "Megas",
-    "weather": "Weather",
-    "sort": "Sort",
+    "discordUsername": "Discord 用户名",
+    "language": "语言",
+    "title": "公开团体战设置",
+    "subtitle": "必填的玩家信息",
+    "basics": "基本信息",
+    "includeShadow": "暗影",
+    "includeLegendary": "传说",
+    "includeMegas": "超级宝可梦",
+    "weather": "天气",
+    "sort": "排序",
     "karma": "Karma",
-    "coins": "Coins",
-    "numRemoteInvites": "Remote Invites",
-    "randomAssistants": "Additional Players",
-    "friendLevel": "Friendship",
-    "theme": "Theme",
+    "coins": "硬币",
+    "numRemoteInvites": "远程邀请",
+    "randomAssistants": "额外玩家",
+    "friendLevel": "好友等级",
+    "theme": "主题",
     "themeOptions": {
-      "system": "System Default",
-      "light": "Light",
-      "dark": "Dark"
+      "system": "跟随系统",
+      "light": "浅色",
+      "dark": "深色"
     },
     "themeWarnings": {
       "light": "",
       "dark": "",
-      "system": "Requires app restart"
+      "system": "需要重启应用"
     },
     "artStyleWarnings": {
-      "default": ""
+      "default": "",
+      "goldfish": "部分宝可梦提供风格化画作"
     },
-    "disclaimerText": "Having issues linking? Email admin@pokebattler.com both of your Pokebattler user ids",
-    "raidCounterSettings": "Raid Counter Settings",
-    "pushNotificationSettings": "Push Notification Settings",
-    "friendCode": "Friend Code",
-    "discordConnect": "Pokebattler Raid Party Network includes raids that are coordinated using Discord. To join a Discord raid connect your Pokebattler account with a new or existing Discord account.",
-    "correctness": "Correct Trainer Name and Friend Code are required for smooth Raid Party coordination",
-    "friendCodeHint": "Paste your friend code here. It should be 12 digits, no spaces"
+    "disclaimerText": "关联遇到问题？请把你的两个 Pokebattler 用户 ID 发邮件至 admin@pokebattler.com",
+    "raidCounterSettings": "团体战打手设置",
+    "pushNotificationSettings": "推送通知设置",
+    "friendCode": "好友代码",
+    "discordConnect": "Pokebattler Raid Party Network 包含通过 Discord 协调的团体战。要加入 Discord 团体战，请将你的 Pokebattler 账号与新的或已有的 Discord 账号关联。",
+    "correctness": "训练家名称和好友代码正确，团体战队伍才能顺利协调",
+    "friendCodeHint": "在此粘贴你的好友代码，应为 12 位数字，不含空格",
+    "maxBattleRole": "极巨对战角色",
+    "megaPokemon": "你的超级宝可梦",
+    "megaAuto": "自动（排名最佳）",
+    "megaLevel": "超级等级",
+    "artStyle": "宝可梦画风",
+    "artStyleOptions": {
+      "default": "经典",
+      "goldfish": "CaptGoldfish"
+    },
+    "hostNeedsFriendCode": "主持需要你的训练家名称和好友代码：每位加入的人都会向你发送好友邀请。",
+    "backToHosting": "返回主持"
   },
   "autoRaidPartyOptions": {
     "BATTLE_PARTY_POKEBOX": "Pokebox",
-    "BATTLE_PARTY_LEVEL_20": "Level 20",
-    "BATTLE_PARTY_LEVEL_25": "Level 25",
-    "BATTLE_PARTY_LEVEL_30": "Level 30",
-    "BATTLE_PARTY_LEVEL_35": "Level 35",
-    "BATTLE_PARTY_LEVEL_40": "Level 40",
-    "BATTLE_PARTY_LEVEL_45": "Level 45",
-    "BATTLE_PARTY_LEVEL_50": "Level 50"
+    "BATTLE_PARTY_LEVEL_20": "等级 20",
+    "BATTLE_PARTY_LEVEL_25": "等级 25",
+    "BATTLE_PARTY_LEVEL_30": "等级 30",
+    "BATTLE_PARTY_LEVEL_35": "等级 35",
+    "BATTLE_PARTY_LEVEL_40": "等级 40",
+    "BATTLE_PARTY_LEVEL_45": "等级 45",
+    "BATTLE_PARTY_LEVEL_50": "等级 50"
   },
   "updateSetting": {
-    "success": "User settings updated correctly",
+    "success": "用户设置已成功更新",
     "errors": {
-      "updateSettingGeneral": "There was an error updating your settings",
-      "friendCodeLength": "Friend code must be exactly 12 numbers long",
-      "themeSaveFailed": "Failed to save theme preference"
+      "updateSettingGeneral": "更新设置时出错",
+      "friendCodeLength": "好友代码必须正好是 12 位数字",
+      "themeSaveFailed": "保存主题偏好失败"
     },
-    "autoBattleParty": "Switching counters to your Pokebox"
+    "autoBattleParty": "正在将打手切换为你的 Pokebox"
   },
   "notifications": {
     "groups": {
       "raidParty": {
-        "name": "Raid party",
-        "description": "Informs you of raids you are interested in"
+        "name": "团体战队伍",
+        "description": "通知你感兴趣的团体战"
       }
     },
     "channels": {
       "createParty": {
-        "name": "Create raid party",
-        "description": "Raid party creation by your friends."
+        "name": "创建团体战队伍",
+        "description": "好友创建团体战队伍。"
       },
       "updateParty": {
-        "name": "Update raid party",
-        "description": "Setting changes for your Raid Parties."
+        "name": "更新团体战队伍",
+        "description": "你的团体战队伍设置变更。"
       },
       "deleteParty": {
-        "name": "Cancel raid party",
-        "description": "Raid party cancelled."
+        "name": "取消团体战队伍",
+        "description": "团体战队伍已取消。"
       },
       "addUser": {
-        "name": "User joined party",
-        "description": "User joined  your raid party."
+        "name": "有用户加入队伍",
+        "description": "有用户加入了你的团体战队伍。"
       },
       "removeUser": {
-        "name": "User left party",
-        "description": "User left your raid party."
+        "name": "有用户退出队伍",
+        "description": "有用户退出了你的团体战队伍。"
       },
       "updateUser": {
-        "name": "User updated party",
-        "description": "User in your party updated their settings."
+        "name": "用户更新了队伍",
+        "description": "你队伍中的用户更新了设置。"
       },
       "kickedUser": {
-        "name": "Kicked User",
-        "description": "User was kicked from party."
+        "name": "用户被移出",
+        "description": "有用户被移出队伍。"
       },
       "raidInvitingNow": {
-        "name": "Raid Inviting",
-        "description": "Raid invites going out now"
+        "name": "团体战邀请中",
+        "description": "团体战邀请正在发出"
       },
       "raidStartingNow": {
-        "name": "Raid Starting",
-        "description": "Raid starting now"
+        "name": "团体战开始",
+        "description": "团体战现在开始"
+      },
+      "raidMarket": {
+        "name": "团体战供需",
+        "description": "需要房主的头目、你订阅提醒的团体战以及其他团体战供需动态。"
       }
     },
     "liveStatus": {
       "name": "团体战实时状态",
       "description": "在锁定屏幕和灵动岛上显示团体战队伍的进度。"
-    }
+    },
+    "pausedOffline": "你在团体战页面处于离线状态时已暂停——在那里切换开关即可恢复团体战通知。"
   },
   "simulationSettings": {
     "title": "模拟设置",
@@ -212,11 +229,51 @@
       "listAnd": "{{head}}和{{last}}",
       "names": {
         "shadow": "暗影",
-        "mega": "Mega",
+        "mega": "超级",
         "legendary": "传说"
       },
       "partySize": "{{count}}人组队",
       "soloTechniques": "{{count}}项单刷技巧"
     }
+  },
+  "megaLevelOptions": {
+    "1": "等级 1",
+    "2": "等级 2",
+    "3": "等级 3",
+    "4": "等级 4"
+  },
+  "maxBattleRoleOptions": {
+    "ANY": "任意",
+    "DPS": "攻击手（DPS）",
+    "TANK": "护盾手",
+    "HEALER": "治疗手"
+  },
+  "adventureEffects": {
+    "title": "冒险能力",
+    "BEHEMOTH_BLADE": {
+      "label": "巨兽斩（剑之王苍响）",
+      "description": "团体战中造成伤害 +10%，极巨对战中 +5%"
+    },
+    "BEHEMOTH_BASH": {
+      "label": "巨兽弹（盾之王藏玛然特）",
+      "description": "团体战中防御 +10%，极巨对战中 +5%"
+    }
+  },
+  "betaProgram": {
+    "title": "测试计划",
+    "useBetaServers": "使用测试服务器",
+    "hosts": "现在使用 {{api}} 和 {{auth}}",
+    "warning": "测试服务器会率先获得新功能，但可能较慢、有错误或离线。如果发现异常，请切换回正式服务器。",
+    "restartRequired": "重启应用以使更改生效。",
+    "join": {
+      "title": "加入应用测试版",
+      "description": "应用测试版会比商店正式版早几天或几周推出。这与上面的服务器开关无关。",
+      "ios": "iPhone / iPad — TestFlight",
+      "iosInstructions": "从 App Store 安装 Apple 的免费应用 TestFlight，然后打开下面的邀请，点“接受”，再点“安装”。有新测试版时 TestFlight 会通知你。",
+      "android": "Android — Google Play",
+      "androidInstructions": "用你在 Pokebattler 使用的账号登录 Google Play 后打开下面的邀请，点“成为测试人员”，然后从 Play 商店更新 Pokebattler。之后 Play 会自动让你保持在测试版。",
+      "link": "打开邀请"
+    },
+    "unreachable": "无法连接测试服务器，本次使用正式服务器。关闭开关即可继续使用正式服务器。"
   }
 }
