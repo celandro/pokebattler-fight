@@ -1,136 +1,136 @@
 {
   "title": "Pokebox",
   "meta": {
-    "description": "Store your Pokemon Go Pokemon for custom raid results and more!"
+    "description": "ポケモンGOのポケモンを保存して、自分専用のレイド結果などを利用しよう！"
   },
-  "blurb": "Add your Pokemon for custom results!  You can add your Pokemon one at a time using the blue circle to the right. You also have the option of using the bulk import functionality to add Pokemon from other apps. There is a sort button in the top right to help you find your Pokemon",
+  "blurb": "ポケモンを追加すると、自分専用の結果が見られます！右の青い丸ボタンから1匹ずつ追加できます。一括インポート機能を使って、ほかのアプリからポケモンを追加することもできます。右上の並び替えボタンを使うと、ポケモンを探しやすくなります",
   "pokemonList": {
-    "title": "Your Custom Pokebox",
+    "title": "あなたのPokebox",
     "meta": {
-      "description": "Store your Pokemon Go Pokemon for custom raid results and more!"
+      "description": "ポケモンGOのポケモンを保存して、自分専用のレイド結果などを利用しよう！"
     },
-    "zero": "Add your Pokemon by clicking the box to the left.",
-    "zeroDescription": "If you already added Pokemon in the past, you may have logged in with a different account. Your accounts will automatically be linked if they use the same email address.",
-    "zeroHelp": "If they do not have the same email address, {{link}} with the userIds of the accounts you need to link",
-    "email": "email Pokebattler",
-    "showMore": "Show More",
+    "zero": "左のボックスをクリックしてポケモンを追加しましょう。",
+    "zeroDescription": "以前にポケモンを追加したことがある場合は、別のアカウントでログインしている可能性があります。同じメールアドレスを使っているアカウントは自動的に連携されます。",
+    "zeroHelp": "メールアドレスが異なる場合は、連携したいアカウントのuserIdを記載して{{link}}ください",
+    "email": "Pokebattlerにメールして",
+    "showMore": "もっと見る",
     "filter": {
-      "label": "Filter pokemon",
-      "hint": "Enter comma separated Pokemon or Types"
+      "label": "ポケモンを絞り込む",
+      "hint": "ポケモン名やタイプをカンマ区切りで入力"
     }
   },
   "add": {
     "title": "Pokebox",
     "meta": {
-      "description": "Add a Pokemon to your Pokebox"
+      "description": "Pokeboxにポケモンを追加"
     },
-    "description": "Add Pokemon",
-    "pokemon": "Choose Pokemon",
-    "pokemonSelect": "Choose Pokemon"
+    "description": "ポケモンを追加",
+    "pokemon": "ポケモンを選択",
+    "pokemonSelect": "ポケモンを選択"
   },
   "deleteAll": {
-    "button": "Delete All",
-    "title": "Delete All",
+    "button": "すべて削除",
+    "title": "すべて削除",
     "meta": {
-      "description": "Remove a Pokemon from your Pokebox."
+      "description": "Pokeboxからポケモンを削除します。"
     },
-    "confirmation": "This will delete all Pokemon in your Pokebox, are you sure?",
-    "irreversible": "This cannot be undone!"
+    "confirmation": "Pokeboxのすべてのポケモンが削除されます。よろしいですか？",
+    "irreversible": "この操作は元に戻せません！"
   },
   "export": {
-    "button": "Bulk Export"
+    "button": "一括エクスポート"
   },
   "import": {
-    "button": "Bulk Import",
-    "title": "Pokebox Import",
+    "button": "一括インポート",
+    "title": "Pokeboxインポート",
     "meta": {
-      "description": "Add Pokemon to your Pokebox from 3rd party programs."
+      "description": "外部プログラムからPokeboxにポケモンを追加します。"
     },
-    "description": "Import Pokemon",
-    "parse": "Begin Import",
-    "hintText": "Many formats are supported. Make sure to include a header row.",
-    "floatingLabel": "Copy and paste your Pokemon here",
-    "reverseSort": "Reverse Sort",
+    "description": "ポケモンをインポート",
+    "parse": "インポート開始",
+    "hintText": "多くの形式に対応しています。必ず見出し行を含めてください。",
+    "floatingLabel": "ここにポケモンのデータを貼り付けてください",
+    "reverseSort": "逆順",
     "table": {
-      "header": "Select the Pokemon you wish to import below",
-      "selectAll": "Select All"
+      "header": "下からインポートするポケモンを選んでください",
+      "selectAll": "すべて選択"
     },
     "urlUpload": {
-      "title": "Upload from URL",
-      "description": "Import Pokemon from a URL such as Dropbox",
+      "title": "URLからアップロード",
+      "description": "DropboxなどのURLからポケモンをインポート",
       "hintText": "https://www.dropbox.com/s/###############/scan_data.json?dl=0"
     },
     "fileUpload": {
-      "title": "Upload from File",
-      "description": "Import Pokemon from a file download such as csv"
+      "title": "ファイルからアップロード",
+      "description": "csvなどのダウンロードしたファイルからポケモンをインポート"
     },
     "advanced": {
-      "title": "Advanced Settings",
-      "description": "Custom support for 3rd party apps"
+      "title": "詳細設定",
+      "description": "外部アプリ向けのカスタム対応"
     },
     "pasteUpload": {
-      "title": "Upload from Copy/Paste",
+      "title": "コピー＆ペーストでアップロード",
       "hintText": "$t(pokebox:import.hintText)",
       "description": "$t(pokebox:import.floatingLabel)"
     }
   },
   "pokeGenieImport": {
-    "button": "Poke Genie Import",
-    "title": "Poke Genie Dropbox Import",
+    "button": "Poke Genieインポート",
+    "title": "Poke Genie Dropboxインポート",
     "meta": {
-      "description": "Add Pokemon to your Pokebox from a Poke Genie Dropbox backup."
+      "description": "Poke GenieのDropboxバックアップからPokeboxにポケモンを追加します。"
     },
-    "description": "Import Pokemon from Poke Genie Dropbox backup",
+    "description": "Poke GenieのDropboxバックアップからポケモンをインポート",
     "hintText": "https://www.dropbox.com/s/###############/scan_data.json?dl=0",
-    "floatingLabel": "Paste dropbox shared link to scan_data.json",
-    "shinyStartLabel": "Shiny Pokemon Star (Poke Genie)",
+    "floatingLabel": "scan_data.jsonのDropbox共有リンクを貼り付けてください",
+    "shinyStartLabel": "色違いポケモンの星（Poke Genie）",
     "stars": {
-      "none": "No star for shiny Pokemon",
-      "yellow": "Yellow",
-      "blue": "Blue",
-      "green": "Green",
-      "orange": "Orange",
-      "purple": "Purple"
+      "none": "色違いの星なし",
+      "yellow": "黄",
+      "blue": "青",
+      "green": "緑",
+      "orange": "オレンジ",
+      "purple": "紫"
     }
   },
   "update": {
     "title": "Pokebox",
     "meta": {
-      "description": "Update your Pokemon in your Pokebox"
+      "description": "Pokeboxのポケモンを更新"
     },
-    "description": "Modify {{name}}"
+    "description": "{{name}}を編集"
   },
-  "loading": "Loading your Pokemon",
-  "backPokebox": "Back to Pokebox",
-  "powerUp": "Power Up",
-  "powerDown": "Power Down",
+  "loading": "ポケモンを読み込み中",
+  "backPokebox": "Pokeboxに戻る",
+  "powerUp": "強化",
+  "powerDown": "強化を戻す",
   "full": {
-    "title": "Pokebox Full",
-    "subtitle": "Out of Space",
-    "explanation": "You have reached the maximum number of Pokemon for your Pokebox at your current membership level. This puts you in the top 5% of Pokebattler accounts and top 0.1% of Pokebattler users! Pokebattler depends on the support of heavy users like yourself to serve high quality simulations to everyone. You can increase your Pokemon storage by subscribing to a higher level plan."
+    "title": "Pokeboxがいっぱいです",
+    "subtitle": "空きがありません",
+    "explanation": "現在の会員レベルでのPokeboxのポケモン数の上限に達しました。これはPokebattlerアカウントの上位5%、Pokebattlerユーザーの上位0.1%にあたります！Pokebattlerは、皆さんのようなヘビーユーザーの支援のおかげで、高品質なシミュレーションをすべての人に提供できています。上位のプランに登録すると、保存できるポケモンを増やせます。"
   },
   "upgrade": {
     "title": "$t(common:upgrade)",
-    "subtitle": "This feature requires a higher subscription level",
-    "explanation": "Pokebattler is kept alive by just 0.1% of site visitors like yourself. Upgrade your account to keep Pokebattler going and to get more out of Pokebattler! Exclusive features, enhanced analysis, a larger Pokebox and more await!"
+    "subtitle": "この機能には上位のサブスクリプションが必要です",
+    "explanation": "Pokebattlerは、サイト訪問者のわずか0.1%にあたる皆さんのような方々に支えられています。アカウントをアップグレードしてPokebattlerの運営を支え、Pokebattlerをもっと活用しましょう！限定機能、高度な分析、大きなPokeboxなどが待っています！"
   },
-  "explanation": "Pokebattler Pokebox is an exciting new feature that lets you customize your Pokebattler experience based on the Pokemon you actually own! The Pokemon you add to your Pokebox can be used throughout the site. Be on the lookout for the box icon. A green icon means you are using the Pokebox, a black icon means you are not.",
+  "explanation": "Pokebattler Pokeboxは、実際に持っているポケモンに合わせてPokebattlerをカスタマイズできる新機能です！Pokeboxに追加したポケモンは、サイト全体で使えます。ボックスのアイコンに注目してください。緑のアイコンはPokeboxを使用中、黒のアイコンは未使用を表します。",
   "delete": {
-    "title": "Delete",
+    "title": "削除",
     "meta": {
-      "description": "Delete a Pokemon from your Pokebox"
+      "description": "Pokeboxからポケモンを削除"
     },
-    "blurb": "You can quickly delete multiple pokemon at a time here. You can quickly clear out more space in your pokebox. Just select each pokemon you want to delete. When you are done, scroll to the bottom to find the Delete button.",
-    "button": "Bulk Delete",
+    "blurb": "ここでは複数のポケモンをまとめてすばやく削除して、Pokeboxの空きを増やせます。削除したいポケモンを選び、選び終わったら一番下までスクロールして削除ボタンを押してください。",
+    "button": "一括削除",
     "bulk": {
-      "title": "Delete",
+      "title": "削除",
       "meta": {
-        "description": "Bulk Delete Pokemon from your Pokebox."
+        "description": "Pokeboxからポケモンを一括削除します。"
       },
-      "toolbarTitle": "Bulk Delete",
-      "confirmation": "This will delete {{num}} Pokemon from your Pokebox, are you sure?"
+      "toolbarTitle": "一括削除",
+      "confirmation": "Pokeboxから{{num}}匹のポケモンが削除されます。よろしいですか？"
     },
-    "confirmation": "Are you sure you want to delete?",
-    "irreversible": "This cannot be undone!"
+    "confirmation": "削除してもよろしいですか？",
+    "irreversible": "この操作は元に戻せません！"
   }
 }

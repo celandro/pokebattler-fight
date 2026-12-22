@@ -1,67 +1,68 @@
 {
-  "title": "Raid Bosses",
-  "selectWeather": "Pick weather",
-  "countersTitle": "Your Counters",
-  "createParty": "Host Party",
-  "loadParty": "View Raid Party #{{id}}",
+  "title": "レイドボス",
+  "selectWeather": "天候を選択",
+  "countersTitle": "あなたの対策",
+  "createParty": "パーティを主催",
+  "loadParty": "レイドパーティ#{{id}}を表示",
   "raidParties": "$t(raidParties:title)",
-  "joinParty": "Join Party",
-  "joinPrivate": "Join Private Party",
-  "leaveParty": "Leave Party",
-  "finishParty": "Finish Raid",
-  "copyTrainers": "Copy Trainers",
-  "confirmFriend": "Confirm Friend",
-  "viewParty": "View Party",
-  "remote": "Remote",
-  "ready": "Local",
-  "remoteReady": "Remote ✅",
-  "needsFriend": "Friend Invite Sent",
-  "customBoss": "Customize",
-  "actionButtonsDescription": "Simulate your raid party group",
+  "joinParty": "パーティに参加",
+  "joinPrivate": "非公開パーティに参加",
+  "leaveParty": "パーティを抜ける",
+  "finishParty": "レイドを終了",
+  "copyTrainers": "トレーナーをコピー",
+  "confirmFriend": "フレンドを確認",
+  "viewParty": "パーティを表示",
+  "remote": "リモート",
+  "ready": "現地",
+  "remoteReady": "リモート ✅",
+  "needsFriend": "フレンド申請を送信済み",
+  "customBoss": "カスタマイズ",
+  "actionButtonsDescription": "レイドパーティのグループをシミュレーション",
   "quickSettings": {
-    "title": "Quick Settings"
+    "title": "クイック設定"
   },
   "summary": {
-    "title": "{{defender}} Raid Simulation",
-    "tab": "Summary",
+    "title": "{{defender}}のレイドシミュレーション",
+    "tab": "まとめ",
     "tabIcon": "poll",
-    "description": "These are your top 6 counters to defeat a {{tier}} {{defender}} raid boss. Click Create RaidParty or Join Raid Party to get help vs. this boss!",
-    "rejoin": "Rejoined in {{rejoinSeconds}}s",
+    "description": "{{tier}}のレイドボス{{defender}}を倒すための対策ポケモン上位6匹です。「RaidPartyを作成」か「レイドパーティに参加」をクリックして、このボスへの協力を得ましょう！",
+    "rejoin": "{{rejoinSeconds}}秒で再参加",
     "settings": {
-      "suggestPokebox": "Once you get a hang of things, you should tweak your settings to use your Pokebox which you can quickly fill on the alternative tab",
-      "BATTLE_PARTY_LEVEL_20": "Using best level 20 counters. This is a great default setting to get started.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_25": "Using best level 25 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_30": "Using best level 30 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_35": "Using best level 35 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_40": "Using best level 40 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_45": "Using best level 45 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_50": "Using best level 50 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_POKEBOX": "Using your best counters. Don't see what you have here? Add Pokemon in your Pokebox which you can quickly fill on the counters tab"
+      "suggestPokebox": "慣れてきたら、設定を変えてPokeboxを使いましょう。別のタブからすばやくポケモンを登録できます",
+      "BATTLE_PARTY_LEVEL_20": "レベル20の最適な対策ポケモンを使用中。はじめに使う標準設定としておすすめです。$t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_25": "レベル25の最適な対策ポケモンを使用中。$t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_30": "レベル30の最適な対策ポケモンを使用中。$t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_35": "レベル35の最適な対策ポケモンを使用中。$t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_40": "レベル40の最適な対策ポケモンを使用中。$t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_45": "レベル45の最適な対策ポケモンを使用中。$t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_50": "レベル50の最適な対策ポケモンを使用中。$t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_POKEBOX": "あなたの最適な対策ポケモンを使用中。持っているポケモンが表示されませんか？Pokeboxにポケモンを追加しましょう。対策タブからすばやく登録できます"
     },
-    "emptyPokebox": "Custom results will be here after you add Pokemon to your Pokebox. Try adding pokemon that you have on the 3rd tab."
+    "emptyPokebox": "Pokeboxにポケモンを追加すると、ここに自分専用の結果が表示されます。3つ目のタブから持っているポケモンを追加してみてください。"
   },
   "counters": {
     "settings": {
       "suggestPokebox": "Pokeboxがカスタムのレイド推奨を提供します"
     },
-    "title": "{{defender}} Counters",
-    "tab": "Counters",
-    "description": "These are your top 6 counters to defeat a {{tier}} {{defender}} raid boss. Add alternative Pokemon to your party below!"
+    "title": "{{defender}}の対策",
+    "tab": "対策",
+    "description": "{{tier}}のレイドボス{{defender}}を倒すための対策ポケモン上位6匹です。下からほかのポケモンをパーティに追加できます！"
   },
   "combatants": {
-    "title": "{{defender}} Raid Party",
-    "tab": "Party",
-    "description": "Pokebattler performed 200 simulations of the raid battle for each possible counter to choose which Pokemon to use. The top 6 were then run in 200 simulations as a party. The following is the combatant details from a typical result."
+    "title": "{{defender}}のレイドパーティ",
+    "tab": "パーティ",
+    "description": "Pokebattlerは、使うポケモンを選ぶために、対策候補ごとにレイドバトルを200回シミュレーションしました。その後、上位6匹をパーティとして200回シミュレーションしました。以下は、代表的な結果の戦闘メンバーの詳細です。"
   },
   "joinPartyDialog": {
-    "title": "Join Party",
-    "description": "Enter your friend's party id to see your raid party results",
-    "partyIdPlaceholder": "Pokebattler Raid Party #",
-    "join": "Join",
-    "cancel": "Cancel",
-    "fetch": "Fetch",
+    "title": "パーティに参加",
+    "description": "フレンドのパーティIDを入力すると、レイドパーティの結果が表示されます",
+    "partyIdPlaceholder": "Pokebattlerレイドパーティ番号",
+    "join": "参加",
+    "cancel": "キャンセル",
+    "fetch": "取得",
     "errors": {
-      "pokemonMismatch": "Raid Party {{id}} is for {{raidPartyPokemon}} not {{pokemon}}."
+      "pokemonMismatch": "レイドパーティ{{id}}は{{pokemon}}ではなく{{raidPartyPokemon}}のパーティです。",
+      "notFound": "レイドパーティ#{{id}}が見つかりません。パーティコードを確認して、もう一度お試しください。"
     }
   },
   "multiParty": {
@@ -70,39 +71,89 @@
   "raidPartyCard": {
     "title": "{{defender}}",
     "id": "$t(raidBosses:joinParty) #{{id}}",
-    "summary": "{{numReadyPlayers}} out of {{players}} players are ready. {{ownerName}}'s party was created at {{createdAt}}",
-    "emptyPokebox": "Empty Pokebox, Using Defaults",
-    "egg": "Egg"
+    "summary": "{{players}}人中{{numReadyPlayers}}人が準備完了です。{{ownerName}}さんのパーティは{{createdAt}}に作成されました",
+    "emptyPokebox": "Pokeboxが空のため、初期設定を使用",
+    "egg": "タマゴ",
+    "maxComposition": {
+      "DPS": "攻{{num}}",
+      "TANK": "盾{{num}}",
+      "HEALER": "回{{num}}"
+    }
   },
   "raidPartyPlayer": {
     "title": "{{name}}",
     "id": "#{{id}}",
-    "addFriendCode": "Add Friend Code",
-    "userLevel": "Level {{level}}"
+    "addFriendCode": "フレンドコードを追加",
+    "userLevel": "レベル{{level}}"
   },
   "errors": {
-    "failed": "Failed to get raid bosses!",
-    "party": "Failed to find optimal party",
-    "rankings": "Failed to retrieve attacker rankings"
+    "failed": "レイドボスを取得できませんでした！",
+    "party": "最適なパーティが見つかりませんでした",
+    "rankings": "アタッカーランキングを取得できませんでした"
   },
   "chips": {
     "estimator": "Players Needed",
-    "power": "Group Damage",
-    "deaths": "Pokemon Faints",
-    "tdo": "Damage Dealt",
-    "win": "Chance To Win",
-    "time": "Combat Time"
+    "power": "グループダメージ",
+    "deaths": "ポケモンのひんし数",
+    "tdo": "与ダメージ",
+    "win": "勝率",
+    "time": "戦闘時間"
   },
   "breakingNews": {
-    "from": "From",
-    "until": "Until",
-    "localTime": "Local Time"
+    "from": "開始",
+    "until": "終了",
+    "localTime": "現地時間"
   },
-  "autocomplete": "Choose Custom Raid Boss",
+  "autocomplete": "カスタムレイドボスを選択",
   "advice": {
     "colImprove": "Δ",
     "colLevel": "Lv",
     "colXl": "XL",
-    "vs": "vs."
+    "vs": "vs.",
+    "analyzeCta": "開催中のレイドを分析",
+    "analyzeHint": "開催中の{{count}}件のレイドすべてに対してPokéboxをチェックします。",
+    "analyzing": "Pokéboxを分析中…",
+    "apply": "適用",
+    "biggestTop6": "上位6匹で最も大きい改善：Estimator {{pct}}%",
+    "budgetHint": "この予算でアドバイスを再計算します。",
+    "budgetTitle": "強化に使える資源",
+    "candy": "アメ",
+    "colCandy": "アメ",
+    "colDust": "すな",
+    "colEstimator": "Est",
+    "colNow": "現在",
+    "current": "現在",
+    "detailError": "このポケモンの強化アドバイスを読み込めませんでした。",
+    "detailFootnote2": "行をタップして目標レベルを選び、「適用」を押してください。Δは現在とのEstimatorの差で、コストは累計です。",
+    "detailNone": "これ以上の強化はできません。",
+    "detailTitle": "強化アドバイス",
+    "excludeFuture": "今後のレイドを除く",
+    "filterHint": "「開催中のレイド」と「マイポケモン」のタブに適用されます。",
+    "filterTitle": "レイドを絞り込む",
+    "ifMaxed": "強化時",
+    "ifPoweredUp": "強化した場合",
+    "noBox": "Pokéboxにポケモンを追加すると、あなた向けのアドバイスが表示されます。",
+    "noRaids": "現在アドバイスできるレイドはありません。",
+    "none": "このボスに使える対策ポケモンがPokéboxにいません。",
+    "perMonHint": "開催中のレイドで最強の対策になる数が多い順に、あなたのポケモンを並べています。タップすると順位と強化内容を確認できます。",
+    "processing": "強化による改善を処理中 {{done}}/{{total}}…",
+    "progress": "{{total}}件中{{done}}件のレイドを分析中…",
+    "progressImprove": "強化による改善を計算中 {{done}}/{{total}}…",
+    "rankN": "{{n}}位",
+    "stardust": "ほしのすな",
+    "tabPerBoss": "開催中のレイド",
+    "tabPerMon": "マイポケモン",
+    "tabPickBoss": "分析",
+    "title": "レイドアドバイス",
+    "topFor": "{{total}}件中{{n}}件のレイドで最強の対策",
+    "xlCandy": "アメXL"
+  },
+  "roleBadge": {
+    "ATTACK": "アタッカー",
+    "DPS": "アタッカー",
+    "TANK": "シールダー",
+    "SHIELD": "シールダー",
+    "HEAL": "ヒーラー",
+    "HEALER": "ヒーラー"
   }
 }

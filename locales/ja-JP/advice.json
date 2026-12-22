@@ -1,68 +1,68 @@
 {
-  "title": "Raid Advice",
+  "title": "レイドアドバイス",
   "meta": {
-    "description": "Pokemon Go Raid Advice helps you find out which Pokemon to Power up to beat Raid Bosses and spend candy and stardust most efficiently",
+    "description": "ポケモンGOのレイドアドバイスは、レイドボスに勝つためにどのポケモンを強化すべきか、アメとほしのすなを最も効率よく使う方法を教えます",
     "image": "https://static.pokebattler.com/images/og_raid_advice.jpg"
   },
-  "linkLabel": "Raid Guide",
-  "pokeboxRequired": "Pokebattler Advice requires you to enter your Pokemon into your Pokebox to work properly. Simply log in and add your strongest Pokemon to your Pokebox to help find the best pokemon to power up.",
-  "intro": "Pokebattler Advice is a custom feature designed to help you optimize your Pokebox for specific raids. Simply select the raid boss you wish to find the best potential Pokemon to fight against it with, and enter the stardust and candy you have available to see how your Pokemon will look after they are powered up. This tool will help you decide which Pokemon will gain the most from that stardust and candy so you know how to spend it with maximum efficiency.",
-  "intro2": "After you have run a simulation, click on any Pokemon to see how much improvement you get after each Power Up. There are often breakpoints where you can stop powering your Pokemon up after you hit them to save yourself some stardust and candy! This is different than other breakpoint tools you have seen as it empirically finds breakpoints, even ones that are not obvious.",
+  "linkLabel": "レイドガイド",
+  "pokeboxRequired": "Pokebattlerアドバイスを正しく使うには、Pokeboxにポケモンを登録する必要があります。ログインして強いポケモンをPokeboxに追加すると、強化すべきポケモンを見つけやすくなります。",
+  "intro": "Pokebattlerアドバイスは、特定のレイドに向けてPokeboxを最適化するための専用機能です。挑みたいレイドボスを選び、持っているほしのすなとアメの数を入力すると、強化後のポケモンの強さがわかります。どのポケモンを強化すれば一番効果が大きいかがわかるので、ほしのすなとアメを最大限に活用できます。",
+  "intro2": "シミュレーションを実行したら、ポケモンをクリックすると、強化するたびにどれだけ強くなるかを確認できます。多くの場合、そこまで強化すれば十分というブレークポイントがあるので、ほしのすなとアメを節約できます！ほかのブレークポイントツールと違い、実際のシミュレーションからブレークポイントを見つけるため、気づきにくいものも見つかります。",
   "inputs": {
-    "title": "Advice Settings",
-    "subtitle": "What Do You Need Advice For?"
+    "title": "アドバイス設定",
+    "subtitle": "何についてのアドバイスが必要ですか？"
   },
-  "buttonLabel": "Power Up Pokemon",
+  "buttonLabel": "ポケモンを強化",
   "results": {
-    "title": "Raid Advice for {{attacker}} vs {{defender}}",
+    "title": "{{attacker}} vs {{defender}}のレイドアドバイス",
     "meta": {
-      "description": "Pokemon Go Raid Advice Results for {{attacker}} vs. {{defender}} finds the best pokemon to powerup to defeat every raid boss.",
+      "description": "ポケモンGOのレイドアドバイス結果（{{attacker}} vs. {{defender}}）。あらゆるレイドボスを倒すために強化すべきポケモンがわかります。",
       "image": "https://static.pokebattler.com/images/og_raid_advice.jpg"
     },
-    "calculating": "Calculating Raid Advice",
+    "calculating": "レイドアドバイスを計算中",
     "counters": {
-      "title": "counters",
-      "subtitle": "Best Powered Up Attackers by",
-      "description": "The following analysis shows the Pokemon that have the potential to be the strongest raiders in terms of {{sort}} against {{pokemon}}.",
-      "moveSetOrderingDescription": "The move sets are ordered from hardest to raid against to the easiest, make sure to check multiple, the results can vary greatly!",
-      "chooseMovesetLabel": "Choose Moveset"
+      "title": "対策ポケモン",
+      "subtitle": "強化後のおすすめアタッカー：",
+      "description": "以下の分析では、{{pokemon}}に対して{{sort}}で最強のレイドアタッカーになり得るポケモンを表示しています。",
+      "moveSetOrderingDescription": "わざの組み合わせは、挑むのが難しい順に並んでいます。結果は大きく変わることがあるので、複数を確認してください！",
+      "chooseMovesetLabel": "わざの組み合わせを選択"
     },
     "hardestMovesets": {
-      "title": "Most Difficult Raids",
-      "subtitle": "For {{pokemon}} by {{sort}}",
-      "tableTitle": "Hardest movesets to raid against",
-      "description": "Raid difficulty can vary greatly based on the moveset of the defending pokemon!"
+      "title": "最も難しいレイド",
+      "subtitle": "{{pokemon}}（{{sort}}順）",
+      "tableTitle": "挑むのが最も難しいわざの組み合わせ",
+      "description": "レイドの難しさは、防御側ポケモンのわざの組み合わせで大きく変わります！"
     },
     "analysis": {
-      "title": "About This Analysis",
-      "description": "This raid advice was based off simulating combat with a defending {{defender.pokemon}} with {{defender.cp}} CP and {{attackers}}. The simulation was run with the {{attackStrategy}} attack strategy based on the {{defenseStrategy}} simulation type. {{numSims}} simulations were performed with each possible moveset of {{defender.pokemon}} simulated against every single Pokemon with every possible moveset. The best 20 attackers with their best moveset based on {{sort}} were kept and are displayed here. You can click on any of the attackers to see the simulation that was performed and to try different movesets.",
+      "title": "この分析について",
+      "description": "このレイドアドバイスは、CP{{defender.cp}}の防御側{{defender.pokemon}}と{{attackers}}との戦闘シミュレーションに基づいています。シミュレーションは、攻撃スタイル「{{attackStrategy}}」、シミュレーションタイプ「{{defenseStrategy}}」で実行しました。{{defender.pokemon}}のすべてのわざの組み合わせに対し、すべてのポケモンのすべてのわざの組み合わせで{{numSims}}回のシミュレーションを行いました。{{sort}}で上位20匹のアタッカーを、それぞれの最適なわざの組み合わせとともに表示しています。アタッカーをクリックすると、実行されたシミュレーションを確認したり、別のわざの組み合わせを試したりできます。",
       "attackers": {
-        "byLevel": "level {{attackerLevel}} attackers",
-        "pokebox": "the custom Pokemon from user #{{userId}}'s pokebox"
+        "byLevel": "レベル{{attackerLevel}}のアタッカー",
+        "pokebox": "ユーザー#{{userId}}のPokeboxのポケモン"
       }
     },
-    "description": "Welcome to the Pokebattler raid advice for {{pokemon}}. You can find the best potential counters based on the moveset of each boss. This guide is customizable in several different ways. You can choose the attack level and attack strategy that you like to use as well as various sort options. You can also choose the amount of stardust and candies you have available."
+    "description": "{{pokemon}}のPokebattlerレイドアドバイスへようこそ。ボスのわざの組み合わせごとに、有力な対策ポケモンを見つけられます。このガイドはいろいろとカスタマイズできます。アタッカーのレベル、攻撃スタイル、並び順を自由に選べるほか、持っているほしのすなとアメの数も指定できます。"
   },
   "result": {
-    "title": "Raid Advice Details for {{attacker}} vs {{defender}}",
+    "title": "{{attacker}} vs {{defender}}のレイドアドバイス詳細",
     "meta": {
-      "description": "Pokemon Go Raid Advice Details for {{attacker}} vs. {{defender}} shows breakpoints and stardust efficiency",
+      "description": "ポケモンGOのレイドアドバイス詳細（{{attacker}} vs. {{defender}}）。ブレークポイントとほしのすなの効率がわかります",
       "image": "https://static.pokebattler.com/images/og_raid_advice_details.jpg"
     },
     "subTitle": "{{attacker}} vs. {{defender}}",
-    "description": "The result of each Power Up of a {{attacker}} vs. a {{defender}} raid boss is shown below. The results will vary based on the moves of {{defender}}.",
-    "summaryStart": "Starting Results",
-    "summaryEnd": "Powered Up Results",
-    "graphTitle": "{{yAxis}} Versus {{xAxis}}",
-    "detail": "Detailed Results For Each Power Up",
-    "back": "Back to Advice Settings",
+    "description": "{{attacker}}を強化するたびの、レイドボス{{defender}}に対する結果を以下に示します。結果は{{defender}}のわざによって変わります。",
+    "summaryStart": "強化前の結果",
+    "summaryEnd": "強化後の結果",
+    "graphTitle": "{{xAxis}}に対する{{yAxis}}",
+    "detail": "強化ごとの詳細な結果",
+    "back": "アドバイス設定に戻る",
     "powerUpDialog": {
-      "title": "Power Up",
-      "description": "Do you want to power up {{pokemon}} {{powerUps}} times to {{cp}}?",
-      "submit": "Yes",
+      "title": "強化",
+      "description": "{{pokemon}}を{{powerUps}}回強化してCP{{cp}}にしますか？",
+      "submit": "はい",
       "cancel": "No"
     }
   },
-  "raidLink": "See this result without the Power Ups",
-  "helpLink": "Watch the Raid Advice tutorial video"
+  "raidLink": "強化なしの場合の結果を見る",
+  "helpLink": "レイドアドバイスの解説動画を見る"
 }

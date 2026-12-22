@@ -1,5 +1,52 @@
 {
     "columns": {
-        "rank": "#"
+        "rank": "#",
+        "move1": "ノーマル",
+        "move2": "スペシャル",
+        "matchups": "対戦相性",
+        "estimator": "Estimator",
+        "points": "ポイント",
+        "tier": "★",
+        "boss": "ボス",
+        "alt": "（別）"
+    },
+    "title": "レイドアタッカー",
+    "filterBar": {
+        "shadow": "シャドウ",
+        "mega": "メガ",
+        "legendary": "伝説",
+        "partyPower": "パーティパワー",
+        "type": "タイプ",
+        "move": "わざ",
+        "sort": "並び替え",
+        "all": "すべて"
+    },
+    "sorts": {
+        "POINTS_DESC": "ポイント",
+        "ESTIMATOR_ASC": "Estimator",
+        "MATCHUPS_DESC": "対戦相性",
+        "NAME_ASC": "名前"
+    },
+    "detailSorts": {
+        "POINTS_DESC": "ポイント",
+        "ESTIMATOR_ASC": "Estimator",
+        "RANK_ASC": "順位",
+        "BOSS_ASC": "ボス",
+        "TIER_DESC": "★"
+    },
+    "tabs": {
+        "movesets": "わざ構成",
+        "raidsCountered": "対策できるレイド"
+    },
+    "status": {
+        "loading": "アタッカーのデータを読み込み中…",
+        "downloading": "データベースをダウンロード中…",
+        "decompressing": "更新をインストール中…",
+        "complete": "データベースを更新しました！",
+        "updateAvailable": "データベースの更新があります",
+        "updateDB": "データベースを更新",
+        "error": "アタッカーのデータを読み込めませんでした。接続を確認してください。",
+        "noData": "条件に合うアタッカーがいません。",
+        "refresh": "再読み込み"
     }
 }

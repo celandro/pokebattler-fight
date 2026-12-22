@@ -1,51 +1,51 @@
 {
   "title": "Pokebox",
-  "addPokemon": "Add Pokemon",
+  "addPokemon": "ポケモンを追加",
   "errors": {
-    "failed": "Couldn't load Pokebox"
+    "failed": "Pokeboxを読み込めませんでした"
   },
   "add": {
-    "title": "New Pokemon",
-    "failed": "Could not add this pokemon",
-    "full": "Your pokebox is full. Subscribe for more server storage",
-    "autocomplete": "Enter Pokemon Name Or Type"
+    "title": "新しいポケモン",
+    "failed": "このポケモンを追加できませんでした",
+    "full": "Pokeboxがいっぱいです。登録するとサーバーの保存容量が増えます",
+    "autocomplete": "ポケモン名かタイプを入力"
   },
   "edit": {
-    "title": "Edit Pokemon",
-    "full": "Your pokebox is overflowing. Resubscribe or delete excess Pokemon",
-    "failed": "Sadly editing this pokemon failed"
+    "title": "ポケモンを編集",
+    "full": "Pokeboxの上限を超えています。再登録するか、余分なポケモンを削除してください",
+    "failed": "残念ながら、このポケモンを編集できませんでした"
   },
   "delete": {
-    "title": "Delete Pokemon",
-    "failed": "Sadly deleting this pokemon failed"
+    "title": "ポケモンを削除",
+    "failed": "残念ながら、このポケモンを削除できませんでした"
   },
   "bulkImport": {
-    "title": "Bulk Import Pokemon",
-    "failed": "Sadly bulk importing pokemon failed",
-    "selectAll": "Select All",
-    "clearSelection": "Clear Selection",
-    "importNPokemon": "Import {{count}}/{{total}}",
-    "beginImport": "Begin Import",
-    "paste": "Paste",
+    "title": "ポケモンを一括インポート",
+    "failed": "残念ながら、ポケモンの一括インポートに失敗しました",
+    "selectAll": "すべて選択",
+    "clearSelection": "選択を解除",
+    "importNPokemon": "{{count}}/{{total}}匹をインポート",
+    "beginImport": "インポート開始",
+    "paste": "貼り付け",
     "errors": {
-      "parse": "Pasted data was not a supported format. Please make sure to include a header row.",
-      "pokemonId": "$t(common:pokemon) is not valid.",
-      "quickMove": "$t(pokeform.quickMove.label) is not valid.",
-      "cinematicMove": "$t(pokeform.cinematicMove.label) is not valid.",
-      "cinematicMove2": "$t(pokeform.cinematicMove2.label) is not valid.",
-      "level": "$t(pokeform.level.label) is not  is not a number between 1 and 41",
-      "individualAttack": "$t(pokeform.individualAttack.label) is not a number between 0 and 15.",
-      "individualDefense": "$t(pokeform.individualDefense.label) is not a number between 0 and 15",
-      "individualStamina": "$t(pokeform.individualStamina.label) is not a number between 0 and 15",
-      "cp": "$t(pokeform.cp.label) is not a number"
+      "parse": "貼り付けたデータは対応していない形式です。必ず見出し行を含めてください。",
+      "pokemonId": "$t(common:pokemon)が正しくありません。",
+      "quickMove": "$t(pokeform.quickMove.label)が正しくありません。",
+      "cinematicMove": "$t(pokeform.cinematicMove.label)が正しくありません。",
+      "cinematicMove2": "$t(pokeform.cinematicMove2.label)が正しくありません。",
+      "level": "$t(pokeform.level.label)は1～41の数値ではありません",
+      "individualAttack": "$t(pokeform.individualAttack.label)は0～15の数値ではありません。",
+      "individualDefense": "$t(pokeform.individualDefense.label)は0～15の数値ではありません",
+      "individualStamina": "$t(pokeform.individualStamina.label)は0～15の数値ではありません",
+      "cp": "$t(pokeform.cp.label)は数値ではありません"
     }
   },
   "bulkDelete": {
-    "title": "Bulk Delete Pokemon",
-    "failed": "Sadly bulk deleting pokemon failed",
-    "selectAll": "Select All",
-    "clearSelection": "Clear Selection",
-    "deleteNPokemon": "Delete {{count}} pokemon"
+    "title": "ポケモンを一括削除",
+    "failed": "残念ながら、ポケモンの一括削除に失敗しました",
+    "selectAll": "すべて選択",
+    "clearSelection": "選択を解除",
+    "deleteNPokemon": "{{count}}匹のポケモンを削除"
   },
   "pokeform": {
     "cp": {
@@ -53,35 +53,35 @@
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "nickname": {
-      "label": "Nickname",
+      "label": "ニックネーム",
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "quickMove": {
-      "label": "Quick Move",
+      "label": "ノーマルアタック",
       "placeholder": "$t(common:placeholders.dropdown.required)"
     },
     "cinematicMove": {
-      "label": "Charge Move",
+      "label": "スペシャルアタック",
       "placeholder": "$t(common:placeholders.dropdown.required)"
     },
     "cinematicMove2": {
-      "label": "Second Charge Move",
+      "label": "2つ目のスペシャルアタック",
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "individualAttack": {
-      "label": "Attack",
+      "label": "こうげき",
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "individualDefense": {
-      "label": "Defense",
+      "label": "ぼうぎょ",
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "individualStamina": {
-      "label": "Stamina",
+      "label": "HP",
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "level": {
-      "label": "Level",
+      "label": "レベル",
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "submit": {
@@ -91,17 +91,36 @@
       "label": "$t(common:save)"
     },
     "megaLevel": {
-      "placeholder": "$t(common:placeholders.dropdown.optional)"
+      "placeholder": "$t(common:placeholders.dropdown.optional)",
+      "label": "メガレベル"
+    },
+    "megaFormLevel": {
+      "label": "{{form}}レベル"
     }
   },
   "poketile": {
     "cp": "$t(cp)",
-    "temporary": "Saving to server"
+    "temporary": "サーバーに保存中"
   },
   "noPokemon": {
-    "title": "No Pokemon Found",
-    "clearFilter": "Clear Search Filter",
-    "description": "Pokebattler Raid Party requires you to add your best Pokemon in order to find the best counters! The more you add, the more accurate the raid party suggestions will be!",
-    "addPokemon": "The fastest way to add Pokemon is by clicking the plus button on the boss counters page. You can also add Pokemon one by one or by using the bulk import functionality."
+    "title": "ポケモンが見つかりません",
+    "clearFilter": "検索条件をクリア",
+    "description": "Pokebattlerレイドパーティで最適な対策ポケモンを見つけるには、強いポケモンを追加する必要があります！多く追加するほど、レイドパーティのおすすめが正確になります！",
+    "addPokemon": "ポケモンを追加する一番速い方法は、ボス対策ページのプラスボタンをクリックすることです。1匹ずつ追加したり、一括インポート機能を使ったりすることもできます。"
+  },
+  "verify": {
+    "title": "認証",
+    "helpBody": "認証するポケモンを選び、検索用の文字列をコピーしてポケモンGOのボックス検索に貼り付け、結果のスクリーンショットを撮ってここにアップロードしてください。認証には{{coins}}コインかかり、{{days}}日間有効です。有効期間中の再スキャンは無料です。",
+    "helpBodyVerified": "あなたのアカウントは認証済みです。ポケモンを選んで検索用の文字列をコピーし、ポケモンGOで絞り込んだボックスのスクリーンショットを撮ってアップロードしてください。認証が有効な間、再スキャンは無料です。",
+    "copySearchString": "検索文字をコピー",
+    "searchStringCopied": "検索用の文字列をコピーしました。ポケモンGOのボックス検索に貼り付けてから、スクリーンショットを撮ってください。",
+    "numSelected": "{{count}}匹選択中",
+    "clearSelection": "クリア",
+    "uploadButton": "スクショをアップロードして認証（{{count}}）",
+    "noPermission": "スクリーンショットをアップロードするには、写真ライブラリへのアクセス許可が必要です。",
+    "success": "{{count}}匹のポケモンを認証しました！✓",
+    "noneMatched": "スクリーンショット内に、選択したポケモンと一致するものが見つかりませんでした。ニックネームを外し、CPが見えるようにして、もう一度お試しください。",
+    "notEnoughCoins": "認証に必要なコインが足りません。",
+    "failed": "認証に失敗しました。もう一度お試しください。"
   }
 }

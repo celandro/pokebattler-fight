@@ -1,27 +1,27 @@
 {
   "search": {
-    "title": "Pokebattler Public Profiles",
-    "description": "Find your friends! You may search by trainer name or by Pokebattler user id.  This feature is designed to allow you to quickly share with your friends the contents of your pokebox!",
+    "title": "Pokebattler公開プロフィール",
+    "description": "フレンドを探そう！トレーナー名かPokebattlerのユーザーIDで検索できます。この機能を使うと、Pokeboxの中身をフレンドにすぐ共有できます！",
     "meta": {
-      "description": "View the public profile of other Pokebattler users.",
+      "description": "ほかのPokebattlerユーザーの公開プロフィールを見る。",
       "image": "https://static.pokebattler.com/images/og_home.png"
     },
     "input": {
-      "title": "Find your friend",
-      "subtitle": "User Id can be found in the upper right corner",
-      "label": "Pokebattler User # or Trainer Name"
+      "title": "フレンドを探す",
+      "subtitle": "ユーザーIDは右上に表示されています",
+      "label": "Pokebattlerのユーザー番号またはトレーナー名"
     },
     "results": {
-      "empty": "No trainers match that search",
-      "title": "{{totalElements}} Trainers Found",
-      "subtitle": "Page {{currentPage}}/ {{totalPages}}"
+      "empty": "検索に一致するトレーナーがいません",
+      "title": "トレーナーが{{totalElements}}人見つかりました",
+      "subtitle": "ページ {{currentPage}}/ {{totalPages}}"
     }
   },
   "profile": {
-    "title": "User #{{profileId}} Public Profile",
-    "description": "Pokebattler profiles are now shareable. For now, all you can do is show your friends the pokemon that you have but more to come! ",
+    "title": "ユーザー#{{profileId}}の公開プロフィール",
+    "description": "Pokebattlerのプロフィールを共有できるようになりました。今のところは持っているポケモンをフレンドに見せることだけできますが、今後さらに機能が追加されます！ ",
     "meta": {
-      "description": "View the public profile for User #{{profileId}}. See what pokemon {{name}} is using",
+      "description": "ユーザー#{{profileId}}の公開プロフィールを見る。{{name}}がどのポケモンを使っているか確認しよう",
       "image": "https://static.pokebattler.com/images/og_home.png"
     }
   }

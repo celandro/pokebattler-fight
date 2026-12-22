@@ -1,154 +1,307 @@
 {
-  "title": "Gym Battle Simulator",
+  "title": "ジムバトルシミュレーター",
   "meta": {
-    "description": "Pokebattler Gym Simulator gives the World's #1 most accurate results for gym battles including weather bonuses and second by second analysis.",
+    "description": "Pokebattlerジムシミュレーターは、天候ボーナスや秒単位の分析を含め、世界No.1の精度でジムバトルの結果を提供します。",
     "image": "https://static.pokebattler.com/images/og_gym_simulator.jpg"
   },
-  "raidBattlePartyTitle": "Raid Battle Party Simulator",
+  "raidBattlePartyTitle": "レイドバトルパーティシミュレーター",
   "raid": {
-    "title": "Raid Simulator",
+    "title": "レイドシミュレーター",
     "meta": {
-      "description": "Pokebattler Raid Simulator is the World's #1 most accurate. Get results for up to 20 battle parties, friends bonuses and weather bonuses.",
+      "description": "Pokebattlerレイドシミュレーターは世界No.1の精度です。最大20のバトルパーティ、フレンドボーナス、天候ボーナスを反映した結果が得られます。",
       "image": "https://static.pokebattler.com/images/og_raid_simulator.jpg"
     }
   },
   "pvp": {
-    "title": "PvP Simulator",
+    "title": "PvPシミュレーター",
     "meta": {
-      "description": "Pokebattler PvP Simulator lets you battle your friends Pokemon to see how comes out on top with the World's #1 Most accurate simulator.",
+      "description": "Pokebattler PvPシミュレーターなら、フレンドのポケモンとバトルさせて、どちらが勝つかを世界No.1の精度で確かめられます。",
       "image": "https://static.pokebattler.com/images/og_pvp_simulator.jpg"
     }
   },
-  "recommended": "Recommended",
-  "startButton": "Battle",
-  "attacker": "Attacker",
-  "attackerPlaceHolder": "Choose $t(attacker)",
-  "defender": "Defender",
-  "defenderPlaceHolder": "Choose $t(defender)",
+  "recommended": "おすすめ",
+  "startButton": "バトル",
+  "attacker": "アタッカー",
+  "attackerPlaceHolder": "$t(attacker)を選択",
+  "defender": "ディフェンダー",
+  "defenderPlaceHolder": "$t(defender)を選択",
   "pokemonListTypes": {
-    "pokebox": "My Pokebox",
-    "all": "All Pokemon"
+    "pokebox": "マイPokebox",
+    "all": "すべてのポケモン"
   },
   "relatedBattles": {
-    "title": "Related Battles",
-    "description": "Choose the parameter you wish to change below and click the link to rerun the current simulation with the new parameter. Results are changed immediately.",
-    "modify": "Modify",
-    "switch": "Switch to modify {{type}}",
-    "parameterTitle": "Change Parameter"
+    "title": "関連バトル",
+    "description": "下から変更したい条件を選んでリンクをクリックすると、新しい条件で現在のシミュレーションをやり直します。結果はすぐに切り替わります。",
+    "modify": "変更",
+    "switch": "{{type}}の変更に切り替え",
+    "parameterTitle": "条件を変更"
   },
   "results": {
     "title": {
-      "base": "Battle Result: You",
-      "win": "$t(results.title.base) win!",
-      "lose": "$t(results.title.base) lose!"
+      "base": "バトル結果：あなたの",
+      "win": "$t(results.title.base)勝ち！",
+      "lose": "$t(results.title.base)負け！"
     },
-    "about": "About this Battle",
-    "description": "A level {{attacker.level}} {{attacker.name}} with {{attacker.cp}} CP {{result}} a level {{defender.level}} {{defender.name}} with {{defender.cp}} CP in this battle simulation. The attacking {{attacker.name}} was using {{attacker.quickMove}} as its quick and {{attacker.specialMove}} as its special move. The defending {{defender.name}} was using {{defender.quickMove}} as its quick and {{defender.specialMove}} as its special move. The combat simulation was run with the {{strategies.attack}} attack strategy using {{strategies.dodge}} based on the {{strategies.defense}} simulation type with {{weatherCondition}} weather. $t(common:simulation, {'count': {{numSims}}}) performed to generate this battle result.",
+    "about": "このバトルについて",
+    "description": "このバトルシミュレーションでは、レベル{{attacker.level}}・CP{{attacker.cp}}の{{attacker.name}}がレベル{{defender.level}}・CP{{defender.cp}}の{{defender.name}}{{result}}。攻撃側の{{attacker.name}}は、ノーマルアタックに{{attacker.quickMove}}、スペシャルアタックに{{attacker.specialMove}}を使いました。防御側の{{defender.name}}は、ノーマルアタックに{{defender.quickMove}}、スペシャルアタックに{{defender.specialMove}}を使いました。戦闘シミュレーションは、攻撃スタイル「{{strategies.attack}}」、{{strategies.dodge}}、シミュレーションタイプ「{{strategies.defense}}」、天候「{{weatherCondition}}」で実行しました。このバトル結果は$t(common:simulation, {'count': {{numSims}}})から生成されています。",
     "gym": {
-      "title": "{{attacker.name}} vs. {{defender.name}} Battle Simulation",
+      "title": "{{attacker.name}} vs. {{defender.name}} バトルシミュレーション",
       "meta": {
-        "description": "Gym battle results for {{attacker.name}} with {{attacker.quickMove}} and {{attacker.specialMove}} vs. {{defender.name}} with {{defender.quickMove}} and {{defender.specialMove}}",
+        "description": "{{attacker.name}}（{{attacker.quickMove}}、{{attacker.specialMove}}） vs. {{defender.name}}（{{defender.quickMove}}、{{defender.specialMove}}）のジムバトル結果",
         "image": "https://static.pokebattler.com/gym/{{attacker.id}}/{{defender.id}}.png"
       }
     },
     "explore": {
-      "title": "Explore this result",
-      "subtitle": "Click to load your breakdown",
-      "select": "Chart Type",
+      "title": "この結果を詳しく見る",
+      "subtitle": "クリックして内訳を読み込む",
+      "select": "グラフの種類",
       "columns": {
         "attackerId": "Id",
-        "attackerGroup": "Group",
-        "attackerOrder": "Order",
-        "battlePartyUserId": "User",
-        "battlePartyTrainer": "Trainer",
-        "combatTime": "Combat Time",
-        "currentTime": "Current Time",
-        "damageDealt": "Damage Out",
-        "damageReceived": "Damage In",
-        "energy": "Energy",
-        "move": "Move",
-        "moveType": "Move Type",
-        "attacker": "Attacker",
-        "defender": "Defender",
-        "actor": "Actor"
+        "attackerGroup": "グループ",
+        "attackerOrder": "順番",
+        "battlePartyUserId": "ユーザー",
+        "battlePartyTrainer": "トレーナー",
+        "combatTime": "戦闘時間",
+        "currentTime": "現在時刻",
+        "damageDealt": "与ダメージ",
+        "damageReceived": "被ダメージ",
+        "energy": "エネルギー",
+        "move": "わざ",
+        "moveType": "わざの種類",
+        "attacker": "アタッカー",
+        "defender": "ディフェンダー",
+        "actor": "行動側"
       },
       "pivotTypes": {
         "damageByTrainer": {
-          "title": "Damage by Trainer",
-          "description": "Damage output by each trainer is shown here."
+          "title": "トレーナー別ダメージ",
+          "description": "各トレーナーが与えたダメージを表示します。"
         },
         "damageByPokemon": {
-          "title": "Damage by Pokemon",
-          "description": "Damage output for each of your Pokemon is shown here."
+          "title": "ポケモン別ダメージ",
+          "description": "あなたの各ポケモンが与えたダメージを表示します。"
         },
         "dpsByPokemon": {
-          "title": "DPS by Pokemon",
-          "description": "DPS for each of your Pokemon is shown here."
+          "title": "ポケモン別DPS",
+          "description": "あなたの各ポケモンのDPSを表示します。"
         },
         "damageByGroup": {
-          "title": "Damage by Group",
-          "description": "Damage output for each Group by Pokemon is shown."
+          "title": "グループ別ダメージ",
+          "description": "各グループがポケモン別に与えたダメージを表示します。"
         },
         "custom": {
-          "title": "Custom Analysis",
-          "description": "You can perform advanced analysis here! This works best on desktop or in landscape mode."
+          "title": "カスタム分析",
+          "description": "ここでは高度な分析ができます！パソコンか横向き表示での利用がおすすめです。"
         }
       }
     },
     "battleParty": {
-      "title": "{{attacker.name}} vs. {{defender.name}} Raid Simulation",
+      "title": "{{attacker.name}} vs. {{defender.name}} レイドシミュレーション",
       "meta": {
-        "description": "Raid simulator results for {{attacker.name}} vs. {{defender.name}} with {{defender.quickMove}} and {{defender.specialMove}}",
+        "description": "{{attacker.name}} vs. {{defender.name}}（{{defender.quickMove}}、{{defender.specialMove}}）のレイドシミュレーター結果",
         "image": "https://static.pokebattler.com/images/og_raid_simulator.jpg"
       },
-      "description": "User {{attacker.userId}} with battle party {{attacker.battlePartyId}} {{result}} a {{defender.tier}} {{defender.name}} with {{defender.cp}} CP in this battle simulation.  The combat simulation was run with the {{strategies.attack}} attack strategy using {{strategies.dodge}} based on the {{strategies.defense}} simulation type with {{weatherCondition}} weather. $t(common:simulation, {'count': {{numSims}}}) performed to generate this battle result."
+      "description": "このバトルシミュレーションでは、ユーザー{{attacker.userId}}のバトルパーティ{{attacker.battlePartyId}}が{{defender.tier}}のCP{{defender.cp}}の{{defender.name}}{{result}}。戦闘シミュレーションは、攻撃スタイル「{{strategies.attack}}」、{{strategies.dodge}}、シミュレーションタイプ「{{strategies.defense}}」、天候「{{weatherCondition}}」で実行しました。このバトル結果は$t(common:simulation, {'count': {{numSims}}})から生成されています。"
     },
     "pvp": {
-      "title": "{{attacker.name}} vs. {{defender.name}} PvP Simulation",
+      "title": "{{attacker.name}} vs. {{defender.name}} PvPシミュレーション",
       "meta": {
-        "description": "PvP simulator results for {{attacker.name}} vs. {{defender.name}}",
+        "description": "{{attacker.name}} vs. {{defender.name}}のPvPシミュレーター結果",
         "image": "https://static.pokebattler.com/images/og_pvp_simulator.jpg"
       },
-      "description": "User {{attacker.userId}} with battle party {{attacker.battlePartyId}} {{result}} user {{defender.userId}} with battle party {{defender.battlePartyId}} in this battle simulation.  The combat simulation was run with the {{strategies.attack}} attack strategy using {{strategies.dodge}} versus the {{strategies.defense}} attack strategy using {{strategies.defenseDodge}} with {{weatherCondition}} weather. $t(common:simulation, {'count': {{numSims}}}) performed to generate this battle result.",
-      "descriptionShields": "User {{attacker.userId}} with battle party {{attacker.battlePartyId}} {{result}} user {{defender.userId}} with battle party {{defender.battlePartyId}} in this battle simulation.  The combat simulation was run with the {{strategies.attack}} attack strategy using {{strategies.shield}} versus the {{strategies.defense}} attack strategy using {{strategies.defenseShield}}. $t(common:simulation, {'count': {{numSims}}}) performed to generate this battle result."
+      "description": "このバトルシミュレーションでは、ユーザー{{attacker.userId}}のバトルパーティ{{attacker.battlePartyId}}がユーザー{{defender.userId}}のバトルパーティ{{defender.battlePartyId}}{{result}}。戦闘シミュレーションは、攻撃側が攻撃スタイル「{{strategies.attack}}」と{{strategies.dodge}}、防御側が攻撃スタイル「{{strategies.defense}}」と{{strategies.defenseDodge}}、天候「{{weatherCondition}}」で実行しました。このバトル結果は$t(common:simulation, {'count': {{numSims}}})から生成されています。",
+      "descriptionShields": "このバトルシミュレーションでは、ユーザー{{attacker.userId}}のバトルパーティ{{attacker.battlePartyId}}がユーザー{{defender.userId}}のバトルパーティ{{defender.battlePartyId}}{{result}}。戦闘シミュレーションは、攻撃側が攻撃スタイル「{{strategies.attack}}」と{{strategies.shield}}、防御側が攻撃スタイル「{{strategies.defense}}」と{{strategies.defenseShield}}で実行しました。このバトル結果は$t(common:simulation, {'count': {{numSims}}})から生成されています。"
     },
     "help": {
-      "text": "You can find out more about the way that these simulations are calculated by looking at the {{helpLink}}. References to the Pokemon Go combat research can be found in the {{aboutLink}}.",
+      "text": "シミュレーションの計算方法について詳しくは、{{helpLink}}をご覧ください。ポケモンGOの戦闘に関する研究の参考資料は{{aboutLink}}にあります。",
       "links": {
-        "repo": "project site"
+        "repo": "プロジェクトサイト"
       }
     },
     "result": {
-      "win": "defeats",
-      "lose": "is defeated by"
+      "win": "に勝ちました",
+      "lose": "に負けました"
     },
     "assistants": {
-      "title": "Extra Trainers Feature",
-      "both": "The results below include {{numExplicit}} additional trainers and {{numRandom}} random level additional battle parties level 30-40.  This is intended to simulate a realistic raid combat outcome with multiple trainers. The win% above shows the chance to win before your battle party faints if you have these additional people helping you. Often rejoining in this scenario will allow you to win. The power, time to win, potions and overall rating are all based on what your own battle party of 6 can do and does not include the other battle parties. This page will eventually show much more information - only the combat log is complete at this time. There is also be a better interface for selecting how many trainers and additional battle parties helping you on the ",
-      "explicit": "The results below include {{numExplicit}} additional trainers.  This is intended to simulate a realistic actual combat scenario.  The win% above shows the chance to win before your battle party faints if you have these additional people helping you. Often rejoining in this scenario will make you win. The power, time to win, potions and overall rating are all based on what your entire battle party of 6 can do. This page will eventually show much more information only the combat log is complete at this time. There is also be a better UI for selecting how many and which battle parties are helping you on the",
-      "random": "The results below include {{numRandom}} random additional battle parties between levels 30-40. This is intended to simulate a realistic raid combat outcome with multiple trainers. The win% above shows the chance to win before your battle party faints if you have these additional people helping you. Often rejoining in this scenario will allow you to win. The power, time to win, potions and overall rating are all based on what your own battle party of 6 can do and does not include the other battle parties. This page will eventually show much more information - only the combat log is complete at this time. ",
-      "link": "raid simulation page.",
-      "name": "Assistant"
+      "title": "追加トレーナー機能",
+      "both": "以下の結果には、追加トレーナー{{numExplicit}}人と、レベル30～40のランダムな追加バトルパーティ{{numRandom}}組が含まれています。これは、複数のトレーナーが参加する現実的なレイドの結果を再現するためのものです。上の勝率は、この人たちが協力してくれた場合に、あなたのバトルパーティが全滅する前に勝てる確率です。このような状況では、再参加すれば勝てることがよくあります。パワー、勝利までの時間、キズぐすり、総合評価は、あなた自身の6匹のバトルパーティの性能だけに基づき、ほかのバトルパーティは含みません。このページには今後もっと多くの情報を表示する予定で、現時点で完成しているのはバトルログのみです。協力するトレーナーや追加バトルパーティの数を選べる、より使いやすい画面も追加予定です。詳しくは：",
+      "explicit": "以下の結果には、追加トレーナー{{numExplicit}}人が含まれています。これは、現実的な実戦の状況を再現するためのものです。上の勝率は、この人たちが協力してくれた場合に、あなたのバトルパーティが全滅する前に勝てる確率です。このような状況では、再参加すれば勝てることがよくあります。パワー、勝利までの時間、キズぐすり、総合評価は、あなたの6匹のバトルパーティ全体の性能に基づいています。このページには今後もっと多くの情報を表示する予定で、現時点で完成しているのはバトルログのみです。協力するバトルパーティの数や種類を選べる、より使いやすい画面も追加予定です。詳しくは：",
+      "random": "以下の結果には、レベル30～40のランダムな追加バトルパーティ{{numRandom}}組が含まれています。これは、複数のトレーナーが参加する現実的なレイドの結果を再現するためのものです。上の勝率は、この人たちが協力してくれた場合に、あなたのバトルパーティが全滅する前に勝てる確率です。このような状況では、再参加すれば勝てることがよくあります。パワー、勝利までの時間、キズぐすり、総合評価は、あなた自身の6匹のバトルパーティの性能だけに基づき、ほかのバトルパーティは含みません。このページには今後もっと多くの情報を表示する予定で、現時点で完成しているのはバトルログのみです。",
+      "link": "レイドシミュレーションのページ。",
+      "name": "アシスタント"
     },
-    "logTitle": "Combat Log"
+    "logTitle": "バトルログ"
   },
-  "runAgain": "Run this random simulation again",
-  "runSolo": "Run as solo attempt",
-  "addBattleParty": "Save this battle party",
+  "runAgain": "このランダムシミュレーションをもう一度実行",
+  "runSolo": "ソロ挑戦として実行",
+  "addBattleParty": "このバトルパーティを保存",
   "maxSim": {
     "meta": {
-      "image": "https://static.pokebattler.com/images/og_raid_counters.jpg"
+      "image": "https://static.pokebattler.com/images/og_raid_counters.jpg",
+      "description": "自分のバトルパーティ、カスタムのボス能力値、ヒーラーやシールダーを使って、ポケモンGOのマックスバトルをシミュレーションできます。"
     },
     "slotRole": {
-      "none": "-"
-    }
+      "none": "-",
+      "title": "役割"
+    },
+    "title": "マックスバトルシミュレーター",
+    "description": "マックスバトル全体をシミュレーションします。ダイマックスやキョダイマックスのボスを選ぶ（またはボスの能力値を自由に設定する）と、バトルパーティを選んで、マックスフェーズの回復やシールドを含むバトルログ全体を確認できます。結果ページのURLを共有すれば、まったく同じシミュレーションを共有できます。",
+    "boss": {
+      "title": "マックスボス",
+      "custom": "カスタムのボス能力値",
+      "customHp": "ボスのHP（カスタム）",
+      "customCpm": "ボスのCPM（カスタム）",
+      "customAtkMult": "攻撃倍率（カスタム）",
+      "customEnergyGainMult": "エネルギー獲得倍率（カスタム）"
+    },
+    "players": "プレイヤー",
+    "healers": "ヒーラー役の協力者",
+    "shielders": "シールダー役の協力者",
+    "maxStrategy": {
+      "title": "ダイマックスわざの戦略",
+      "POWER_ONLY": "ダイアタックのみ",
+      "HEAL_ONLY": "ダイスピリットのみ",
+      "SHIELD_ONLY": "ダイウォールのみ",
+      "MAX_POWER_NONE": "ダイマックスわざなし"
+    },
+    "picker": {
+      "role": "この枠の役割",
+      "sortedBy": "このボスに最適な{{role}}順、次にCP順",
+      "sortedByCp": "CP順（ランキングは利用不可）",
+      "loadingRanking": "ランキングを読み込み中…（それまではCP順）",
+      "notDynamax": "ダイマックス不可 - マックスバトルには出せません",
+      "unavailable": "利用不可"
+    },
+    "party": {
+      "title": "あなたのバトルパーティ"
+    },
+    "results": {
+      "description": "{{defender.name}}に対するこのマックスバトルシミュレーションは、Pokebattlerシミュレーターで{{numSims}}回のバトル全体をシミュレーションして計算しました。マックスフェーズの攻撃、回復、シールドのわざも含まれます。"
+    },
+    "edit": "シミュレーションを編集",
+    "error": "シミュレーションを完了できませんでした。入力内容を確認して、もう一度お試しください。"
   },
   "soloAttempts": {
     "attempts": {
-      "unknownSpare": "-"
+      "unknownSpare": "-",
+      "seed": "シード",
+      "result": "結果",
+      "margin": "余裕",
+      "deaths": "ひんし",
+      "win": "勝ち",
+      "loss": "負け",
+      "spare": "残り{{seconds}}秒",
+      "hpLeft": "残りHP {{percent}}",
+      "showing": "全{{total}}回の挑戦のうち、最初の{{shown}}回を表示中"
+    },
+    "title": "ソロでの挑戦",
+    "description": "同じバトルを何度も実行します。1回の挑戦がそれぞれ1回のレイドです。グラフで各挑戦がどれだけ惜しかったかがわかり、どれもバトルログ全体として開けます。",
+    "attemptsLabel": "挑戦回数",
+    "loading": "挑戦を実行中…",
+    "failed": "現在、挑戦を実行できません。挑戦回数を変えるか、もう一度お試しください。",
+    "clickHint": "棒か行をクリックすると、その挑戦を1回のバトルとしてバトルログ付きで開きます。",
+    "notSolo": "ソロでの挑戦は、トレーナー1人でほかのプレイヤーの協力がないソロレイドが対象です。このバトルにはほかのトレーナーがいます。",
+    "runSolo": "このバトルをソロで実行",
+    "headline": {
+      "winRatio": "1回の挑戦で勝つ確率",
+      "withinFive": "5回以内に勝つ確率",
+      "winsLosses": "勝ち / 負け",
+      "attempts": "シミュレーションした挑戦回数"
+    },
+    "chart": {
+      "axis": "負け：時間切れ時点のボスの残りHP。勝ち：残り秒数。",
+      "axisNoSpare": "負け：時間切れ時点のボスの残りHP。この結果にはレイドの制限時間が含まれないため、勝ちは1本の棒で表示しています。",
+      "lossBin": "残りHP {{from}}-{{to}}%",
+      "winBin": "残り{{from}}-{{to}}秒",
+      "winsAll": "勝ち",
+      "tooltip": "挑戦{{attempts}}回 - シード {{seeds}}",
+      "moreSeeds": "{{seeds}} ほか{{extra}}件",
+      "empty": "挑戦なし"
+    },
+    "slots": {
+      "slot": "枠",
+      "pokemon": "ポケモン",
+      "damage": "合計ダメージ",
+      "alive": "生存秒数",
+      "chargeMoves": "スペシャルアタック",
+      "deaths": "ひんし"
     }
   },
   "soloTechniques": {
-    "summaryOn": "{{count}} on"
+    "summaryOn": "{{count}} on",
+    "title": "上級ソロレイドテクニック",
+    "description": "Solo Raid Archiveの用語集にある手動テクニックです。実際に使うものにチェックを入れると、そのテクニックを使ってバトルを再シミュレーションします。選択内容はリンクに保持されるので共有できます。初期設定はすべてオフです。",
+    "subscribersOnly": "ソロレイドテクニックは登録者向けの機能です。オンにするにはサブスクリプションに登録してください。",
+    "archiveLink": "Solo Raid Archive",
+    "archiveDescription": "では、すべてのテクニックを例の動画付きで解説しています。",
+    "learnMore": "詳しく見る",
+    "clearAll": "すべてオフ",
+    "summaryOff": "すべてオフ：標準シミュレーション",
+    "notSimulated": {
+      "title": "アーカイブにあるがまだ未対応のもの",
+      "description": "これらのテクニックはまだシミュレーターで再現していないため、オンにできません。"
+    },
+    "types": {
+      "CATCH_TANK": {
+        "label": "キャッチタンク",
+        "description": "耐久役に交代してボスの強力なスペシャルアタックを受け、得たエネルギーですばやくスペシャルアタックを撃ち返します。"
+      },
+      "CLEAN_EXIT": {
+        "label": "クリーン離脱",
+        "description": "ボスのスペシャルアタックのモーション中に離脱して再参加し、エネルギーも時間も無駄にしません。"
+      },
+      "HOT_SWAP": {
+        "label": "ホットスワップ",
+        "description": "今のアタッカーがもうスペシャルアタックを撃てないとわかったら、すぐに次のアタッカーに交代します。"
+      },
+      "HOTSWAP_CHAIN": {
+        "label": "連続ホットスワップ",
+        "description": "ボスがスペシャルアタックを連続で使うときは、1匹のアタッカーで受けたらすぐ次のアタッカーへとキャッチタンクをつなぎます。"
+      },
+      "CHARGE_MOVE_BUFFER": {
+        "label": "スペシャルアタック先行入力",
+        "description": "交代中にスペシャルアタックを先行入力して、出てきたアタッカーがすぐに撃てるようにします。"
+      },
+      "TRAILING_CATCH_TANK": {
+        "label": "後詰めキャッチタンク",
+        "description": "消費の少ないわざを持つ6匹目を控えに置き、再参加の直前に飛んでくるスペシャルアタックを受けます。"
+      },
+      "DOUBLE_CATCH_TANK": {
+        "label": "ダブルキャッチタンク",
+        "description": "1匹の耐久役が交代を分けて2回のスペシャルアタックを受け、その後強力なスペシャルアタックを1回撃ちます。"
+      },
+      "SUBSTITUTE": {
+        "label": "控え戦法",
+        "description": "2巡目以降は主力アタッカーを2番目の枠に置き、致命的なスペシャルアタックの中に再参加しないようにします。"
+      },
+      "TICK_PERFECT_CAST": {
+        "label": "ティックぴったり発動",
+        "description": "発動直前に最後のノーマルアタックをタップするタイミングを合わせ、スペシャルアタックがエネルギー反映の遅れを受けないようにします。"
+      },
+      "REJOIN": {
+        "label": "再参加",
+        "description": "キズぐすりだけを使い、6.5～7秒で素早くバトルに復帰します。"
+      },
+      "EXECUTE": {
+        "label": "とどめ",
+        "description": "モーションが短いか消費の少ないスペシャルアタックでボスを倒しきります。"
+      },
+      "COMBO_CHARGE_MOVE": {
+        "label": "コンボ発動",
+        "description": "ボスのスペシャルアタックでエネルギーがあふれる場合は、小さいスペシャルアタックを撃ちます。"
+      },
+      "ADVANCED_REJOIN": {
+        "label": "上級再参加",
+        "description": "5.5秒の再参加：パーティ画面へスワイプし、出る時に回復バッグをタップしてモーションを先行入力します。"
+      },
+      "CHARGE_MOVE_DELAY": {
+        "label": "発動を遅らせる",
+        "description": "ゲージ1本のボスには、スペシャルアタックを温存してボスにノーマルアタックを使わせます。"
+      },
+      "DOUBLE_BATTLE_PARTY": {
+        "label": "ダブルバトルパーティ",
+        "description": "同じバトルパーティを2つ用意すると、2回に1回の再参加が約40%短くなります。"
+      }
+    }
   }
 }

@@ -3163,185 +3163,209 @@
     "CHILLING_WATER_PLUS_4": "$t(constants:moves.CHILLING_WATER_PLUS) 4"
   },
   "types": {
-    "POKEMON_TYPE_ALL": "All",
-    "POKEMON_TYPE_NONE": "Unknown",
-    "POKEMON_TYPE_NORMAL": "Normal",
-    "POKEMON_TYPE_FIGHTING": "Fighting",
-    "POKEMON_TYPE_FLYING": "Flying",
-    "POKEMON_TYPE_POISON": "Poison",
-    "POKEMON_TYPE_GROUND": "Ground",
-    "POKEMON_TYPE_ROCK": "Rock",
-    "POKEMON_TYPE_BUG": "Bug",
-    "POKEMON_TYPE_GHOST": "Ghost",
-    "POKEMON_TYPE_STEEL": "Steel",
-    "POKEMON_TYPE_FIRE": "Fire",
-    "POKEMON_TYPE_WATER": "Water",
-    "POKEMON_TYPE_GRASS": "Grass",
-    "POKEMON_TYPE_ELECTRIC": "Electric",
-    "POKEMON_TYPE_PSYCHIC": "Psychic",
-    "POKEMON_TYPE_ICE": "Ice",
-    "POKEMON_TYPE_DRAGON": "Dragon",
-    "POKEMON_TYPE_DARK": "Dark",
-    "POKEMON_TYPE_FAIRY": "Fairy"
+    "POKEMON_TYPE_ALL": "すべて",
+    "POKEMON_TYPE_NONE": "不明",
+    "POKEMON_TYPE_NORMAL": "ノーマル",
+    "POKEMON_TYPE_FIGHTING": "かくとう",
+    "POKEMON_TYPE_FLYING": "ひこう",
+    "POKEMON_TYPE_POISON": "どく",
+    "POKEMON_TYPE_GROUND": "じめん",
+    "POKEMON_TYPE_ROCK": "いわ",
+    "POKEMON_TYPE_BUG": "むし",
+    "POKEMON_TYPE_GHOST": "ゴースト",
+    "POKEMON_TYPE_STEEL": "はがね",
+    "POKEMON_TYPE_FIRE": "ほのお",
+    "POKEMON_TYPE_WATER": "みず",
+    "POKEMON_TYPE_GRASS": "くさ",
+    "POKEMON_TYPE_ELECTRIC": "でんき",
+    "POKEMON_TYPE_PSYCHIC": "エスパー",
+    "POKEMON_TYPE_ICE": "こおり",
+    "POKEMON_TYPE_DRAGON": "ドラゴン",
+    "POKEMON_TYPE_DARK": "あく",
+    "POKEMON_TYPE_FAIRY": "フェアリー"
   },
   "strategies": {
     "attack": {
       "CINEMATIC_ATTACK_WHEN_POSSIBLE": {
-        "label": "No Dodging",
-        "description": "Use your fast attacks as quick as possible until you can unleash your charge attack"
+        "label": "回避なし",
+        "description": "スペシャルアタックを撃てるようになるまで、ノーマルアタックをできるだけ速く使います"
       },
       "QUICK_ATTACK_ONLY": {
-        "label": "Only Fast Moves",
-        "description": "Use your fast moves as quick as possible!"
+        "label": "ノーマルアタックのみ",
+        "description": "ノーマルアタックをできるだけ速く使います！"
       },
       "DODGE_SPECIALS2": {
-        "label": "Dodge Specials",
-        "description": "Use fast attacks until you can dodge their special, then use your charge attack."
+        "label": "スペシャル回避",
+        "description": "相手のスペシャルアタックを回避できるようになるまでノーマルアタックを使い、その後スペシャルアタックを使います。"
       },
       "DODGE_SPECIALS": {
-        "label": "Dodge Specials PRO",
-        "description": "Use fast and charge moves as soon as you can, but dodge their charge attack!"
+        "label": "スペシャル回避PRO",
+        "description": "ノーマルアタックとスペシャルアタックをできるだけ早く使いつつ、相手のスペシャルアタックは回避します！"
       },
       "DODGE_ALL2": {
-        "label": "Dodge All",
-        "description": "Use fast attacks and dodge their moves until you can dodge their charge attack, then use your charge attack!"
+        "label": "すべて回避",
+        "description": "相手のスペシャルアタックを回避できるようになるまで、ノーマルアタックを使いながら相手のわざを回避し、その後スペシャルアタックを使います！"
       },
       "DODGE_ALL": {
-        "label": "Dodge All PRO",
-        "description": "Use fast attacks and charge attacks in between dodging all their moves!"
+        "label": "すべて回避PRO",
+        "description": "相手のすべてのわざを回避する合間に、ノーマルアタックとスペシャルアタックを使います！"
       },
       "DODGE_WEAVE_CAUTIOUS": {
-        "label": "Dodge All Weave",
-        "description": "This uses an attack pattern strategy that assumes that the worst case 1.5s delay between attacks could happen every time. This strategy should be reproducible by a human."
+        "label": "すべて回避（合間攻撃）",
+        "description": "攻撃の間隔で最悪の場合の1.5秒の遅れが毎回起こると仮定した攻撃パターンです。人間が再現できる戦略です。"
       },
       "PVP": {
         "label": "PvP",
         "description": "This strategy uses pvp mechanices."
       },
       "undefined": {
-        "label": "Unknown",
-        "description": "This should not occur. Please let us know this happened!"
+        "label": "不明",
+        "description": "これは本来起こらないはずです。発生したことをお知らせください！"
+      },
+      "PVP_POKE": {
+        "label": "PvPoke AI",
+        "description": "PvPokeのバトルAI：シールドの誘い出しとわざの最適化を、Pokébattlerのモンテカルロシミュレーションで実現しています。"
+      },
+      "BAIT_NONE": {
+        "label": "PvPoke AI - 誘いなし",
+        "description": "シールドを誘わないPvPokeのバトルAI：常に最も強いスペシャルアタックを撃ちます。"
+      },
+      "BAIT_17": {
+        "label": "PvPoke AI - 誘い17%",
+        "description": "シミュレーションの17%でシールドを誘うPvPokeのバトルAIです。"
+      },
+      "BAIT_33": {
+        "label": "PvPoke AI - 誘い33%",
+        "description": "シミュレーションの33%でシールドを誘うPvPokeのバトルAIです。"
+      },
+      "BAIT_50": {
+        "label": "PvPoke AI - 誘い50%",
+        "description": "シミュレーションの50%でシールドを誘うPvPokeのバトルAIです。"
+      },
+      "LEGACY_RAID_STRATEGY": {
+        "label": "最適",
+        "description": "この戦略はバグを回避します。詳しくはこちら：https://www.reddit.com/r/TheSilphRoad/comments/1rrf4ef/_/"
       }
     },
     "dodge": {
-      "label": "Dodge Strategy",
+      "label": "回避スタイル",
       "DODGE_100": {
-        "label": "Perfect Dodging",
-        "description": "Tries to dodge 100% of the time. This dodge strategy will almost never miss a dodge. You may still get hit in certain unavoidable situations such as when using a special move"
+        "label": "完璧な回避",
+        "description": "常に100%回避を試みます。回避に失敗することはほぼありません。ただし、スペシャルアタックの使用中など、避けられない状況では攻撃を受けることがあります"
       },
       "DODGE_REACTION_TIME": {
-        "label": "Realistic Dodging",
-        "description": "Attempts to simulate a realistic human dodger. Dodges vary from 50% success rate for a fast 1 second move to 90% success rate for a slow 3.5s move. In addition, if the attacker is using either super effective or not effective attacks, there is an additional 25% penalty to dodging, dropping the success rate to 37.5% to 67.5%. Finally a small bonus for faster attacker moves is added based on how much faster the move is than the dodge flash."
+        "label": "現実的な回避",
+        "description": "現実の人間の回避を再現します。回避の成功率は、1秒の速いわざで50%、3.5秒の遅いわざで90%まで変わります。さらに、アタッカーが効果ばつぐんや効果いまひとつの攻撃を使っている場合は回避に25%のペナルティがつき、成功率は37.5%～67.5%に下がります。最後に、わざが回避の合図の光よりどれだけ速いかに応じて、アタッカーのわざが速いほど少しボーナスがつきます。"
       },
       "DODGE_REACTION_TIME2": {
-        "label": "Realistic Dodging Pro",
-        "description": "Attempts to simulate a realistic experienced human dodger. Dodges vary from 70% success rate for a fast 1 second move to 90% success rate for a slow 3.5s move. In addition, if the attacker is using either super effective or not effective attacks, there is an additional 10% penalty to dodging, dropping the success rate to 63.0% to 81.0%. Finally a small bonus for faster attack moves is added based on how much faster the move is than the dodge flash."
+        "label": "現実的な回避Pro",
+        "description": "経験豊富な人間の現実的な回避を再現します。回避の成功率は、1秒の速いわざで70%、3.5秒の遅いわざで90%まで変わります。さらに、アタッカーが効果ばつぐんや効果いまひとつの攻撃を使っている場合は回避に10%のペナルティがつき、成功率は63.0%～81.0%に下がります。最後に、わざが回避の合図の光よりどれだけ速いかに応じて、攻撃わざが速いほど少しボーナスがつきます。"
       },
       "DODGE_25": {
-        "label": "25% Dodging",
-        "description": "Chooses to dodge 25% of the time"
+        "label": "25%回避",
+        "description": "25%の確率で回避します"
       },
       "DODGE_50": {
-        "label": "50% Dodging",
-        "description": "Chooses to dodge 50% of the time"
+        "label": "50%回避",
+        "description": "50%の確率で回避します"
       },
       "DODGE_75": {
-        "label": "75% Dodging",
-        "description": "Chooses to dodge 75% of the time"
+        "label": "75%回避",
+        "description": "75%の確率で回避します"
       },
       "DODGE_90": {
-        "label": "90% Dodging",
-        "description": "Chooses to dodge 90% of the time"
+        "label": "90%回避",
+        "description": "90%の確率で回避します"
       }
     },
     "meta": {
-      "label": "Move Meta",
+      "label": "わざ構成",
       "DUAL_MOVE": {
-        "label": "All Dual Charge Moves",
-        "description": "All Pokemon use the best charge move combinations. Up to 30 movesets are returned."
+        "label": "全員スペシャル2種",
+        "description": "すべてのポケモンが最適なスペシャルアタックの組み合わせを使います。最大30通りのわざ構成を返します。"
       },
       "SINGLE_MOVE": {
-        "label": "All Single Charge Moves",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 12 movesets are returned."
+        "label": "全員スペシャル1種",
+        "description": "すべてのポケモンが2つ目のわざを解放せず、最適なスペシャルアタックを使います。最大12通りのわざ構成を返します。"
       },
       "DUAL_MOVE_6": {
-        "label": "Dual Charge Moves - Top 6",
-        "description": "All Pokemon use the best charge move combinations. Up to 6 movesets are considered"
+        "label": "スペシャル2種 - 上位6",
+        "description": "すべてのポケモンが最適なスペシャルアタックの組み合わせを使います。最大6通りのわざ構成を考慮します"
       },
       "SINGLE_MOVE_6": {
-        "label": "Single Charge Move - Top 6 ",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 6 movesets are considered"
+        "label": "スペシャル1種 - 上位6",
+        "description": "すべてのポケモンが2つ目のわざを解放せず、最適なスペシャルアタックを使います。最大6通りのわざ構成を考慮します"
       },
       "DUAL_MOVE_3": {
-        "label": "Dual Charge Moves - Top 3",
-        "description": "All Pokemon use the best charge move combinations. Up to 3 movesets are considered"
+        "label": "スペシャル2種 - 上位3",
+        "description": "すべてのポケモンが最適なスペシャルアタックの組み合わせを使います。最大3通りのわざ構成を考慮します"
       },
       "SINGLE_MOVE_3": {
-        "label": "Single Charge Move - Top 3 ",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 3 movesets are considered"
+        "label": "スペシャル1種 - 上位3",
+        "description": "すべてのポケモンが2つ目のわざを解放せず、最適なスペシャルアタックを使います。最大3通りのわざ構成を考慮します"
       },
       "DUAL_MOVE_1": {
-        "label": "Top Dual Charge Moves",
-        "description": "All Pokemon use the best charge move combinations. Only the best moveset is considered"
+        "label": "最良のスペシャル2種",
+        "description": "すべてのポケモンが最適なスペシャルアタックの組み合わせを使います。最良のわざ構成だけを考慮します"
       },
       "SINGLE_MOVE_1": {
-        "label": "Best Single Charge Move",
-        "description": "All Pokemon use the best charge moves without learning a second move. Only the best moveset is considered"
+        "label": "最良のスペシャル1種",
+        "description": "すべてのポケモンが2つ目のわざを解放せず、最適なスペシャルアタックを使います。最良のわざ構成だけを考慮します"
       },
       "CURRENT_DUAL_MOVE": {
-        "label": "Current Dual Charge Moves",
-        "description": "All Pokemon use the best charge move combinations. Up to 30 currently available movesets are returned."
+        "label": "現行のスペシャル2種",
+        "description": "すべてのポケモンが最適なスペシャルアタックの組み合わせを使います。現在覚えられるわざ構成を最大30通り返します。"
       },
       "CURRENT_SINGLE_MOVE": {
-        "label": "Current Single Charge Moves",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 12 currently available movesets are returned."
+        "label": "現行のスペシャル1種",
+        "description": "すべてのポケモンが2つ目のわざを解放せず、最適なスペシャルアタックを使います。現在覚えられるわざ構成を最大12通り返します。"
       },
       "CURRENT_DUAL_MOVE_6": {
-        "label": "Dual Charge Moves - Current 6",
-        "description": "All Pokemon use the best charge move combinations. Up to 6currently available  movesets are considered"
+        "label": "スペシャル2種 - 現行6",
+        "description": "すべてのポケモンが最適なスペシャルアタックの組み合わせを使います。現在覚えられるわざ構成を最大6通り考慮します"
       },
       "CURRENT_SINGLE_MOVE_6": {
-        "label": "Single Charge Move - Current 6 ",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 6 currently available movesets are considered"
+        "label": "スペシャル1種 - 現行6",
+        "description": "すべてのポケモンが2つ目のわざを解放せず、最適なスペシャルアタックを使います。現在覚えられるわざ構成を最大6通り考慮します"
       },
       "CURRENT_DUAL_MOVE_3": {
-        "label": "Dual Charge Moves - Current 3",
-        "description": "All Pokemon use the best charge move combinations. Up to 3 currently available movesets are considered"
+        "label": "スペシャル2種 - 現行3",
+        "description": "すべてのポケモンが最適なスペシャルアタックの組み合わせを使います。現在覚えられるわざ構成を最大3通り考慮します"
       },
       "CURRENT_SINGLE_MOVE_3": {
-        "label": "Single Charge Move - Current 3 ",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 3 currently available movesets are considered"
+        "label": "スペシャル1種 - 現行3",
+        "description": "すべてのポケモンが2つ目のわざを解放せず、最適なスペシャルアタックを使います。現在覚えられるわざ構成を最大3通り考慮します"
       },
       "CURRENT_DUAL_MOVE_1": {
-        "label": "Top Current Dual Charge Moves",
-        "description": "All Pokemon use the best charge move combinations. Only the best moveset currently available is considered"
+        "label": "現行最良のスペシャル2種",
+        "description": "すべてのポケモンが最適なスペシャルアタックの組み合わせを使います。現在覚えられる最良のわざ構成だけを考慮します"
       },
       "CURRENT_SINGLE_MOVE_1": {
-        "label": "Top Current Single Charge Move",
-        "description": "All Pokemon use the best charge moves without learning a second move. Only the best moveset currently available is considered"
+        "label": "現行最良のスペシャル1種",
+        "description": "すべてのポケモンが2つ目のわざを解放せず、最適なスペシャルアタックを使います。現在覚えられる最良のわざ構成だけを考慮します"
       }
     },
     "shield": {
-      "label": "Shield Strategy",
+      "label": "シールド戦略",
       "SHIELD_RANDOM": {
-        "label": "Randomly Shield",
-        "description": "Shields once 33% of the time and twice 17% of the time"
+        "label": "ランダムに使う",
+        "description": "33%の確率で1回、17%の確率で2回シールドを使います"
       },
       "SHIELD_0": {
-        "label": "Never Shield",
-        "description": "Never tries to shield"
+        "label": "使わない",
+        "description": "シールドを使おうとしません"
       },
       "SHIELD_1": {
-        "label": "Shield Once",
-        "description": "Shields the first special move it can"
+        "label": "1回使う",
+        "description": "使える最初のスペシャルアタックをシールドで防ぎます"
       },
       "SHIELD_2": {
-        "label": "Shield Twice",
-        "description": "Shields the first two special moves it can"
+        "label": "2回使う",
+        "description": "使える最初の2回のスペシャルアタックをシールドで防ぎます"
       }
     },
     "defenderShield": {
-      "label": "Defender Shield Strategy",
+      "label": "防御側のシールド戦略",
       "SHIELD_RANDOM": {
         "label": "$t(strategies.shield.SHIELD_RANDOM.label)",
         "description": "$t(strategies.shield.SHIELD_RANDOM.description)"
@@ -3361,112 +3385,112 @@
     },
     "defense": {
       "DEFENSE": {
-        "label": "Expected Defender",
-        "description": "Statistically valid expected result. Attacks come every 2 seconds and special attacks are always 1 attack late."
+        "label": "想定どおりの防御側",
+        "description": "統計的に妥当な期待値の結果です。攻撃は2秒ごとに来て、スペシャルアタックは常に1回分遅れます。"
       },
       "DEFENSE_LUCKY": {
-        "label": "Lucky Defender",
-        "description": "About as bad as it can get. Attacks come every 1.95s and special attacks are as early as possible"
+        "label": "幸運な防御側",
+        "description": "考えられる最悪に近いケースです。攻撃は1.95秒ごとに来て、スペシャルアタックは最速で使われます"
       },
       "DEFENSE_RANDOM": {
-        "label": "Random",
-        "description": "Full random simulation! Attacks come between 1.5 and 2.5s apart. Special attacks are used 50% of the time if the defender has enough energy"
+        "label": "ランダム",
+        "description": "完全ランダムのシミュレーションです！攻撃の間隔は1.5～2.5秒です。防御側のエネルギーが足りていれば、50%の確率でスペシャルアタックを使います"
       },
       "DEFENSE_RANDOM_MC_FAST": {
-        "label": "Monte Carlo - Bronze",
-        "description": "A more accurate result. 10 random simulations are run and averaged together to make one overall result. The median result based on overall rating is used for combat logs as an example. Most useful in combination with non-perfect dodge strategies."
+        "label": "モンテカルロ - ブロンズ",
+        "description": "より正確な結果です。ランダムなシミュレーションを10回実行し、平均して1つの結果にまとめます。バトルログには総合評価が中央値の結果を例として使います。完璧でない回避スタイルと組み合わせると特に役立ちます。"
       },
       "DEFENSE_RANDOM_MC_MID": {
-        "label": "Monte Carlo - Silver",
-        "description": "A highly accurate result. 50 random simulations are run and averaged together to make one overall result. The median result based on overall rating is used for combat logs as an example. Most useful in combination with non-perfect dodge strategies."
+        "label": "モンテカルロ - シルバー",
+        "description": "非常に正確な結果です。ランダムなシミュレーションを50回実行し、平均して1つの結果にまとめます。バトルログには総合評価が中央値の結果を例として使います。完璧でない回避スタイルと組み合わせると特に役立ちます。"
       },
       "DEFENSE_RANDOM_MC": {
-        "label": "Monte Carlo - Gold",
-        "description": "The most accurate result. 200 random simulations are run and averaged together to make one overall result. The median result based on overall rating is used for combat logs as an example. Most useful in combination with non-perfect dodge strategies."
+        "label": "モンテカルロ - ゴールド",
+        "description": "最も正確な結果です。ランダムなシミュレーションを200回実行し、平均して1つの結果にまとめます。バトルログには総合評価が中央値の結果を例として使います。完璧でない回避スタイルと組み合わせると特に役立ちます。"
       },
       "DEFENSE_RANDOM_MC_EX": {
-        "label": "Monte Carlo - Platinum",
-        "description": "A special benefit for Fanatics and Champions. An excessively accurate result. 500 random simulations are run and combined together to make one overall result based on your aggregation choice. Most useful when looking at percentiles"
+        "label": "モンテカルロ - プラチナ",
+        "description": "FanaticとChampionの特典です。極めて正確な結果です。ランダムなシミュレーションを500回実行し、選んだ集計方法で1つの結果にまとめます。パーセンタイルを見るときに特に役立ちます"
       },
       "DEFENSE_PATTERN": {
-        "label": "Defense Pattern - RNG",
-        "description": "An extremely predictable random number generator is used for this single simulation. This is used internally by Pokebattler for optimizing Monte Carlo simulations with random dodging"
+        "label": "防御パターン - 乱数",
+        "description": "この1回のシミュレーションには、予測しやすい乱数生成器を使います。Pokebattlerが内部で、ランダムな回避を含むモンテカルロシミュレーションを最適化するために使っています"
       },
       "DEFENSE_PATTERN2": {
-        "label": "Defense Pattern",
-        "description": "A pattern of delays and attacks is used for this single simulation. This is used internally by Pokebattler for optimizing Monte-Carlo simulations without dodging"
+        "label": "防御パターン",
+        "description": "この1回のシミュレーションには、決まった遅延と攻撃のパターンを使います。Pokebattlerが内部で、回避なしのモンテカルロシミュレーションを最適化するために使っています"
       }
     },
     "max": {
       "shield": {
-        "label": "Max Shield Level",
+        "label": "ダイウォールのレベル",
         "MAX_SHIELD0": {
-          "label": "No Shield"
+          "label": "シールドなし"
         },
         "MAX_SHIELD1": {
-          "label": "Level 1"
+          "label": "レベル1"
         },
         "MAX_SHIELD2": {
-          "label": "Level 2"
+          "label": "レベル2"
         },
         "MAX_SHIELD3": {
-          "label": "Max!"
+          "label": "最大！"
         }
       },
       "heal": {
-        "label": "Max Heal Level",
+        "label": "ダイスピリットのレベル",
         "MAX_HEAL0": {
-          "label": "No Heal"
+          "label": "回復なし"
         },
         "MAX_HEAL1": {
-          "label": "Level 1"
+          "label": "レベル1"
         },
         "MAX_HEAL2": {
-          "label": "Level 2"
+          "label": "レベル2"
         },
         "MAX_HEAL3": {
-          "label": "Max!"
+          "label": "最大！"
         }
       },
       "power": {
-        "label": "Max Power Level",
+        "label": "ダイアタックのレベル",
         "MAX_POWER1": {
-          "label": "Level 1"
+          "label": "レベル1"
         },
         "MAX_POWER2": {
-          "label": "Level 2"
+          "label": "レベル2"
         },
         "MAX_POWER3": {
-          "label": "Max!"
+          "label": "最大！"
         }
       }
     }
   },
   "generations": {
-    "label": "Generations",
+    "label": "世代",
     "GEN_1": {
-      "label": "Gen 1"
+      "label": "第1世代"
     },
     "GEN_2": {
-      "label": "Gen 2"
+      "label": "第2世代"
     },
     "GEN_3": {
-      "label": "Gen 3"
+      "label": "第3世代"
     },
     "GEN_4": {
-      "label": "Gen 4"
+      "label": "第4世代"
     },
     "GEN_5": {
-      "label": "Gen 5"
+      "label": "第5世代"
     },
     "GEN_6": {
-      "label": "Gen 6"
+      "label": "第6世代"
     },
     "GEN_7": {
-      "label": "Gen 7"
+      "label": "第7世代"
     },
     "GEN_8": {
-      "label": "Gen 8"
+      "label": "第8世代"
     }
   },
   "sorts": {
@@ -3757,6 +3781,16 @@
       "1_600000": "1.6 ×",
       "2_560000": "2.56 ×",
       "4_096000": "4.096 ×"
+    }
+  },
+  "adventureEffects": {
+    "BEHEMOTH_BLADE": {
+      "label": "きょじゅうざん（ザシアン）",
+      "description": "レイドで与えるダメージ+10%、マックスバトルで+5%。"
+    },
+    "BEHEMOTH_BASH": {
+      "label": "きょじゅうだん（ザマゼンタ）",
+      "description": "レイドでぼうぎょ+10%、マックスバトルで+5%。"
     }
   }
 }

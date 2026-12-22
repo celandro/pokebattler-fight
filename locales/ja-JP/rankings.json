@@ -1,76 +1,76 @@
 {
   "index": {
-    "title": "Gym Rankings",
+    "title": "ジムランキング",
     "meta": {
-      "description": "Pokebattler's Pokemon Go Gym Rankings are the world's #1 most accurate, showing the top attackers and defenders for gyms based on your preferences.",
+      "description": "PokebattlerのポケモンGOジムランキングは世界No.1の精度で、好みの条件に合わせたジムの最強アタッカーとディフェンダーを表示します。",
       "image": "https://static.pokebattler.com/images/og_gym_rankings.jpg"
     },
     "welcome": {
-      "title": "Welcome to Pokebattler Rankings 2.0!",
-      "paragraph1": "Welcome to the new, state of the art personalized rankings section of Pokebattler. Unlike other sites, you get to choose exactly what combination of settings you wish to build your own customized rankings! This site is extremely customizable, allowing you to choose your attacker level, defender level, attack strategy, dodge strategy, sort and grouping options.",
-      "paragraph2": "This page works by running over 30,000,000 combat simulations for each ranking setting. This covers every single possible combination of attacker, attacker move, defender and defender moves for your chosen setting. There are hundreds of thousands of different combinations of settings to choose from for both attacker and defender rankings! Feel free to try different ones until you get what you like."
+      "title": "Pokebattlerランキング2.0へようこそ！",
+      "paragraph1": "Pokebattlerの新しい最先端のパーソナライズランキングへようこそ。ほかのサイトと違い、好きな設定の組み合わせを自由に選んで、自分だけのランキングを作れます！このサイトは非常に自由度が高く、攻撃側のレベル、防御側のレベル、攻撃スタイル、回避スタイル、並び順、まとめ方を選べます。",
+      "paragraph2": "このページは、ランキングの設定ごとに3,000万回を超える戦闘シミュレーションを実行しています。選んだ設定で考えられる、攻撃側、攻撃側のわざ、防御側、防御側のわざのすべての組み合わせを網羅しています。攻撃側と防御側のランキングには、それぞれ何十万通りもの設定の組み合わせがあります！気に入る結果が出るまで、いろいろ試してみてください。"
     },
     "recommendations": {
-      "title": "Setting Recommendations",
+      "title": "おすすめの設定",
       "paragraph1": {
-        "text": "A good starting point for most players is the {{link1}}. It assumes a level 25 attacker and simulates attacking a hard level 30 gym. I like to use my attacks as soon as I can and try and dodge the specials. The results may surprise you. You can also try some fun things like {{link2}} or {{link3}}.",
-        "link1": "default attacker rankings",
-        "link2": "low level dodging attacker",
-        "link3": "level 40 battles"
+        "text": "ほとんどのプレイヤーは、まず{{link1}}がおすすめです。攻撃側をレベル25として、手ごわいレベル30のジムを攻めるシミュレーションです。私は攻撃はできるだけ早く使い、スペシャルアタックは回避するようにしています。結果に驚くかもしれません。{{link2}}や{{link3}}のような面白い条件も試せます。",
+        "link1": "標準のアタッカーランキング",
+        "link2": "回避する低レベルアタッカー",
+        "link3": "レベル40のバトル"
       },
       "paragraph2": {
-        "text": "For those looking on what defenders are difficult to beat with an underleveled defender try the {{link1}}. It assumes a level 25 attacker and simulates defending with a level 30 pokemon. You can also try and make things a bit more fair with {{link2}} or {{link3}}.",
-        "link1": "default defender rankings",
-        "link2": "level 30 dodge all defender rankings",
-        "link3": "high level combat"
+        "text": "レベルの低いディフェンダーで倒されにくいのはどれか知りたい方は、{{link1}}を試してみてください。攻撃側をレベル25として、レベル30のポケモンで防衛するシミュレーションです。{{link2}}や{{link3}}で、もう少し公平な条件にすることもできます。",
+        "link1": "標準のディフェンダーランキング",
+        "link2": "レベル30・すべて回避のディフェンダーランキング",
+        "link3": "高レベルの戦闘"
       }
     },
     "buttons": {
-      "attacker": "Attacker",
-      "defender": "Defender",
-      "gotoRankings": "Go to Ranking"
+      "attacker": "アタッカー",
+      "defender": "ディフェンダー",
+      "gotoRankings": "ランキングへ"
     }
   },
   "list": {
-    "title": "Gym {{typeSelection}}",
+    "title": "ジム{{typeSelection}}",
     "meta": {
-      "description": "Pokebattler's Pokemon Go {{typeSelection}} are customizable based on level of attacker, level of defender, dodging ability and more!",
+      "description": "PokebattlerのポケモンGO{{typeSelection}}は、攻撃側のレベル、防御側のレベル、回避の腕前などでカスタマイズできます！",
       "image": "https://static.pokebattler.com/images/og_pvp_rankings.jpg"
     },
     "descriptions": {
-      "title": "About these Rankings",
-      "text": "This {{type}} ranking is based off simulating combat with level {{levels.attacker}} attackers battling level {{levels.defender}} defenders. The ranking simulation was run with the {{strategies.attack}} attack strategy using {{strategies.dodge}} based on the $t(constants:strategies.defense.DEFENSE_RANDOM_MC.label) simulation type. $t(common:simulation, {'count': {{numSims}}}) performed with {{details}}.",
-      "textPokeboxAttackers": "This {{type}} ranking is based off simulating combat with trainer {{userId}}'s attackers battling level {{levels.defender}} defenders. The ranking simulation was run with the {{strategies.attack}} attack strategy using {{strategies.dodge}} based on the $t(constants:strategies.defense.DEFENSE_RANDOM_MC.label) simulation type. $t(common:simulation, {'count': {{numSims}}}) performed with {{details}}.",
-      "textPokeboxDefenders": "This {{type}} ranking is based off simulating combat with level {{levels.attacker}} attackers battling trainer {{userId}}'s defenders. The ranking simulation was run with the {{strategies.attack}} attack strategy using {{strategies.dodge}} based on the $t(constants:strategies.defense.DEFENSE_RANDOM_MC.label) simulation type. $t(common:simulation, {'count': {{numSims}}}) performed with {{details}}.",
-      "help1": "You can click on any of the {{type}} to see the results for different movesets or click the grouping icon second from the right in the top right to see them ungrouped. Sort order can be changed by clicking the top right sort icon and selecting the type of sort you prefer.",
-      "help2": "Additional information regarding these advanced ranking simulations can be found in the {{link}}.",
-      "attackers": "attackers",
-      "defenders": "defenders",
+      "title": "このランキングについて",
+      "text": "この{{type}}ランキングは、レベル{{levels.attacker}}の攻撃側とレベル{{levels.defender}}の防御側の戦闘シミュレーションに基づいています。ランキングのシミュレーションは、攻撃スタイル「{{strategies.attack}}」と{{strategies.dodge}}を使い、シミュレーションタイプ$t(constants:strategies.defense.DEFENSE_RANDOM_MC.label)で実行しました。$t(common:simulation, {'count': {{numSims}}})を実行した内容：{{details}}。",
+      "textPokeboxAttackers": "この{{type}}ランキングは、トレーナー{{userId}}のアタッカーとレベル{{levels.defender}}の防御側の戦闘シミュレーションに基づいています。ランキングのシミュレーションは、攻撃スタイル「{{strategies.attack}}」と{{strategies.dodge}}を使い、シミュレーションタイプ$t(constants:strategies.defense.DEFENSE_RANDOM_MC.label)で実行しました。$t(common:simulation, {'count': {{numSims}}})を実行した内容：{{details}}。",
+      "textPokeboxDefenders": "この{{type}}ランキングは、レベル{{levels.attacker}}の攻撃側とトレーナー{{userId}}のディフェンダーの戦闘シミュレーションに基づいています。ランキングのシミュレーションは、攻撃スタイル「{{strategies.attack}}」と{{strategies.dodge}}を使い、シミュレーションタイプ$t(constants:strategies.defense.DEFENSE_RANDOM_MC.label)で実行しました。$t(common:simulation, {'count': {{numSims}}})を実行した内容：{{details}}。",
+      "help1": "{{type}}をクリックすると別のわざ構成の結果が見られます。右上の右から2番目のグループ化アイコンをクリックすると、グループ化せずに表示できます。右上の並べ替えアイコンをクリックして好きな並び順を選ぶと、表示順を変更できます。",
+      "help2": "この高度なランキングシミュレーションについて詳しくは、{{link}}をご覧ください。",
+      "attackers": "アタッカー",
+      "defenders": "ディフェンダー",
       "details": {
-        "attackers": "each fully evolved pokemon attacker with every possible moveset simulated against the best 30 defenders with every possible moveset with the Expected strategy. The best 30 attackers with their best moveset based on {{sort}} were kept and are displayed here.",
-        "defenders": "each possible moveset simulated against attackers with every possible moveset with the expected strategy. The worst 6 counters for each pokemon were found and used to determine the best 30 defenders with their best moveset based on {{sort}} were kept and are displayed here."
+        "attackers": "最終進化した各ポケモンのアタッカーを、考えられるすべてのわざ構成で、上位30匹のディフェンダーのすべてのわざ構成に対して「Expected」戦略でシミュレーションしました。{{sort}}で上位30匹のアタッカーを、それぞれの最適なわざ構成とともに表示しています。",
+        "defenders": "考えられるすべてのわざ構成を、すべてのわざ構成を持つアタッカーに対して「Expected」戦略でシミュレーションしました。各ポケモンの最も苦手な対策6匹を特定し、それをもとに{{sort}}で上位30匹のディフェンダーを決定して、それぞれの最適なわざ構成とともに表示しています。"
       }
     },
-    "loading": "Generating {{type}} ranking results. Many millions of simulations were required to perform this analysis but the results will be soon",
+    "loading": "{{type}}ランキングの結果を生成しています。この分析には何百万回ものシミュレーションが必要ですが、まもなく結果が表示されます",
     "typeSelection": {
-      "attacker": "Attacker Rankings",
-      "defender": "Defender Rankings",
+      "attacker": "アタッカーランキング",
+      "defender": "ディフェンダーランキング",
       "attackers": "$t(rankings:list.typeSelection.attacker)",
       "defenders": "$t(rankings:list.typeSelection.defender)"
     },
     "settings": {
-      "level": "Pokemon Levels"
+      "level": "ポケモンのレベル"
     },
     "featured": {
-      "title": "Rank {{rank}}"
+      "title": "{{rank}}位"
     }
   },
   "featured": {
     "title": {
-      "attacker": "Avg Combat Stats Vs. Best 30 Defenders",
-      "defender": "Avg Combat Stats Vs. Worst 6 Matchups",
-      "raid": "Avg Combat Stats Vs. {{pokemon}}"
+      "attacker": "上位30ディフェンダーとの平均戦闘成績",
+      "defender": "苦手な6匹との平均戦闘成績",
+      "raid": "{{pokemon}}との平均戦闘成績"
     },
-    "deepLink": "See more details for {{pokemon}}"
+    "deepLink": "{{pokemon}}の詳細を見る"
   }
 }

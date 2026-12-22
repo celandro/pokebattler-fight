@@ -1,363 +1,367 @@
 {
-  "title": "Log in to Pokebattler",
+  "title": "Pokebattlerにログイン",
   "meta": {
-    "description": "Pokebattler stores your Pokemon Go Pokemon in its Pokedex for fast raid counters and more!"
+    "description": "PokebattlerはあなたのポケモンGOのポケモンをPokedexに保存して、すばやいレイド対策などに活用します！"
   },
-  "description": "Create a free account to access your Pokebox and get free personalized counters!",
-  "explanation": "Pokebattler does not and can not log in to your Pokemon Go account. We do not connect to Niantic servers in any way. Pokebattler only uses this login to know who you are across all your devices. You can login on your phone or tablet or computer and see all the Pokemon that you have entered into our site. We do not share your information or use it for marketing purposes or any other way.",
-  "privacy": "For more information, see our privacy policy",
-  "loading": "Fetching Pokebattler Data",
-  "user": "User",
+  "description": "無料アカウントを作成してPokeboxにアクセスし、自分に合わせた対策を無料で手に入れよう！",
+  "explanation": "PokebattlerはあなたのポケモンGOアカウントにログインすることはなく、ログインすることもできません。Nianticのサーバーには一切接続しません。このログインは、複数の端末であなたを識別するためだけに使います。スマホ、タブレット、パソコンのどれでログインしても、当サイトに登録したすべてのポケモンを確認できます。あなたの情報を共有したり、マーケティングやその他の目的に使ったりすることはありません。",
+  "privacy": "詳しくはプライバシーポリシーをご覧ください",
+  "loading": "Pokebattlerのデータを取得中",
+  "user": "ユーザー",
   "defaultName": "$t(user:user) #{{userId}}",
   "login": {
-    "connect": "Connect Your Account",
-    "autoCreate": "Authenticating will automatically create your Pokebattler account and log you in",
-    "google": "Sign in with Google",
-    "facebook": "Continue with Facebook",
-    "discord": "Log in with Discord",
-    "patreon": "Log in with Patreon",
-    "patreonDescription": "Pokebattler now supports direct Stripe subscriptions! We highly encourage current Patreon subscribers to migrate to the new subscription plans. Users from countries that Stripe does not support such as Brazil and Mexico as well as users who want to pay through Paypal should continue to use Patreon.",
-    "device": "Skip",
-    "loginReason": "Log in to enable cross device and platform functionality for your account on the Pokebattler.com website and with third party apps such as discord bots",
-    "emailReason": "Pokebattler uses your email address for account linking and customer support purposes only.",
+    "connect": "アカウントを連携",
+    "autoCreate": "認証するとPokebattlerアカウントが自動的に作成され、ログインします",
+    "google": "Googleでログイン",
+    "facebook": "Facebookで続ける",
+    "discord": "Discordでログイン",
+    "patreon": "Patreonでログイン",
+    "patreonDescription": "PokebattlerはStripeの直接サブスクリプションに対応しました！現在Patreonで登録している方は、新しいサブスクリプションプランへの移行を強くおすすめします。ブラジルやメキシコなどStripeが対応していない国のユーザーや、PayPalで支払いたいユーザーは、引き続きPatreonをご利用ください。",
+    "device": "スキップ",
+    "loginReason": "ログインすると、Pokebattler.comのウェブサイトやDiscordボットなどの外部アプリで、複数の端末やプラットフォームにまたがってアカウントを使えます",
+    "emailReason": "Pokebattlerは、メールアドレスをアカウント連携とカスタマーサポートの目的にのみ使用します。",
     "success": {
-      "title": "Logged in Successfully",
-      "fromApi": "$t(login.success.title)! Please wait a moment to continue."
-    }
+      "title": "ログインしました",
+      "fromApi": "$t(login.success.title)！続行するまで少しお待ちください。"
+    },
+    "appleUnknownError": "Appleでのサインインを完了できませんでした。「設定」でApple IDを使ってiCloudにサインインしていることを確認してから、もう一度お試しください。",
+    "incomplete": "ログインが完了しませんでした。ログインボタンをタップして、もう一度お試しください。"
   },
   "link": {
-    "shortTitle": "Connect Accounts",
-    "title": "Connect Your Social Logins",
-    "description": "You can link your Pokebattler account with multiple login methods. When you perform this action, the account you attempt to link to will be merged into the current account. Make sure you are logged in with the account you wish to keep!",
-    "google": "Connect Google Account",
-    "facebook": "Connect Facebook Account",
-    "discord": "Connect Discord Account",
-    "patreon": "Connect Patreon Account",
-    "allLinked": "Wow! You have linked all your accounts. Congratulations on becoming a Pokebattler Account Master!",
+    "shortTitle": "アカウント連携",
+    "title": "ソーシャルログインを連携",
+    "description": "Pokebattlerアカウントには複数のログイン方法を連携できます。この操作を行うと、連携しようとするアカウントは現在のアカウントに統合されます。残したいアカウントでログインしていることを確認してください！",
+    "google": "Googleアカウントを連携",
+    "facebook": "Facebookアカウントを連携",
+    "discord": "Discordアカウントを連携",
+    "patreon": "Patreonアカウントを連携",
+    "allLinked": "すごい！すべてのアカウントを連携しました。Pokebattlerアカウントマスターの称号獲得、おめでとうございます！",
     "success": {
-      "title": "Account Linked Successfully"
+      "title": "アカウントを連携しました"
     }
   },
   "settings": {
-    "showListImages": "Show Images"
+    "showListImages": "画像を表示"
   },
   "details": {
-    "welcome": "Welcome",
-    "description": "Your trainer information below will be used to customize the site and will be displayed to other users."
+    "welcome": "ようこそ",
+    "description": "以下のトレーナー情報はサイトのカスタマイズに使われ、ほかのユーザーにも表示されます。"
   },
   "raidParty": {
-    "title": "Raid Party Settings",
-    "description": "Settings for the Pokebattler Raid Party App."
+    "title": "レイドパーティ設定",
+    "description": "Pokebattlerレイドパーティアプリの設定です。"
   },
   "loggedIn": {
-    "title": "Public Profile",
-    "description": "You have successfully logged in. Fill out your trainer information below, then click on the Pokebox to add your Pokemon for custom results. Then create Battle Parties for use for custom raid results.",
+    "title": "公開プロフィール",
+    "description": "ログインしました。下のトレーナー情報を入力し、Pokeboxをクリックしてポケモンを追加すると、自分専用の結果が見られます。その後、バトルパーティを作成してレイドのカスタム結果に使いましょう。",
     "meta": {
-      "description": "Store your Pokemon Go User Info and Pokemon."
+      "description": "ポケモンGOのユーザー情報とポケモンを保存します。"
     },
-    "profileButton": "Your Profile",
+    "profileButton": "あなたのプロフィール",
     "discordLink": {
-      "instructions": "To link your discord account, log out and log back in using the discord login option and the email address tied to this account.",
-      "linkAccounts": "Link your Discord account to this Pokebattler account to enable the Pokebattler Raid Network",
-      "error": "Having issues linking? Email admin@pokebattler.com both of your Pokebattler user ids."
+      "instructions": "Discordアカウントを連携するには、ログアウトして、このアカウントに紐づくメールアドレスでDiscordログインを使ってログインし直してください。",
+      "linkAccounts": "DiscordアカウントをこのPokebattlerアカウントに連携して、Pokebattlerレイドネットワークを有効にしましょう",
+      "error": "連携できない場合は、両方のPokebattlerユーザーIDをadmin@pokebattler.comまでメールしてください。"
     }
   },
   "logout": {
-    "title": "Logged out",
+    "title": "ログアウトしました",
     "meta": {
-      "description": "You have successfully logged out of Pokebattler."
+      "description": "Pokebattlerからログアウトしました。"
     },
-    "description": "You have been successfully logged out. Come back later on any device and your Pokebox will be there waiting for you!",
-    "back": "Back to login",
-    "connectAccount": "Connect Account",
-    "button": "Logout"
+    "description": "ログアウトしました。どの端末からでもまた来てください。あなたのPokeboxがお待ちしています！",
+    "back": "ログインに戻る",
+    "connectAccount": "アカウントを連携",
+    "button": "ログアウト"
   },
   "delete": {
-    "title": "Remove your Pokebattler account",
-    "privacy": "Pokebattler protects your privacy. The only personal data collected for your account is your email address. We only use the email address for account support and linking accounts, never for spam emails. ",
-    "description": "Not using your account and never coming back? You can delete your account from the Pokebattler servers. This will NOT affect your actual Pokemon Go account because we aren't Niantic",
-    "confirmation": "Account removal is permanent and can not be undone! Are you sure?",
-    "success": "Your account has been successfully deleted. You can recreate an empty account by logging back in again.",
-    "back": "Back to Pokebattler",
-    "button": "Delete Account"
+    "title": "Pokebattlerアカウントを削除",
+    "privacy": "Pokebattlerはあなたのプライバシーを保護します。アカウント用に収集する個人データはメールアドレスだけです。メールアドレスはアカウントのサポートと連携にのみ使用し、迷惑メールには決して使いません。 ",
+    "description": "アカウントを使っておらず、もう戻る予定がない場合は、Pokebattlerのサーバーからアカウントを削除できます。私たちはNianticではないため、実際のポケモンGOアカウントには影響しません",
+    "confirmation": "アカウントの削除は永久的で、元に戻せません！よろしいですか？",
+    "success": "アカウントを削除しました。再度ログインすると、空のアカウントを作り直せます。",
+    "back": "Pokebattlerに戻る",
+    "button": "アカウントを削除"
   },
   "subscribed": {
-    "title": "Thank You For Your Support",
+    "title": "ご支援ありがとうございます",
     "meta": {
-      "description": "Pokebattler is made free to use for all through the generous subscriptions of people just like you! Your subscription disables advertisements and unlocks powerful features to help you beat that raid boss or your friends in pvp!"
+      "description": "Pokebattlerは、あなたのような方々の寛大なサブスクリプションのおかげで、誰でも無料で使えます！サブスクリプションに登録すると広告が非表示になり、レイドボスやPvPでフレンドに勝つための強力な機能が使えるようになります！"
     },
-    "patreon": "Patreon subscribers are encouraged to switch to the Stripe based options below for lower prices and better support.  You may email admin@pokebattler.com to receive a coupon applied to your subscription when you switch. Coupon amount will be based on your remaining Patreon subscription. Users in countries Stripe does not support such as Brazil and Mexico as well as users who wish to pay using Paypal should continue using Patreon.",
-    "chooseProduct": "Change Your Subscription",
-    "currentSubscription": "Current Subscription Information",
-    "choosePlan": "Choose Your Plan",
-    "purchase": "Update Your Duration",
-    "currentPlan": "Current Plan",
-    "chargeAmount": "You will be immediately charged a prorated amount of ${{chargeAmount}} immediately. The full amount will be charged at the beginning of each billing cycle.",
+    "patreon": "Patreonで登録している方には、価格が安くサポートも充実している以下のStripeのプランへの切り替えをおすすめします。切り替え時にadmin@pokebattler.comへメールいただくと、サブスクリプションに適用するクーポンを受け取れます。クーポンの金額は、Patreonのサブスクリプションの残りに基づきます。ブラジルやメキシコなどStripeが対応していない国のユーザーや、PayPalで支払いたいユーザーは、引き続きPatreonをご利用ください。",
+    "chooseProduct": "サブスクリプションを変更",
+    "currentSubscription": "現在のサブスクリプション情報",
+    "choosePlan": "プランを選択",
+    "purchase": "期間を変更",
+    "currentPlan": "現在のプラン",
+    "chargeAmount": "日割り計算した金額${{chargeAmount}}がただちに請求されます。以降は各請求期間の開始時に全額が請求されます。",
     "duringTrial": {
-      "button": "Change Subscription",
-      "description": "During your trial, you may change your subscription freely"
+      "button": "サブスクリプションを変更",
+      "description": "無料体験期間中は、自由にサブスクリプションを変更できます"
     },
     "upgradeSubscription": {
-      "button": "Upgrade Subscription",
-      "description": "Upgrade your subscription immediately."
+      "button": "アップグレード",
+      "description": "サブスクリプションをすぐにアップグレードします。"
     },
     "downgradeSubscription": {
-      "button": "Downgrade Subscription",
-      "description": "Downgrade your subscription at the end of your current subscription."
+      "button": "ダウングレード",
+      "description": "現在のサブスクリプションの終了時にダウングレードします。"
     },
     "changeCreditCard": {
-      "title": "Change Your Payment Information",
-      "button": "Update Information"
+      "title": "お支払い情報の変更",
+      "button": "情報を更新"
     }
   },
   "subscription": {
-    "title": "Subscribe to Pokebattler",
+    "title": "Pokebattlerに登録",
     "meta": {
-      "description": "Pokebattler is made free to use for all through the generous subscriptions of people just like you! Subscribing disables advertisements and unlocks powerful features to help you beat that raid boss or your friends in pvp!",
+      "description": "Pokebattlerは、あなたのような方々の寛大なサブスクリプションのおかげで、誰でも無料で使えます！登録すると広告が非表示になり、レイドボスやPvPでフレンドに勝つための強力な機能が使えるようになります！",
       "image": "https://static.pokebattler.com/images/og_user_subscription.png"
     },
     "app": {
-      "description": "Pokebattler subscriptions are connected to your account and provide enhanced functionality and more detailed analytics across all your devices, app, mobile web and desktop.",
-      "allDevices": "Features",
-      "desktopOnly": "Desktop Only Features",
+      "description": "Pokebattlerのサブスクリプションはアカウントに紐づき、アプリ、モバイルウェブ、パソコンなどすべての端末で、拡張機能とより詳しい分析を利用できます。",
+      "allDevices": "機能",
+      "desktopOnly": "パソコン限定の機能",
       "support": {
-        "description": "Having problems with your subscription?  Pokebattler subscriptions are connected to the account you were logged in with at purchase time. Contact support with your old and new Pokebattler ids to merge your accounts",
-        "restorePurchases": "Restore Purchases",
-        "contactSupport": "Contact Support"
+        "description": "サブスクリプションでお困りですか？Pokebattlerのサブスクリプションは、購入時にログインしていたアカウントに紐づきます。アカウントを統合するには、古いPokebattler IDと新しいIDをサポートにお知らせください",
+        "restorePurchases": "購入を復元",
+        "contactSupport": "サポートに問い合わせ"
       },
       "restore": {
-        "begin": "Reprocessing transactions",
-        "complete": "Reprocessing complete",
-        "noneFound": "No prior purchases on this Apple Id"
+        "begin": "取引を再処理中",
+        "complete": "再処理が完了しました",
+        "noneFound": "このApple IDには過去の購入がありません"
       },
-      "freeTrial": "Your account will be charged after the free trial period ends. You may cancel your subscription before the free trial ends to avoid any charges."
+      "freeTrial": "無料体験期間の終了後にアカウントに請求されます。請求を避けるには、無料体験が終わる前にサブスクリプションを解約してください。"
     },
-    "paymentRequest": "One Click Subscribe",
-    "paymentRequestDescription": "One Click Subscribe is supported on most mobile devices. You can also choose to enter in your information below instead",
-    "currentProduct": "Current Benefits",
-    "chooseProduct": "Choose Your Plan",
-    "choosePlan": "Choose Your Duration",
-    "purchase": "Start Your Free Trial!",
-    "creditCard": "Enter your credit card information",
-    "paymentType": "Payment Type",
-    "name": "First and Last Name",
-    "email": "Email",
-    "line1": "Address Line 1",
-    "line2": "Address Line 2",
-    "city": "City",
-    "state": "State",
-    "country": "Country",
-    "idealBank": "iDEAL Bank",
-    "description": "Your credit card information is securely handled by Stripe and never sent to Pokebattler. Stripe processes your subscriptions and informs Pokebattler of your subscription status.",
-    "multiMonth": "Save with a multi month plan!",
-    "requiresLogin": "You Must Log In To Subscribe",
-    "ibanDescription": "By providing your IBAN and confirming this payment, you are authorizing Pokebattler.com and Stripe, our payment service provider, to send instructions to your bank to debit your account and your bank to debit your account in accordance with those instructions. You are entitled to a refund from your bank under the terms and conditions of your agreement with your bank. A refund must be claimed within 8 weeks starting from the date on which your account was debited.",
-    "notNeccessary": "The following fields are usually not required. You only need to fill these out if your payment is declined.",
-    "freeTrial": "{{trialPeriodDays}} Day Free Trial",
+    "paymentRequest": "ワンクリックで登録",
+    "paymentRequestDescription": "ワンクリック登録は、ほとんどのモバイル端末に対応しています。代わりに下に情報を入力することもできます",
+    "currentProduct": "現在の特典",
+    "chooseProduct": "プランを選択",
+    "choosePlan": "期間を選択",
+    "purchase": "無料体験を始めよう！",
+    "creditCard": "クレジットカード情報を入力",
+    "paymentType": "支払い方法",
+    "name": "氏名",
+    "email": "メールアドレス",
+    "line1": "住所1",
+    "line2": "住所2",
+    "city": "市区町村",
+    "state": "都道府県",
+    "country": "国",
+    "idealBank": "iDEALの銀行",
+    "description": "クレジットカード情報はStripeが安全に処理し、Pokebattlerに送信されることはありません。Stripeはサブスクリプションを処理し、登録状況をPokebattlerに通知します。",
+    "multiMonth": "複数月プランでお得に！",
+    "requiresLogin": "登録するにはログインが必要です",
+    "ibanDescription": "IBANを入力してこの支払いを確定することで、Pokebattler.comおよび当社の決済サービス事業者であるStripeが、お客様の口座から引き落とすよう銀行に指示を送ること、および銀行がその指示に従ってお客様の口座から引き落とすことを承認したことになります。お客様は、銀行との契約条件に基づき、銀行から返金を受ける権利があります。返金は、口座から引き落とされた日から8週間以内に請求する必要があります。",
+    "notNeccessary": "以下の項目は通常は入力不要です。支払いが拒否された場合にのみ入力してください。",
+    "freeTrial": "{{trialPeriodDays}}日間の無料体験",
     "paymentTypes": {
-      "creditCard": "Credit Card",
+      "creditCard": "クレジットカード",
       "iban": "IBAN",
       "ideal": "IDEAL"
     },
     "confirmation": {
-      "button": "Subscribe",
+      "button": "登録する",
       "description": "$t(user:subscription.choosePlan)"
     },
     "plans": {
       "1month": {
-        "title": "1 month - ${{intervalCost}}/mo",
-        "subtitle": "You will be charged ${{cost}} each month after your {{trialPeriodDays}} day free trial.",
-        "discount": "Save by selecting a multi month plan",
-        "shortTitle": "1 Month",
-        "monthlyPrice": "Buy a single month. Save by selecting a multi month plan!"
+        "title": "1か月 - 月額${{intervalCost}}",
+        "subtitle": "{{trialPeriodDays}}日間の無料体験の後、毎月${{cost}}が請求されます。",
+        "discount": "複数月プランを選ぶとお得",
+        "shortTitle": "1か月",
+        "monthlyPrice": "1か月分を購入。複数月プランならもっとお得！"
       },
       "3month": {
-        "title": "3 months - ${{intervalCost}}/mo",
-        "subtitle": "You will be charged ${{cost}} every 3 months after your {{trialPeriodDays}} day free trial.",
-        "discount": "Save {{discount}}% - {{trialPeriodDays}} Day Free Trial",
-        "shortTitle": "3 Month",
+        "title": "3か月 - 月額${{intervalCost}}",
+        "subtitle": "{{trialPeriodDays}}日間の無料体験の後、3か月ごとに${{cost}}が請求されます。",
+        "discount": "{{discount}}%お得 - {{trialPeriodDays}}日間の無料体験",
+        "shortTitle": "3か月",
         "shortDiscount": "-{{discount}}%",
-        "monthlyPrice": "Buy 3 months upfront for {{currency}}{{intervalCost}} per month."
+        "monthlyPrice": "3か月分をまとめて購入すると、月あたり{{currency}}{{intervalCost}}です。"
       },
       "6month": {
-        "title": "6 months - ${{intervalCost}}/mo",
-        "subtitle": "You will be charged ${{cost}} every 6 months after your {{trialPeriodDays}} day free trial.",
-        "discount": "Save {{discount}}% - {{trialPeriodDays}} Day Free Trial",
-        "shortTitle": "6 Month",
+        "title": "6か月 - 月額${{intervalCost}}",
+        "subtitle": "{{trialPeriodDays}}日間の無料体験の後、6か月ごとに${{cost}}が請求されます。",
+        "discount": "{{discount}}%お得 - {{trialPeriodDays}}日間の無料体験",
+        "shortTitle": "6か月",
         "shortDiscount": "-{{discount}}%",
-        "monthlyPrice": "Buy 6 months upfront for {{currency}}{{intervalCost}} per month."
+        "monthlyPrice": "6か月分をまとめて購入すると、月あたり{{currency}}{{intervalCost}}です。"
       }
     },
     "products": {
       "ROLE_BASIC": {
-        "title": "Basic Plan",
-        "subtitle": "An affordable subscription that provides great value"
+        "title": "ベーシックプラン",
+        "subtitle": "お手頃でお得なサブスクリプション"
       },
       "ROLE_STANDARD": {
-        "title": "Standard Plan",
-        "subtitle": "Recommended subscription level for most players"
+        "title": "スタンダードプラン",
+        "subtitle": "ほとんどのプレイヤーにおすすめのプラン"
       },
       "ROLE_BATTLER": {
-        "title": "Battler Plan",
-        "subtitle": "A higher tier for more analytical players"
+        "title": "バトラープラン",
+        "subtitle": "分析好きなプレイヤー向けの上位プラン"
       },
       "ROLE_CHAMPION": {
-        "title": "Champion Plan",
-        "subtitle": "The best subscription level for the hard core player"
+        "title": "チャンピオンプラン",
+        "subtitle": "やり込み派のプレイヤーに最適な最上位プラン"
       },
       "ROLE_USER": {
-        "title": "Non-Subscriber",
-        "subtitle": "Free benefits for all users"
+        "title": "未登録",
+        "subtitle": "全ユーザー向けの無料特典"
       },
       "ROLE_ADMIN": {
-        "title": "Pokebattler Admin",
-        "subtitle": "You could subscribe but it would be a downgrade"
+        "title": "Pokebattler管理者",
+        "subtitle": "登録もできますが、ダウングレードになりますよ"
       },
       "ROLE_FAN": {
-        "title": "Patreon Fan",
-        "subtitle": "If you subscribe below, please remember to cancel your Patreon donations"
+        "title": "Patreonファン",
+        "subtitle": "下で登録する場合は、Patreonでの支援の解約をお忘れなく"
       },
       "ROLE_SUPPORTER": {
-        "title": "Patreon Supporter",
-        "subtitle": "If you subscribe below, please remember to cancel your Patreon donations"
+        "title": "Patreonサポーター",
+        "subtitle": "下で登録する場合は、Patreonでの支援の解約をお忘れなく"
       },
       "ROLE_PATREON": {
-        "title": "Patreon Patreon",
-        "subtitle": "If you subscribe below, please remember to cancel your Patreon donations"
+        "title": "Patreonパトロン",
+        "subtitle": "下で登録する場合は、Patreonでの支援の解約をお忘れなく"
       },
       "ROLE_FANATIC": {
-        "title": "Patreon Fanatic",
-        "subtitle": "If you subscribe below, please remember to cancel your Patreon donations"
+        "title": "Patreonファナティック",
+        "subtitle": "下で登録する場合は、Patreonでの支援の解約をお忘れなく"
       },
       "ROLE_CONTEST": {
-        "title": "Contest Winner",
-        "subtitle": "Equivalent to a Champion plan below"
+        "title": "コンテスト優勝者",
+        "subtitle": "下のチャンピオンプランと同等です"
       },
       "ROLE_PATREON_USER": {
-        "title": "Patreon User",
-        "subtitle": "Notice: Your level will revert to a non-subscriber soon"
+        "title": "Patreonユーザー",
+        "subtitle": "お知らせ：まもなく未登録のレベルに戻ります"
       },
       "ROLE_SUPPORTER2": {
-        "title": "Patreon Supporter",
-        "subtitle": "If you subscribe below, please remember to cancel your Patreon donations"
+        "title": "Patreonサポーター",
+        "subtitle": "下で登録する場合は、Patreonでの支援の解約をお忘れなく"
       }
     },
     "upsell": {
-      "rankingByType": "Subscribers have access to ranking features that are too expensive to give to everyone including party power, ranking by type and primal boosts!",
-      "premium": "Premium ranking features"
+      "rankingByType": "登録者は、全員に提供するにはコストがかかりすぎるランキング機能を利用できます。パーティパワー、タイプ別ランキング、ゲンシカイキのブーストなどです！",
+      "premium": "プレミアムランキング機能"
     },
     "transaction": {
-      "start": "Processing subscription",
-      "verify": "Upgrading your account",
-      "confirm": "Account successfully upgraded",
-      "complete": "Thank you for your support",
-      "restore": "Restoring your subscriptions. This may take some time"
+      "start": "サブスクリプションを処理中",
+      "verify": "アカウントをアップグレード中",
+      "confirm": "アカウントをアップグレードしました",
+      "complete": "ご支援ありがとうございます",
+      "restore": "サブスクリプションを復元しています。時間がかかる場合があります"
     },
     "error": {
-      "playLogin": "Could not complete transaction. Please log in to Google Play and try again",
-      "unknown": "Could not complete transaction! Please contact admin@pokebattler.com",
-      "cancelled": "Subscription cancelled",
-      "verification": "Could not verify transaction! Please contact admin@pokebattler.com",
-      "store": "Error connecting to store",
-      "restore": "Could not restore transactions! Please contact admin@pokebattler.com",
-      "transactionRestore": "Can not apply transaction. Please log in on original account or contact admin@pokebattler.com"
-    }
+      "playLogin": "取引を完了できませんでした。Google Playにログインして、もう一度お試しください",
+      "unknown": "取引を完了できませんでした！admin@pokebattler.comにお問い合わせください",
+      "cancelled": "サブスクリプションをキャンセルしました",
+      "verification": "取引を確認できませんでした！admin@pokebattler.comにお問い合わせください",
+      "store": "ストアへの接続エラー",
+      "restore": "取引を復元できませんでした！admin@pokebattler.comにお問い合わせください",
+      "transactionRestore": "取引を適用できません。元のアカウントでログインするか、admin@pokebattler.comにお問い合わせください",
+      "differentAccount": "この購入は別のPokebattlerアカウントのものなので、復元されませんでした。"
+    },
+    "pending": "お支払いは保留中です。完了すると購入内容が自動的に適用されます。"
   },
   "roles": {
-    "title": "Account Information",
-    "heading": "Current Benefits",
-    "description": "Contribute to Pokebattler for premium benefits including a larger Pokebox and an ad free experience. Pokebattler is only possible by the generous support of people just like you, contributing to the increasing server costs of hosting this site.",
-    "maxPokemon": "Max Pokemon",
-    "maxBattleParties": "Max Battle Parties",
-    "maxNumParty": "Max Party Power Size",
-    "globalRaidHeadStartMs": "Global Raid Head Start",
-    "quality": "Simulation Quality",
-    "thanks": "Thank you for supporting Pokebattler! Your contributions are greatly appreciated.",
-    "support": "Support Pokebattler",
-    "matrixMaxPokemon": "Matrix - Max Pokemon",
-    "matrixMaxType": "Matrix - Max Types",
-    "matrixMetaTypes": "Matrix - Meta Types",
-    "hideAds": "Ad Free Experience",
-    "enabled": "Enabled",
-    "disabled": "Disabled",
-    "rankingByType": "Ranking Filter By Types",
+    "title": "アカウント情報",
+    "heading": "現在の特典",
+    "description": "Pokebattlerを支援すると、Pokeboxの容量拡大や広告なしなどのプレミアム特典を受けられます。Pokebattlerは、当サイトの運営で増え続けるサーバー費用を負担してくださる、あなたのような方々の寛大な支援があってこそ成り立っています。",
+    "maxPokemon": "ポケモン上限",
+    "maxBattleParties": "バトルパーティ上限",
+    "maxNumParty": "パーティパワーの最大人数",
+    "globalRaidHeadStartMs": "グローバルレイドの先行参加",
+    "quality": "シミュレーション品質",
+    "thanks": "Pokebattlerをご支援いただきありがとうございます！皆様のご協力に心より感謝します。",
+    "support": "Pokebattlerを支援",
+    "matrixMaxPokemon": "マトリックス - ポケモン上限",
+    "matrixMaxType": "マトリックス - タイプ上限",
+    "matrixMetaTypes": "マトリックス - 環境タイプ",
+    "hideAds": "広告なし",
+    "enabled": "有効",
+    "disabled": "無効",
+    "rankingByType": "ランキングのタイプ絞り込み",
     "role": {
-      "ROLE_USER": "Pokebattler User",
-      "ROLE_ADMIN": "Pokebattler Admin",
-      "ROLE_FAN": "Pokebattler Fan",
-      "ROLE_SUPPORTER": "Pokebattler Supporter (Legacy)",
-      "ROLE_PATREON": "Pokebattler Patreon",
-      "ROLE_FANATIC": "Pokebattler Fanatic",
-      "ROLE_CONTEST": "Pokebattler Contest Winner",
-      "ROLE_PATREON_USER": "Pokebattler Patreon User",
-      "ROLE_SUPPORTER2": "Pokebattler Supporter",
-      "ROLE_BASIC": "Basic",
-      "ROLE_STANDARD": "Standard",
-      "ROLE_BATTLER": "Battler",
-      "ROLE_CHAMPION": "Champion"
+      "ROLE_USER": "Pokebattlerユーザー",
+      "ROLE_ADMIN": "Pokebattler管理者",
+      "ROLE_FAN": "Pokebattlerファン",
+      "ROLE_SUPPORTER": "Pokebattlerサポーター（旧）",
+      "ROLE_PATREON": "Pokebattlerパトロン",
+      "ROLE_FANATIC": "Pokebattlerファナティック",
+      "ROLE_CONTEST": "Pokebattlerコンテスト優勝者",
+      "ROLE_PATREON_USER": "Pokebattler Patreonユーザー",
+      "ROLE_SUPPORTER2": "Pokebattlerサポーター",
+      "ROLE_BASIC": "ベーシック",
+      "ROLE_STANDARD": "スタンダード",
+      "ROLE_BATTLER": "バトラー",
+      "ROLE_CHAMPION": "チャンピオン"
     }
   },
   "userSubscription": {
     "createdAt": {
-      "label": "Created At",
+      "label": "作成日",
       "value": "{{createdAt,shortdate}}"
     },
     "endedAt": {
-      "label": "Ended At",
+      "label": "終了日",
       "value": "{{endedAt,shortdate}}"
     },
     "currentPeriodStart": {
-      "label": "Current Period Start",
+      "label": "現在の期間の開始",
       "value": "{{currentPeriodStart,shortdate}}"
     },
     "currentPeriodEnd": {
-      "label": "Current Period End",
+      "label": "現在の期間の終了",
       "value": "{{currentPeriodEnd,shortdate}}"
     },
     "trialStart": {
-      "label": "Trial Start",
+      "label": "体験開始",
       "value": "{{trialStart,shortdate}}"
     },
     "trialEnd": {
-      "label": "Trial End",
+      "label": "体験終了",
       "value": "{{trialEnd,shortdate}}"
     },
     "lastUpdate": {
-      "label": "Last Update",
+      "label": "最終更新",
       "value": "{{lastUpdate,shortdate}}"
     },
     "subscriptionPlatform": {
       "label": "",
       "value": "{{subscriptionPlatform}} - {{role}}"
     },
-    "planId": "Plan Id",
-    "cancel": "Cancel Your Subscription",
-    "renew": "Renew Your Subscription",
+    "planId": "プランID",
+    "cancel": "サブスクリプションを解約",
+    "renew": "サブスクリプションを更新",
     "platform": {
       "ios": {
-        "title": "App Store Subscription",
-        "manageSubscription": "Manage this App Store subscription ",
+        "title": "App Storeのサブスクリプション",
+        "manageSubscription": "このApp Storeのサブスクリプションを管理 ",
         "platformLink": "itms-apps://apps.apple.com/account/subscriptions",
         "link": "https://apps.apple.com/account/subscriptions",
         "icon": "https://static.pokebattler.com/images/pokebattler_raid_party.png"
       },
       "android": {
-        "title": "Play Store Subscription",
-        "manageSubscription": "Manage this Play Store subscription",
+        "title": "Playストアのサブスクリプション",
+        "manageSubscription": "このPlayストアのサブスクリプションを管理",
         "platformLink": "https://play.google.com/store/account/subscriptions",
         "link": "https://play.google.com/store/account/subscriptions",
         "icon": "https://static.pokebattler.com/images/pokebattler_raid_party.png"
       },
       "stripe": {
-        "title": "Website Subscription",
-        "manageSubscription": "Manage this Stripe subscription on the website.",
+        "title": "ウェブサイトのサブスクリプション",
+        "manageSubscription": "このStripeのサブスクリプションはウェブサイトで管理してください。",
         "platformLink": "https://www.pokebattler.com/user/subscription",
         "link": "https://www.pokebattler.com/user/subscription",
         "icon": "https://static.pokebattler.com/images/pokebattler_raid_party.png"
       },
       "patreon": {
-        "title": "Patreon Subscription",
-        "manageSubscription": "Manage this Patreon subscription",
+        "title": "Patreonのサブスクリプション",
+        "manageSubscription": "このPatreonのサブスクリプションを管理",
         "platformLink": "https://www.patreon.com/pokebattler",
         "link": "https://www.patreon.com/pokebattler",
         "icon": "https://static.pokebattler.com/images/pokebattler_square.png"
@@ -365,30 +369,30 @@
     },
     "statuses": {
       "trialing": {
-        "title": "Free Trial Period",
-        "description": "Your Pokebattler subscription comes with a trial period to allow you the option to cancel with no charge if you are not happy with the service.",
-        "cancelled": "Your Pokebattler subscription was cancelled. Why not try us again?"
+        "title": "無料体験期間",
+        "description": "Pokebattlerのサブスクリプションには体験期間があり、サービスに満足できない場合は無料で解約できます。",
+        "cancelled": "Pokebattlerのサブスクリプションは解約されました。もう一度試してみませんか？"
       },
       "active": {
-        "title": "Active Membership",
-        "description": "Your Pokebattler membership is started.  Your membership is set to renew at {{currentPeriodEnd}}",
-        "cancelled": "Your Pokebattler membership will cancel as of {{currentPeriodEnd}}. Please continue to enjoy your subscription until then!"
+        "title": "有効なメンバーシップ",
+        "description": "Pokebattlerのメンバーシップが開始しました。{{currentPeriodEnd}}に更新される予定です",
+        "cancelled": "Pokebattlerのメンバーシップは{{currentPeriodEnd}}をもって解約されます。それまで引き続きサブスクリプションをお楽しみください！"
       },
       "incomplete": {
-        "title": "Incomplete Membership",
-        "description": "Your Pokebattler membership requires action by you to complete.  You need to confirm your subscription with your payment provider."
+        "title": "未完了のメンバーシップ",
+        "description": "Pokebattlerのメンバーシップを完了するには、お客様の操作が必要です。決済事業者でサブスクリプションを確認してください。"
       },
       "incomplete_expired": {
-        "title": "Incomplete Membership",
-        "description": "Your Pokebattler membership required action by you to complete but that time has passed. You will need to subscribe again."
+        "title": "未完了のメンバーシップ",
+        "description": "Pokebattlerのメンバーシップの完了にはお客様の操作が必要でしたが、期限が過ぎました。もう一度登録する必要があります。"
       },
       "past_due": {
-        "title": "Past Due Membership",
-        "description": "Your Pokebattler membership did not go through.  You will need to update your payment information and subscribe again"
+        "title": "支払い遅延のメンバーシップ",
+        "description": "Pokebattlerのメンバーシップの支払いが完了しませんでした。お支払い情報を更新して、もう一度登録してください"
       },
       "canceled": {
-        "title": "Canceled Membership",
-        "description": "Your Pokebattler membership was canceled.  Your last membership date was {{currentPeriodEnd}}.",
+        "title": "解約済みのメンバーシップ",
+        "description": "Pokebattlerのメンバーシップは解約されました。最後の有効日は{{currentPeriodEnd}}でした。",
         "cancelled": "$t(userSubscription.statuses.canceled.description)"
       },
       "cancelled": {
@@ -399,97 +403,177 @@
     }
   },
   "sponsor": {
-    "title": "Support {{app}}",
+    "title": "{{app}}を支援",
     "meta": {
-      "description": "Assign a percentage of your Pokebattler membership to {{app}}"
+      "description": "Pokebattlerのメンバーシップの一定割合を{{app}}に割り当てます"
     },
-    "description": "Pokebattler now offers a way to sponsor selected Pokebattler partners who provide valuable services for the community. Pokebattler hopes you consider supporting these creators to help keep the community alive and thriving",
-    "cancel": "Cancel Sponsorship",
+    "description": "Pokebattlerでは、コミュニティに価値あるサービスを提供している、選ばれたPokebattlerパートナーをスポンサーできるようになりました。コミュニティの活気と発展を支えるために、こうしたクリエイターの支援をぜひご検討ください",
+    "cancel": "スポンサーを解除",
     "how": {
-      "title": "How it works",
-      "description": "If you choose to sponsor a creator, they will receive a percentage of your subscription before any taxes, fees or discounts.  The higher your subscription level, the higher the percentage.  At the beginning of each month, Pokebattler cuts a check to each creator based on the active subscriptions for the month.  The creators are provided a list of sponsors along with a portion of their public profile information and subscription level.",
-      "description2": "This sponsorship does not cost anything extra and  does not change the terms of your Pokebattler subscription in any way."
+      "title": "仕組み",
+      "description": "クリエイターのスポンサーになると、税金、手数料、割引を差し引く前のサブスクリプション料金の一定割合がクリエイターに支払われます。サブスクリプションのレベルが高いほど、割合も高くなります。Pokebattlerは毎月初めに、その月の有効なサブスクリプションに基づいて各クリエイターに小切手を発行します。クリエイターには、スポンサーの一覧と、公開プロフィール情報の一部およびサブスクリプションのレベルが提供されます。",
+      "description2": "このスポンサー支援に追加料金はかからず、Pokebattlerのサブスクリプションの条件が変わることも一切ありません。"
     },
     "legal": {
-      "title": "Legal",
-      "description": "Sponsoring a 3rd party authorizes Pokebattler to share public profile data with that third party including user id, trainer name and discord name as well as non-public data regarding subscription dates and levels. Email address and account ids are not shared with sponsored creators. Sponsorship applies to Stripe, Apple and Google subscriptions only, Patreon subscriptions are not included."
+      "title": "法的事項",
+      "description": "第三者をスポンサーすると、PokebattlerがユーザーID、トレーナー名、Discord名などの公開プロフィールデータ、ならびにサブスクリプションの日付とレベルに関する非公開データをその第三者と共有することを承認したことになります。メールアドレスとアカウントIDは、スポンサー先のクリエイターと共有されません。スポンサー支援はStripe、Apple、Googleのサブスクリプションにのみ適用され、Patreonのサブスクリプションは含まれません。"
     },
     "button": {
-      "title": "Sponsor {{name}}"
+      "title": "{{name}}をスポンサー"
     },
-    "currentSponsored": "Currently Sponsoring {{name}} ({{app}})",
-    "notSubscribed": "You are not currently subscribed to Pokebattler. You will need to subscribe in order to support {{app}}",
+    "currentSponsored": "現在{{name}}（{{app}}）をスポンサー中",
+    "notSubscribed": "現在Pokebattlerに登録していません。{{app}}を支援するには登録が必要です",
     "sponsored": {
       "pokenav": {
-        "description": "PokeNav is a Pokemon Go Discord Bot for raiding, trading and more. It provides Pokebattler counters and raid parties to Discord servers",
-        "quote": "Sponsoring PokeNav helps support its development and cover it's ongoing costs",
-        "thanks": "Thank you for sponsoring PokeNav! Your contribution helps cover its ongoing costs and development.",
+        "description": "PokeNavは、レイドや交換などに使えるポケモンGOのDiscordボットです。DiscordサーバーにPokebattlerの対策とレイドパーティを提供します",
+        "quote": "PokeNavをスポンサーすると、開発を支え、継続的な費用をまかなう助けになります",
+        "thanks": "PokeNavのスポンサーになっていただきありがとうございます！ご支援は継続的な費用と開発に役立てられます。",
         "name": "IVpips",
         "app": "Pokenav",
         "iconUrl": "https://pokenavbot.com/assets/images/logo.png"
       },
       "clembotdark": {
-        "description": "Clembot Dark is a Pokemon Go Discord Bot for raiding",
-        "quote": "Pokebattler is an amazing resource to all your answers related to raiding (customizable per user). Pokebattler integration with Clembot is aimed to bring all that information on discord servers as well, so excited!",
-        "thanks": "Thank you so much for supporting Clembot.",
+        "description": "Clembot Darkは、レイド用のポケモンGOのDiscordボットです",
+        "quote": "Pokebattlerは、レイドに関するあらゆる疑問に答えてくれる素晴らしいリソースです（ユーザーごとにカスタマイズ可能）。PokebattlerとClembotの連携は、その情報をDiscordサーバーにも届けることを目指しています。とても楽しみです！",
+        "thanks": "Clembotを支援していただき、本当にありがとうございます。",
         "name": "B!",
         "app": "Clembot Dark",
         "iconUrl": "https://cdn.discordapp.com/app-icons/363917328880107522/2f4e04668ff5ef15d309faaec40f9418.png?size=256"
       },
       "pvpoke": {
-        "description": "Pvpoke is open-source tool for simulating, ranking, and building teams for Pokemon GO PvP (player versus player) battles",
-        "quote": "I'm very excited to partner with Pokebattler to help bring the best of battle simulation! With a Pokebattler subscription, you'll be able to store hundreds of your PvP Pokemon to analyze on Pokebattler and PvPoke.com.",
-        "thanks": "Thanks so much for subscribing and for your support for PvPoke! I'll see you in the arena!",
+        "description": "PvPokeは、ポケモンGOのPvP（プレイヤー対プレイヤー）バトルのシミュレーション、ランキング、チーム作りができるオープンソースのツールです",
+        "quote": "Pokebattlerと提携して、最高のバトルシミュレーションをお届けするお手伝いができることをとても楽しみにしています！Pokebattlerに登録すると、何百匹ものPvP用ポケモンを保存して、PokebattlerとPvPoke.comで分析できます。",
+        "thanks": "ご登録とPvPokeへのご支援、本当にありがとうございます！アリーナで会いましょう！",
         "name": "Matt",
         "app": "PvPoke.com",
         "iconUrl": "https://pvpoke.com/img/app_192.png"
       },
       "nexus": {
-        "description": "Nexus is a discord bot for coordinating raids, trades and getting useful information for Pokémon Go",
-        "quote": "By sponsoring Nexus you are helping to cover costs as the application grows",
-        "thanks": "Thank you for sponsoring Nexus! You make it possible to keep the bot up and running",
+        "description": "Nexusは、レイドや交換の調整、ポケモンGOの便利な情報の取得ができるDiscordボットです",
+        "quote": "Nexusをスポンサーすると、アプリの成長に伴う費用をまかなう助けになります",
+        "thanks": "Nexusのスポンサーになっていただきありがとうございます！あなたのおかげでボットを稼働し続けられます",
         "name": "10Criz",
         "app": "Nexus",
         "iconUrl": "https://static.pokebattler.com/images/nexus_logo.png"
       },
       "minpoke": {
-        "description": "Minpoke is a Pokémon Go website that provides is a discord bot for coordinating raids, trades and getting useful information for Pokémon Go",
-        "quote": "By sponsoring Minpoke you are helping to cover costs as the application grows",
-        "thanks": "Thank you for sponsoring Minpoke! You make it possible to keep the website up and running",
+        "description": "Minpokeは、レイドや交換の調整、ポケモンGOの便利な情報の取得ができるDiscordボットを提供するポケモンGOのウェブサイトです",
+        "quote": "Minpokeをスポンサーすると、アプリの成長に伴う費用をまかなう助けになります",
+        "thanks": "Minpokeのスポンサーになっていただきありがとうございます！あなたのおかげでウェブサイトを運営し続けられます",
         "name": "Minpoke",
         "app": "Minpoke",
         "iconUrl": "https://static.pokebattler.com/images/minpokelogo.png"
       },
       "leekduck": {
-        "iconUrl": "https://leekduck.com/assets/img/favicon/apple-touch-icon.png"
+        "iconUrl": "https://leekduck.com/assets/img/favicon/apple-touch-icon.png",
+        "description": "LeekDuck.comは、ポケモンGOのイベント日程、レイドボス一覧、リサーチタスク、タマゴの中身を調べるならまず訪れたいサイトです",
+        "quote": "Pokebattlerと協力できてうれしいです！あなたのサブスクリプションは、LeekDuckのイベントガイドとツールをすべてのトレーナーに無料で提供し続ける助けになります。",
+        "thanks": "LeekDuckのスポンサーになっていただきありがとうございます！ご支援のおかげでイベントガイドを続けられます。",
+        "name": "LeekDuck",
+        "app": "LeekDuck.com"
       }
     }
   },
   "countryCodes": {
-    "AR": "Argentina",
-    "AU": "Australia",
-    "AT": "Austria",
-    "BE": "Belgium",
-    "BG": "Bulgaria",
-    "CA": "Canada",
-    "DK": "Denmark",
-    "FI": "Finland",
-    "FR": "France",
-    "DE": "Germany",
-    "HK": "Hong Kong",
-    "HU": "Hungary",
-    "IE": "Ireland",
-    "IT": "Italy",
-    "JP": "Japan",
-    "LU": "Luxembourg",
-    "NL": "Netherlands",
-    "NZ": "New Zealand",
-    "NO": "Norway",
-    "PT": "Portugal",
-    "ES": "Spain",
-    "SE": "Sweden",
-    "CH": "Switzerland",
-    "GB": "United Kingdom",
-    "US": "United States"
+    "AR": "アルゼンチン",
+    "AU": "オーストラリア",
+    "AT": "オーストリア",
+    "BE": "ベルギー",
+    "BG": "ブルガリア",
+    "CA": "カナダ",
+    "DK": "デンマーク",
+    "FI": "フィンランド",
+    "FR": "フランス",
+    "DE": "ドイツ",
+    "HK": "香港",
+    "HU": "ハンガリー",
+    "IE": "アイルランド",
+    "IT": "イタリア",
+    "JP": "日本",
+    "LU": "ルクセンブルク",
+    "NL": "オランダ",
+    "NZ": "ニュージーランド",
+    "NO": "ノルウェー",
+    "PT": "ポルトガル",
+    "ES": "スペイン",
+    "SE": "スウェーデン",
+    "CH": "スイス",
+    "GB": "イギリス",
+    "US": "アメリカ合衆国"
+  },
+  "ads": {
+    "watchToEarn": "広告を見て{{coins}}コインを獲得",
+    "rewardPending": "コインを付与しています…",
+    "rewardGranted": "{{coins}}コインを獲得しました！",
+    "notReady": "まだ広告の準備ができていません。少し待ってからもう一度お試しください。",
+    "failed": "広告を表示できませんでした。後でもう一度お試しください。",
+    "primer": {
+      "title": "Pokebattlerに広告が表示されるようになりました",
+      "body1": "コミュニティの拡大に伴い、Pokebattlerのサーバー費用が大幅に増えました。費用をまかない、Pokebattlerの運営を続けるために広告を追加しました。",
+      "body2": "次の画面で、iOSがトラッキングを許可するかどうかを確認します。許可すると、より関連性の高い広告を表示できるようになり、収益が増えて、Pokebattlerを誰でも無料で使い続けられる助けになります。この設定は「設定」>「プライバシーとセキュリティ」>「トラッキング」でいつでも変更できます。",
+      "continue": "続ける"
+    }
+  },
+  "coinHistory": {
+    "title": "コイン履歴",
+    "recent": "最近の取引",
+    "empty": "まだ取引はありません。",
+    "loading": "読み込み中…",
+    "types": {
+      "earnedAds": "広告を視聴",
+      "payment": "コインを購入",
+      "refund": "返金",
+      "incomingVote": "投票を獲得",
+      "outgoingVote": "投票した",
+      "joinEarly": "レイドに早期参加",
+      "hostBoost": "レイドをブースト"
+    }
+  },
+  "store": {
+    "coins": {
+      "title": "コインを購入",
+      "description": "コインでレイドのホストブーストなどを利用できます。高評価をもらうか広告を見ると無料で獲得できます。パックを購入してアプリを応援しよう。大きいパックほどお得です！",
+      "bonus": "+{{percent}}%ボーナス",
+      "save": "{{percent}}%お得",
+      "unavailable": "現在コインパックは利用できません。後でもう一度お試しください。",
+      "purchaseComplete": "{{coins}}コインを追加しました！",
+      "disclosure": "コインは、Pokebattlerレイドパーティ内でのみ使える消費型の仮想通貨です。金銭的価値はなく、返金できず、現金に交換することもできません。"
+    }
+  },
+  "account": {
+    "title": "あなたのアカウント",
+    "email": "メールアドレス",
+    "noEmail": "メールアドレスの登録なし",
+    "linkedAccounts": "連携中のアカウント",
+    "linked": "連携済み",
+    "notLinked": "未連携",
+    "noneLinked": "このアカウントにはまだログイン方法が連携されていません。端末を変えてもPokeboxを失わないように、以下から連携してください。",
+    "providers": {
+      "google": "Google",
+      "apple": "Apple",
+      "facebook": "Facebook",
+      "discord": "Discord",
+      "patreon": "Patreon",
+      "device": "この端末のみ"
+    }
+  },
+  "mcp": {
+    "title": "Claude MCPアクセス",
+    "subtitle": "自分のClaudeでPokebattlerのシミュレーションを使う",
+    "description": "登録者は、Claude（Claude CodeまたはClaude Desktop）をPokebattlerのバトルシミュレーターに直接接続できます。レイド対策、戦闘シミュレーション、わざ構成、タイプ相性をClaudeに聞いてみましょう。このサイトと同じエンジンで動いています。",
+    "generateButton": "MCPトークンを生成",
+    "tokenLabel": "あなたのMCPトークン",
+    "commandLabel": "Claude Codeのセットアップコマンド",
+    "geminiCommandLabel": "Gemini CLIのセットアップコマンド",
+    "codexConfigLabel": "OpenAI Codexの設定 — ~/.codex/config.tomlに追加",
+    "expires": "このトークンの有効期限",
+    "keepSecret": "パスワードと同じように扱ってください。このトークンを持つ人は誰でもあなたのサブスクリプションを使えます。新しいトークンを生成すると置き換えられます。",
+    "subscribePrompt": "MCPアクセスはスタンダード以上のサブスクリプションに含まれます。",
+    "error": "トークンを生成できませんでした。もう一度お試しいただくか、サポートにお問い合わせください。"
+  },
+  "lostAccess": {
+    "title": "アカウントにアクセスできない、または支払っているのにサブスクリプションが表示されない場合",
+    "description": "以前登録したのにここに何も表示されない場合や、登録時のメールアドレスやアカウントにログインできなくなった場合でも、お探しできます。銀行に異議を申し立てる前に、メールでご連絡ください。領収書の情報（領収書番号、請求書番号、カードの下4桁など）をお知らせいただければ、サブスクリプションを見つけて、現在のアカウントへの移行、解約、または返金をいたします。通常24時間以内に返信します。",
+    "emailSubject": "Pokebattlerのアカウントまたはサブスクリプションを探してください"
   }
 }
