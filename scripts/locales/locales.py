@@ -130,7 +130,7 @@ def verify(out):
             text = done.get(i)
             total += 1
             same += text == english
-            if not isinstance(text, str) or not text.strip() or tokens(text) != tokens(english):
+            if not isinstance(text, str) or (english.strip() and not text.strip()) or tokens(text) != tokens(english):
                 bad += 1
                 if bad <= 30:
                     print(part, i, 'not translated' if text is None else 'placeholders, tags or links differ', where)
@@ -163,6 +163,9 @@ def put(root, lang, parts):
             tree = changed.setdefault(name, read(os.path.join(root, lang, name)) or {})
             path, node = json.loads(key), tree
             for here, after in zip(path, path[1:]):
+                # an old text or list where English now has a group: replaced
+                if isinstance(node, dict) and not isinstance(node.get(here, {}), list if isinstance(after, int) else dict):
+                    del node[here]
                 if isinstance(node, list):
                     while len(node) <= here:
                         node.append([] if isinstance(after, int) else {})

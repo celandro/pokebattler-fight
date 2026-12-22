@@ -6,158 +6,234 @@
     "whoCanJoin": "Кто может присоединиться",
     "title": "Создать рейдовый отряд",
     "priority": {
-      "header": "Warning, Low Priority",
-      "headerExtreme": "Extremely Low Priority",
-      "line1": "There are {{numHigherKarmaParties}} hosts with higher priority than you.",
-      "line2": "Warning! Boosting priority is a beta feature. No refunds will be granted unless accompanied by a detailed bug report to admin@pokebattler.com. Use at your own risk! Priority is based on your karma and can only be boosted by coins.",
-      "insufficientCoins": "You need {{moreCoins}} more coins to boost your priority. Joining other raids to gain more Karma or hosting on non-raid hours is highly recommended!",
-      "sortBoostTitle": "Spend coins to boost priority",
-      "sortBoostSubTitle": "Higher priority will place you higher in the list of available raids, filling your raid faster.",
-      "placeholder": "No Boost",
-      "option1": "Top Priority",
-      "option2": "Second Priority",
-      "option3": "Third Priority"
+      "header": "Внимание, низкий приоритет",
+      "headerExtreme": "Крайне низкий приоритет",
+      "line1": "Организаторов с приоритетом выше вашего: {{numHigherKarmaParties}}.",
+      "line2": "Внимание! Повышение приоритета — бета-функция. Возврат средств производится только при подробном отчёте об ошибке на admin@pokebattler.com. Используйте на свой страх и риск! Приоритет зависит от вашей кармы, и повысить его можно только за монеты.",
+      "insufficientCoins": "Чтобы повысить приоритет, нужно ещё монет: {{moreCoins}}. Настоятельно советуем участвовать в чужих рейдах, чтобы набрать карму, или проводить рейды вне рейд-часов!",
+      "sortBoostTitle": "Потратить монеты на приоритет",
+      "sortBoostSubTitle": "С более высоким приоритетом вы окажетесь выше в списке доступных рейдов и быстрее соберёте участников.",
+      "placeholder": "Без повышения",
+      "option1": "Высший приоритет",
+      "option2": "Второй приоритет",
+      "option3": "Третий приоритет"
     },
     "suggestedParty": {
-      "header": "Available Global Raid",
-      "line1": "Consider joining instead of hosting"
+      "header": "Доступный глобальный рейд",
+      "line1": "Лучше присоединиться, чем создавать свой"
     },
-    "hostParty": "Host Party",
+    "hostParty": "Создать отряд",
     "verified": {
       "estimator": {
-        "upTo": "≤{{count}}"
+        "upTo": "≤{{count}}",
+        "any": "Любая",
+        "relaxed": "Мягкая",
+        "strong": "Сильная",
+        "elite": "Элитная",
+        "solo": "Соло",
+        "duo": "Дуэт",
+        "trio": "Трио"
+      },
+      "selectLabel": "Проверенный рейд",
+      "helpBody": "В проверенные рейды пускают только тренеров, чей аккаунт и боевой отряд подтверждены настоящим скриншотом Pokémon GO, так что все берут покемонов, которые у них действительно есть. Создание стоит несколько монет; для проверенных тренеров вход бесплатный.",
+      "enableLabel": "Только проверенные тренеры",
+      "requireMegaLabel": "Мега или Праформа в каждом отряде",
+      "hostCost": "Создание этого проверенного рейда стоит монет: {{coins}}.",
+      "insufficientCoins": "Чтобы провести проверенный рейд, нужно ещё монет: {{moreCoins}}.",
+      "hostNotVerified": "Организатор тоже должен быть проверен. Подтвердите свой Pokebox скриншотом, чтобы открыть проверенные рейды.",
+      "verifyNowCta": "Проверить мой Pokebox",
+      "estimatorLabel": "Требуемая сила отряда",
+      "estimatorHelp": "Чем строже порог, тем сильнее должны быть отряды — ваш должен ему соответствовать."
+    },
+    "noRaidsForTier": "Для этого уровня нет доступных рейдов",
+    "notInScheduleWarning": "Этого покемона нет в текущем расписании рейдов. Сервер может ограничить такой рейд настройкой «Только друзья».",
+    "karmaWarning": {
+      "title": "Внимание, низкий приоритет",
+      "description": "Есть организаторы с более высоким приоритетом. Лучше присоединитесь к одному из их рейдов."
+    },
+    "superMega": {
+      "helpTitle": "Как победить в рейдах Super Mega",
+      "helpBody": "Боссы Super Mega в середине боя приходят в ярость и поднимают щиты. Пока щиты подняты, босс неуязвим, и урон ему может нанести ТОЛЬКО мощная атака настоящей мегаэволюции (например, Мега Райкваза — Праформы, такие как Прото Граудон и Прото Кайогр, НЕ считаются). Поставьте Мега в последний слот команды, чтобы она автоматически вышла, когда босс разъярится, и разбила щит мощной атакой. Праформы и обычные покемоны всё равно наносят отличный урон, но щиты разбить не могут, поэтому мифическому боссу Super Mega примерно с 12 щитами нужно полное лобби из 12 и более игроков, и все с Мега.",
+      "megaSlotWarning": {
+        "title": "Поставьте Мега в последний слот",
+        "description": "Щиты этого босса может разбить только настоящая мегаэволюция. Поставьте Мега в последний слот команды — Праформы и обычные покемоны щиты не разбивают."
       }
+    },
+    "karmaBoost": {
+      "selectLabel": "Karma Boost",
+      "helpTitle": "Рейды Karma Boost",
+      "helpBody": "Рейды Karma Boost дают всем дополнительную карму за рейд — 2x для Super Karma, 5x для Mega Karma. Организатор платит за создание монетами, и каждый присоединившийся тоже платит монеты, поэтому вы идёте в рейд только с заинтересованными и опытными тренерами. Такие рейды видны в приложении, но никогда не отправляются в Discord и сеть ботов.",
+      "none": "Без Karma Boost",
+      "superTitle": "Super Karma (2x)",
+      "megaTitle": "Mega Karma (5x)",
+      "hostCost": "Создание стоит монет: {{coins}}",
+      "joinCost": "Вход стоит монет: {{coins}} за карму {{multiplier}}x",
+      "confirmJoinTitle": "Рейд Karma Boost",
+      "confirmJoin": "Вход в этот рейд Karma Boost {{multiplier}}x стоит монет: {{coins}}. Вы получите {{multiplier}}x карму за рейд. Продолжить?",
+      "insufficientCoins": "Чтобы провести этот рейд Karma Boost, нужно ещё монет: {{moreCoins}}. Монеты можно получить за просмотр рекламы, завершённые рейды или покупку набора монет.",
+      "insufficientCoinsJoin": "Чтобы присоединиться к этому рейду Karma Boost, нужно ещё монет: {{moreCoins}}.",
+      "getCoins": "Получить монеты"
+    },
+    "maxRoles": {
+      "title": "Роли в лобби",
+      "helpBody": "В лобби Макс-битвы помещается 4 тренера. Оставьте «Любые роли», чтобы пустить всех, или зарезервируйте места для атакующих, щитоносцев и лекарей.",
+      "anyRoles": "Любые роли",
+      "DPS": {
+        "label": "Атакующие",
+        "description": "Возьмите 3 самых сильных атакующих. Наносите урон и быстро копите Макс-энергию."
+      },
+      "TANK": {
+        "label": "Щитоносцы",
+        "description": "Возьмите крепких покемонов. Первыми используйте Динамакс и Макс-защиту, чтобы прикрыть команду."
+      },
+      "HEALER": {
+        "label": "Лекари",
+        "description": "Возьмите покемонов поддержки с большим HP, например Блисси. Используйте Макс-дух, чтобы команда продержалась."
+      },
+      "slotTotal": "Тренеров: {{total}} из {{max}}"
+    },
+    "yourRole": {
+      "title": "Ваша роль",
+      "subtitle": "Выберите роль в этом лобби. Она сохранится по умолчанию для будущих Макс-битв."
+    },
+    "demand": {
+      "shortageTitle": "⚡ Прямо сейчас нужны организаторы!",
+      "shortageBody": "Тренеров ждут этого босса: {{count}} — ваш рейд быстро заполнится, а за организацию в час пик вы получите двойную карму.",
+      "shortageBodyGeneric": "Тренеры ждут этого босса — ваш рейд быстро заполнится, а за организацию в час пик даётся бонусная карма.",
+      "glutBody": "🌊 Сейчас для этого босса много открытых лобби. Присоединиться к почти заполненному рейду может быть быстрее, чем создавать свой."
     }
   },
-  "title": "Raid Parties",
+  "title": "Рейдовые отряды",
   "result": {
     "title": "#{{id}} {{defender}}"
   },
   "helpModal": {
     "raidNetwork": {
       "title": "Pokebattler Raid Network",
-      "subtitle": "Join Remote Raids",
-      "description": "Pokebattler Raid Network is a way to join raids with your friends in the Pokebattler app, third party apps or on Discord. ",
-      "description2": "Joining Discord raids in the Pokebattler Raid Network is quick and easy! Simply join the raid and it will temporarily join you to the discord server, add you into the raid, and send you to the discord channel for communication with the host. You will automatically be removed from the server after some time by Discord itself.  Your spot in the raid will be saved for a short amount of time until you click to temporarily join the server in Discord ",
-      "description3": "In order to use the network, you will need to enter your trainer name and friend code. This is shared with the discord bots to allow for raid coordination. Discord Raids require linking your Discord account as well.",
-      "description4": "Discord Raids are hosted in either Pokenav or Nexus bots and are controlled by the server owners. These global raids are sent to the network after a delay, allowing users local on the server to join first.  You can join when the countdown timer hits 0 or the ⏩ button appears.",
-      "description5": "Pokebattler subscribers currently have a small head start for joining raids. This may also be used by spending coins. You can join the raid early by clicking the ⏩ button.",
-      "joinDescription": "Raids with chat are supported via discord bot integrations and can be hosted in any Discord that has Nexus or PokeNav configured for the Raid Network.",
-      "joinButton": "Join Pokebattler Raid Party Discord",
-      "beConsiderate": "Please be considerate of the servers you are joining and be on your best behavior! Abusive players, disorderly conduct and players who do not coordinate with the raid will be permanently banned from the raid network."
+      "subtitle": "Присоединяйтесь к удалённым рейдам",
+      "description": "Pokebattler Raid Network позволяет присоединяться к рейдам вместе с друзьями в приложении Pokebattler, сторонних приложениях или в Discord. ",
+      "description2": "Присоединяться к Discord-рейдам в Pokebattler Raid Network быстро и просто! Присоединитесь к рейду — вас временно добавят на Discord-сервер, включат в рейд и отправят в Discord-канал для связи с организатором. Через некоторое время Discord сам автоматически удалит вас с сервера.  Ваше место в рейде сохраняется на короткое время, пока вы не нажмёте, чтобы временно присоединиться к серверу в Discord ",
+      "description3": "Чтобы пользоваться сетью, нужно указать имя тренера и код друга. Они передаются Discord-ботам для координации рейдов. Для Discord-рейдов также нужно привязать аккаунт Discord.",
+      "description4": "Discord-рейды проводятся через боты PokeNav или Nexus и управляются владельцами серверов. Такие глобальные рейды отправляются в сеть с задержкой, чтобы сначала присоединились участники этого сервера.  Вы сможете войти, когда таймер дойдёт до 0 или появится кнопка ⏩.",
+      "description5": "Сейчас подписчики Pokebattler получают небольшую фору при вступлении в рейды. Её также можно получить за монеты. Присоединиться к рейду раньше можно кнопкой ⏩.",
+      "joinDescription": "Рейды с чатом поддерживаются через интеграции Discord-ботов и могут проводиться в любом Discord, где Nexus или PokeNav настроены для Raid Network.",
+      "joinButton": "Вступить в Discord Pokebattler Raid Party",
+      "beConsiderate": "Пожалуйста, уважайте серверы, к которым присоединяетесь, и ведите себя достойно! Оскорбляющие игроки, нарушители порядка и те, кто не согласует действия с рейдом, будут навсегда заблокированы в рейдовой сети."
     },
     "raidPlayer": {
-      "title": "Pokebattler Raid Party App Raids",
-      "subtitle": "Joining a Raid",
-      "description": "There are two types of raids you can join in the Pokebattler Raid Network",
-      "description2": "Pokebattler raids are hosted in this app and supports a guided raid flow. Discord Raids are hosted inside partner Discord communities and supports chat.",
-      "appRaid": "Pokebattler Raids",
-      "appRaid1": "Upon joining a Pokebattler Raid there are simple steps to follow",
-      "appRaid1Step1": "Select if you are local or remote.",
-      "appRaid1Step2": "If remote, the host's trainer code is automatically copied for you. Enter Pokemon Go, add a friend and paste the code",
-      "appRaid1Step3": "Return to the Pokebattler Raid Party app and click Friend Invite Sent",
-      "appRaid2": "You are now ready to raid! When the host starts the raid, you will receive a push notification and a countdown timer will appear",
-      "discordRaid": "Discord Raids",
-      "discordRaid1": "Pokebattler Raid Network supports both PokeNav bot and Nexus bot.",
-      "discordRaid2": "When you join a Discord raid, Pokebattler will automatically send you into the raid channel and add you to the discord raid",
-      "discordRaid3": "Communicate inside Discord with the raid members!",
-      "discordRaid4": "Discord Raids require Discord app to be installed on your phone. Instructions for using the bots can be found at their websites"
+      "title": "Рейды в приложении Pokebattler Raid Party",
+      "subtitle": "Как присоединиться к рейду",
+      "description": "В Pokebattler Raid Network можно присоединиться к рейдам двух типов",
+      "description2": "Рейды Pokebattler проводятся в этом приложении и идут по пошаговому сценарию. Discord-рейды проводятся в партнёрских Discord-сообществах и поддерживают чат.",
+      "appRaid": "Рейды Pokebattler",
+      "appRaid1": "После присоединения к рейду Pokebattler выполните простые шаги",
+      "appRaid1Step1": "Выберите, участвуете вы на месте или удалённо.",
+      "appRaid1Step2": "Если вы участвуете удалённо, код тренера организатора копируется автоматически. Откройте Pokemon Go, добавьте друга и вставьте код",
+      "appRaid1Step3": "Вернитесь в приложение Pokebattler Raid Party и нажмите «Запрос отправлен»",
+      "appRaid2": "Теперь вы готовы к рейду! Когда организатор начнёт рейд, вы получите push-уведомление и появится таймер обратного отсчёта",
+      "discordRaid": "Discord-рейды",
+      "discordRaid1": "Pokebattler Raid Network поддерживает и бота PokeNav, и бота Nexus.",
+      "discordRaid2": "Когда вы присоединяетесь к Discord-рейду, Pokebattler автоматически направляет вас в канал рейда и добавляет в Discord-рейд",
+      "discordRaid3": "Общайтесь с участниками рейда в Discord!",
+      "discordRaid4": "Для Discord-рейдов на телефоне должно быть установлено приложение Discord. Инструкции по использованию ботов есть на их сайтах"
     },
     "raidHost": {
-      "title": "Pokebattler Raid Party App Raids",
-      "subtitle": "Hosting a Raid",
-      "description": "Hosting a raid in the Pokebattler app is simpler than you think! In app raids are designed to be a guided flow to help the raid be successful. Pokebattler will tell all party members what to do and let you know whether your group will win!",
-      "description2": "First Choose your privacy level, raid tier and raid boss and click Play. Your raid will be available to join immediately for in app friends. If you chose global, all app users and discord servers in the raid network will be notified of your raids and will be able to join after a few seconds",
-      "description3": "As players join, your friend code will automatically be shared with them and they will be informed they need to send you friend invites in Pokemon Go. As users send invites, they will be marked as ready and you will receive a push notification to let you know to check your Pokemon Go friend invites. Accept the invites",
-      "description4": "Last step, come back to the Pokebattler Raid Party App and when you are ready, click Go!",
-      "advanced": "Advanced",
-      "advanced1": "Now that you know the basics, there's a lot more features packed into hosting for players who truly want to raid with confidence",
-      "advanced2": "Default settings have been chosen on your behalf, but click the edit button to configure your raid to your liking.",
+      "title": "Рейды в приложении Pokebattler Raid Party",
+      "subtitle": "Как провести рейд",
+      "description": "Провести рейд в приложении Pokebattler проще, чем кажется! Рейды в приложении идут по пошаговому сценарию, чтобы всё получилось. Pokebattler подскажет всем участникам отряда, что делать, и сообщит, победит ли ваша группа!",
+      "description2": "Сначала выберите уровень приватности, уровень рейда и рейд-босса и нажмите «Играть». Ваш рейд сразу станет доступен друзьям в приложении. Если вы выбрали «Глобальный», все пользователи приложения и Discord-серверы рейдовой сети получат уведомления о вашем рейде и смогут присоединиться через несколько секунд",
+      "description3": "Когда игроки присоединяются, им автоматически передаётся ваш код друга и сообщается, что нужно отправить вам запрос в друзья в Pokemon Go. Отправившие запрос отмечаются как готовые, а вы получаете push-уведомление, чтобы проверить запросы в друзья в Pokemon Go. Примите их",
+      "description4": "Последний шаг: вернитесь в приложение Pokebattler Raid Party и, когда будете готовы, нажмите «Старт»!",
+      "advanced": "Дополнительно",
+      "advanced1": "Теперь, когда вы знаете основы: для игроков, которые хотят идти в рейд с полной уверенностью, у организатора есть много других возможностей",
+      "advanced2": "Настройки по умолчанию уже выбраны за вас, но вы можете нажать кнопку редактирования и настроить рейд по своему вкусу.",
       "options": {
         "weatherCondition": {
-          "label": "Weather Condition",
-          "description": "If meteors truly are expected, keep the weather at Extreme. Otherwise choose the appropriate weather!"
+          "label": "Погода",
+          "description": "Если действительно ожидаются метеоры, оставьте погоду «Экстрим». Иначе выберите подходящую погоду!"
         },
         "quickMove": {
-          "label": "Quick Move",
-          "description": "The quick move of the boss. Honestly you probably will get this wrong if you pick it"
+          "label": "Быстрая атака",
+          "description": "Быстрая атака босса. Честно говоря, если выберете её сами, скорее всего не угадаете"
         },
         "cinematicMove": {
-          "label": "Charge Move",
-          "description": "The charge move of the boss. If you somehow know an electric move is coming you can choose this"
+          "label": "Мощная атака",
+          "description": "Мощная атака босса. Если вы откуда-то знаете, что будет электрическая атака, можете выбрать её"
         },
         "privacy": {
-          "label": "Privacy",
-          "description": "When you host a party, you can choose who can join. Global can be joined by anyone. Friends can be joined by your friends. Private can only be joined by raid party id"
+          "label": "Приватность",
+          "description": "Создавая отряд, вы выбираете, кто может присоединиться. К глобальному может присоединиться кто угодно. К дружескому — ваши друзья. К приватному — только по ID рейдового отряда"
         },
         "maxInvites": {
-          "label": "Max Invites",
-          "description": "Number of players who you can invite into the raid"
+          "label": "Макс. приглашений",
+          "description": "Сколько игроков вы можете пригласить в рейд"
         },
         "randomAssistants": {
-          "label": "Extra Players",
-          "description": "Number of extra players that are joining the raid who are not using the app"
+          "label": "Другие игроки",
+          "description": "Количество дополнительных игроков, которые участвуют в рейде, но не пользуются приложением"
         }
       }
     }
   },
   "raidPartyRejoinCard": {
-    "title": "Rejoin Current Raid",
-    "subtitle": "You may only join one raid at a time. Please click to rejoin and finish the raid"
+    "title": "Вернуться в текущий рейд",
+    "subtitle": "Можно участвовать только в одном рейде одновременно. Нажмите, чтобы вернуться и завершить рейд"
   },
   "raidPartyCard": {
-    "title": "{{ownerName}}'s Party",
+    "title": "Отряд игрока {{ownerName}}",
     "id": "#{{id}}",
-    "createdAt": "Created at {{createdAt}}.",
-    "globalTime": "{{globalTime}}"
+    "createdAt": "Создан {{createdAt}}.",
+    "globalTime": "{{globalTime}}",
+    "verifiedRaidNote": "✓ Проверенный рейд — у всех тренеров здесь боевые отряды, проверенные сервером.",
+    "verifiedRaidMegaNote": "✓ Проверенный рейд — нужны проверенные отряды, и в каждом должна быть Мега или Праформа."
   },
   "raidPartySummaryCard": {
     "title": "{{defender}}",
     "subtitle": "{{ownerName}}"
   },
   "raidPartyKicked": {
-    "title": "Removed From Raid",
-    "description": "The host has removed you from the raid.",
-    "reasonHeading": "Common Reasons For Removal",
-    "reason1": "You did not send a friend invite to the host.",
-    "reason2": "Your username and friend code do not exactly match what is in Pokemon Go.",
-    "reason3": "The host does not believe the raid will be successful. Some bosses are extremely difficult and can not be completed with lower level players who often do not use high damage counters.",
-    "pokebox": "Add your pokemon to your Pokebox to show the host you are using the proper counters"
+    "title": "Вас удалили из рейда",
+    "description": "Организатор удалил вас из рейда.",
+    "reasonHeading": "Частые причины удаления",
+    "reason1": "Вы не отправили организатору запрос в друзья.",
+    "reason2": "Ваше имя пользователя и код друга не совпадают в точности с тем, что указано в Pokemon Go.",
+    "reason3": "Организатор считает, что рейд не удастся. Некоторые боссы чрезвычайно сложны, и их не одолеть с игроками низкого уровня, которые часто не берут контр-атакующих с большим уроном.",
+    "pokebox": "Добавьте своих покемонов в Pokebox, чтобы показать организатору, что вы берёте правильных контр-атакующих"
   },
   "raidPartyHost": {
-    "title": "Raid Host",
-    "description": "Send a friend invite to {{name}} in Pokemon Go",
+    "title": "Организатор рейда",
+    "description": "Отправьте запрос в друзья игроку {{name}} в Pokemon Go",
     "hostInfo": "{{name}}",
-    "friendInviteSent": "Friend Invite Sent",
-    "confirmFriend": "Confirm friendship with {{name}}",
+    "friendInviteSent": "Запрос отправлен",
+    "confirmFriend": "Подтвердить дружбу с {{name}}",
     "PRIVATE": {
-      "instructions": "This is a private raid. Share your raid party with your friends using the share icon in the top right."
+      "instructions": "Это приватный рейд. Поделитесь рейдовым отрядом с друзьями с помощью значка «Поделиться» в правом верхнем углу."
     },
     "FRIEND": {
-      "instructions": "Notifications have been sent to your in app friends. Share your raid party with others using the share icon in the top right."
+      "instructions": "Вашим друзьям в приложении отправлены уведомления. Поделитесь рейдовым отрядом с другими с помощью значка «Поделиться» в правом верхнем углу."
     },
     "GLOBAL": {
-      "instructions": "Your global raid is available for anyone to join! Look for friend invites in game. Once you have enough players, start the raid countdown"
+      "instructions": "Ваш глобальный рейд открыт для всех! Ждите запросы в друзья в игре. Когда игроков будет достаточно, запустите отсчёт рейда"
     }
   },
   "raidPartyUserStatus": {
     "NONE": {
-      "hostDescription": "Select whether you are local or remote"
+      "hostDescription": "Выберите, участвуете вы на месте или удалённо"
     },
     "READY": {
-      "hostDescription": "Look around for {{name}}!"
+      "hostDescription": "Поищите {{name}} рядом!"
     },
     "INTERESTED": {
-      "hostDescription": "Select whether you are local or remote"
+      "hostDescription": "Выберите, участвуете вы на месте или удалённо"
     },
     "REMOTE": {
-      "hostDescription": "Send a friend invite to {{name}} in Pokemon Go"
+      "hostDescription": "Отправьте запрос в друзья игроку {{name}} в Pokemon Go"
     },
     "REMOTE_READY": {
-      "hostDescription": "Wait for the raid invite from {{name}} in Pokemon Go"
+      "hostDescription": "Ждите приглашение в рейд от {{name}} в Pokemon Go"
     },
     "DONE": {
-      "hostDescription": "You have left the party"
+      "hostDescription": "Вы покинули отряд"
     }
   },
   "raidPartyPlayer": {
@@ -173,168 +249,246 @@
   },
   "raidPartyActions": {
     "errors": {
-      "createRaidPartyGeneral": "Raid party could not be created for {{raidPartyPokemon}}",
-      "updateRaidPartyGeneral": "Raid party could not be updated for {{raidPartyPokemon}}",
-      "fetchRaidPartyGeneral": "Raid party could not be found for {{raidPartyId}}",
-      "getRaidResultsGeneral": "Raid results from party {{raidPartyId}} could not be retrieved",
-      "removeUserFromRaidPartyGeneral": "You could not leave party #{{raidPartyId}}",
-      "addUserToRaidPartyGeneral": "You could not join party #{{raidPartyId}}",
-      "getUserRaidPartiesGeneral": "Could not fetch raid parties",
-      "addUserToRaidPartyGone": "Raid party #{{raidPartyId}} is complete",
-      "addUserToRaidPartyFull": "Raid party #{{raidPartyId}} is now full",
-      "addUserToRaidPartyGlobal": "Raid party #{{raidPartyId}} is not available to join yet, wait for the countdown timer"
+      "createRaidPartyGeneral": "Не удалось создать рейдовый отряд для {{raidPartyPokemon}}",
+      "updateRaidPartyGeneral": "Не удалось обновить рейдовый отряд для {{raidPartyPokemon}}",
+      "fetchRaidPartyGeneral": "Рейдовый отряд {{raidPartyId}} не найден",
+      "getRaidResultsGeneral": "Не удалось получить результаты рейда отряда {{raidPartyId}}",
+      "removeUserFromRaidPartyGeneral": "Не удалось покинуть отряд №{{raidPartyId}}",
+      "addUserToRaidPartyGeneral": "Не удалось присоединиться к отряду №{{raidPartyId}}",
+      "getUserRaidPartiesGeneral": "Не удалось получить рейдовые отряды",
+      "addUserToRaidPartyGone": "Рейдовый отряд №{{raidPartyId}} уже завершён",
+      "addUserToRaidPartyFull": "Рейдовый отряд №{{raidPartyId}} уже заполнен",
+      "addUserToRaidPartyGlobal": "К рейдовому отряду №{{raidPartyId}} пока нельзя присоединиться, дождитесь окончания отсчёта",
+      "addUserToRaidPartyNotEnoughCoins": "Не хватает монет, чтобы присоединиться к этому рейду Karma Boost. Получите ещё монеты.",
+      "addUserToRaidPartyAccountNotVerified": "Это проверенный рейд — сначала подтвердите аккаунт скриншотом Pokebox (Pokebox → Проверка).",
+      "addUserToRaidPartyPartyNotVerified": "Это проверенный рейд — все покемоны в вашем боевом отряде должны быть проверены. Проверьте их в Pokebox → Проверка.",
+      "addUserToRaidPartyMegaRequired": "Для этого проверенного рейда организатор требует Мега или Праформу в вашем боевом отряде.",
+      "addUserToRaidPartyEstimatorTooHigh": "Ваш боевой отряд не дотягивает до требований этого проверенного рейда по силе. Возьмите более сильных (проверенных) атакующих.",
+      "createRaidPartyNotEnoughCoins": "Не хватает монет, чтобы провести этот рейд Karma Boost. Получите ещё монеты.",
+      "createRaidPartyPrecondition": "Этот рейд нельзя провести с такими настройками. Обновите приложение до последней версии и попробуйте снова.",
+      "addUserToRaidPartyRoleSlotFull": "Мест для этой роли в рейде нет — выберите другую роль или «Любая».",
+      "createRaidPartyCompositionConflict": "Такое распределение ролей не подходит для этого рейда. Измените число атакующих/щитоносцев/лекарей и попробуйте снова.",
+      "updateRaidPartyCompositionConflict": "Нельзя убрать места для ролей, уже занятые тренерами. Добавьте места или подождите, пока они уйдут."
     }
   },
   "share": {
     "title": "{{name}} #{{id}}",
-    "message": "Join the $t(raids:tierList.{{tier}}.title) $t(constants:pokemon.{{defender}}) Raid Party #{{id}}.",
-    "friendMessage": "Join the $t(raids:tierList.{{tier}}.title) $t(constants:pokemon.{{defender}}) Raid Party #{{id}}.",
-    "error": "Error sharing raid party"
+    "message": "Присоединяйтесь к рейдовому отряду №{{id}}: $t(raids:tierList.{{tier}}.title) $t(constants:pokemon.{{defender}}).",
+    "friendMessage": "Присоединяйтесь к рейдовому отряду №{{id}}: $t(raids:tierList.{{tier}}.title) $t(constants:pokemon.{{defender}}).",
+    "error": "Не удалось поделиться рейдовым отрядом"
   },
   "noRaidParty": {
-    "title": "No Raid Parties Found",
-    "description": "Pokebattler Raid Parties are a quick and easy way to know whether you will beat a raid boss with your friends. You can host a raid party by selecting the blue plus button or from the raid counters by clicking on a raid and then clicking Join Raid Party",
-    "link": "Current Raids",
+    "title": "Рейдовые отряды не найдены",
+    "description": "Рейдовые отряды Pokebattler — быстрый и простой способ узнать, победите ли вы рейд-босса вместе с друзьями. Создать рейдовый отряд можно синей кнопкой «плюс» или со страницы контр-атакующих: нажмите на рейд, а затем «Присоединиться к отряду»",
+    "link": "Текущие рейды",
     "linkTo": "RaidBosses"
   },
   "noFriendRaidParty": {
-    "title": "No Friend Raid Parties Found",
-    "description": "Add your friends to Pokebattler Raid Party to know when your friends are raiding and quickly join their parties. Friends can be added on the Friend List or in raid party results.",
-    "link": "Friend List",
+    "title": "Отряды друзей не найдены",
+    "description": "Добавьте друзей в Pokebattler Raid Party, чтобы знать, когда они идут в рейды, и быстро присоединяться к их отрядам. Друзей можно добавить в списке друзей или в результатах рейдового отряда.",
+    "link": "Список друзей",
     "linkTo": "Friends"
   },
   "noGlobalRaidParty": {
-    "title": "All Global Raid Parties Are Full",
-    "description": "No raids are currently available. Host your own for others to join from your discord server or in the app",
-    "link": "Current Raids",
+    "title": "Все глобальные отряды заполнены",
+    "description": "Сейчас нет доступных рейдов. Создайте свой, чтобы к нему присоединились с вашего Discord-сервера или из приложения",
+    "link": "Текущие рейды",
     "linkTo": "RaidBosses"
   },
   "globalRaidList": {
     "title": "Pokebattler Raid Network",
-    "tab": "Global",
-    "subtitle": "Join Remote Raids from around the world! For Discord raids, you will be added to the raid and sent directly to the Discord channel to coordinate."
+    "tab": "Глобальные",
+    "subtitle": "Присоединяйтесь к удалённым рейдам со всего мира! В Discord-рейдах вас добавят в рейд и сразу направят в Discord-канал для координации."
   },
   "friendRaidList": {
-    "title": "Friend Raids",
-    "tab": "Friends",
-    "subtitle": "Add friends in the Pokebattler Raid App and join their raids here. You will get push notifications when your friends are raiding and mutual friends can join global raids before others"
+    "title": "Рейды друзей",
+    "tab": "Друзья",
+    "subtitle": "Добавляйте друзей в приложении Pokebattler Raid App и присоединяйтесь к их рейдам здесь. Вы будете получать push-уведомления, когда друзья идут в рейды, а взаимные друзья могут присоединяться к глобальным рейдам раньше других"
   },
   "selfRaidList": {
-    "title": "Your Raids",
-    "tab": "History",
-    "subtitle": "The raids you have hosted or joined are here. Look through your raids to find friends to add in the Pokebattler Raid Network"
+    "title": "Ваши рейды",
+    "tab": "История",
+    "subtitle": "Здесь рейды, которые вы провели или в которых участвовали. Просмотрите их, чтобы найти друзей для добавления в Pokebattler Raid Network"
   },
-  "refresh": "Refresh",
+  "refresh": "Обновить",
   "highMaxPlayers": {
-    "title": "WARNING",
+    "title": "ВНИМАНИЕ",
     "description": "Inviting more than 5 remote players is quite tricky! Please make sure you know how to do it.",
     "button": "Watch how to invite 10 players!",
     "url": "https://youtube.com/shorts/Bn9kwYhm1M0"
   },
-  "placeholder": "Enter custom boss to simulate",
+  "placeholder": "Введите своего босса для симуляции",
   "discord": {
-    "joinServer": "Join Server",
-    "privateServer": "Private Server",
-    "joinChat": "Join Chat",
-    "oneClickJoin": "Instant Join",
-    "joinToServerInfo": "This raid requires you to join within discord. Please join the server, follow the welcome messages, then join the raid via the icons provided on the bot",
-    "coordinateInChannel": "This raid is coordinated in discord. Please communicate in the channel. Having trouble? Make sure your Discord is logged in with the same Discord account that you linked to this Pokebattler account."
+    "joinServer": "На сервер",
+    "privateServer": "Частный сервер",
+    "joinChat": "В чат",
+    "oneClickJoin": "Войти сразу",
+    "joinToServerInfo": "Для этого рейда нужно присоединиться внутри Discord. Вступите на сервер, следуйте приветственным сообщениям, а затем присоединитесь к рейду с помощью значков у бота",
+    "coordinateInChannel": "Этот рейд координируется в Discord. Общайтесь в канале. Проблемы? Убедитесь, что в Discord вы вошли в тот же аккаунт, который привязали к этому аккаунту Pokebattler."
   },
   "goCommand": "Go",
   "raidStartingIn": "Рейд начнётся через",
-  "startRaidIn": "Start Raid In",
-  "noTimeSpecified": "No time specified",
-  "raidNotStarted": "{{ownerName}} has not started the raid yet",
-  "countdownTitle": "Raid Start Time",
+  "startRaidIn": "Начать рейд через",
+  "noTimeSpecified": "Время не указано",
+  "raidNotStarted": "{{ownerName}} ещё не начинает рейд",
+  "countdownTitle": "Время начала рейда",
   "startingTime": {
-    "15": "15 seconds",
-    "30": "30 seconds",
-    "120": "2 minutes",
-    "300": "5 minutes",
-    "default": "Select Starting Time"
+    "15": "15 секунд",
+    "30": "30 секунд",
+    "120": "2 минуты",
+    "300": "5 минут",
+    "default": "Выберите время старта"
   },
   "countdownDone": "Go",
-  "goCommandInstruction": "Hitting GO will close the raid to additional players and notify all players the raid is starting! Make sure you have accepted all friend invites. Once you hit GO you can't go back!",
-  "raidStarting": "Raid is starting, enter the game!",
+  "goCommandInstruction": "Нажав GO, вы закроете рейд для новых игроков и оповестите всех, что рейд начинается! Убедитесь, что приняли все запросы в друзья. После нажатия GO вернуться назад нельзя!",
+  "raidStarting": "Рейд начинается, заходите в игру!",
   "raidStartingOwner": "Начните рейд в Pokemon Go прямо сейчас!",
-  "raidComplete": "This raid is complete. Thank you for raiding with Pokebattler Raid Party!",
+  "raidComplete": "Рейд завершён. Спасибо за рейд с Pokebattler Raid Party!",
   "raidPartyList": {
-    "unavailable": "Unavailable Raid Parties",
-    "available": "Available Raid Parties",
-    "recent": "Recent Raid Parties"
+    "unavailable": "Недоступные отряды",
+    "available": "Доступные отряды",
+    "recent": "Недавние отряды"
   },
   "clipboard": {
-    "copyAttackers": "Copy Attackers",
-    "friendCodeCopied": "Copied {{ownerName}}'s friend code! Paste it on the game to send a friend invite to the host!",
-    "attackersCopied": "Copied your suggested attackers! Paste them on your in-game battle party search!",
-    "partyTrainersCopied": "Copied the trainer names ready for the raid! Paste the text on your game and invite them to your raid!"
+    "copyAttackers": "Копировать атакующих",
+    "friendCodeCopied": "Код друга {{ownerName}} скопирован! Вставьте его в игре, чтобы отправить организатору запрос в друзья!",
+    "attackersCopied": "Предложенные атакующие скопированы! Вставьте их в поиск при выборе боевого отряда в игре!",
+    "partyTrainersCopied": "Имена тренеров для рейда скопированы! Вставьте текст в игре и пригласите их в свой рейд!"
   },
   "raidVotingPopup": {
     "player": {
-      "title": "Confirmation - Leave Raid",
-      "thankYou": "Thank you for raiding with Pokebattler Raid Party!",
-      "rate": "Please rate {{ownerName}}'s party?",
+      "title": "Подтверждение — покинуть рейд",
+      "thankYou": "Спасибо за рейд с Pokebattler Raid Party!",
+      "rate": "Оцените отряд игрока {{ownerName}}",
       "close": "$t(raidBosses:leaveParty)"
     },
     "host": {
-      "title": "Confirmation - Finish Raid",
-      "thankYou": "Thank you for hosting a raid with Pokebattler Raid Party!",
-      "rate": "Please swipe left or right to rate party members",
+      "title": "Подтверждение — завершить рейд",
+      "thankYou": "Спасибо, что провели рейд с Pokebattler Raid Party!",
+      "rate": "Свайпайте влево или вправо, чтобы оценить участников отряда",
       "close": "$t(raidBosses:finishParty)"
     },
     "abandon": {
-      "title": "Confirmation - Abandon Raid",
-      "thankYou": "Unfortunately no one joined your raid 😔",
+      "title": "Подтверждение — отменить рейд",
+      "thankYou": "К сожалению, к вашему рейду никто не присоединился 😔",
       "rate": "",
-      "close": "Abandon Raid"
+      "close": "Отменить рейд"
     }
   },
   "kickUserPreviewPopup": {
-    "title": "Kick Player",
-    "questionMessage": "Do you want to kick",
-    "rateMessage": "(Optional) rating"
+    "title": "Исключить игрока",
+    "questionMessage": "Вы хотите исключить",
+    "rateMessage": "(Необязательно) оценка"
   },
   "coins": {
     "spendCard": {
-      "title": "Earn coins or subscribe to join raids early.",
-      "button": "Join early ⏩"
+      "title": "Зарабатывайте монеты или оформите подписку, чтобы входить в рейды раньше.",
+      "button": "Войти раньше ⏩"
     },
     "upgradePopup": {
-      "title": "Upgrade for Coins!",
-      "cardSubtitle": "Spend coins to upgrade to a higher subscription level",
+      "title": "Улучшение за монеты!",
+      "cardSubtitle": "Потратьте монеты, чтобы повысить уровень подписки",
       "nonUpgradeRole": {
-        "title": "Thank you for subscribing!",
-        "topText": "Thank you for subscribing to the maximum fast forward setting!",
-        "bottomText": "We deeply appreciate your support"
+        "title": "Спасибо за подписку!",
+        "topText": "Спасибо за подписку с максимальной перемоткой вперёд!",
+        "bottomText": "Мы очень ценим вашу поддержку"
       },
       "disabled": {
-        "message": "You do not have enough coins to upgrade to this level"
+        "message": "Не хватает монет для перехода на этот уровень"
       },
       "allowed": {
-        "message": "After you upgrade you will be able to join raids early, click to join when the ⏩ appears!",
-        "upgrade": "Upgrade",
-        "noteText": "Each raid you join early will cost you. Failed raids will auto refund coins after 24 hours."
+        "message": "После улучшения вы сможете входить в рейды раньше — нажимайте, когда появится ⏩!",
+        "upgrade": "Улучшить",
+        "noteText": "Каждый ранний вход в рейд стоит монет. За неудавшиеся рейды монеты возвращаются автоматически через 24 часа."
       },
-      "subtitle": "Current ways to gain coins:",
-      "rewards1": "• +1 coin rating a 👍 or 👎",
-      "rewards2": "• +5 coins receiving a 👍",
-      "maximumGain": "Maximum gain per raid: 30 for hosts and 6 for guests",
-      "noteText": "You do not lose coins by receiving a 👎 but you do lose Karma. Karma is shown to other users and makes the world a better place"
+      "subtitle": "Как сейчас можно получить монеты:",
+      "rewards1": "• +1 монета за оценку 👍 или 👎",
+      "rewards2": "• +5 монет за полученный 👍",
+      "maximumGain": "Максимум за рейд: 30 для организаторов и 6 для гостей",
+      "noteText": "За полученный 👎 вы не теряете монеты, но теряете карму. Карма видна другим пользователям и делает мир лучше",
+      "surgeNote": "⚡ Повышенная цена: спрос на этого босса высок, поэтому сейчас ранний вход стоит дороже обычных {{base}} монет. За отменённые рейды монеты возвращаются автоматически."
     }
   },
   "hostForm": {
-    "noRaidsForTier": "There are no {{tier}} raids currently available in Pokemon Go."
+    "noRaidsForTier": "Сейчас в Pokemon Go нет рейдов уровня {{tier}}."
   },
   "filterRaidForm": {
-    "title": "Filter Raid Parties",
-    "apply": "Apply"
+    "title": "Фильтр отрядов",
+    "apply": "Применить",
+    "tier": "Уровень рейда",
+    "allTiers": "Все уровни",
+    "openRole": "Свободная роль",
+    "anyRole": "Любая роль"
   },
   "chat": {
     "presets": {
-      "GG": "GG! 🎉"
-    }
+      "GG": "GG! 🎉",
+      "READY": "Готов! ✅",
+      "LETS_GO": "Поехали! 🚀",
+      "WAITING_FOR_INVITE": "Всё ещё жду запрос в друзья ⏳",
+      "INVITE_SENT": "Приглашение отправлено ✉️",
+      "FRIEND_REQUEST_SENT": "Запрос в друзья отправлен 🤝",
+      "ONE_MORE_INVITE_WAVE": "Будет ещё одна волна приглашений 🌊",
+      "JOINING_NOW": "Захожу 🏃",
+      "SORRY_HAVE_TO_LEAVE": "Извините, мне пора 😢",
+      "THANKS": "Спасибо! 🙏"
+    },
+    "costHint": "Готовое сообщение стоит 1 монету — оно переводится на язык каждого тренера.",
+    "notEnoughCoins": "Чтобы писать в чат, нужны монеты. Получайте их за рейды или загляните в Магазин."
   },
   "provisional": {
-    "on": "On"
+    "on": "On",
+    "estimateUpdating": "Оценка, обновляется",
+    "estimateUpdatingDescription": "Контр-атакующие некоторых игроков ещё симулируются. Это оценка по настройкам по умолчанию, она обновится автоматически.",
+    "servedTitle": "Оценка по настройкам по умолчанию, пока считаются ваши",
+    "setting": "{{label}}: {{served}} (запрошено: {{requested}})",
+    "off": "Выкл.",
+    "default": "По умолчанию",
+    "fields": {
+      "autoBattleParty": "Отряд",
+      "weatherCondition": "Погода",
+      "friendLevel": "Дружба",
+      "strategy": "Стратегия",
+      "dodgeStrategy": "Уклонения",
+      "sort": "Сортировка",
+      "includeLegendary": "Легендарные",
+      "includeShadow": "Теневые",
+      "includeMegas": "Меги",
+      "numParty": "Группы",
+      "primalAssistants": "Помощники-Праформы",
+      "adventureEffects": "Приключенческие эффекты"
+    }
+  },
+  "demandChip": {
+    "shortage": "🔥 Высокий спрос",
+    "glut": "🧊 Мест хватает"
+  },
+  "hostingToggle": {
+    "online": "Онлайн",
+    "offline": "Офлайн",
+    "offlineHint": "Пока вы офлайн, уведомления о создании рейдов приостановлены."
+  },
+  "notifications": {
+    "banner": "Включите push-уведомления, чтобы координировать рейды с отрядом в реальном времени.",
+    "enable": "Включить"
+  },
+  "joinMaxRole": {
+    "title": "Выберите роль",
+    "subtitle": "Организатор может резервировать места в лобби под каждую роль. Выберите свою роль — или «Любая», чтобы занять то, что нужно.",
+    "join": "В рейд",
+    "DPS": {
+      "description": "Возьмите 3 самых сильных атакующих. Наносите урон и быстро копите Макс-энергию."
+    },
+    "TANK": {
+      "description": "Возьмите крепких покемонов. Первыми используйте Динамакс и Макс-защиту, чтобы прикрыть команду."
+    },
+    "HEALER": {
+      "description": "Возьмите покемонов поддержки с большим HP, например Блисси. Используйте Макс-дух, чтобы команда продержалась."
+    }
+  },
+  "wants": {
+    "notifyMe": "🔔 Сообщить, когда кто-то создаст рейд с этим боссом",
+    "notifyMeSet": "✅ Мы сообщим, когда будет рейд с этим боссом",
+    "limitReached": "У вас уже настроено максимальное число уведомлений о рейдах."
   }
 }

@@ -26,23 +26,23 @@
     "description": "Уровень {{attacker.level}} {{attacker.name}} с {{attacker.cp}} CP {{result}} уровень {{defender.level}} {{defender.name}} с {{defender.cp}} CP в этой боевой симуляции. Атакующий {{attacker.name}} использовал {{attacker.quickMove}} как быструю атаку и {{attacker.specialMove}} как мощную атаку. Защитник {{defender.name}} использовал {{defender.quickMove}} как быструю атаку и {{defender.specialMove}} как мощную атаку. Боевая симуляция была произведена с {{strategies.attack}} стратегией атаки и {{strategies.dodge}} основываясь на {{strategies.defense}} и типе симуляции при {{weatherCondition}} погоде. $t(common:simulation, {'count': {{numSims}}}) выполнено чтобы сгенерировать результаты этой битвы.",
     "battleParty": {
       "description": "Пользователь {{attacker.userId}} с battle party {{attacker.battlePartyId}} {{result}}  {{defender.tier}} {{defender.name}} с {{defender.cp}} CP в этой боевой симуляции. Симуляция битвы была произведена с {{strategies.attack}} стратегией атаки и {{strategies.dodge}} основываясь на {{strategies.defense}} и типом симуляции при {{weatherCondition}} погоде. $t(common:simulation, {'count': {{numSims}}}) было произведено для генерации результатов этой битвы.",
-      "title": "{{attacker.name}} vs. {{defender.name}} Raid Simulation",
+      "title": "{{attacker.name}} против {{defender.name}}: симуляция рейда",
       "meta": {
-        "description": "Raid simulator results for {{attacker.name}} vs. {{defender.name}} with {{defender.quickMove}} and {{defender.specialMove}}",
+        "description": "Результаты симулятора рейдов: {{attacker.name}} против {{defender.name}} с атаками {{defender.quickMove}} и {{defender.specialMove}}",
         "image": "https://static.pokebattler.com/images/og_raid_simulator.jpg"
       }
     },
     "pvp": {
       "description": "Пользователь {{attacker.userId}} с battle party {{attacker.battlePartyId}} {{result}} {{defender.userId}} с battle party {{defender.battlePartyId}} в данной боевой симуляции.  Симуляция была произведена с {{strategies.attack}} стратегией атаки и {{strategies.dodge}} против {{strategies.defense}} стратегией атаки и {{strategies.defenseDodge}} при {{weatherCondition}} погоде. $t(common:simulation, {'count': {{numSims}}}) было проведено для генерации результатов этой битвы.",
-      "descriptionShields": "User {{attacker.userId}} with battle party {{attacker.battlePartyId}} {{result}} user {{defender.userId}} with battle party {{defender.battlePartyId}} in this battle simulation.  The combat simulation was run with the {{strategies.attack}} attack strategy using {{strategies.shield}} versus the {{strategies.defense}} attack strategy using {{strategies.defenseShield}}. $t(common:simulation, {'count': {{numSims}}}) performed to generate this battle result.",
-      "title": "{{attacker.name}} vs. {{defender.name}} PvP Simulation",
+      "descriptionShields": "Пользователь {{attacker.userId}} с боевым отрядом {{attacker.battlePartyId}} {{result}} пользователя {{defender.userId}} с боевым отрядом {{defender.battlePartyId}} в этой симуляции боя.  В симуляции использовалась стратегия атаки {{strategies.attack}} со стратегией щитов {{strategies.shield}} против стратегии атаки {{strategies.defense}} со стратегией щитов {{strategies.defenseShield}}. Для получения этого результата боя выполнено: $t(common:simulation, {'count': {{numSims}}}).",
+      "title": "{{attacker.name}} против {{defender.name}}: PvP-симуляция",
       "meta": {
-        "description": "PvP simulator results for {{attacker.name}} vs. {{defender.name}}",
+        "description": "Результаты PvP-симулятора: {{attacker.name}} против {{defender.name}}",
         "image": "https://static.pokebattler.com/images/og_pvp_simulator.jpg"
       }
     },
     "help": {
-      "text": "Подробнее о том как проводятся эти симуляции битвы Вы можете узнать здесь {{helpLink}}. Ссылки на исследования битв в Pokemon Go могут быть найдены здесь {{aboutLink}}. Pokebattler - открытый источник информации, так что не стесняйтесь указывать нам на баги и ошибки здесь {{repoLink}}.",
+      "text": "Подробнее о том, как рассчитываются эти симуляции, можно узнать здесь: {{helpLink}}. Ссылки на исследования боевой системы Pokemon Go есть здесь: {{aboutLink}}.",
       "links": {
         "repo": "Сайт проекта"
       }
@@ -55,10 +55,10 @@
     "assistants": {
       "title": "Доп. тренеры (Бета)",
       "both": "В симуляции участвовали {{numExplicit}} доп.тренера(ов)\n{{numRandom}} случайных уровней с наборами покемонов 30-40 ур. Этот расчет позволяет приблизиться к реальным условиям рейда с участием нескольких тренеров. Процент побед (win%) выше отображает шансы на победу, прежде чем ваши покемоны будут побиты, в случае, если вам помогут дополнительные участники. Зачастую, повторная попытка (реджоин) позволит победить. Мощь, время на победу, зелья и общий рейтинг базируются на возможностях только вашей выбранной шестерки, не затрагивая остальных. Эта страница будет показывать события битвы. Позволяет прикинуть, сколько тренеров брать с собой.",
-      "explicit": "The results below include {{numExplicit}} additional trainers.  This is intended to simulate a realistic actual combat scenario.  The win% above shows the chance to win before your battle party faints if you have these additional people helping you. Often rejoining in this scenario will make you win. The power, time to win, potions and overall rating are all based on what your entire battle party of 6 can do. This page will eventually show much more information only the combat log is complete at this time. There is also be a better UI for selecting how many and which battle parties are helping you on the",
-      "random": "The results below include {{numRandom}} random additional battle parties between levels 30-40. This is intended to simulate a realistic raid combat outcome with multiple trainers. The win% above shows the chance to win before your battle party faints if you have these additional people helping you. Often rejoining in this scenario will allow you to win. The power, time to win, potions and overall rating are all based on what your own battle party of 6 can do and does not include the other battle parties. This page will eventually show much more information - only the combat log is complete at this time. ",
-      "link": "raid simulation page.",
-      "name": "Assistant"
+      "explicit": "Результаты ниже учитывают дополнительных тренеров: {{numExplicit}}.  Это позволяет смоделировать реалистичный боевой сценарий. Процент побед выше показывает шанс победить до того, как потеряет сознание ваш боевой отряд, если вам помогают эти игроки. Часто в таком сценарии повторное вступление в бой принесёт победу. Мощность, время до победы, зелья и общий рейтинг рассчитаны по возможностям всего вашего боевого отряда из 6 покемонов. Со временем на этой странице появится гораздо больше информации, пока готов только журнал боя. Также будет более удобный интерфейс для выбора, сколько и какие боевые отряды помогают вам на",
+      "random": "Результаты ниже учитывают случайные дополнительные боевые отряды уровней 30–40 в количестве: {{numRandom}}. Это позволяет смоделировать реалистичный исход рейда с несколькими тренерами. Процент побед выше показывает шанс победить до того, как потеряет сознание ваш боевой отряд, если вам помогают эти игроки. Часто в таком сценарии повторное вступление в бой позволит победить. Мощность, время до победы, зелья и общий рейтинг рассчитаны только по возможностям вашего боевого отряда из 6 покемонов и не учитывают остальные отряды. Со временем на этой странице появится гораздо больше информации — пока готов только журнал боя. ",
+      "link": "странице симуляции рейда.",
+      "name": "Помощник"
     },
     "gym": {
       "title": "{{attacker.name}} vs. {{defender.name}} Симулятор Битвы",
@@ -85,29 +85,29 @@
         "moveType": "Тип Атаки",
         "attacker": "Атакующий",
         "defender": "Защитник",
-        "damageReceived": "Damage In",
-        "actor": "Actor"
+        "damageReceived": "Получено урона",
+        "actor": "Участник"
       },
       "pivotTypes": {
         "damageByTrainer": {
-          "title": "Damage by Trainer",
-          "description": "Damage output by each trainer is shown here."
+          "title": "Урон по тренерам",
+          "description": "Здесь показан урон, нанесённый каждым тренером."
         },
         "damageByPokemon": {
-          "title": "Damage by Pokemon",
-          "description": "Damage output for each of your Pokemon is shown here."
+          "title": "Урон по покемонам",
+          "description": "Здесь показан урон, нанесённый каждым из ваших покемонов."
         },
         "dpsByPokemon": {
-          "title": "DPS by Pokemon",
-          "description": "DPS for each of your Pokemon is shown here."
+          "title": "DPS по покемонам",
+          "description": "Здесь показан DPS каждого из ваших покемонов."
         },
         "damageByGroup": {
-          "title": "Damage by Group",
-          "description": "Damage output for each Group by Pokemon is shown."
+          "title": "Урон по группам",
+          "description": "Показан урон каждой группы с разбивкой по покемонам."
         },
         "custom": {
-          "title": "Custom Analysis",
-          "description": "You can perform advanced analysis here! This works best on desktop or in landscape mode."
+          "title": "Свой анализ",
+          "description": "Здесь можно провести расширенный анализ! Удобнее всего на компьютере или в альбомной ориентации."
         }
       }
     }
@@ -133,22 +133,175 @@
     }
   },
   "recommended": "Рекомендованный",
-  "runSolo": "Run as solo attempt",
-  "addBattleParty": "Save this battle party",
+  "runSolo": "Пройти в одиночку",
+  "addBattleParty": "Сохранить боевой отряд",
   "maxSim": {
     "meta": {
-      "image": "https://static.pokebattler.com/images/og_raid_counters.jpg"
+      "image": "https://static.pokebattler.com/images/og_raid_counters.jpg",
+      "description": "Симулируйте Макс-битвы Pokemon Go со своим боевым отрядом, своими характеристиками босса, лекарями и щитоносцами."
     },
     "slotRole": {
-      "none": "-"
-    }
+      "none": "-",
+      "title": "Роль"
+    },
+    "title": "Симулятор Макс-битв",
+    "description": "Симулируйте полную Макс-битву. Выберите босса Динамакс или Гигантамакс (или задайте характеристики босса вручную), соберите боевой отряд и изучите полный журнал боя, включая лечение и щиты в Макс-фазе. Поделитесь ссылкой на страницу результатов, чтобы показать именно вашу симуляцию.",
+    "boss": {
+      "title": "Макс-босс",
+      "custom": "Свои параметры босса",
+      "customHp": "Свои HP босса",
+      "customCpm": "Свой CPM босса",
+      "customAtkMult": "Свой множитель атаки",
+      "customEnergyGainMult": "Свой множитель получения энергии"
+    },
+    "players": "Игроки",
+    "healers": "Помощники-лекари",
+    "shielders": "Помощники-щитоносцы",
+    "maxStrategy": {
+      "title": "Стратегия Макс-атак",
+      "POWER_ONLY": "Только Макс-атака",
+      "HEAL_ONLY": "Только Макс-лечение",
+      "SHIELD_ONLY": "Только Макс-защита",
+      "MAX_POWER_NONE": "Без Макс-атак"
+    },
+    "picker": {
+      "role": "Роль для этого слота",
+      "sortedBy": "Сначала лучшие в роли «{{role}}» против этого босса, затем по CP",
+      "sortedByCp": "Отсортировано по CP (рейтинг недоступен)",
+      "loadingRanking": "Загрузка рейтинга... (пока сортировка по CP)",
+      "notDynamax": "Не может использовать Динамакс — не допускается в Макс-битвы",
+      "unavailable": "Недоступно"
+    },
+    "party": {
+      "title": "Ваш боевой отряд"
+    },
+    "results": {
+      "description": "Эта симуляция Макс-битвы против {{defender.name}} рассчитана симулятором Pokebattler по полным симуляциям боя (всего: {{numSims}}), включая Макс-атаки, лечение и щиты в Макс-фазе."
+    },
+    "edit": "Изменить симуляцию",
+    "error": "Не удалось завершить симуляцию. Проверьте введённые данные и попробуйте ещё раз."
   },
   "soloAttempts": {
     "attempts": {
-      "unknownSpare": "-"
+      "unknownSpare": "-",
+      "seed": "Сид",
+      "result": "Итог",
+      "margin": "Запас",
+      "deaths": "Обмороки",
+      "win": "Победа",
+      "loss": "Поражение",
+      "spare": "Запас {{seconds}} с",
+      "hpLeft": "Осталось HP: {{percent}}",
+      "showing": "Показаны первые {{shown}} из {{total}} попыток"
+    },
+    "title": "Одиночные попытки",
+    "description": "Один и тот же бой, проведённый много раз. Каждая попытка — отдельный рейд: на графике видно, насколько близко вы были к победе, и любую попытку можно открыть как полный журнал боя.",
+    "attemptsLabel": "Попытки",
+    "loading": "Выполняем попытки...",
+    "failed": "Сейчас не удалось выполнить попытки. Измените их количество или попробуйте ещё раз.",
+    "clickHint": "Нажмите на столбец или строку, чтобы открыть эту попытку как отдельный бой с полным журналом.",
+    "notSolo": "Одиночные попытки показываются для соло-рейда: один тренер, без помощи других игроков. В этом бою есть другие тренеры.",
+    "runSolo": "Провести бой в одиночку",
+    "headline": {
+      "winRatio": "Шанс победить с одной попытки",
+      "withinFive": "Шанс победить за 5 попыток",
+      "winsLosses": "Победы / поражения",
+      "attempts": "Симулировано попыток"
+    },
+    "chart": {
+      "axis": "Поражения: HP босса, оставшиеся по истечении времени. Победы: секунды в запасе.",
+      "axisNoSpare": "Поражения: HP босса, оставшиеся по истечении времени. Победы показаны одним столбцом — в этом результате нет данных о таймере рейда.",
+      "lossBin": "Осталось {{from}}–{{to}}% HP",
+      "winBin": "Запас {{from}}–{{to}} с",
+      "winsAll": "Победы",
+      "tooltip": "Попыток: {{attempts}} — сиды {{seeds}}",
+      "moreSeeds": "{{seeds}} и ещё {{extra}}",
+      "empty": "Нет попыток"
+    },
+    "slots": {
+      "slot": "Слот",
+      "pokemon": "Покемон",
+      "damage": "Весь урон",
+      "alive": "Секунд в бою",
+      "chargeMoves": "Мощные атаки",
+      "deaths": "Обмороки"
     }
   },
   "soloTechniques": {
-    "summaryOn": "{{count}} on"
+    "summaryOn": "{{count}} on",
+    "title": "Продвинутые приёмы соло-рейдов",
+    "description": "Ручные приёмы из глоссария Solo Raid Archive. Отметьте те, что действительно будете выполнять, и бой пересчитается с ними; ссылка сохраняет ваш выбор, так что ею можно поделиться. По умолчанию все выключены.",
+    "subscribersOnly": "Приёмы соло-рейдов доступны по подписке. Оформите подписку, чтобы включить их.",
+    "archiveLink": "Архив соло-рейдов",
+    "archiveDescription": "объясняет каждый приём и показывает примеры на видео.",
+    "learnMore": "Подробнее",
+    "clearAll": "Выключить все",
+    "summaryOff": "Всё выключено: стандартная симуляция",
+    "notSimulated": {
+      "title": "Есть в архиве, но пока не симулируется",
+      "description": "Симулятор пока не моделирует эти приёмы, поэтому включить их нельзя."
+    },
+    "types": {
+      "CATCH_TANK": {
+        "label": "Ловля танком",
+        "description": "Выпустите танка, чтобы принять на себя сильную мощную атаку босса, а затем быстро ответьте мощной атакой за счёт полученной энергии."
+      },
+      "CLEAN_EXIT": {
+        "label": "Чистый выход",
+        "description": "Выйдите и зайдите снова во время анимации мощной атаки босса, не теряя ни энергии, ни времени."
+      },
+      "HOT_SWAP": {
+        "label": "Быстрая замена",
+        "description": "Переключайтесь на следующего атакующего, как только текущий уже не успеет накопить на мощную атаку."
+      },
+      "HOTSWAP_CHAIN": {
+        "label": "Цепочка замен",
+        "description": "Ловите атаки танком, переходя от одного атакующего сразу к следующему, когда босс применяет мощные атаки подряд."
+      },
+      "CHARGE_MOVE_BUFFER": {
+        "label": "Буфер мощной атаки",
+        "description": "Поставьте мощную атаку в буфер во время замены, чтобы вышедший атакующий применил её сразу."
+      },
+      "TRAILING_CATCH_TANK": {
+        "label": "Замыкающий танк",
+        "description": "6-й покемон с дешёвыми атаками, которого берегут, чтобы принять последние мощные атаки перед повторным входом."
+      },
+      "DOUBLE_CATCH_TANK": {
+        "label": "Двойная ловля танком",
+        "description": "Один танк принимает две мощные атаки за два отдельных выхода, а затем наносит одну тяжёлую мощную атаку."
+      },
+      "SUBSTITUTE": {
+        "label": "Подмена",
+        "description": "Начиная со 2-го цикла ваш основной атакующий стоит во 2-м слоте, так что вы никогда не вернётесь прямо под смертельную мощную атаку."
+      },
+      "TICK_PERFECT_CAST": {
+        "label": "Каст тик в тик",
+        "description": "Рассчитайте последний тап быстрой атаки прямо перед кастом, чтобы мощная атака не задерживалась из-за начисления энергии."
+      },
+      "REJOIN": {
+        "label": "Повторный вход",
+        "description": "Повторный вход за 6,5–7 секунд только с зельями, чтобы быстро вернуться в бой."
+      },
+      "EXECUTE": {
+        "label": "Добивание",
+        "description": "Добейте босса мощной атакой с короткой анимацией или низкой ценой."
+      },
+      "COMBO_CHARGE_MOVE": {
+        "label": "Комбо мощных атак",
+        "description": "Примените небольшую мощную атаку, если от входящей мощной атаки босса энергия переполнится."
+      },
+      "ADVANCED_REJOIN": {
+        "label": "Быстрый повторный вход",
+        "description": "Повторный вход за 5,5 секунды: свайпните к отряду и по пути наружу забуферьте анимацию тапом по сумке с лечением."
+      },
+      "CHARGE_MOVE_DELAY": {
+        "label": "Задержка атаки",
+        "description": "Против боссов с атакой в 1 полоску придерживайте свою мощную атаку, чтобы босс был вынужден бить быстрыми."
+      },
+      "DOUBLE_BATTLE_PARTY": {
+        "label": "Двойной боевой отряд",
+        "description": "Два одинаковых боевых отряда: каждый второй повторный вход примерно на 40% короче."
+      }
+    }
   }
 }

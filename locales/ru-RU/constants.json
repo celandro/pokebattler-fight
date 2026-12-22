@@ -3182,7 +3182,7 @@
     "POKEMON_TYPE_DRAGON": "Дракон (Dragon)",
     "POKEMON_TYPE_DARK": "Тёмный (Dark)",
     "POKEMON_TYPE_FAIRY": "Волшебный (Fairy)",
-    "POKEMON_TYPE_ALL": "All"
+    "POKEMON_TYPE_ALL": "Все"
   },
   "strategies": {
     "attack": {
@@ -3221,6 +3221,30 @@
       "PVP": {
         "label": "PvP",
         "description": "This strategy uses pvp mechanices."
+      },
+      "PVP_POKE": {
+        "label": "ИИ PvPoke",
+        "description": "Боевой ИИ PvPoke: выманивание щитов и оптимизация атак на основе симуляций Pokebattler Monte Carlo."
+      },
+      "BAIT_NONE": {
+        "label": "ИИ PvPoke — без выманивания",
+        "description": "Боевой ИИ PvPoke, который никогда не выманивает щиты: всегда бьёт своей самой сильной заряженной атакой."
+      },
+      "BAIT_17": {
+        "label": "ИИ PvPoke — выманивание 17%",
+        "description": "Боевой ИИ PvPoke, который выманивает щиты в 17% симуляций."
+      },
+      "BAIT_33": {
+        "label": "ИИ PvPoke — выманивание 33%",
+        "description": "Боевой ИИ PvPoke, который выманивает щиты в 33% симуляций."
+      },
+      "BAIT_50": {
+        "label": "ИИ PvPoke — выманивание 50%",
+        "description": "Боевой ИИ PvPoke, который выманивает щиты в 50% симуляций."
+      },
+      "LEGACY_RAID_STRATEGY": {
+        "label": "Оптимальная",
+        "description": "Эта стратегия позволяет избежать бага. См. https://www.reddit.com/r/TheSilphRoad/comments/1rrf4ef/_/"
       }
     },
     "dodge": {
@@ -3252,7 +3276,7 @@
         "label": "90% уклонение",
         "description": "Уклонение от примерно 90% атак"
       },
-      "label": "Dodge Strategy"
+      "label": "Стратегия уклонений"
     },
     "defense": {
       "DEFENSE": {
@@ -3284,102 +3308,102 @@
         "description": "Специальная награда для Фанатиков Patreon. Наиболее идеальные результаты. Результаты подводятся на основе средних показателей по итогам 500 случайных симуляций. Они также используются для создания боевого журнала в качестве примера."
       },
       "DEFENSE_PATTERN": {
-        "label": "Defense Pattern - RNG",
+        "label": "Паттерн защиты — RNG",
         "description": "Наиболее предсказуемый генератор случайных чисел, используемый для симуляций. Используется Pokebattler для оптимизации системы Монте Карло со случайными уклонениями"
       },
       "DEFENSE_PATTERN2": {
-        "label": "Defense Pattern",
+        "label": "Паттерн защиты",
         "description": "Генератор промежутков и атак, используемый Pokebattler для оптимизации системы Монте Карло для симуляций без уклонений"
       }
     },
     "meta": {
-      "label": "Move Meta",
+      "label": "Мета атак",
       "DUAL_MOVE": {
-        "label": "All Dual Charge Moves",
-        "description": "All Pokemon use the best charge move combinations. Up to 30 movesets are returned."
+        "label": "Все пары мощных атак",
+        "description": "Все покемоны используют лучшие сочетания мощных атак. Возвращается до 30 наборов атак."
       },
       "SINGLE_MOVE": {
-        "label": "All Single Charge Moves",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 12 movesets are returned."
+        "label": "Все одиночные мощные атаки",
+        "description": "Все покемоны используют лучшие мощные атаки без изучения второй атаки. Возвращается до 12 наборов атак."
       },
       "DUAL_MOVE_6": {
-        "label": "Dual Charge Moves - Top 6",
-        "description": "All Pokemon use the best charge move combinations. Up to 6 movesets are considered"
+        "label": "Пары мощных атак — топ-6",
+        "description": "Все покемоны используют лучшие сочетания мощных атак. Учитывается до 6 наборов атак"
       },
       "SINGLE_MOVE_6": {
-        "label": "Single Charge Move - Top 6 ",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 6 movesets are considered"
+        "label": "Одна мощная атака — топ-6 ",
+        "description": "Все покемоны используют лучшие мощные атаки без изучения второй атаки. Учитывается до 6 наборов атак"
       },
       "DUAL_MOVE_3": {
-        "label": "Dual Charge Moves - Top 3",
-        "description": "All Pokemon use the best charge move combinations. Up to 3 movesets are considered"
+        "label": "Пары мощных атак — топ-3",
+        "description": "Все покемоны используют лучшие сочетания мощных атак. Учитывается до 3 наборов атак"
       },
       "SINGLE_MOVE_3": {
-        "label": "Single Charge Move - Top 3 ",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 3 movesets are considered"
+        "label": "Одна мощная атака — топ-3 ",
+        "description": "Все покемоны используют лучшие мощные атаки без изучения второй атаки. Учитывается до 3 наборов атак"
       },
       "DUAL_MOVE_1": {
-        "label": "Top Dual Charge Moves",
-        "description": "All Pokemon use the best charge move combinations. Only the best moveset is considered"
+        "label": "Лучшие пары мощных атак",
+        "description": "Все покемоны используют лучшие сочетания мощных атак. Учитывается только лучший набор атак"
       },
       "SINGLE_MOVE_1": {
-        "label": "Best Single Charge Move",
-        "description": "All Pokemon use the best charge moves without learning a second move. Only the best moveset is considered"
+        "label": "Лучшая одиночная мощная атака",
+        "description": "Все покемоны используют лучшие мощные атаки без изучения второй атаки. Учитывается только лучший набор атак"
       },
       "CURRENT_DUAL_MOVE": {
-        "label": "Current Dual Charge Moves",
-        "description": "All Pokemon use the best charge move combinations. Up to 30 currently available movesets are returned."
+        "label": "Доступные пары мощных атак",
+        "description": "Все покемоны используют лучшие сочетания мощных атак. Возвращается до 30 доступных сейчас наборов атак."
       },
       "CURRENT_SINGLE_MOVE": {
-        "label": "Current Single Charge Moves",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 12 currently available movesets are returned."
+        "label": "Доступные одиночные мощные атаки",
+        "description": "Все покемоны используют лучшие мощные атаки без изучения второй атаки. Возвращается до 12 доступных сейчас наборов атак."
       },
       "CURRENT_DUAL_MOVE_6": {
-        "label": "Dual Charge Moves - Current 6",
-        "description": "All Pokemon use the best charge move combinations. Up to 6currently available  movesets are considered"
+        "label": "Пары мощных атак — 6 доступных",
+        "description": "Все покемоны используют лучшие сочетания мощных атак. Учитывается до 6 доступных сейчас наборов атак"
       },
       "CURRENT_SINGLE_MOVE_6": {
-        "label": "Single Charge Move - Current 6 ",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 6 currently available movesets are considered"
+        "label": "Одна мощная атака — 6 доступных ",
+        "description": "Все покемоны используют лучшие мощные атаки без изучения второй атаки. Учитывается до 6 доступных сейчас наборов атак"
       },
       "CURRENT_DUAL_MOVE_3": {
-        "label": "Dual Charge Moves - Current 3",
-        "description": "All Pokemon use the best charge move combinations. Up to 3 currently available movesets are considered"
+        "label": "Пары мощных атак — 3 доступных",
+        "description": "Все покемоны используют лучшие сочетания мощных атак. Учитывается до 3 доступных сейчас наборов атак"
       },
       "CURRENT_SINGLE_MOVE_3": {
-        "label": "Single Charge Move - Current 3 ",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 3 currently available movesets are considered"
+        "label": "Одна мощная атака — 3 доступных ",
+        "description": "Все покемоны используют лучшие мощные атаки без изучения второй атаки. Учитывается до 3 доступных сейчас наборов атак"
       },
       "CURRENT_DUAL_MOVE_1": {
-        "label": "Top Current Dual Charge Moves",
-        "description": "All Pokemon use the best charge move combinations. Only the best moveset currently available is considered"
+        "label": "Лучшие доступные пары мощных атак",
+        "description": "Все покемоны используют лучшие сочетания мощных атак. Учитывается только лучший из доступных сейчас наборов атак"
       },
       "CURRENT_SINGLE_MOVE_1": {
-        "label": "Top Current Single Charge Move",
-        "description": "All Pokemon use the best charge moves without learning a second move. Only the best moveset currently available is considered"
+        "label": "Лучшая доступная мощная атака",
+        "description": "Все покемоны используют лучшие мощные атаки без изучения второй атаки. Учитывается только лучший из доступных сейчас наборов атак"
       }
     },
     "shield": {
-      "label": "Shield Strategy",
+      "label": "Стратегия щитов",
       "SHIELD_RANDOM": {
-        "label": "Randomly Shield",
-        "description": "Shields once 33% of the time and twice 17% of the time"
+        "label": "Щит случайно",
+        "description": "Щит один раз в 33% случаев и дважды в 17% случаев"
       },
       "SHIELD_0": {
-        "label": "Never Shield",
-        "description": "Never tries to shield"
+        "label": "Без щитов",
+        "description": "Никогда не использует щиты"
       },
       "SHIELD_1": {
-        "label": "Shield Once",
-        "description": "Shields the first special move it can"
+        "label": "Один щит",
+        "description": "Блокирует щитом первую возможную мощную атаку"
       },
       "SHIELD_2": {
-        "label": "Shield Twice",
-        "description": "Shields the first two special moves it can"
+        "label": "Два щита",
+        "description": "Блокирует щитами первые две возможные мощные атаки"
       }
     },
     "defenderShield": {
-      "label": "Defender Shield Strategy",
+      "label": "Стратегия щитов защитника",
       "SHIELD_RANDOM": {
         "label": "$t(strategies.shield.SHIELD_RANDOM.label)",
         "description": "$t(strategies.shield.SHIELD_RANDOM.description)"
@@ -3399,45 +3423,45 @@
     },
     "max": {
       "shield": {
-        "label": "Max Shield Level",
+        "label": "Уровень Макс-защиты",
         "MAX_SHIELD0": {
-          "label": "No Shield"
+          "label": "Без щита"
         },
         "MAX_SHIELD1": {
-          "label": "Level 1"
+          "label": "Уровень 1"
         },
         "MAX_SHIELD2": {
-          "label": "Level 2"
+          "label": "Уровень 2"
         },
         "MAX_SHIELD3": {
-          "label": "Max!"
+          "label": "Макс.!"
         }
       },
       "heal": {
-        "label": "Max Heal Level",
+        "label": "Уровень Макс-лечения",
         "MAX_HEAL0": {
-          "label": "No Heal"
+          "label": "Без лечения"
         },
         "MAX_HEAL1": {
-          "label": "Level 1"
+          "label": "Уровень 1"
         },
         "MAX_HEAL2": {
-          "label": "Level 2"
+          "label": "Уровень 2"
         },
         "MAX_HEAL3": {
-          "label": "Max!"
+          "label": "Макс.!"
         }
       },
       "power": {
-        "label": "Max Power Level",
+        "label": "Уровень Макс-атаки",
         "MAX_POWER1": {
-          "label": "Level 1"
+          "label": "Уровень 1"
         },
         "MAX_POWER2": {
-          "label": "Level 2"
+          "label": "Уровень 2"
         },
         "MAX_POWER3": {
-          "label": "Max!"
+          "label": "Макс.!"
         }
       }
     }
@@ -3757,6 +3781,16 @@
       "1_600000": "1.6 ×",
       "2_560000": "2.56 ×",
       "4_096000": "4.096 ×"
+    }
+  },
+  "adventureEffects": {
+    "BEHEMOTH_BLADE": {
+      "label": "Меч Левиафана (Зэйшиан)",
+      "description": "+10% к урону в рейдах, +5% в Макс-битвах."
+    },
+    "BEHEMOTH_BASH": {
+      "label": "Удар Левиафана (Земазента)",
+      "description": "+10% к защите в рейдах, +5% в Макс-битвах."
     }
   }
 }

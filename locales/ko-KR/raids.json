@@ -9,13 +9,14 @@
   "breakingNews": {
     "title": "뉴스 속보",
     "subtitle": "포켓몬고 인기있는 레이드",
-    "header": "상호작용하는 $t(constants:pokemon.{{pokemonId}}) 카운터"
+    "header": "상호작용하는 $t(constants:pokemon.{{pokemonId}}) 카운터",
+    "maxLink": "현재 맥스배틀"
   },
   "tierList": {
     "common": {
       "boss": "보스",
       "raidTier": "레이드 티어",
-      "difficulty": "Difficulty"
+      "difficulty": "난이도"
     },
     "RAID_LEVEL_1": {
       "title": "1 티어",
@@ -94,45 +95,45 @@
     },
     "RAID_LEVEL_4_5": {
       "subtitle": "쉬운 전설 레이드",
-      "title": "Tier 4.5",
-      "intro": "Tier 4.5 raids are easier versions of legendary bosses intended at groups of 2-4 level 30-40 players. They are typically seen during short duration events."
+      "title": "4.5티어",
+      "intro": "4.5티어 레이드는 전설 보스의 쉬운 버전으로, 30-40 레벨 플레이어 2-4명 그룹이 대상입니다. 보통 단기 이벤트 때 등장합니다."
     },
-    "raidTier": "Raid Tier",
-    "guessTier": "Guess Tier",
+    "raidTier": "레이드 티어",
+    "guessTier": "티어 추정",
     "RAID_LEVEL_NEWS": {
-      "title": "News",
-      "subtitle": "Scheduled Raids",
-      "intro": "Currently scheduled Pokemon Go raids."
+      "title": "소식",
+      "subtitle": "예정된 레이드",
+      "intro": "현재 예정된 포켓몬 고 레이드입니다."
     },
     "RAID_LEVEL_BREAKING_NEWS": {
-      "title": "News",
-      "subtitle": "Scheduled Raids",
-      "intro": "Currently scheduled Pokemon Go raids."
+      "title": "소식",
+      "subtitle": "예정된 레이드",
+      "intro": "현재 예정된 포켓몬 고 레이드입니다."
     },
     "RAID_LEVEL_REMOTE": {
-      "title": "Remote",
-      "subtitle": "Multi-person raids",
-      "intro": "Difficult Pokemon Go raids, designed for 2 or more players."
+      "title": "원격",
+      "subtitle": "여러 명이 하는 레이드",
+      "intro": "2명 이상의 플레이어를 대상으로 한 어려운 포켓몬 고 레이드입니다."
     },
     "RAID_LEVEL_MAX": {
-      "title": "Max",
-      "subtitle": "In person Dynamax and Gigantamax Raids raids",
-      "intro": "Very difficult max battles you can only fight with Max Pokemon that reward Max Pokemon"
+      "title": "맥스",
+      "subtitle": "현장 다이맥스·거다이맥스 레이드",
+      "intro": "맥스 포켓몬으로만 싸울 수 있고 보상으로 맥스 포켓몬을 주는 매우 어려운 맥스배틀"
     },
     "RAID_LEVEL_SHADOW": {
-      "title": "Shadow",
-      "subtitle": "In person shadow raids",
-      "intro": "More difficult raids that reward Shadow Pokemon"
+      "title": "그림자",
+      "subtitle": "현장 그림자 레이드",
+      "intro": "보상으로 그림자 포켓몬을 주는 더 어려운 레이드"
     },
     "RAID_LEVEL_LOCAL": {
-      "title": "Local",
-      "subtitle": "Local raids",
-      "intro": "Easy Pokemon Go raids, designed to be defeated by a single player."
+      "title": "현장",
+      "subtitle": "현장 레이드",
+      "intro": "혼자서도 이길 수 있도록 만들어진 쉬운 포켓몬 고 레이드입니다."
     },
     "RAID_LEVEL_ALL_RAIDS": {
-      "title": "Raids",
-      "subtitle": "Standard raids",
-      "intro": "The original Pokemon Go raids, uses a standard raid pass or remote raid pass."
+      "title": "레이드",
+      "subtitle": "일반 레이드",
+      "intro": "원조 포켓몬 고 레이드로, 일반 레이드패스나 리모트 레이드패스를 사용합니다."
     },
     "RAID_LEVEL_MEGAS": {
       "title": "메가",
@@ -145,234 +146,264 @@
       "intro": "메가를 제외한 모든 일반 레이드."
     },
     "RAID_LEVEL_MEGA": {
-      "title": "Mega Tier",
-      "subtitle": "Easy Mega Raid",
-      "intro": "The current mega raids are the best way to obtain mega energy to power up the strongest pokemon! They are often done with groups of 2-3 level 30-40 players. "
+      "title": "메가 티어",
+      "subtitle": "쉬운 메가 레이드",
+      "intro": "현재 메가 레이드는 가장 강한 포켓몬을 키울 메가에너지를 얻는 최고의 방법입니다! 보통 30-40 레벨 플레이어 2-3명 그룹으로 진행합니다. "
     },
     "RAID_LEVEL_MEGA_5": {
-      "title": "Mega Legendary Tier",
-      "subtitle": "Mega Legendary Raid",
-      "intro": "The current mega raids are the best way to obtain mega energy to power up the strongest pokemon! They are often done with groups of 6-10 level 30-40 players. Some intrepid experts have done some of these raids with as few as 2-5 players."
+      "title": "메가 전설 티어",
+      "subtitle": "메가 전설 레이드",
+      "intro": "현재 메가 레이드는 가장 강한 포켓몬을 키울 메가에너지를 얻는 최고의 방법입니다! 보통 30-40 레벨 플레이어 6-10명 그룹으로 진행합니다. 어떤 겁없는 전문가들은 2-5명만으로 깨기도 합니다."
     },
     "RAID_LEVEL_PRIMAL": {
-      "title": "Primal Tier",
-      "subtitle": "Primal Raid",
-      "intro": "Primal raids feature Primal Reversion pokemon and are among the most difficult raids available. They are typically done with groups of 6-10 level 30-40 players."
+      "title": "원시 티어",
+      "subtitle": "원시 레이드",
+      "intro": "원시 레이드에는 원시회귀한 포켓몬이 나오며 가장 어려운 레이드 중 하나입니다. 보통 30-40 레벨 플레이어 6-10명 그룹으로 진행합니다."
     },
     "RAID_LEVEL_ULTRA_BEAST": {
-      "title": "Ultra Beast Tier",
-      "subtitle": "Ultra Beast Raid",
-      "intro": "Ultra Beast raids are equivalent to the legendary tier in difficulty"
+      "title": "울트라비스트 티어",
+      "subtitle": "울트라비스트 레이드",
+      "intro": "울트라비스트 레이드는 난이도가 전설 티어와 비슷합니다"
     },
     "RAID_LEVEL_ELITE": {
-      "title": "Elite Tier",
-      "subtitle": "Elite Raid - Bonus Hp",
-      "intro": "These raids have bonus hp and stats compared to Tier 5 raids.   These are in person raids typically done with groups of 6-12 players."
+      "title": "엘리트 티어",
+      "subtitle": "엘리트 레이드 - 체력 보너스",
+      "intro": "이 레이드는 5티어 레이드에 비해 보너스 HP와 능력치를 가지고 있습니다.   보통 6-12명 그룹이 진행하는 현장 레이드입니다."
     },
     "RAID_LEVEL_1_SHADOW": {
-      "title": "Shadow Tier 1",
-      "subtitle": "Easy Shadow Raid",
-      "intro": "Shadow Tier 1 raids are fairly easy to defeat by yourself. A level 20 player with imperfect pokemon should be able to beat this by themselves. These raids are a good way to collect candy for pokemon that are not common in your area."
+      "title": "그림자 1티어",
+      "subtitle": "쉬운 그림자 레이드",
+      "intro": "그림자 1티어 레이드는 혼자서도 꽤 쉽게 이길 수 있습니다. 완벽하지 않은 포켓몬을 가진 레벨 20 플레이어도 혼자 이길 수 있습니다. 여러분 지역에서 흔하지 않은 포켓몬의 사탕을 모으기에 좋습니다."
     },
     "RAID_LEVEL_3_SHADOW": {
-      "title": "Shadow Tier 3",
-      "subtitle": "Easy Group Shadow Raid",
-      "intro": "Shadow Tier 3 raids are targeted at groups of 2 level 30-40 players. They can be soloed by a level 40+ player with a little luck and perfect play with awesome Pokemon."
+      "title": "그림자 3티어",
+      "subtitle": "쉬운 그룹 그림자 레이드",
+      "intro": "그림자 3티어 레이드는 30-40 레벨 플레이어 2명 그룹이 대상입니다. 레벨 40 이상의 플레이어는 훌륭한 포켓몬과 약간의 운, 완벽한 플레이로 솔로 클리어할 수 있습니다."
     },
     "RAID_LEVEL_5_SHADOW": {
-      "title": "Shadow Tier 5",
-      "subtitle": "Shadow Legendary Raid",
-      "intro": "Shadow Legendary raids are extremely difficult but are the best way to obtain strong pokemon! They are in person only raids that are often done with groups of 5-10 level 30-50 players. Some intrepid experts have done some of these raids with as few as 2-3 players. The Campfire feature is a great way to find other players for these very difficult raids"
+      "title": "그림자 5티어",
+      "subtitle": "그림자 전설 레이드",
+      "intro": "그림자 전설 레이드는 극도로 어렵지만 강한 포켓몬을 얻는 최고의 방법입니다! 현장에서만 참가할 수 있으며 보통 30-50 레벨 플레이어 5-10명 그룹으로 진행합니다. 어떤 겁없는 전문가들은 2-3명만으로 깨기도 합니다. 캠프파이어 기능은 이처럼 매우 어려운 레이드를 함께할 플레이어를 찾기에 좋습니다"
     },
     "RAID_LEVEL_1_MAX": {
-      "title": "Max Tier 1",
-      "subtitle": "Easy Dynamax Max Battle",
-      "intro": "Max Tier 1 Dynamax raids are fairly easy to defeat by yourself but you can only use Dynamax pokemon. A level 20 player with imperfect pokemon should be able to beat this by themselves. These raids are a good way to begin your dynamax pokemon collection."
+      "title": "맥스 1티어",
+      "subtitle": "쉬운 다이맥스 맥스배틀",
+      "intro": "맥스 1티어 다이맥스 레이드는 혼자서도 꽤 쉽게 이길 수 있지만 다이맥스 포켓몬만 사용할 수 있습니다. 완벽하지 않은 포켓몬을 가진 레벨 20 플레이어도 혼자 이길 수 있습니다. 다이맥스 포켓몬 컬렉션을 시작하기에 좋습니다."
     },
     "RAID_LEVEL_2_MAX": {
-      "title": "Max Tier 2",
-      "subtitle": "Difficult Dynamax Max Battle",
-      "intro": "Max Tier 2 Dynamax raids are possible to defeat by yourself but you can only use Dynamax pokemon. A level 20 player with imperfect evolved pokemon should be able to beat this by themselves. These raids are a good way to begin your dynamax pokemon collection."
+      "title": "맥스 2티어",
+      "subtitle": "어려운 다이맥스 맥스배틀",
+      "intro": "맥스 2티어 다이맥스 레이드는 혼자서 이길 수 있지만 다이맥스 포켓몬만 사용할 수 있습니다. 완벽하지 않은 진화 포켓몬을 가진 레벨 20 플레이어도 혼자 이길 수 있습니다. 다이맥스 포켓몬 컬렉션을 시작하기에 좋습니다."
     },
     "RAID_LEVEL_3_MAX": {
-      "title": "Max Tier 3",
-      "subtitle": "Easy Group Dynamax Max Battle",
-      "intro": "Max Tier 3 Dynamax raids are targeted at groups of 2-4 in person level 30-40 players with 3x lvl 30-40 powered up Dynamax Pokemon. They can typically be soloed by a level 40+ player with dodging and awesome Pokemon."
+      "title": "맥스 3티어",
+      "subtitle": "쉬운 그룹 다이맥스 맥스배틀",
+      "intro": "맥스 3티어 다이맥스 레이드는 30-40 레벨로 강화한 다이맥스 포켓몬 3마리를 가진 30-40 레벨 현장 플레이어 2-4명 그룹이 대상입니다. 보통 레벨 40 이상의 플레이어가 회피와 훌륭한 포켓몬으로 솔로 클리어할 수 있습니다."
     },
     "RAID_LEVEL_4_MAX": {
-      "title": "Max Event Tier 4",
-      "subtitle": "Event Dynamax Group Max Battle",
-      "intro": "Max Tier 4 Event Dynamax battles are found in special events! They are in person only raids that are often done with groups of 2-4 level 30-50 players. The Campfire feature is a great way to find other players for these very difficult raids"
+      "title": "맥스 이벤트 4티어",
+      "subtitle": "이벤트 다이맥스 그룹 맥스배틀",
+      "intro": "맥스 4티어 이벤트 다이맥스 배틀은 특별 이벤트에서 등장합니다! 현장에서만 참가할 수 있으며 보통 30-50 레벨 플레이어 2-4명 그룹으로 진행합니다. 캠프파이어 기능은 이처럼 매우 어려운 레이드를 함께할 플레이어를 찾기에 좋습니다"
     },
     "RAID_LEVEL_5_MAX": {
-      "title": "Legendary Max Tier 5",
-      "subtitle": "Group Legendary Max Battle",
-      "intro": "Max Tier 5 Legendary battles are difficult but are the best way to obtain strong Dynamax Pokemon! They are in person only raids that are often done with groups of 2-8 level 30-50 players. The Campfire feature is a great way to find other players for these very difficult raids"
+      "title": "전설 맥스 5티어",
+      "subtitle": "그룹 전설 맥스배틀",
+      "intro": "맥스 5티어 전설 배틀은 어렵지만 강한 다이맥스 포켓몬을 얻는 최고의 방법입니다! 현장에서만 참가할 수 있으며 보통 30-50 레벨 플레이어 2-8명 그룹으로 진행합니다. 캠프파이어 기능은 이처럼 매우 어려운 레이드를 함께할 플레이어를 찾기에 좋습니다"
     },
     "RAID_LEVEL_6_MAX": {
-      "title": "G-Max Tier 6",
-      "subtitle": "Group Gigantamax Max Battle",
-      "intro": "Max Tier 6 Gigantamax battles are difficult but are the source of  Gigantamax Pokemon! They are in person only raids that are often done with groups of 5-20 level 30-40 players. The Campfire feature is a great way to find other players for these very difficult raids"
+      "title": "거다이맥스 6티어",
+      "subtitle": "그룹 거다이맥스 맥스배틀",
+      "intro": "맥스 6티어 거다이맥스 배틀은 어렵지만 거다이맥스 포켓몬을 얻을 수 있습니다! 현장에서만 참가할 수 있으며 보통 30-40 레벨 플레이어 5-20명 그룹으로 진행합니다. 캠프파이어 기능은 이처럼 매우 어려운 레이드를 함께할 플레이어를 찾기에 좋습니다"
     },
     "RAID_LEVEL_6_5_MAX": {
-      "title": "G-Max Tier 6.5",
-      "subtitle": "Difficult Group Gigantamax Max Battle",
-      "intro": "Max Tier 6.5 Gigantamax battles are even more difficult! They are in person only raids that are often done with groups of 10-30 level 30-40 players. The Campfire feature is a great way to find other players for these very difficult raids"
+      "title": "거다이맥스 6.5티어",
+      "subtitle": "어려운 그룹 거다이맥스 맥스배틀",
+      "intro": "맥스 6.5티어 거다이맥스 배틀은 한층 더 어렵습니다! 현장에서만 참가할 수 있으며 보통 30-40 레벨 플레이어 10-30명 그룹으로 진행합니다. 캠프파이어 기능은 이처럼 매우 어려운 레이드를 함께할 플레이어를 찾기에 좋습니다"
     },
     "RAID_LEVEL_4_5_LEGACY": {
-      "title": "Legacy Tier 4.5",
-      "subtitle": "Easy Legendary Raid",
-      "intro": "These are previously seen easy legendary raid bosses."
+      "title": "과거 4.5티어",
+      "subtitle": "쉬운 전설 레이드",
+      "intro": "이전에 등장했던 쉬운 전설 레이드 보스입니다."
     },
     "RAID_LEVEL_MEGA_LEGACY": {
-      "title": "Legacy Mega Tier",
-      "subtitle": "Easy Mega Raid",
-      "intro": "These mega raids are no longer available in raids."
+      "title": "과거 메가 티어",
+      "subtitle": "쉬운 메가 레이드",
+      "intro": "이 메가 레이드는 더 이상 레이드에 등장하지 않습니다."
     },
     "RAID_LEVEL_MEGA_5_LEGACY": {
-      "title": "Legacy Legendary Mega Tier",
-      "subtitle": "Mega Raid",
-      "intro": "These legendary mega raids are no longer available in raids."
+      "title": "과거 전설 메가 티어",
+      "subtitle": "메가 레이드",
+      "intro": "이 전설 메가 레이드는 더 이상 레이드에 등장하지 않습니다."
     },
     "RAID_LEVEL_ULTRA_BEAST_LEGACY": {
-      "title": "Legacy Ultra Beast Tier",
-      "subtitle": "Ultra Beast Raid",
-      "intro": "Ultra Beast raids have been datamined but information is not currently available. Current assumption is they are equivalent to the mega legendary tier in difficulty"
+      "title": "과거 울트라비스트 티어",
+      "subtitle": "울트라비스트 레이드",
+      "intro": "울트라비스트 레이드는 데이터 마이닝으로 확인되었지만 현재 정보가 없습니다. 난이도는 메가 전설 티어와 비슷할 것으로 가정합니다"
     },
     "RAID_LEVEL_ELITE_LEGACY": {
-      "title": "Legacy Elite Tier",
-      "subtitle": "Elite Raid - Bonus Hp",
-      "intro": "These elite raids have been available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "과거 엘리트 티어",
+      "subtitle": "엘리트 레이드 - 체력 보너스",
+      "intro": "이 엘리트 레이드는 과거에 있었지만 현재 레이드 로테이션에는 없습니다. 앞으로 특별 이벤트 때 다시 돌아올 수 있습니다."
     },
     "RAID_LEVEL_1_SHADOW_LEGACY": {
-      "title": "Legacy Shadow Tier 1",
-      "subtitle": "Easy Shadow Raid",
-      "intro": "These Shadow Tier 1 raids  were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "과거 그림자 1티어",
+      "subtitle": "쉬운 그림자 레이드",
+      "intro": "이 그림자 1티어 레이드는 과거에 있었지만 현재 레이드 로테이션에는 없습니다. 앞으로 특별 이벤트 때 다시 돌아올 수 있습니다."
     },
     "RAID_LEVEL_3_SHADOW_LEGACY": {
-      "title": "Legacy Shadow Tier 3",
-      "subtitle": "Easy Group Shadow Raid",
-      "intro": "These Shadow Tier 3 raids were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "과거 그림자 3티어",
+      "subtitle": "쉬운 그룹 그림자 레이드",
+      "intro": "이 그림자 3티어 레이드는 과거에 있었지만 현재 레이드 로테이션에는 없습니다. 앞으로 특별 이벤트 때 다시 돌아올 수 있습니다."
     },
     "RAID_LEVEL_5_SHADOW_LEGACY": {
-      "title": "Legacy Shadow Tier 5",
-      "subtitle": "Shadow Legendary Raid",
-      "intro": "These Shadow Legendary raids  were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "과거 그림자 5티어",
+      "subtitle": "그림자 전설 레이드",
+      "intro": "이 그림자 전설 레이드는 과거에 있었지만 현재 레이드 로테이션에는 없습니다. 앞으로 특별 이벤트 때 다시 돌아올 수 있습니다."
     },
     "RAID_LEVEL_1_MAX_LEGACY": {
-      "title": "Legacy Max Tier 1",
-      "subtitle": "Easy Max Dynamax Battle",
-      "intro": "These Max Tier 1 Dynamax battles  were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "과거 맥스 1티어",
+      "subtitle": "쉬운 다이맥스 맥스배틀",
+      "intro": "이 맥스 1티어 다이맥스 배틀은 과거에 있었지만 현재 레이드 로테이션에는 없습니다. 앞으로 특별 이벤트 때 다시 돌아올 수 있습니다."
     },
     "RAID_LEVEL_2_MAX_LEGACY": {
-      "title": "Legacy Max Tier 2",
-      "subtitle": "Difficult Dynamax Max Battle",
-      "intro": "These Max Tier 2 Dynamax battles  were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "과거 맥스 2티어",
+      "subtitle": "어려운 다이맥스 맥스배틀",
+      "intro": "이 맥스 2티어 다이맥스 배틀은 과거에 있었지만 현재 레이드 로테이션에는 없습니다. 앞으로 특별 이벤트 때 다시 돌아올 수 있습니다."
     },
     "RAID_LEVEL_3_MAX_LEGACY": {
-      "title": "Legacy Max Tier 3",
-      "subtitle": "Easy Group Dynamax Max Battle",
-      "intro": "These Max Tier 3 Dynamax battles were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "과거 맥스 3티어",
+      "subtitle": "쉬운 그룹 다이맥스 맥스배틀",
+      "intro": "이 맥스 3티어 다이맥스 배틀은 과거에 있었지만 현재 레이드 로테이션에는 없습니다. 앞으로 특별 이벤트 때 다시 돌아올 수 있습니다."
     },
     "RAID_LEVEL_4_MAX_LEGACY": {
-      "title": "Legacy Max Event Tier 4",
-      "subtitle": "Event Dynamax Group Max Battle",
-      "intro": "Max Tier 4 Event Dynamax battles are found in special events! They are in person only raids that are often done with groups of 4-8 level 30-50 players. The Campfire feature is a great way to find other players for these very difficult raids"
+      "title": "과거 맥스 이벤트 4티어",
+      "subtitle": "이벤트 다이맥스 그룹 맥스배틀",
+      "intro": "맥스 4티어 이벤트 다이맥스 배틀은 특별 이벤트에서 등장합니다! 현장에서만 참가할 수 있으며 보통 30-50 레벨 플레이어 4-8명 그룹으로 진행합니다. 캠프파이어 기능은 이처럼 매우 어려운 레이드를 함께할 플레이어를 찾기에 좋습니다"
     },
     "RAID_LEVEL_5_MAX_LEGACY": {
-      "title": "Legacy Max Tier 5",
-      "subtitle": "Legendary Group Dynamax Max Battle",
-      "intro": "These Legendaary Max Tier 5 Dynamax battles were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "과거 맥스 5티어",
+      "subtitle": "전설 그룹 다이맥스 맥스배틀",
+      "intro": "이 전설 맥스 5티어 다이맥스 배틀은 과거에 있었지만 현재 레이드 로테이션에는 없습니다. 앞으로 특별 이벤트 때 다시 돌아올 수 있습니다."
     },
     "RAID_LEVEL_6_MAX_LEGACY": {
-      "title": "Legacy G-Max Tier 6",
-      "subtitle": "Group Gigantamax Max Battle",
-      "intro": "These Tier 6 Gigantamax battles were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "과거 거다이맥스 6티어",
+      "subtitle": "그룹 거다이맥스 맥스배틀",
+      "intro": "이 6티어 거다이맥스 배틀은 과거에 있었지만 현재 레이드 로테이션에는 없습니다. 앞으로 특별 이벤트 때 다시 돌아올 수 있습니다."
     },
     "RAID_LEVEL_6_5_MAX_LEGACY": {
-      "title": "Legacy Difficult G-Max Tier 6.5",
-      "subtitle": "Difficult Group Gigantamax Max Battle",
-      "intro": "These Tier 6.5 Gigantamax battles were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "과거 어려운 거다이맥스 6.5티어",
+      "subtitle": "어려운 그룹 거다이맥스 맥스배틀",
+      "intro": "이 6.5티어 거다이맥스 배틀은 과거에 있었지만 현재 레이드 로테이션에는 없습니다. 앞으로 특별 이벤트 때 다시 돌아올 수 있습니다."
     },
     "RAID_LEVEL_4_5_FUTURE": {
-      "title": "Future Tier 4.5",
-      "subtitle": "Easy Legendary Raid",
-      "intro": "These are  easy legendary raid bosses that are not in the game yet. Their stats and moves are still subject to change"
+      "title": "미래 4.5티어",
+      "subtitle": "쉬운 전설 레이드",
+      "intro": "아직 게임에 없는 쉬운 전설 레이드 보스입니다. 능력치와 기술은 바뀔 수 있습니다"
     },
     "RAID_LEVEL_6_FUTURE": {
-      "title": "Future Tier 6",
-      "subtitle": "Legendary Raid - Bonus Hp",
-      "intro": "These legendary raids with bonus hp are not in the game yet! Their stats and moves are still subject to change."
+      "title": "미래 6티어",
+      "subtitle": "전설 레이드 - 체력 보너스",
+      "intro": "보너스 HP가 있는 이 전설 레이드는 아직 게임에 없습니다! 능력치와 기술은 바뀔 수 있습니다."
     },
     "RAID_LEVEL_ELITE_FUTURE": {
-      "title": "Future Elite Tier",
-      "subtitle": "Elite Raid - Bonus Hp",
-      "intro": "These elite raids are not in the game yet! Their stats and moves are still subject to change."
+      "title": "미래 엘리트 티어",
+      "subtitle": "엘리트 레이드 - 체력 보너스",
+      "intro": "이 엘리트 레이드는 아직 게임에 없습니다! 능력치와 기술은 바뀔 수 있습니다."
     },
     "RAID_LEVEL_MEGA_FUTURE": {
-      "title": "Future Mega Tier",
-      "subtitle": "Mega Raid",
-      "intro": "These mega raids are not in the game yet."
+      "title": "미래 메가 티어",
+      "subtitle": "메가 레이드",
+      "intro": "이 메가 레이드는 아직 게임에 없습니다."
     },
     "RAID_LEVEL_MEGA_5_FUTURE": {
-      "title": "Future Mega Legendary Tier",
-      "subtitle": "Mega Legendary Raid",
-      "intro": "These mega legendary raids are not in the game yet."
+      "title": "미래 메가 전설 티어",
+      "subtitle": "메가 전설 레이드",
+      "intro": "이 메가 전설 레이드는 아직 게임에 없습니다."
     },
     "RAID_LEVEL_ULTRA_BEAST_FUTURE": {
-      "title": "Future Ultra Beast Tier",
-      "subtitle": "Ultra Beast Raid",
-      "intro": "Ultra Beast raids have been datamined but information is not currently available. They are equivalent to the mega legendary tier in difficulty"
+      "title": "미래 울트라비스트 티어",
+      "subtitle": "울트라비스트 레이드",
+      "intro": "울트라비스트 레이드는 데이터 마이닝으로 확인되었지만 현재 정보가 없습니다. 난이도는 메가 전설 티어와 비슷합니다"
     },
     "RAID_LEVEL_1_SHADOW_FUTURE": {
-      "title": "Future Shadow Tier 1",
-      "subtitle": "Easy Shadow Raid",
-      "intro": "These Shadow Tier 1 raids are not in the game yet. They may appear in the future for special events."
+      "title": "미래 그림자 1티어",
+      "subtitle": "쉬운 그림자 레이드",
+      "intro": "이 그림자 1티어 레이드는 아직 게임에 없습니다. 앞으로 특별 이벤트 때 등장할 수 있습니다."
     },
     "RAID_LEVEL_3_SHADOW_FUTURE": {
-      "title": "Future Shadow Tier 3",
-      "subtitle": "Easy Group Shadow Raid",
-      "intro": "These Shadow Tier 3 raids are not in the game yet. They may appear in the future for special events."
+      "title": "미래 그림자 3티어",
+      "subtitle": "쉬운 그룹 그림자 레이드",
+      "intro": "이 그림자 3티어 레이드는 아직 게임에 없습니다. 앞으로 특별 이벤트 때 등장할 수 있습니다."
     },
     "RAID_LEVEL_5_SHADOW_FUTURE": {
-      "title": "Future Shadow Tier 5",
-      "subtitle": "Shadow Legendary Raid",
-      "intro": "These Shadow Tier 5 raids are not in the game yet. They may appear in the future for special events."
+      "title": "미래 그림자 5티어",
+      "subtitle": "그림자 전설 레이드",
+      "intro": "이 그림자 5티어 레이드는 아직 게임에 없습니다. 앞으로 특별 이벤트 때 등장할 수 있습니다."
     },
     "RAID_LEVEL_1_MAX_FUTURE": {
-      "title": "Future Max Tier 1",
-      "subtitle": "Easy Dynamax Max Battle",
-      "intro": "These Max Tier 1 Dynamax battles are not in the game yet. They may appear in the future for special events."
+      "title": "미래 맥스 1티어",
+      "subtitle": "쉬운 다이맥스 맥스배틀",
+      "intro": "이 맥스 1티어 다이맥스 배틀은 아직 게임에 없습니다. 앞으로 특별 이벤트 때 등장할 수 있습니다."
     },
     "RAID_LEVEL_2_MAX_FUTURE": {
-      "title": "Future Max Tier 2",
-      "subtitle": "Difficult Dynamax Max Battle",
-      "intro": "These Max Tier 2 Dynamax battles are not in the game yet. They may appear in the future for special events."
+      "title": "미래 맥스 2티어",
+      "subtitle": "어려운 다이맥스 맥스배틀",
+      "intro": "이 맥스 2티어 다이맥스 배틀은 아직 게임에 없습니다. 앞으로 특별 이벤트 때 등장할 수 있습니다."
     },
     "RAID_LEVEL_3_MAX_FUTURE": {
-      "title": "Future Max Tier 3",
-      "subtitle": "Easy Dynamax Group Max Battle",
-      "intro": "These Max Tier 3 Dynamax battles are not in the game yet. They may appear in the future for special events."
+      "title": "미래 맥스 3티어",
+      "subtitle": "쉬운 다이맥스 그룹 맥스배틀",
+      "intro": "이 맥스 3티어 다이맥스 배틀은 아직 게임에 없습니다. 앞으로 특별 이벤트 때 등장할 수 있습니다."
     },
     "RAID_LEVEL_4_MAX_FUTURE": {
-      "title": "Future Max Event Tier 4",
-      "subtitle": "Event Dynamax Group Max Battle",
-      "intro": "These Max Tier 4 Dynamax battles that are found in special events! They are in person only raids that are often done with groups of 2-8 level 30-50 players. The Campfire feature is a great way to find other players for these very difficult raids"
+      "title": "미래 맥스 이벤트 4티어",
+      "subtitle": "이벤트 다이맥스 그룹 맥스배틀",
+      "intro": "특별 이벤트에서 등장하는 맥스 4티어 다이맥스 배틀입니다! 현장에서만 참가할 수 있으며 보통 30-50 레벨 플레이어 2-8명 그룹으로 진행합니다. 캠프파이어 기능은 이처럼 매우 어려운 레이드를 함께할 플레이어를 찾기에 좋습니다"
     },
     "RAID_LEVEL_5_MAX_FUTURE": {
-      "title": "Future Legendary Max Tier 5",
-      "subtitle": "Difficult Group Legendary Max Battle",
-      "intro": "These Max Tier 5 Legendary battles are not in the game yet. They may appear in the future for special events."
+      "title": "미래 전설 맥스 5티어",
+      "subtitle": "어려운 그룹 전설 맥스배틀",
+      "intro": "이 맥스 5티어 전설 배틀은 아직 게임에 없습니다. 앞으로 특별 이벤트 때 등장할 수 있습니다."
     },
     "RAID_LEVEL_6_MAX_FUTURE": {
-      "title": "Future G-Max Tier 6",
-      "subtitle": "Difficult Group Gigantamax Max Battle",
-      "intro": "These Max Tier 6 Gigantamax battles are not in the game yet. They may appear in the future for special events."
+      "title": "미래 거다이맥스 6티어",
+      "subtitle": "어려운 그룹 거다이맥스 맥스배틀",
+      "intro": "이 맥스 6티어 거다이맥스 배틀은 아직 게임에 없습니다. 앞으로 특별 이벤트 때 등장할 수 있습니다."
     },
     "RAID_LEVEL_6_5_MAX_FUTURE": {
-      "title": "Future G-Max Tier 6.5",
-      "subtitle": "Difficult Group Gigantamax Max Battle",
-      "intro": "These Max Tier 6 Gigantamax battles are not in the game yet. They may appear in the future for special events."
+      "title": "미래 거다이맥스 6.5티어",
+      "subtitle": "어려운 그룹 거다이맥스 맥스배틀",
+      "intro": "이 맥스 6티어 거다이맥스 배틀은 아직 게임에 없습니다. 앞으로 특별 이벤트 때 등장할 수 있습니다."
+    },
+    "RAID_LEVEL_MEGA_ENHANCED_4": {
+      "title": "슈퍼 메가 티어",
+      "subtitle": "슈퍼 메가 레이드",
+      "intro": "슈퍼 메가 레이드는 7티어 레이드입니다. 작동 방식은 아직 활발히 연구 중이며, 더 많은 데이터가 검증되면 가정이 바뀔 수 있습니다."
+    },
+    "RAID_LEVEL_MEGA_ENHANCED_5": {
+      "title": "슈퍼 메가 전설 티어",
+      "subtitle": "슈퍼 메가 전설 레이드",
+      "intro": "슈퍼 메가 전설 레이드(7티어)는 실드가 12개이며 실드가 있는 동안 보스는 무적입니다. 메가 포켓몬만 실드를 깨고 데미지를 줄 수 있으므로 메가가 필수입니다. 원시 포켓몬은 실드를 깰 수 없어 모든 레이드 결과에서 제외됩니다."
+    },
+    "RAID_LEVEL_MEGA_ENHANCED_4_LEGACY": {
+      "title": "과거 슈퍼 메가 티어",
+      "subtitle": "슈퍼 메가 레이드",
+      "intro": "이 슈퍼 메가 레이드는 더 이상 레이드에 등장하지 않습니다."
+    },
+    "RAID_LEVEL_MEGA_ENHANCED_5_LEGACY": {
+      "title": "과거 슈퍼 메가 전설 티어",
+      "subtitle": "슈퍼 메가 전설 레이드",
+      "intro": "이 슈퍼 메가 전설 레이드는 더 이상 레이드에 등장하지 않습니다."
+    },
+    "RAID_LEVEL_MEGA_ENHANCED_4_FUTURE": {
+      "title": "미래 슈퍼 메가 티어",
+      "subtitle": "슈퍼 메가 레이드",
+      "intro": "이 슈퍼 메가 레이드는 아직 게임에 없습니다."
+    },
+    "RAID_LEVEL_MEGA_ENHANCED_5_FUTURE": {
+      "title": "미래 슈퍼 메가 전설 티어",
+      "subtitle": "슈퍼 메가 전설 레이드",
+      "intro": "이 슈퍼 메가 전설 레이드는 아직 게임에 없습니다."
     }
   },
   "custom": {
@@ -409,7 +440,7 @@
         "byLevel": "{{attackerLevel}} 레벨 공격자",
         "pokebox": "사용자 #{{userId}}의 포케박스의 맞춤 포켓몬"
       },
-      "numParty": "Party power is complicated to simulate, the results below are estimates."
+      "numParty": "파티 파워는 시뮬레이션하기 복잡해서 아래 결과는 추정치입니다."
     },
     "description": "{{pokemon}} 대상의 포케배틀러 레이드 카운터에 오신 것을 환영합니다. 각 보스의 기술조합에 기초한 최고의 카운터를 찾을 수 있습니다. 이 가이드는 여러가지 방법으로 커스터마이즈 할 수 있습니다. 공격자 레벨과 공격 전략, 정렬 옵션을 선택하실 수 있습니다.",
     "patreon": {
@@ -418,7 +449,15 @@
       "thanks": "후원해주셔서 감사합니다!"
     },
     "related": {
-      "title": "Related Counters"
+      "title": "관련 카운터"
+    },
+    "superMegaWarning": {
+      "title": "슈퍼 메가 레이드 주의",
+      "invulnerable": "분노 단계에서는 실드가 하나라도 남아 있는 동안 보스가 무적입니다 — 모든 실드를 깨기 전에는 어떤 포켓몬도 데미지를 줄 수 없습니다.",
+      "shieldBreaking": "진짜 메가진화 포켓몬의 스페셜 어택만 실드를 깰 수 있으며, 플레이어당 분노 한 번에 최대 실드 1개만 깰 수 있습니다. 원시 포켓몬은 사용할 수 없습니다. 원시그란돈과 원시가이오가는 실드를 깰 수 없으므로 추천 카운터에서 제외됩니다.",
+      "playersNeeded": "7월 11일 기준, 메가뮤츠 레이드에서 실드를 깨려면 메가를 사용하는 플레이어 10명이 필요합니다.",
+      "megaMewtwoX": "예외: 메가뮤츠X가 폭발펀치를 사용하면 실드를 1개가 아니라 2개 깹니다.",
+      "research": "Pokebattler Raid Party Discord의 연구 채널에 레이드 로그와 발견한 내용을 공유해 주세요:"
     }
   },
   "pokebox": {
@@ -447,7 +486,9 @@
     }
   },
   "battle": {
-    "resultLink": "배틀 파티로 결과 확인"
+    "resultLink": "배틀 파티로 결과 확인",
+    "soloAttemptsLink": "최고 카운터로 솔로 도전 시뮬레이션",
+    "soloTechniquesLink": "고급 솔로 레이드 테크닉"
   },
   "helpLink": "레이드 튜토리얼 비디오 시청",
   "silph": {
@@ -463,14 +504,51 @@
     "subtitle": "포켓몬고에서 $t(constants:pokemon.{{pokemonId}}) 를 이기는 방법",
     "infographicDownload": "$t(constants:pokemon.{{pokemonId}}) 정보 그림을 다운받으세요.",
     "article": "하단의 $t(constants:pokemon.{{pokemonId}}) 에 대한 완전 레이드 카운터 가이드를 읽어보세요",
-    "infographicDownloadButton": "Download High Resolution Infographic"
+    "infographicDownloadButton": "고해상도 인포그래픽 다운로드"
   },
   "raidAttackers": {
-    "title": "Best Raid Attackers Pokemon GO - {{type}} {{move}} | Pokebattler",
+    "title": "포켓몬 GO 최고의 레이드 공격자 - {{type}} {{move}} | Pokebattler",
     "meta": {
       "description": "The best Pokemon Go {{type}} {{move}} raid attackers are {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}} & {{top6}}. Find the best attackers for all raid bosses with Pokebattler!"
     },
-    "details": "Attackers are aggregated using a ranking algorithm that gives points based on performance, at level 40 with no friend or weather boost ordered by estimator. 5 points are given for a first place showing, 4 points for a second place, 3 points for a fourth place, 2 points for an 8th place, 1 point for a 16th place. Points are then weighted by the tier, (10x for tier 5/mega, 4x for tier 3 and 0x for tier 1)"
+    "details": "공격자는 성적에 따라 점수를 주는 랭킹 알고리즘으로 집계합니다. 레벨 40, 친구·날씨 보너스 없음, Estimator 순 기준입니다. 1위는 5점, 2위는 4점, 4위는 3점, 8위는 2점, 16위는 1점을 받습니다. 그다음 점수에 티어별 가중치를 적용합니다(5티어/메가 10배, 3티어 4배, 1티어 0배)",
+    "pokemonTypeFilterLabel": "포켓몬 타입",
+    "moveTypeFilterLabel": "기술 타입",
+    "filterHints": {
+      "pokemonType": "두 타입 중 하나가 일치해야 함",
+      "moveType": "노말 어택이나 스페셜 어택이 이 타입이어야 함"
+    },
+    "pageTitles": {
+      "all": "Pokémon GO 최고의 레이드 공격자",
+      "pokemon": "Pokémon GO 최고의 {{typeNamePokemon}} 타입 레이드 공격자",
+      "move": "{{typeNameMove}} 타입 기술을 쓰는 최고의 레이드 공격자",
+      "both": "{{typeNameMove}} 타입 기술을 쓰는 최고의 {{typeNamePokemon}} 타입 레이드 공격자"
+    },
+    "intros": {
+      "all": "레이드 보스 전체를 종합한 포켓몬 고 최고의 레이드 공격자는 {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}}, {{top6}}입니다.",
+      "pokemon": "포켓몬 고 최고의 {{typeNamePokemon}} 타입 레이드 공격자는 {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}}, {{top6}}입니다.",
+      "move": "{{typeNameMove}} 타입 기술을 쓰는 포켓몬 고 최고의 레이드 공격자는 {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}}, {{top6}}입니다.",
+      "both": "{{typeNameMove}} 타입 기술을 쓰는 포켓몬 고 최고의 {{typeNamePokemon}} 타입 레이드 공격자는 {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}}, {{top6}}입니다."
+    },
+    "seo": {
+      "titles": {
+        "all": "Pokémon GO 최고의 레이드 공격자(전 타입) | Pokebattler",
+        "pokemon": "Pokémon GO 최고의 {{typeNamePokemon}} 타입 레이드 공격자 | Pokebattler",
+        "move": "{{typeNameMove}} 타입 기술을 쓰는 최고의 레이드 공격자 | Pokémon GO | Pokebattler",
+        "both": "{{typeNameMove}} 타입 기술을 쓰는 최고의 {{typeNamePokemon}} 타입 레이드 공격자 | Pokebattler"
+      },
+      "descriptions": {
+        "all": "타입 필터 없는 Pokémon GO 레이드 공격자 랭킹입니다. 상위권은 {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}}, {{top6}}입니다. Pokebattler에서 점수, 매치업 또는 Estimator로 비교하세요.",
+        "pokemon": "{{typeNamePokemon}} 타입 포켓몬(두 타입 중 하나)으로 필터링한 Pokémon GO 레이드 공격자입니다. 주요 포켓몬: {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}}, {{top6}}. 기술 타입 랭킹과는 다른 별도 페이지입니다.",
+        "move": "노말 어택이나 스페셜 어택 중 하나 이상이 {{typeNameMove}} 타입인 Pokémon GO 레이드 공격자입니다. 주요 포켓몬: {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}}, {{top6}}. 포켓몬 타입 랭킹과는 다른 별도 페이지입니다.",
+        "both": "{{typeNameMove}} 타입 기술을 가진 Pokémon GO {{typeNamePokemon}} 타입 레이드 공격자입니다. 주요 포켓몬: {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}}, {{top6}}. 포켓몬 타입과 기술 타입으로 모두 필터링했습니다."
+      }
+    },
+    "superMega": {
+      "helpTitle": "슈퍼 메가 레이드 공략법",
+      "helpBody": "슈퍼 메가 보스는 전투 중간에 분노하며 실드를 펼칩니다. 실드가 있는 동안 보스는 무적이며, 진짜 메가진화 포켓몬의 스페셜 어택으로만 데미지를 줄 수 있습니다(예: 메가레쿠쟈 — 원시그란돈, 원시가이오가 같은 원시 포켓몬은 해당되지 않습니다). 마지막 팀 슬롯에 메가를 데려오면 보스가 분노할 때 자동으로 교체되어 스페셜 어택으로 실드를 깹니다. 원시 포켓몬과 메가가 아닌 포켓몬도 큰 데미지를 주지만 실드는 깰 수 없으므로, 실드가 약 12개인 환상의 슈퍼 메가 보스는 모두 메가를 데려온 12명 이상의 꽉 찬 로비가 필요합니다.",
+      "primalNote": "참고: 추천 카운터 목록에서 원시 포켓몬은 제외됩니다. 원시 포켓몬은 강한 데미지를 주지만 슈퍼 메가 보스의 실드를 깰 수 없습니다 — 진짜 메가진화 포켓몬만 가능합니다."
+    }
   },
   "raidAttackerDetails": {
     "title": "{{attackerName}} Raid Attacker Analysis",
@@ -479,101 +557,101 @@
       "title": "Raid Attacker - {{attackerName}} {{move1Name}} {{move2Name}}",
       "description": "The best raid bosses for {{attackerName}} to defeat in Pokemon Go using {{move1Name}} and {{move2Name}} are {{counter1}}, {{counter2}}, {{counter3}}, {{counter4}}, {{counter5}} & {{counter6}}. Find the best raid bosses for {{attackerName}} to defeat in Pokemon Go using {{move1Name}} and {{move2Name}}. Find out exactly how useful {{attackerName}} is in Pokemon Go raids!"
     },
-    "availableMoves": "Available Moves",
-    "counters": "Counters"
+    "availableMoves": "사용 가능한 기술",
+    "counters": "카운터"
   },
   "raidParty": {
     "title": "Pokebattler Raid Party",
     "meta": {
-      "description": "Pokebattler Raid Party v1.0 is here!  Designed to help you raid with confidence and minimal effort to defeat those raid bosses the first try. Pokebattler Raid Party App was created by Pokebattler.com to help organize and promote Pokemon Go raids by providing key features that are not provided by the game.",
+      "description": "Pokebattler Raid Party v1.0 출시!  자신 있게, 최소한의 노력으로 레이드 보스를 첫 번째 도전에 이길 수 있도록 도와드립니다. Pokebattler Raid Party 앱은 게임에서 제공하지 않는 핵심 기능으로 포켓몬 고 레이드를 조직하고 알리는 것을 돕기 위해 Pokebattler.com이 만들었습니다.",
       "image": "https://static.pokebattler.com/images/pokebattler_raid_party.png"
     },
     "result": {
-      "title": "Pokebattler Raid Party #{{raidPartyId}}",
-      "info": "Pokebattler Raid Party is currently only available in app form. Website version coming soon! To see this raid party, simply download the app, login and reload this page.",
-      "deepLink": "If you have the app installed, this page should automatically open the app. On IOS, you may need to open this link in Safari and pull down the page for the open in Pokebattler Raid Party to appear.",
-      "deepLink2": "If you are having trouble, you can manually join raid party #{{raidPartyId}}."
+      "title": "Pokebattler 레이드 파티 #{{raidPartyId}}",
+      "info": "Pokebattler Raid Party는 현재 앱으로만 제공됩니다. 웹사이트 버전은 곧 출시됩니다! 이 레이드 파티를 보려면 앱을 다운로드하고 로그인한 뒤 이 페이지를 새로고침하세요.",
+      "deepLink": "앱이 설치되어 있으면 이 페이지에서 자동으로 앱이 열립니다. iOS에서는 Safari에서 이 링크를 열고 페이지를 아래로 당겨야 'Pokebattler Raid Party에서 열기'가 나타날 수 있습니다.",
+      "deepLink2": "문제가 있다면 레이드 파티 #{{raidPartyId}}에 직접 참가할 수 있습니다."
     },
     "download": {
-      "installation": "Download the Pokebattler Raid Party App for your device",
+      "installation": "기기에 맞는 Pokebattler Raid Party 앱을 다운로드하세요",
       "android": {
         "title": "Android",
-        "subtitle": "Download from the Play Store"
+        "subtitle": "Play 스토어에서 다운로드"
       },
       "ios": {
         "title": "iOS",
-        "subtitle": "Download from the Apple App Store"
+        "subtitle": "Apple App Store에서 다운로드"
       }
     },
     "screenshots": {
-      "title": "Prepare for remote raids with friends",
-      "description": "Here are just a few of the features in the Pokebattler Raid Party App. Additional functionality is being added rapidly, download the app to see the newest features"
+      "title": "친구들과 원격 레이드를 준비하세요",
+      "description": "Pokebattler Raid Party 앱의 기능 중 일부입니다. 새 기능이 빠르게 추가되고 있으니 앱을 다운로드해 최신 기능을 확인하세요"
     }
   },
   "raidPartyResult": {
-    "title": "Pokebattler Raid Party #{{raidPartyId}}",
+    "title": "Pokebattler 레이드 파티 #{{raidPartyId}}",
     "meta": {
-      "description": "Join the Pokebattler Raid Party #{{raidPartyId}} to see if your group will win. Download the app and raid with confidence with just one click!",
+      "description": "Pokebattler 레이드 파티 #{{raidPartyId}}에 참가해 그룹이 이길 수 있는지 확인하세요. 앱을 다운로드하고 클릭 한 번으로 자신 있게 레이드하세요!",
       "image": "https://static.pokebattler.com/images/pokebattler_raid_party.png"
     },
-    "info": "Pokebattler Raid Party is currently only available in app form. Website version coming soon! To see this raid party, simply download the app, login and reload this page.",
-    "deepLink": "If you have the app installed, this page should automatically open the app. On IOS, you may need to open this link in Safari and pull down the page for the open in Pokebattler Raid Party to appear.",
-    "deepLink2": "If you are having trouble, you can manually join raid party #{{raidPartyId}}.",
-    "deepLink3": "Discord users: You will need to change your Discord settings for Browser to open in Safari or Chrome",
-    "customLink": "Open in App"
+    "info": "Pokebattler Raid Party는 현재 앱으로만 제공됩니다. 웹사이트 버전은 곧 출시됩니다! 이 레이드 파티를 보려면 앱을 다운로드하고 로그인한 뒤 이 페이지를 새로고침하세요.",
+    "deepLink": "앱이 설치되어 있으면 이 페이지에서 자동으로 앱이 열립니다. iOS에서는 Safari에서 이 링크를 열고 페이지를 아래로 당겨야 'Pokebattler Raid Party에서 열기'가 나타날 수 있습니다.",
+    "deepLink2": "문제가 있다면 레이드 파티 #{{raidPartyId}}에 직접 참가할 수 있습니다.",
+    "deepLink3": "Discord 사용자: 브라우저가 Safari나 Chrome에서 열리도록 Discord 설정을 바꿔야 합니다",
+    "customLink": "앱에서 열기"
   },
   "raidNetworkDiscords": {
-    "title": "Raid Network",
-    "info": "Discord servers in the Pokebattler Raid Network are available to join in the Pokebattler Raid Party app if they do not fill up. You can join their servers directly to fill raids sooner!",
-    "join": "Have a raiding discord and interested in joining the Pokebattler Raid Network? Join the Pokebattler Raid App discord and ping an admin",
-    "discordLink": "Go to {{guildName}} Discord server",
+    "title": "레이드 네트워크",
+    "info": "Pokebattler Raid Network의 Discord 서버는 자리가 남으면 Pokebattler Raid Party 앱에서 참가할 수 있습니다. 서버에 직접 가입하면 레이드를 더 빨리 채울 수 있습니다!",
+    "join": "레이드 Discord를 운영하며 Pokebattler Raid Network에 참여하고 싶으신가요? Pokebattler Raid App Discord에 들어와 관리자를 호출하세요",
+    "discordLink": "{{guildName}} Discord 서버로 이동",
     "properties": {
-      "activeRaidersCount": "Avg Raiders",
-      "raidsCreated": "# Raids",
-      "yesterday": "Yesterday",
-      "lastWeek": "Last Week",
-      "lastMonth": "Last Month",
-      "lastYear": "Last Year",
-      "country": "Country",
-      "language": "Language",
+      "activeRaidersCount": "평균 레이더",
+      "raidsCreated": "레이드 수",
+      "yesterday": "어제",
+      "lastWeek": "지난주",
+      "lastMonth": "지난달",
+      "lastYear": "지난해",
+      "country": "국가",
+      "language": "언어",
       "name": "$t(common:name)"
     }
   },
   "infographics": {
-    "title": "Infographics",
-    "subTitle": "Pokemon Go Raid Counter Infographics",
+    "title": "인포그래픽",
+    "subTitle": "포켓몬 고 레이드 카운터 인포그래픽",
     "meta": {
-      "description": "Get your Pokemon Go Raid Infographics from CaptGoldfish and JaceMakings. These infographics are intended for new players and do not include megas or shadow. These raid counters will help you beat the raid boss with the fewest number of trainers!",
+      "description": "CaptGoldfish와 JaceMakings의 포켓몬 고 레이드 인포그래픽을 받아 보세요. 이 인포그래픽은 초보자를 위한 것으로 메가와 그림자는 포함하지 않습니다. 이 레이드 카운터는 가장 적은 트레이너로 레이드 보스를 이기도록 도와줍니다!",
       "image": "https://static.pokebattler.com/images/og_raid_counters.jpg"
     },
     "articles": {
-      "title": "Pokemon Go Raid Infographics",
-      "subtitle": "High quality counters with hand drawn graphics"
+      "title": "포켓몬 고 레이드 인포그래픽",
+      "subtitle": "손그림이 담긴 고품질 카운터"
     },
     "authors": {
       "captgoldfish": {
         "name": "CaptGoldfish",
         "link": "https://twitter.com/CaptGoldfish",
-        "title": "CaptGoldfish's Raid Counter Infographics",
+        "title": "CaptGoldfish의 레이드 카운터 인포그래픽",
         "button": {
           "title": "CaptGoldfish",
-          "subtitle": "Hand drawn Pokemon Go raid boss infographics designed for portrait mode"
+          "subtitle": "세로 화면용으로 만든 손그림 포켓몬 고 레이드 보스 인포그래픽"
         },
         "meta": {
-          "description": "Pokemon Go Raid Infographics from CaptGoldfish! These infographics are intended for new players and do not include megas or shadow. These raid counters will help you beat the raid boss with the fewest number of trainers!",
+          "description": "CaptGoldfish의 포켓몬 고 레이드 인포그래픽! 이 인포그래픽은 초보자를 위한 것으로 메가와 그림자는 포함하지 않습니다. 이 레이드 카운터는 가장 적은 트레이너로 레이드 보스를 이기도록 도와줍니다!",
           "image": "https://static.pokebattler.com/CaptGoldfish/icon.png"
         }
       },
       "jace": {
         "name": "Jace",
         "link": "https://twitter.com/JaceMakings",
-        "title": "Jace's Raid Counter Infographics",
+        "title": "Jace의 레이드 카운터 인포그래픽",
         "button": {
           "title": "Jace",
-          "subtitle": "High quality Pokemon Go raid boss infographics designed for landscape mode"
+          "subtitle": "가로 화면용으로 만든 고품질 포켓몬 고 레이드 보스 인포그래픽"
         },
         "meta": {
-          "description": "Pokemon Go Raid Infographics from Jace! These infographics are intended for new players and do not include megas or shadow. These raid counters will help you beat the raid boss with the fewest number of trainers!",
+          "description": "Jace의 포켓몬 고 레이드 인포그래픽! 이 인포그래픽은 초보자를 위한 것으로 메가와 그림자는 포함하지 않습니다. 이 레이드 카운터는 가장 적은 트레이너로 레이드 보스를 이기도록 도와줍니다!",
           "image": "https://static.pokebattler.com/graphics/Jace.jpg"
         }
       }
@@ -581,22 +659,133 @@
   },
   "guides": {
     "meta": {
-      "image": "https://static.pokebattler.com/images/professor_geekbeek_generic.jpg"
+      "image": "https://static.pokebattler.com/images/professor_geekbeek_generic.jpg",
+      "description": "Geekbeak 박사의 포켓몬 고 레이드 가이드를 받아 보세요. 이 시각 가이드는 최고의 카운터와 전략으로 레이드 보스를 준비할 수 있게 도와줍니다!"
     },
     "author": {
       "meta": {
-        "image": "https://static.pokebattler.com/images/professor_geekbeek_generic.jpg"
-      }
+        "image": "https://static.pokebattler.com/images/professor_geekbeek_generic.jpg",
+        "description": "Geekbeak 박사의 포켓몬 고 레이드 가이드! 이 시각 가이드는 최고의 카운터와 전략으로 레이드 보스를 준비할 수 있게 도와줍니다!"
+      },
+      "name": "Geekbeak 박사",
+      "title": "Geekbeak 박사의 레이드 가이드"
+    },
+    "title": "가이드",
+    "subTitle": "Geekbeak 박사의 포켓몬 고 레이드 가이드",
+    "articles": {
+      "title": "포켓몬 고 레이드 가이드",
+      "subtitle": "Geekbeak 박사의 시각 레이드 가이드"
     }
   },
   "max": {
     "meta": {
-      "image": "https://static.pokebattler.com/images/og_raid_counters.jpg"
+      "image": "https://static.pokebattler.com/images/og_raid_counters.jpg",
+      "description": "포켓몬 고 다이맥스·거다이맥스 맥스배틀 카운터를 찾아보세요. 세계 1위 맞춤 맥스배틀 가이드로 최고의 공격수, 힐러, 실더를 확인하세요."
     },
     "boss": {
       "meta": {
-        "image": "https://static.pokebattler.com/images/og_raid_counters.jpg"
-      }
+        "image": "https://static.pokebattler.com/images/og_raid_counters.jpg",
+        "description": "세계 1위 맞춤 맥스배틀 가이드로 포켓몬 고 {{pokemon}} 맥스배틀의 최고 카운터, 힐러, 실더를 찾아보세요."
+      },
+      "title": "{{pokemon}} 맥스배틀 카운터({{tier}})",
+      "intro": "{{pokemon}} 맥스배틀의 최고 카운터입니다. 아래에서 공격수, 방어수, 차저, 힐러, 실더 역할을 선택해 팀에 맞는 최고의 포켓몬을 확인한 뒤, 눌러서 전체 맞춤 카운터 목록을 보세요.",
+      "rankings": {
+        "attack": {
+          "label": "공격수",
+          "description": "맥스 페이즈에서 큰 데미지"
+        },
+        "charge": {
+          "label": "방어수",
+          "description": "게이지를 모으며 버팀"
+        },
+        "meterCharge": {
+          "label": "차저",
+          "description": "빠른 게이지, 전체 공격 생존"
+        },
+        "heal": {
+          "label": "힐러",
+          "description": "팀 회복"
+        },
+        "shield": {
+          "label": "실더",
+          "description": "실드와 도발"
+        },
+        "party": {
+          "label": "로비",
+          "description": "트레이너 4명의 로비를 만들어 배틀을 시뮬레이션하세요."
+        }
+      },
+      "counters": {
+        "attack": "{{pokemon}} 최고 공격수",
+        "charge": "{{pokemon}} 최고 방어수",
+        "meterCharge": "{{pokemon}} 최고 차저",
+        "heal": "{{pokemon}} 최고 힐러",
+        "shield": "{{pokemon}} 최고 실더"
+      },
+      "party": {
+        "title": "{{pokemon}} 맥스배틀 로비",
+        "description": "맥스배틀 로비는 최대 4명의 트레이너가 각자 포켓몬 3마리를 데려옵니다. 공격수는 차저 2마리와 공격수 1마리, 방어형 트레이너는 방어수 2마리와 공격수 1마리, 힐러는 힐러 1마리와 방어수 2마리, 실더는 실더 3마리를 데려옵니다. 내 역할과 다른 트레이너의 역할을 고르거나 자리를 '없음'으로 해 더 작은 로비를 만든 뒤, 로비 전체가 {{pokemon}}을(를) 상대로 어떤지 확인하세요.",
+        "roles": {
+          "attack": "공격수",
+          "defensive": "방어형",
+          "heal": "힐러",
+          "shield": "실더",
+          "none": "없음"
+        },
+        "slotRoles": {
+          "attack": "공격수",
+          "charge": "방어수",
+          "meter_charge": "차저",
+          "shield": "실더",
+          "heal": "힐러"
+        },
+        "slotHints": {
+          "attack": "맥스 페이즈 전용",
+          "charge": "맥스 게이지 충전",
+          "meter_charge": "맥스 게이지 빠르게 충전",
+          "shield": "팀에 실드",
+          "heal": "팀 회복"
+        },
+        "you": "나",
+        "trainer": "트레이너 {{number}}",
+        "yourRole": "내 역할",
+        "theirRole": "상대 역할",
+        "lobbyNote": "다른 트레이너는 지정한 역할의 일반 팀으로 시뮬레이션합니다.",
+        "swapNote": "차저는 맥스 게이지를 빠르게 채우고 전체 공격을 두 번 버팁니다. 방어수는 더 느리게 채우지만 더 오래 버팁니다. 공격수는 맥스 페이즈에만 교체해 나왔다가 다시 들어갑니다.",
+        "teamUnavailable": "지금은 이 보스에게 맞는 {{role}} 팀을 고를 수 없습니다.",
+        "teamFailed": "{{role}} 팀을 불러오지 못했습니다. 다시 시도해 주세요.",
+        "error": "이 로비를 시뮬레이션하지 못했습니다. 나중에 다시 시도해 주세요.",
+        "openSimulator": "맥스배틀 시뮬레이터에서 맞춤 설정",
+        "viewLog": "배틀 로그 보기",
+        "emptySeat": "이 자리에는 아무도 없습니다.",
+        "genericFallback": "일반 선택",
+        "alternatives": "교체",
+        "unavailable": "지금은 이 보스에게 맞는 팀을 만들 수 없습니다. 잠시 후 다시 시도해 주세요.",
+        "retry": "다시 시도",
+        "tankUptime": "실더 생존 시간"
+      },
+      "pokeboxToggle": "내 Pokebox 사용",
+      "fullCounters": "{{pokemon}} 카운터 전체 목록 보기"
+    },
+    "title": "맥스배틀 카운터",
+    "linkLabel": "맥스배틀 카운터",
+    "raidsLink": "현재 레이드",
+    "breakingNews": {
+      "title": "맥스배틀 소식",
+      "subtitle": "지금 진행 중이거나 일주일 안에 시작하는 맥스배틀"
+    },
+    "intro": "맥스배틀이 시작됐습니다! 세계에서 가장 정확한 맞춤 포켓몬 고 맥스배틀 가이드로 다이맥스·거다이맥스 보스를 가장 잘 카운터하는 포켓몬을 알아보세요. 아래에서 맥스배틀 보스를 선택하면 기술조합별 최고의 카운터를 볼 수 있습니다!",
+    "current": {
+      "title": "현재 맥스배틀",
+      "description": "현재 파워스팟에 등장하는 다이맥스·거다이맥스 보스입니다."
+    },
+    "upcoming": {
+      "title": "예정된 맥스배틀",
+      "description": "곧 파워스팟에 등장할 다이맥스·거다이맥스 보스입니다."
+    },
+    "legacy": {
+      "title": "지난 맥스배틀",
+      "description": "과거에 파워스팟에 등장했던 다이맥스·거다이맥스 보스입니다."
     }
   }
 }

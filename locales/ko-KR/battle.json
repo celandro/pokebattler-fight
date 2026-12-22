@@ -110,7 +110,7 @@
         "image": "https://static.pokebattler.com/images/og_pvp_simulator.jpg"
       },
       "description": "사용자 {{attacker.userId}}의 배틀파티 {{attacker.battlePartyId}} 가 사용자 {{defender.userId}} 의 배틀파티 {{defender.battlePartyId}} 를 상대로 이 전투 시뮬레이션에서 {{result}}했습니다. 이 전투 시뮬레이션은 {{strategies.attack}} 공격 전략과 {{strategies.dodge}} 대 {{strategies.defense}} 공격전략과 {{strategies.defenseDodge}}로 {{weatherCondition}} 날씨에서 행해졌습니다. $t(common:simulation, {'count': {{numSims}}}) 가 이 전투 결과를 생성하기 위해 행해졌습니다.",
-      "descriptionShields": "User {{attacker.userId}} with battle party {{attacker.battlePartyId}} {{result}} user {{defender.userId}} with battle party {{defender.battlePartyId}} in this battle simulation.  The combat simulation was run with the {{strategies.attack}} attack strategy using {{strategies.shield}} versus the {{strategies.defense}} attack strategy using {{strategies.defenseShield}}. $t(common:simulation, {'count': {{numSims}}}) performed to generate this battle result."
+      "descriptionShields": "이 배틀 시뮬레이션에서 배틀 파티 {{attacker.battlePartyId}}의 사용자 {{attacker.userId}}은(는) 배틀 파티 {{defender.battlePartyId}}의 사용자 {{defender.userId}}을(를) 상대로 {{result}} 했습니다. 전투 시뮬레이션은 {{strategies.attack}} 공격 전략과 {{strategies.shield}}, 상대의 {{strategies.defense}} 공격 전략과 {{strategies.defenseShield}}(으)로 행해졌습니다. 이 전투 결과를 생성하기 위해 $t(common:simulation, {'count': {{numSims}}}) 행해졌습니다."
     },
     "help": {
       "text": "여러분은 {{helpLink}}를 확인해서 이 시뮬레이션들이 어떻게 계산되는 지 알 수 있습니다. 포켓몬고의 전투 연구에 대한 참고는 {{aboutLink}}에서 확인하실 수 있습니다.",
@@ -137,18 +137,171 @@
   "addBattleParty": "이 배틀파티 저장",
   "maxSim": {
     "meta": {
-      "image": "https://static.pokebattler.com/images/og_raid_counters.jpg"
+      "image": "https://static.pokebattler.com/images/og_raid_counters.jpg",
+      "description": "나만의 배틀 파티, 맞춤 보스 능력치, 힐러와 실더로 포켓몬 고 맥스배틀을 시뮬레이션하세요."
     },
     "slotRole": {
-      "none": "-"
-    }
+      "none": "-",
+      "title": "역할"
+    },
+    "title": "맥스배틀 시뮬레이터",
+    "description": "맥스배틀 전체를 시뮬레이션하세요. 다이맥스 또는 거다이맥스 보스를 고르거나(보스 능력치를 직접 설정할 수도 있습니다) 배틀 파티를 선택하면 맥스 페이즈의 회복과 실드를 포함한 전체 배틀 로그를 볼 수 있습니다. 결과 페이지 URL을 공유하면 똑같은 시뮬레이션을 공유할 수 있습니다.",
+    "boss": {
+      "title": "맥스 보스",
+      "custom": "맞춤 보스 능력치",
+      "customHp": "맞춤 보스 HP",
+      "customCpm": "맞춤 보스 CPM",
+      "customAtkMult": "맞춤 공격 배율",
+      "customEnergyGainMult": "맞춤 에너지 획득 배율"
+    },
+    "players": "플레이어",
+    "healers": "힐러 지원",
+    "shielders": "실더 지원",
+    "maxStrategy": {
+      "title": "맥스기술 전략",
+      "POWER_ONLY": "다이어택만",
+      "HEAL_ONLY": "다이스피릿만",
+      "SHIELD_ONLY": "다이월만",
+      "MAX_POWER_NONE": "맥스기술 없음"
+    },
+    "picker": {
+      "role": "이 슬롯의 역할",
+      "sortedBy": "이 보스에게 가장 좋은 {{role}} 순, 그다음 CP 순",
+      "sortedByCp": "CP 순 정렬(랭킹 사용 불가)",
+      "loadingRanking": "랭킹을 불러오는 중... (그때까지 CP 순 정렬)",
+      "notDynamax": "다이맥스 불가 - 맥스배틀에 나갈 수 없음",
+      "unavailable": "사용 불가"
+    },
+    "party": {
+      "title": "내 배틀 파티"
+    },
+    "results": {
+      "description": "{{defender.name}} 상대 맥스배틀 시뮬레이션은 맥스 페이즈의 공격, 회복, 실드 기술을 포함해 포케배틀러 시뮬레이터로 {{numSims}}회의 전체 배틀 시뮬레이션을 통해 계산되었습니다."
+    },
+    "edit": "시뮬레이션 편집",
+    "error": "시뮬레이션을 완료하지 못했습니다. 입력값을 확인하고 다시 시도해 주세요."
   },
   "soloAttempts": {
     "attempts": {
-      "unknownSpare": "-"
+      "unknownSpare": "-",
+      "seed": "시드",
+      "result": "결과",
+      "margin": "여유",
+      "deaths": "기절",
+      "win": "승리",
+      "loss": "패배",
+      "spare": "{{seconds}}초 남음",
+      "hpLeft": "HP {{percent}} 남음",
+      "showing": "도전 {{total}}회 중 처음 {{shown}}회 표시"
+    },
+    "title": "솔로 도전",
+    "description": "같은 배틀을 여러 번 실행합니다. 각 도전은 각각의 레이드입니다. 차트는 매 도전이 얼마나 아슬아슬했는지 보여 주며, 어느 도전이든 전체 배틀 로그로 열어 볼 수 있습니다.",
+    "attemptsLabel": "도전 횟수",
+    "loading": "도전을 실행하는 중...",
+    "failed": "지금은 도전을 실행할 수 없습니다. 도전 횟수를 바꾸거나 다시 시도해 주세요.",
+    "clickHint": "막대나 행을 클릭하면 해당 도전을 전체 전투 로그가 있는 단일 배틀로 열 수 있습니다.",
+    "notSolo": "솔로 도전은 솔로 레이드(트레이너 1명, 다른 플레이어의 지원 없음)에서만 표시됩니다. 이 배틀에는 다른 트레이너가 있습니다.",
+    "runSolo": "이 배틀을 솔로로 실행",
+    "headline": {
+      "winRatio": "한 번 도전해서 이길 확률",
+      "withinFive": "5번 안에 이길 확률",
+      "winsLosses": "승 / 패",
+      "attempts": "시뮬레이션한 도전 횟수"
+    },
+    "chart": {
+      "axis": "패배: 시간이 끝났을 때 남은 보스 HP. 승리: 남은 시간(초).",
+      "axisNoSpare": "패배: 시간이 끝났을 때 남은 보스 HP. 승리는 하나의 막대로 표시됩니다 - 이 결과에는 레이드 타이머가 기록되지 않았습니다.",
+      "lossBin": "HP {{from}}-{{to}}% 남음",
+      "winBin": "{{from}}-{{to}}초 남음",
+      "winsAll": "승리",
+      "tooltip": "도전 {{attempts}}회 - 시드 {{seeds}}",
+      "moreSeeds": "{{seeds}} 외 {{extra}}개",
+      "empty": "도전 없음"
+    },
+    "slots": {
+      "slot": "슬롯",
+      "pokemon": "포켓몬",
+      "damage": "총 데미지",
+      "alive": "생존 시간(초)",
+      "chargeMoves": "스페셜 어택",
+      "deaths": "기절"
     }
   },
   "soloTechniques": {
-    "summaryOn": "{{count}} on"
+    "summaryOn": "{{count}} on",
+    "title": "고급 솔로 레이드 테크닉",
+    "description": "Solo Raid Archive 용어집에 실린 수동 테크닉입니다. 실제로 사용할 것을 선택하면 해당 테크닉을 적용해 배틀을 다시 시뮬레이션합니다. 선택한 내용은 링크에 저장되므로 공유할 수 있습니다. 기본값은 모두 꺼짐입니다.",
+    "subscribersOnly": "솔로 레이드 테크닉은 구독자 전용 기능입니다. 구독하고 켜 보세요.",
+    "archiveLink": "Solo Raid Archive",
+    "archiveDescription": "에서 모든 테크닉을 예시 영상과 함께 설명합니다.",
+    "learnMore": "자세히 보기",
+    "clearAll": "모두 끄기",
+    "summaryOff": "모두 꺼짐: 표준 시뮬레이션",
+    "notSimulated": {
+      "title": "아카이브에는 있지만 아직 시뮬레이션하지 않는 테크닉",
+      "description": "이 테크닉들은 아직 시뮬레이터에 구현되지 않아 켤 수 없습니다."
+    },
+    "types": {
+      "CATCH_TANK": {
+        "label": "캐치 탱커",
+        "description": "탱커로 교체해 보스의 강한 스페셜 어택을 받아낸 뒤, 얻은 에너지로 빠른 스페셜 어택을 되돌려 줍니다."
+      },
+      "CLEAN_EXIT": {
+        "label": "클린 퇴장",
+        "description": "보스의 스페셜 어택 애니메이션 중에 나갔다가 재참가해 에너지와 시간을 낭비하지 않습니다."
+      },
+      "HOT_SWAP": {
+        "label": "핫 스왑",
+        "description": "지금 공격자가 스페셜 어택을 더 쓸 수 없게 되면 바로 다음 공격자로 교체합니다."
+      },
+      "HOTSWAP_CHAIN": {
+        "label": "연속 핫 스왑",
+        "description": "보스가 스페셜 어택을 연달아 쓸 때 한 공격자에서 다음 공격자로 바로 캐치 탱킹합니다."
+      },
+      "CHARGE_MOVE_BUFFER": {
+        "label": "스페셜 어택 선입력",
+        "description": "교체하는 동안 스페셜 어택을 선입력해 새로 나오는 공격자가 즉시 사용하게 합니다."
+      },
+      "TRAILING_CATCH_TANK": {
+        "label": "후속 캐치 탱커",
+        "description": "재참가 직전에 뒤따르는 스페셜 어택을 받아내기 위해 남겨 두는, 저비용 기술을 가진 6번째 포켓몬입니다."
+      },
+      "DOUBLE_CATCH_TANK": {
+        "label": "더블 캐치 탱커",
+        "description": "캐치 탱커 하나가 따로 교체해 들어와 스페셜 어택 두 번을 받아낸 뒤 강한 스페셜 어택 한 번을 사용합니다."
+      },
+      "SUBSTITUTE": {
+        "label": "대타",
+        "description": "두 번째 사이클부터 주력 공격자를 2번 슬롯에 두어, 치명적인 스페셜 어택이 날아올 때 재참가하는 일이 없게 합니다."
+      },
+      "TICK_PERFECT_CAST": {
+        "label": "틱 단위 발동",
+        "description": "발동 직전에 마지막 노말 어택을 탭해 스페셜 어택이 에너지 반영 지연을 피하게 합니다."
+      },
+      "REJOIN": {
+        "label": "재참가",
+        "description": "상처약만 사용해 6.5~7초 만에 배틀에 빠르게 복귀합니다."
+      },
+      "EXECUTE": {
+        "label": "마무리",
+        "description": "애니메이션이 짧거나 비용이 낮은 스페셜 어택으로 보스를 마무리합니다."
+      },
+      "COMBO_CHARGE_MOVE": {
+        "label": "콤보 스페셜 어택",
+        "description": "보스의 스페셜 어택을 맞으면 에너지가 넘칠 때 작은 스페셜 어택을 사용합니다."
+      },
+      "ADVANCED_REJOIN": {
+        "label": "고급 재참가",
+        "description": "5.5초 재참가: 파티로 스와이프하고 나가면서 회복 가방을 탭해 애니메이션을 선입력합니다."
+      },
+      "CHARGE_MOVE_DELAY": {
+        "label": "스페셜 어택 지연",
+        "description": "게이지 1칸 보스에게는 스페셜 어택을 아껴 보스가 노말 어택을 쓰도록 만듭니다."
+      },
+      "DOUBLE_BATTLE_PARTY": {
+        "label": "더블 배틀 파티",
+        "description": "동일한 배틀 파티 2개: 두 번 중 한 번의 재참가가 약 40% 짧아집니다."
+      }
+    }
   }
 }

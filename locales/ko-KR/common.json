@@ -29,7 +29,15 @@
   "find": "검색",
   "rejoin": {
     "label": "재입장 시간",
-    "default": "0초"
+    "default": "0초",
+    "never": "안 함",
+    "defaultSuffix": "(기본값)",
+    "techniques": "솔로 레이드 테크닉",
+    "techniqueOptions": {
+      "REJOIN": "재참가(7초)",
+      "ADVANCED_REJOIN": "고급 재참가(5.5초)",
+      "DOUBLE_BATTLE_PARTY": "더블 배틀 파티(두 번 중 한 번의 재참가가 40% 빠름)"
+    }
   },
   "stats": {
     "attack": "공격",
@@ -81,19 +89,31 @@
     "tdo": "데미지 (TDO)",
     "maxCP": "최대 $t(common:cp)",
     "level": "$t(common:level)",
-    "recent": "Recent",
-    "xlcandy": "XL Candy",
-    "rank": "Rank",
-    "points": "Points",
-    "matchups": "Matchups",
-    "avg_estimator": "Avg. Estimator",
-    "dynamaxEnergy": "Max Energy"
+    "recent": "최근",
+    "xlcandy": "XL사탕",
+    "rank": "순위",
+    "points": "점수",
+    "matchups": "매치업",
+    "avg_estimator": "평균 Estimator",
+    "dynamaxEnergy": "맥스 에너지",
+    "total_heal": "총 회복량",
+    "total_shield": "총 실드량",
+    "heal_rating": "힐 평가",
+    "shield_rating": "실더 평가",
+    "tank_rating": "실더 평가",
+    "survival": "생존력",
+    "attack_rating": "공격 평가",
+    "tank": "실더 평가",
+    "charger": "방어 평가",
+    "meter_charge": "차저 평가",
+    "spread_survival": "전체 공격 2회 생존",
+    "survives_to_enrage": "분노까지 생존",
+    "survival_time": "생존 시간"
   },
   "sectionLinks": {
     "help": "도움말",
     "about": "정보"
   },
-  "simulation": "{{count, commas}} 한 시뮬레이션은",
   "chooseMovesetLabel": "기술조합 선택",
   "hd": {
     "text": "이 고품질 시뮬레이션을 생성하기 위해 $t(simulation, {'count': {{numSims}} })",
@@ -140,8 +160,8 @@
     "bulk": "불러오는 중",
     "subscription": "구독",
     "newVersion": "새로운 버전",
-    "calculating": "Calculating",
-    "share": "Share"
+    "calculating": "계산 중",
+    "share": "공유"
   },
   "message": {
     "bulk": "{{num}} 포켓몬을 불러오는 중, 시간이 걸릴 수 있습니다",
@@ -161,14 +181,16 @@
     "subscriptionCardUpdate": "지불 정보 업데이트 중",
     "subscriptionCardUpdateSuccess": "지불 정보를 성공적으로 업데이트 했습니다.",
     "subscriptionCardUpdateFailure": "지불 정보를 업데이트 할 수 없습니다",
-    "network": "Network error. Network connection is required for this app.",
-    "serverDown": "Pokebattler servers are down. They will be back shortly",
-    "appUpdate": "Minor app update failed. Will try again next time you open the app",
-    "newAppVersion": "New update is downloaded, updating in 15s...",
-    "updateNow": "Update Now",
-    "calculating": "Still calculating. {{elapsed}} seconds so far.",
-    "clipboard": "Copied! Ready For Paste",
-    "share": "Share With Your Friends"
+    "network": "네트워크 오류입니다. 이 앱은 네트워크 연결이 필요합니다.",
+    "serverDown": "포케배틀러 서버가 다운되었습니다. 곧 복구됩니다",
+    "appUpdate": "앱의 소규모 업데이트에 실패했습니다. 다음에 앱을 열 때 다시 시도합니다",
+    "newAppVersion": "새 업데이트를 다운로드했습니다. 15초 후 업데이트합니다...",
+    "updateNow": "지금 업데이트",
+    "calculating": "아직 계산 중입니다. {{elapsed}}초 경과.",
+    "clipboard": "복사했습니다! 붙여넣으세요",
+    "share": "친구들과 공유하세요",
+    "simulationTimeout": "시뮬레이션이 예상보다 오래 걸리고 있습니다. 잠시 후 다시 시도하면 준비되어 있을 수 있습니다.",
+    "simulationFailed": "시뮬레이션에 실패했습니다. 잠시 후 다시 시도해 주세요."
   },
   "genericError": {
     "title": "$t(common:status.error)",
@@ -179,7 +201,7 @@
     "beta": "베타 사이트",
     "www": "메인 사이트",
     "store": "공식 의류",
-    "admin": "Admin Site"
+    "admin": "관리자 사이트"
   },
   "candy": {
     "title": "사용 가능한 사탕"
@@ -249,11 +271,13 @@
       "matrix": "행렬",
       "subscription": "구독",
       "rocket": "로켓단",
-      "terms": "Terms",
-      "tutorials": "Tutorials",
-      "attackers": "Attackers",
-      "raidNetworkDiscords": "Raid Network",
-      "infographics": "Infographics"
+      "terms": "약관",
+      "tutorials": "튜토리얼",
+      "attackers": "공격자",
+      "raidNetworkDiscords": "레이드 네트워크",
+      "infographics": "인포그래픽",
+      "guides": "가이드",
+      "max": "맥스배틀"
     },
     "description": {
       "gym": "체육관 배틀 시뮬레이션, 도감과 랭킹",
@@ -267,7 +291,8 @@
       "account": "포켓몬을 여러분의 포케박스와 배틀 파티에 추가해서 포케배틀러를 커스터마이즈하세요",
       "profiles": "친구들이 그들의 포케박스에 뭘 가지고 있는지 알아보세요",
       "more": "뉴스, 기사, 번역, 연락처 등",
-      "rocket": "정확한 로켓단 카운터"
+      "rocket": "정확한 로켓단 카운터",
+      "max": "다이맥스·거다이맥스 배틀의 최고 카운터와 시뮬레이션"
     },
     "tooltip": {
       "gym": "체육관 배틀 시뮬레이션, 도감, 공격자와 방어자 랭킹 등",
@@ -311,75 +336,121 @@
     "retry": "재시도"
   },
   "languageSupport": {
-    "self": "English",
-    "bn": "Bengali",
-    "bg": "Bulgarian",
-    "en": "English",
-    "es": "Spanish",
-    "de": "German",
-    "hu": "Hungarian",
-    "jp": "Japanese",
-    "fr": "French",
-    "it": "Italian",
-    "ja": "Japanese",
-    "ko": "Korean",
-    "nl": "Dutch",
-    "pl": "Polish",
-    "pt": "Portuguese",
-    "ru": "Russian",
-    "zh": "Chinese"
+    "self": "한국어",
+    "bn": "벵골어",
+    "bg": "불가리아어",
+    "en": "영어",
+    "es": "스페인어",
+    "de": "독일어",
+    "hu": "헝가리어",
+    "jp": "일본어",
+    "fr": "프랑스어",
+    "it": "이탈리아어",
+    "ja": "일본어",
+    "ko": "한국어",
+    "nl": "네덜란드어",
+    "pl": "폴란드어",
+    "pt": "포르투갈어",
+    "ru": "러시아어",
+    "zh": "중국어"
   },
   "buttons": {
-    "okay": "Okay",
-    "create": "Create"
+    "okay": "확인",
+    "create": "만들기"
   },
   "placeholders": {
     "dropdown": {
-      "required": "Please Choose",
-      "optional": "Optional"
+      "required": "선택해 주세요",
+      "optional": "선택 사항"
     }
   },
-  "select": "Select",
-  "submit": "Submit",
-  "search": "Search",
-  "filter": "Filter",
-  "update": "Update",
-  "friendCode": "Friend Code",
-  "weakness": "Weakness",
-  "difficulty": "Difficulty",
-  "version": "Version {{version}}",
-  "dynamax": "Dynamax",
-  "gigantamax": "Gigantamax",
-  "unavailable": "Unavailable",
-  "auto": "Auto",
-  "includeShadow": "Show Shadow Pokemon",
-  "includeLegendary": "Show Legendary Pokemon",
-  "includeMegas": "Show Mega Pokemon",
-  "includeTypes": "Choose Type",
-  "primalAssistants": "Active Primal Boosts",
-  "simulation_plural": "{{count, commas}} simulations were",
-  "choosePokemonLabel": "Choose Pokemon",
-  "harmony": "Harmony",
-  "discordName": "Discord Username",
-  "mega": "Mega",
-  "megas": "Megas",
+  "select": "선택",
+  "submit": "제출",
+  "search": "검색",
+  "filter": "필터",
+  "update": "업데이트",
+  "friendCode": "친구 코드",
+  "weakness": "약점",
+  "difficulty": "난이도",
+  "version": "버전 {{version}}",
+  "dynamax": "다이맥스",
+  "gigantamax": "거다이맥스",
+  "unavailable": "사용 불가",
+  "auto": "자동",
+  "includeShadow": "그림자 포켓몬 표시",
+  "includeLegendary": "전설의 포켓몬 표시",
+  "includeMegas": "메가 포켓몬 표시",
+  "includeTypes": "타입 선택",
+  "primalAssistants": "활성 원시 부스트",
+  "simulation_plural": "{{count, commas}}번의 시뮬레이션이",
+  "choosePokemonLabel": "포켓몬 선택",
+  "harmony": "하모니",
+  "discordName": "Discord 사용자 이름",
+  "megas": "메가",
   "share": {
-    "title": "Check this Pokebattler page out! ",
-    "url": "Share this page"
+    "title": "이 포케배틀러 페이지를 확인해 보세요! ",
+    "url": "이 페이지 공유"
   },
   "xlcandy": {
-    "title": "XL Candy Available"
+    "title": "사용 가능한 XL사탕"
   },
   "numParty": {
-    "title": "Party Power",
-    "description": "The number of players in your party who are in the raid with you."
+    "title": "파티 파워",
+    "description": "레이드에 함께 참가한 파티의 플레이어 수."
   },
   "numMegas": {
-    "title": "Additional Megas",
-    "description": "The number of additional megas brought by other players. Megas will be staggered to increase the uptime of the mega buff."
+    "title": "추가 메가",
+    "description": "다른 플레이어가 데려오는 추가 메가의 수. 메가 버프의 유지 시간을 늘리기 위해 메가를 시차를 두고 투입합니다."
   },
   "legacyDate": "{{legacyDate,shortDate}}",
-  "from": "From",
-  "until": "Until",
-  "localTime": "Local Time"
+  "from": "시작",
+  "until": "종료",
+  "localTime": "현지 시간",
+  "adventureEffects": {
+    "title": "어드벤처 효과",
+    "description": "활성 어드벤처 효과. 거수참(자시안): 레이드에서 주는 데미지 +10%, 맥스배틀에서 +5%. 거수탄(자마젠타): 레이드에서 방어 +10%, 맥스배틀에서 +5%."
+  },
+  "simulation": {
+    "starting": "시뮬레이션 시작 중…",
+    "running": "시뮬레이션 중…",
+    "eta": "시뮬레이션 중… ~{{eta}}초",
+    "busy": "혼잡합니다. 다시 시도 중…"
+  },
+  "mega": {
+    "title": "내 메가",
+    "description": "Pokébox로 만든 배틀 파티의 선두에 설 메가를 고릅니다. 자동은 순위가 가장 높은 메가를 유지합니다. 보너스 사탕을 켜면 보스와 타입이 같은 메가가 먼저 나열됩니다 - 그런 메가를 메가진화시키면 보스를 잡을 때 사탕을 추가로 얻습니다.",
+    "auto": "자동(최고 순위)",
+    "candyFirst": "🍬 보너스 사탕 우선"
+  },
+  "megaLevel": {
+    "title": "메가 레벨",
+    "description": "배틀에 나오는 메가의 메가 레벨. 메가 레벨 2~4는 메가 전용 \"+\" 스페셜 어택을 강화합니다. 기본값은 최고 레벨인 4입니다.",
+    "options": {
+      "1": "메가 레벨 1",
+      "2": "메가 레벨 2",
+      "3": "메가 레벨 3",
+      "4": "메가 레벨 4(기본값)"
+    }
+  },
+  "partyGrid": {
+    "title": "포켓몬 선택",
+    "addPokemon": "포켓몬 추가",
+    "pokebox": "내 Pokebox",
+    "generic": "맞춤 포켓몬",
+    "choosePokemon": "포켓몬 선택",
+    "use": "포켓몬 사용",
+    "edit": "편집",
+    "remove": "제거",
+    "moveLeft": "왼쪽으로 이동",
+    "moveRight": "오른쪽으로 이동",
+    "saveToPokebox": "Pokebox에 저장",
+    "savedToPokebox": "Pokebox에 저장했습니다!",
+    "loginPrompt": "로그인하면 Pokebox에서 포켓몬을 고를 수 있습니다. 로그인 없이도 맞춤 포켓몬으로 파티를 만들 수 있습니다.",
+    "pokeboxEmpty": "Pokebox에 다이맥스 포켓몬이 없습니다.",
+    "savePartyName": "배틀 파티 이름",
+    "saveParty": "배틀 파티로 저장",
+    "savePartyLogin": "이 파티를 저장하려면 로그인하세요",
+    "savePartyPokeboxOnly": "파티를 저장하기 전에 각 맞춤 포켓몬을 Pokebox에 저장하세요.",
+    "customParty": "또는 로그인 없이 맞춤 파티를 만드세요:"
+  }
 }

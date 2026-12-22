@@ -2,7 +2,7 @@
   "title": "Настройки",
   "form": {
     "playerName": "Имя тренера",
-    "playerLevel": "Level",
+    "playerLevel": "Уровень",
     "playerFaction": "Фракция",
     "autoRaidParty": "Auto Raid Party",
     "discordUsername": "Имя пользователя в Discord",
@@ -24,40 +24,52 @@
     "correctness": "Исправьте имя тренера и код друга, которые необходимы для беспрепятственной координации рейдового отряда",
     "numRemoteInvites": "Удаленные приглашения",
     "randomAssistants": "Дополнительные игроки",
-    "karma": "Karma",
-    "coins": "Coins",
-    "theme": "Theme",
+    "karma": "Карма",
+    "coins": "Монеты",
+    "theme": "Тема",
     "themeOptions": {
-      "system": "System Default",
-      "light": "Light",
-      "dark": "Dark"
+      "system": "Как в системе",
+      "light": "Светлая",
+      "dark": "Тёмная"
     },
     "themeWarnings": {
       "light": "",
       "dark": "",
-      "system": "Requires app restart"
+      "system": "Нужен перезапуск приложения"
     },
     "artStyleWarnings": {
-      "default": ""
+      "default": "",
+      "goldfish": "Стилизованный арт доступен для некоторых покемонов"
     },
-    "friendCodeHint": "Paste your friend code here. It should be 12 digits, no spaces"
+    "friendCodeHint": "Вставьте свой код друга. Это 12 цифр без пробелов",
+    "maxBattleRole": "Роль в Макс-битве",
+    "megaPokemon": "Ваша Мега",
+    "megaAuto": "Авто (лучший рейтинг)",
+    "megaLevel": "Мега-уровень",
+    "artStyle": "Арт покемонов",
+    "artStyleOptions": {
+      "default": "Классический",
+      "goldfish": "CaptGoldfish"
+    },
+    "hostNeedsFriendCode": "Чтобы проводить рейды, нужны имя тренера и код друга: все участники отправляют вам запрос в друзья.",
+    "backToHosting": "Назад к созданию рейда"
   },
   "autoRaidPartyOptions": {
     "BATTLE_PARTY_POKEBOX": "Pokebox",
-    "BATTLE_PARTY_LEVEL_20": "Level 20",
-    "BATTLE_PARTY_LEVEL_25": "Level 25",
-    "BATTLE_PARTY_LEVEL_30": "Level 30",
-    "BATTLE_PARTY_LEVEL_35": "Level 35",
-    "BATTLE_PARTY_LEVEL_40": "Level 40",
-    "BATTLE_PARTY_LEVEL_45": "Level 45",
-    "BATTLE_PARTY_LEVEL_50": "Level 50"
+    "BATTLE_PARTY_LEVEL_20": "Уровень 20",
+    "BATTLE_PARTY_LEVEL_25": "Уровень 25",
+    "BATTLE_PARTY_LEVEL_30": "Уровень 30",
+    "BATTLE_PARTY_LEVEL_35": "Уровень 35",
+    "BATTLE_PARTY_LEVEL_40": "Уровень 40",
+    "BATTLE_PARTY_LEVEL_45": "Уровень 45",
+    "BATTLE_PARTY_LEVEL_50": "Уровень 50"
   },
   "updateSetting": {
     "success": "Настройки пользователя изменены корректно",
     "errors": {
       "updateSettingGeneral": "При обновлении настроек произошла ошибка",
       "friendCodeLength": "Код друга должен состоять ровно из 12 цифр.",
-      "themeSaveFailed": "Failed to save theme preference"
+      "themeSaveFailed": "Не удалось сохранить настройку темы"
     },
     "autoBattleParty": "Переключение атакующих в вашем Pokebox"
   },
@@ -94,22 +106,27 @@
         "description": "Пользователь в вашем отряде изменил его настройки."
       },
       "kickedUser": {
-        "name": "Kicked User",
-        "description": "User was kicked from party."
+        "name": "Исключение игрока",
+        "description": "Игрока исключили из отряда."
       },
       "raidInvitingNow": {
-        "name": "Raid Inviting",
-        "description": "Raid invites going out now"
+        "name": "Приглашения в рейд",
+        "description": "Приглашения в рейд рассылаются сейчас"
       },
       "raidStartingNow": {
-        "name": "Raid Starting",
-        "description": "Raid starting now"
+        "name": "Начало рейда",
+        "description": "Рейд начинается сейчас"
+      },
+      "raidMarket": {
+        "name": "Спрос и предложение рейдов",
+        "description": "Боссы, которым нужны организаторы, рейды, о которых вы просили сообщить, и другие новости рейдового рынка."
       }
     },
     "liveStatus": {
       "name": "Статус рейда в реальном времени",
       "description": "Показывает ход вашей рейдовой группы на экране блокировки и в Dynamic Island."
-    }
+    },
+    "pausedOffline": "Приостановлено, пока вы офлайн на странице рейдов — включите переключатель там, чтобы снова получать уведомления о рейдах."
   },
   "simulationSettings": {
     "title": "Настройки симуляции",
@@ -218,5 +235,45 @@
       "partySize": "группа из {{count}}",
       "soloTechniques": "соло-техник: {{count}}"
     }
+  },
+  "megaLevelOptions": {
+    "1": "Уровень 1",
+    "2": "Уровень 2",
+    "3": "Уровень 3",
+    "4": "Уровень 4"
+  },
+  "maxBattleRoleOptions": {
+    "ANY": "Любая",
+    "DPS": "Атакующий (DPS)",
+    "TANK": "Щитоносец",
+    "HEALER": "Лекарь"
+  },
+  "adventureEffects": {
+    "title": "Приключенческие эффекты",
+    "BEHEMOTH_BLADE": {
+      "label": "Меч Левиафана (Зэйшиан в короне)",
+      "description": "+10% к урону в рейдах, +5% в Макс-битвах"
+    },
+    "BEHEMOTH_BASH": {
+      "label": "Удар Левиафана (Земазента в короне)",
+      "description": "+10% к защите в рейдах, +5% в Макс-битвах"
+    }
+  },
+  "betaProgram": {
+    "title": "Бета-программа",
+    "useBetaServers": "Использовать бета-серверы",
+    "hosts": "Сейчас используются {{api}} и {{auth}}",
+    "warning": "Бета-серверы первыми получают новые функции и могут работать медленнее, с ошибками или быть недоступны. Если что-то сломалось, вернитесь на основные серверы.",
+    "restartRequired": "Перезапустите приложение, чтобы изменение вступило в силу.",
+    "join": {
+      "title": "Присоединиться к бете приложения",
+      "description": "Бета-сборки приложения выходят за несколько дней или недель до релиза в магазине. Это не связано с переключателем серверов выше.",
+      "ios": "iPhone / iPad — TestFlight",
+      "iosInstructions": "Установите бесплатное приложение TestFlight от Apple из App Store, затем откройте приглашение ниже, нажмите «Принять», а потом «Установить». TestFlight сообщит, когда будет готова новая бета-сборка.",
+      "android": "Android — Google Play",
+      "androidInstructions": "Откройте приглашение ниже, войдя в Google Play под аккаунтом, который используете для Pokebattler, нажмите «Стать тестировщиком», затем обновите Pokebattler в Play Маркете. После этого Play будет автоматически держать вас на бета-сборках.",
+      "link": "Открыть приглашение"
+    },
+    "unreachable": "Бета-серверы недоступны, поэтому в этом сеансе используются основные. Выключите переключатель, чтобы остаться на основных."
   }
 }

@@ -12,14 +12,16 @@
     "patreonDescription": "Пользователи, поддержавшие Patreon, получают награды, включая дополнительные слоты для покемонов Pokebox, более высококачественные персональные симуляции и страница в Google с советами по рейдам!",
     "success": {
       "title": "Вход выполнен успешно",
-      "fromApi": "$t(login.success.title)! Please wait a moment to continue."
+      "fromApi": "$t(login.success.title)! Подождите немного, чтобы продолжить."
     },
-    "connect": "Connect Your Account",
-    "autoCreate": "Authenticating will automatically create your Pokebattler account and log you in",
-    "discord": "Log in with Discord",
-    "device": "Skip",
-    "loginReason": "Log in to enable cross device and platform functionality for your account on the Pokebattler.com website and with third party apps such as discord bots",
-    "emailReason": "Pokebattler uses your email address for account linking and customer support purposes only."
+    "connect": "Подключите аккаунт",
+    "autoCreate": "Авторизация автоматически создаст ваш аккаунт Pokebattler и выполнит вход",
+    "discord": "Войти через Discord",
+    "device": "Пропустить",
+    "loginReason": "Войдите, чтобы ваш аккаунт работал на разных устройствах и платформах, на сайте Pokebattler.com и в сторонних приложениях, например Discord-ботах",
+    "emailReason": "Pokebattler использует ваш адрес электронной почты только для привязки аккаунта и поддержки пользователей.",
+    "appleUnknownError": "Не удалось выполнить вход через Apple. Убедитесь, что вы вошли в iCloud со своим Apple ID в «Настройках», и попробуйте снова.",
+    "incomplete": "Вход не завершён. Нажмите кнопку входа и попробуйте снова."
   },
   "details": {
     "welcome": "Добро пожаловать",
@@ -27,31 +29,31 @@
   },
   "loggedIn": {
     "title": "Профиль",
-    "description": "You have successfully logged in. Fill out your trainer information below, then click on the Pokebox to add your Pokemon for custom results. Then create Battle Parties for use for custom raid results.",
+    "description": "Вы успешно вошли. Заполните информацию о тренере ниже, затем нажмите на Pokebox, чтобы добавить покемонов и получать личные результаты. Потом создайте боевые отряды для личных результатов рейдов.",
     "meta": {
-      "description": "Store your Pokemon Go User Info and Pokemon."
+      "description": "Храните данные тренера Pokemon Go и своих покемонов."
     },
-    "profileButton": "Your Profile",
+    "profileButton": "Ваш профиль",
     "discordLink": {
-      "instructions": "To link your discord account, log out and log back in using the discord login option and the email address tied to this account.",
-      "linkAccounts": "Link your Discord account to this Pokebattler account to enable the Pokebattler Raid Network",
-      "error": "Having issues linking? Email admin@pokebattler.com both of your Pokebattler user ids."
+      "instructions": "Чтобы привязать аккаунт Discord, выйдите и войдите снова через Discord с адресом электронной почты, привязанным к этому аккаунту.",
+      "linkAccounts": "Привяжите аккаунт Discord к этому аккаунту Pokebattler, чтобы включить Pokebattler Raid Network",
+      "error": "Не получается привязать? Пришлите на admin@pokebattler.com оба своих ID пользователя Pokebattler."
     }
   },
   "logout": {
-    "title": "Logged out",
+    "title": "Вы вышли",
     "description": "Вы успешно вышли из своего аккаунта. Возвращайтесь с любого девайса, Ваш Pokebox будет Вас ждать!",
     "back": "Вернуться в меню входа",
     "button": "Выйти",
     "meta": {
-      "description": "You have successfully logged out of Pokebattler."
+      "description": "Вы успешно вышли из Pokebattler."
     },
-    "connectAccount": "Connect Account"
+    "connectAccount": "Подключить аккаунт"
   },
   "roles": {
     "title": "Информация аккаунта",
     "heading": "Текущие преимущества",
-    "description": "",
+    "description": "Поддержите Pokebattler и получите премиум-преимущества, включая большой Pokebox и отсутствие рекламы. Pokebattler существует только благодаря щедрой поддержке таких людей, как вы: она покрывает растущие расходы на серверы этого сайта.",
     "maxPokemon": "Максимум покемонов",
     "maxBattleParties": "Максимум Battle Parties",
     "quality": "Качество симуляций",
@@ -65,299 +67,301 @@
       "ROLE_PATREON": "Pokebattler Patreon",
       "ROLE_FANATIC": "Фанатик Pokebattler",
       "ROLE_CONTEST": "Победитель конкурса Pokebattler",
-      "ROLE_PATREON_USER": "Pokebattler Patreon User",
-      "ROLE_SUPPORTER2": "Pokebattler Supporter",
-      "ROLE_BASIC": "Basic",
-      "ROLE_STANDARD": "Standard",
+      "ROLE_PATREON_USER": "Пользователь Pokebattler Patreon",
+      "ROLE_SUPPORTER2": "Спонсор Pokebattler",
+      "ROLE_BASIC": "Базовый",
+      "ROLE_STANDARD": "Стандартный",
       "ROLE_BATTLER": "Battler",
-      "ROLE_CHAMPION": "Champion"
+      "ROLE_CHAMPION": "Чемпион"
     },
-    "maxNumParty": "Max Party Power Size",
-    "globalRaidHeadStartMs": "Global Raid Head Start",
-    "matrixMaxPokemon": "Matrix - Max Pokemon",
-    "matrixMaxType": "Matrix - Max Types",
-    "matrixMetaTypes": "Matrix - Meta Types",
-    "hideAds": "Ad Free Experience",
-    "enabled": "Enabled",
-    "disabled": "Disabled",
-    "rankingByType": "Ranking Filter By Types"
+    "maxNumParty": "Макс. размер Party Power",
+    "globalRaidHeadStartMs": "Фора в глобальных рейдах",
+    "matrixMaxPokemon": "Матрица - макс. покемонов",
+    "matrixMaxType": "Матрица - макс. типов",
+    "matrixMetaTypes": "Матрица - мета-типы",
+    "hideAds": "Без рекламы",
+    "enabled": "Включено",
+    "disabled": "Отключено",
+    "rankingByType": "Фильтр рейтинга по типам"
   },
   "meta": {
-    "description": "Pokebattler stores your Pokemon Go Pokemon in its Pokedex for fast raid counters and more!"
+    "description": "Pokebattler хранит ваших покемонов Pokemon Go в своём Покедексе для быстрого подбора контр-атакующих в рейдах и не только!"
   },
   "defaultName": "$t(user:user) #{{userId}}",
   "link": {
-    "shortTitle": "Connect Accounts",
-    "title": "Connect Your Social Logins",
-    "description": "You can link your Pokebattler account with multiple login methods. When you perform this action, the account you attempt to link to will be merged into the current account. Make sure you are logged in with the account you wish to keep!",
-    "google": "Connect Google Account",
-    "facebook": "Connect Facebook Account",
-    "discord": "Connect Discord Account",
-    "patreon": "Connect Patreon Account",
-    "allLinked": "Wow! You have linked all your accounts. Congratulations on becoming a Pokebattler Account Master!",
+    "shortTitle": "Связать аккаунты",
+    "title": "Подключите способы входа через соцсети",
+    "description": "К аккаунту Pokebattler можно привязать несколько способов входа. При этом аккаунт, который вы привязываете, объединится с текущим. Убедитесь, что вы вошли в тот аккаунт, который хотите сохранить!",
+    "google": "Подключить Google",
+    "facebook": "Подключить Facebook",
+    "discord": "Подключить Discord",
+    "patreon": "Подключить Patreon",
+    "allLinked": "Ух ты! Вы привязали все свои аккаунты. Поздравляем, теперь вы Мастер аккаунтов Pokebattler!",
     "success": {
-      "title": "Account Linked Successfully"
+      "title": "Аккаунт успешно привязан"
     }
   },
   "settings": {
-    "showListImages": "Show Images"
+    "showListImages": "Показывать картинки"
   },
   "raidParty": {
-    "title": "Raid Party Settings",
-    "description": "Settings for the Pokebattler Raid Party App."
+    "title": "Настройки Raid Party",
+    "description": "Настройки приложения Pokebattler Raid Party."
   },
   "delete": {
-    "title": "Remove your Pokebattler account",
-    "privacy": "Pokebattler protects your privacy. The only personal data collected for your account is your email address. We only use the email address for account support and linking accounts, never for spam emails. ",
-    "description": "Not using your account and never coming back? You can delete your account from the Pokebattler servers. This will NOT affect your actual Pokemon Go account because we aren't Niantic",
-    "confirmation": "Account removal is permanent and can not be undone! Are you sure?",
-    "success": "Your account has been successfully deleted. You can recreate an empty account by logging back in again.",
-    "back": "Back to Pokebattler",
-    "button": "Delete Account"
+    "title": "Удалить аккаунт Pokebattler",
+    "privacy": "Pokebattler защищает вашу конфиденциальность. Единственные персональные данные, собираемые для вашего аккаунта, — это адрес электронной почты. Мы используем его только для поддержки аккаунта и привязки аккаунтов, но никогда для спама. ",
+    "description": "Не пользуетесь аккаунтом и больше не вернётесь? Вы можете удалить свой аккаунт с серверов Pokebattler. Это НЕ повлияет на ваш настоящий аккаунт Pokemon Go, потому что мы не Niantic",
+    "confirmation": "Удаление аккаунта необратимо, отменить его нельзя! Вы уверены?",
+    "success": "Ваш аккаунт успешно удалён. Войдя снова, вы можете создать новый пустой аккаунт.",
+    "back": "Вернуться на Pokebattler",
+    "button": "Удалить аккаунт"
   },
   "subscribed": {
-    "title": "Thank You For Your Support",
+    "title": "Спасибо за вашу поддержку",
     "meta": {
-      "description": "Pokebattler is made free to use for all through the generous subscriptions of people just like you! Your subscription disables advertisements and unlocks powerful features to help you beat that raid boss or your friends in pvp!"
+      "description": "Pokebattler бесплатен для всех благодаря щедрым подпискам таких людей, как вы! Подписка отключает рекламу и открывает мощные функции, которые помогают победить рейд-босса или друзей в PvP!"
     },
-    "patreon": "Patreon subscribers are encouraged to switch to the Stripe based options below for lower prices and better support.  You may email admin@pokebattler.com to receive a coupon applied to your subscription when you switch. Coupon amount will be based on your remaining Patreon subscription. Users in countries Stripe does not support such as Brazil and Mexico as well as users who wish to pay using Paypal should continue using Patreon.",
-    "chooseProduct": "Change Your Subscription",
-    "currentSubscription": "Current Subscription Information",
-    "choosePlan": "Choose Your Plan",
-    "purchase": "Update Your Duration",
-    "currentPlan": "Current Plan",
-    "chargeAmount": "You will be immediately charged a prorated amount of ${{chargeAmount}} immediately. The full amount will be charged at the beginning of each billing cycle.",
+    "patreon": "Подписчикам Patreon рекомендуем перейти на варианты через Stripe ниже: там дешевле и лучше поддержка.  Напишите на admin@pokebattler.com, чтобы при переходе получить купон на свою подписку. Сумма купона зависит от остатка подписки Patreon. Пользователям из стран, где Stripe не работает (например, Бразилии и Мексики), а также тем, кто хочет платить через Paypal, следует продолжать пользоваться Patreon.",
+    "chooseProduct": "Изменить подписку",
+    "currentSubscription": "Информация о текущей подписке",
+    "choosePlan": "Выберите план",
+    "purchase": "Изменить срок",
+    "currentPlan": "Текущий план",
+    "chargeAmount": "С вас немедленно будет списана пропорциональная сумма ${{chargeAmount}}. Полная сумма будет списываться в начале каждого расчётного периода.",
     "duringTrial": {
-      "button": "Change Subscription",
-      "description": "During your trial, you may change your subscription freely"
+      "button": "Изменить подписку",
+      "description": "Во время пробного периода подписку можно свободно менять"
     },
     "upgradeSubscription": {
-      "button": "Upgrade Subscription",
-      "description": "Upgrade your subscription immediately."
+      "button": "Повысить подписку",
+      "description": "Повысьте подписку немедленно."
     },
     "downgradeSubscription": {
-      "button": "Downgrade Subscription",
-      "description": "Downgrade your subscription at the end of your current subscription."
+      "button": "Понизить подписку",
+      "description": "Понизьте подписку по окончании текущей."
     },
     "changeCreditCard": {
-      "title": "Change Your Payment Information",
-      "button": "Update Information"
+      "title": "Изменить платёжные данные",
+      "button": "Обновить данные"
     }
   },
   "subscription": {
-    "title": "Subscribe to Pokebattler",
+    "title": "Подписка на Pokebattler",
     "meta": {
-      "description": "Pokebattler is made free to use for all through the generous subscriptions of people just like you! Subscribing disables advertisements and unlocks powerful features to help you beat that raid boss or your friends in pvp!",
+      "description": "Pokebattler бесплатен для всех благодаря щедрым подпискам таких людей, как вы! Подписка отключает рекламу и открывает мощные функции, которые помогают победить рейд-босса или друзей в PvP!",
       "image": "https://static.pokebattler.com/images/og_user_subscription.png"
     },
     "app": {
-      "description": "Pokebattler subscriptions are connected to your account and provide enhanced functionality and more detailed analytics across all your devices, app, mobile web and desktop.",
-      "allDevices": "Features",
-      "desktopOnly": "Desktop Only Features",
+      "description": "Подписки Pokebattler привязаны к вашему аккаунту и дают расширенные функции и более подробную аналитику на всех ваших устройствах: в приложении, мобильной и десктопной версии сайта.",
+      "allDevices": "Возможности",
+      "desktopOnly": "Только на компьютере",
       "support": {
-        "description": "Having problems with your subscription?  Pokebattler subscriptions are connected to the account you were logged in with at purchase time. Contact support with your old and new Pokebattler ids to merge your accounts",
-        "restorePurchases": "Restore Purchases",
-        "contactSupport": "Contact Support"
+        "description": "Проблемы с подпиской?  Подписки Pokebattler привязаны к аккаунту, в который вы вошли при покупке. Напишите в поддержку свои старый и новый ID Pokebattler, чтобы объединить аккаунты",
+        "restorePurchases": "Восстановить покупки",
+        "contactSupport": "Поддержка"
       },
       "restore": {
-        "begin": "Reprocessing transactions",
-        "complete": "Reprocessing complete",
-        "noneFound": "No prior purchases on this Apple Id"
+        "begin": "Повторная обработка операций",
+        "complete": "Обработка завершена",
+        "noneFound": "На этом Apple ID нет прошлых покупок"
       },
-      "freeTrial": "Your account will be charged after the free trial period ends. You may cancel your subscription before the free trial ends to avoid any charges."
+      "freeTrial": "Оплата будет списана после окончания бесплатного пробного периода. Чтобы избежать списаний, отмените подписку до его окончания."
     },
-    "paymentRequest": "One Click Subscribe",
-    "paymentRequestDescription": "One Click Subscribe is supported on most mobile devices. You can also choose to enter in your information below instead",
-    "currentProduct": "Current Benefits",
-    "chooseProduct": "Choose Your Plan",
-    "choosePlan": "Choose Your Duration",
-    "purchase": "Start Your Free Trial!",
-    "creditCard": "Enter your credit card information",
-    "paymentType": "Payment Type",
-    "name": "First and Last Name",
-    "email": "Email",
-    "line1": "Address Line 1",
-    "line2": "Address Line 2",
-    "city": "City",
-    "state": "State",
-    "country": "Country",
-    "idealBank": "iDEAL Bank",
-    "description": "Your credit card information is securely handled by Stripe and never sent to Pokebattler. Stripe processes your subscriptions and informs Pokebattler of your subscription status.",
-    "multiMonth": "Save with a multi month plan!",
-    "requiresLogin": "You Must Log In To Subscribe",
-    "ibanDescription": "By providing your IBAN and confirming this payment, you are authorizing Pokebattler.com and Stripe, our payment service provider, to send instructions to your bank to debit your account and your bank to debit your account in accordance with those instructions. You are entitled to a refund from your bank under the terms and conditions of your agreement with your bank. A refund must be claimed within 8 weeks starting from the date on which your account was debited.",
-    "notNeccessary": "The following fields are usually not required. You only need to fill these out if your payment is declined.",
-    "freeTrial": "{{trialPeriodDays}} Day Free Trial",
+    "paymentRequest": "Подписка в один клик",
+    "paymentRequestDescription": "Подписка в один клик поддерживается на большинстве мобильных устройств. Вместо этого можно ввести данные ниже",
+    "currentProduct": "Текущие преимущества",
+    "chooseProduct": "Выберите план",
+    "choosePlan": "Выберите срок",
+    "purchase": "Начать бесплатный период!",
+    "creditCard": "Введите данные банковской карты",
+    "paymentType": "Способ оплаты",
+    "name": "Имя и фамилия",
+    "email": "Эл. почта",
+    "line1": "Адрес, строка 1",
+    "line2": "Адрес, строка 2",
+    "city": "Город",
+    "state": "Регион",
+    "country": "Страна",
+    "idealBank": "Банк iDEAL",
+    "description": "Данные вашей карты безопасно обрабатывает Stripe, и они никогда не передаются в Pokebattler. Stripe обрабатывает ваши подписки и сообщает Pokebattler об их статусе.",
+    "multiMonth": "Экономьте с планом на несколько месяцев!",
+    "requiresLogin": "Чтобы подписаться, нужно войти",
+    "ibanDescription": "Указывая свой IBAN и подтверждая этот платёж, вы уполномочиваете Pokebattler.com и Stripe, нашего поставщика платёжных услуг, направить вашему банку указания о списании средств с вашего счёта, а ваш банк — списывать средства с вашего счёта в соответствии с этими указаниями. Вы имеете право на возврат средств от вашего банка на условиях вашего договора с ним. Возврат необходимо запросить в течение 8 недель, начиная с даты списания средств с вашего счёта.",
+    "notNeccessary": "Следующие поля обычно не обязательны. Заполнять их нужно, только если платёж отклонён.",
+    "freeTrial": "Пробный период: {{trialPeriodDays}} дн. бесплатно",
     "paymentTypes": {
-      "creditCard": "Credit Card",
+      "creditCard": "Банковская карта",
       "iban": "IBAN",
       "ideal": "IDEAL"
     },
     "confirmation": {
-      "button": "Subscribe",
+      "button": "Подписаться",
       "description": "$t(user:subscription.choosePlan)"
     },
     "plans": {
       "1month": {
-        "title": "1 month - ${{intervalCost}}/mo",
-        "subtitle": "You will be charged ${{cost}} each month after your {{trialPeriodDays}} day free trial.",
-        "discount": "Save by selecting a multi month plan",
-        "shortTitle": "1 Month",
-        "monthlyPrice": "Buy a single month. Save by selecting a multi month plan!"
+        "title": "1 месяц - ${{intervalCost}}/мес.",
+        "subtitle": "С вас будет списываться ${{cost}} каждый месяц после бесплатного пробного периода ({{trialPeriodDays}} дн.).",
+        "discount": "Выберите план на несколько месяцев и сэкономьте",
+        "shortTitle": "1 месяц",
+        "monthlyPrice": "Купить один месяц. С планом на несколько месяцев выгоднее!"
       },
       "3month": {
-        "title": "3 months - ${{intervalCost}}/mo",
-        "subtitle": "You will be charged ${{cost}} every 3 months after your {{trialPeriodDays}} day free trial.",
-        "discount": "Save {{discount}}% - {{trialPeriodDays}} Day Free Trial",
-        "shortTitle": "3 Month",
+        "title": "3 месяца - ${{intervalCost}}/мес.",
+        "subtitle": "С вас будет списываться ${{cost}} каждые 3 месяца после бесплатного пробного периода ({{trialPeriodDays}} дн.).",
+        "discount": "Выгода {{discount}}% - пробный период {{trialPeriodDays}} дн.",
+        "shortTitle": "3 месяца",
         "shortDiscount": "-{{discount}}%",
-        "monthlyPrice": "Buy 3 months upfront for {{currency}}{{intervalCost}} per month."
+        "monthlyPrice": "Купите 3 месяца сразу по {{currency}}{{intervalCost}} в месяц."
       },
       "6month": {
-        "title": "6 months - ${{intervalCost}}/mo",
-        "subtitle": "You will be charged ${{cost}} every 6 months after your {{trialPeriodDays}} day free trial.",
-        "discount": "Save {{discount}}% - {{trialPeriodDays}} Day Free Trial",
-        "shortTitle": "6 Month",
+        "title": "6 месяцев - ${{intervalCost}}/мес.",
+        "subtitle": "С вас будет списываться ${{cost}} каждые 6 месяцев после бесплатного пробного периода ({{trialPeriodDays}} дн.).",
+        "discount": "Выгода {{discount}}% - пробный период {{trialPeriodDays}} дн.",
+        "shortTitle": "6 месяцев",
         "shortDiscount": "-{{discount}}%",
-        "monthlyPrice": "Buy 6 months upfront for {{currency}}{{intervalCost}} per month."
+        "monthlyPrice": "Купите 6 месяцев сразу по {{currency}}{{intervalCost}} в месяц."
       }
     },
     "products": {
       "ROLE_BASIC": {
-        "title": "Basic Plan",
-        "subtitle": "An affordable subscription that provides great value"
+        "title": "Базовый план",
+        "subtitle": "Доступная подписка с отличным соотношением цены и пользы"
       },
       "ROLE_STANDARD": {
-        "title": "Standard Plan",
-        "subtitle": "Recommended subscription level for most players"
+        "title": "Стандартный план",
+        "subtitle": "Рекомендуемый уровень подписки для большинства игроков"
       },
       "ROLE_BATTLER": {
-        "title": "Battler Plan",
-        "subtitle": "A higher tier for more analytical players"
+        "title": "План Battler",
+        "subtitle": "Более высокий уровень для игроков, которые любят анализ"
       },
       "ROLE_CHAMPION": {
-        "title": "Champion Plan",
-        "subtitle": "The best subscription level for the hard core player"
+        "title": "План Чемпион",
+        "subtitle": "Лучший уровень подписки для самых заядлых игроков"
       },
       "ROLE_USER": {
-        "title": "Non-Subscriber",
-        "subtitle": "Free benefits for all users"
+        "title": "Без подписки",
+        "subtitle": "Бесплатные преимущества для всех пользователей"
       },
       "ROLE_ADMIN": {
-        "title": "Pokebattler Admin",
-        "subtitle": "You could subscribe but it would be a downgrade"
+        "title": "Администратор Pokebattler",
+        "subtitle": "Подписаться можно, но это было бы понижение"
       },
       "ROLE_FAN": {
-        "title": "Patreon Fan",
-        "subtitle": "If you subscribe below, please remember to cancel your Patreon donations"
+        "title": "Фанат Patreon",
+        "subtitle": "Если оформите подписку ниже, не забудьте отменить пожертвования на Patreon"
       },
       "ROLE_SUPPORTER": {
-        "title": "Patreon Supporter",
-        "subtitle": "If you subscribe below, please remember to cancel your Patreon donations"
+        "title": "Спонсор Patreon",
+        "subtitle": "Если оформите подписку ниже, не забудьте отменить пожертвования на Patreon"
       },
       "ROLE_PATREON": {
         "title": "Patreon Patreon",
-        "subtitle": "If you subscribe below, please remember to cancel your Patreon donations"
+        "subtitle": "Если оформите подписку ниже, не забудьте отменить пожертвования на Patreon"
       },
       "ROLE_FANATIC": {
-        "title": "Patreon Fanatic",
-        "subtitle": "If you subscribe below, please remember to cancel your Patreon donations"
+        "title": "Фанатик Patreon",
+        "subtitle": "Если оформите подписку ниже, не забудьте отменить пожертвования на Patreon"
       },
       "ROLE_CONTEST": {
-        "title": "Contest Winner",
-        "subtitle": "Equivalent to a Champion plan below"
+        "title": "Победитель конкурса",
+        "subtitle": "Равноценно плану «Чемпион» ниже"
       },
       "ROLE_PATREON_USER": {
-        "title": "Patreon User",
-        "subtitle": "Notice: Your level will revert to a non-subscriber soon"
+        "title": "Пользователь Patreon",
+        "subtitle": "Внимание: скоро ваш уровень вернётся к варианту без подписки"
       },
       "ROLE_SUPPORTER2": {
-        "title": "Patreon Supporter",
-        "subtitle": "If you subscribe below, please remember to cancel your Patreon donations"
+        "title": "Спонсор Patreon",
+        "subtitle": "Если оформите подписку ниже, не забудьте отменить пожертвования на Patreon"
       }
     },
     "upsell": {
-      "rankingByType": "Subscribers have access to ranking features that are too expensive to give to everyone including party power, ranking by type and primal boosts!",
-      "premium": "Premium ranking features"
+      "rankingByType": "Подписчикам доступны функции рейтингов, которые слишком дорого давать всем, в том числе Party Power, рейтинг по типам и Праусиления!",
+      "premium": "Премиум-функции рейтингов"
     },
     "transaction": {
-      "start": "Processing subscription",
-      "verify": "Upgrading your account",
-      "confirm": "Account successfully upgraded",
-      "complete": "Thank you for your support",
-      "restore": "Restoring your subscriptions. This may take some time"
+      "start": "Обработка подписки",
+      "verify": "Улучшаем ваш аккаунт",
+      "confirm": "Аккаунт успешно улучшен",
+      "complete": "Спасибо за вашу поддержку",
+      "restore": "Восстанавливаем ваши подписки. Это может занять некоторое время"
     },
     "error": {
-      "playLogin": "Could not complete transaction. Please log in to Google Play and try again",
-      "unknown": "Could not complete transaction! Please contact admin@pokebattler.com",
-      "cancelled": "Subscription cancelled",
-      "verification": "Could not verify transaction! Please contact admin@pokebattler.com",
-      "store": "Error connecting to store",
-      "restore": "Could not restore transactions! Please contact admin@pokebattler.com",
-      "transactionRestore": "Can not apply transaction. Please log in on original account or contact admin@pokebattler.com"
-    }
+      "playLogin": "Не удалось завершить операцию. Войдите в Google Play и попробуйте снова",
+      "unknown": "Не удалось завершить операцию! Напишите на admin@pokebattler.com",
+      "cancelled": "Подписка отменена",
+      "verification": "Не удалось проверить операцию! Напишите на admin@pokebattler.com",
+      "store": "Ошибка подключения к магазину",
+      "restore": "Не удалось восстановить покупки! Напишите на admin@pokebattler.com",
+      "transactionRestore": "Не удалось применить операцию. Войдите в исходный аккаунт или напишите на admin@pokebattler.com",
+      "differentAccount": "Эта покупка принадлежит другому аккаунту Pokebattler, поэтому она не восстановлена."
+    },
+    "pending": "Ваш платёж обрабатывается. Покупка применится автоматически после его завершения."
   },
   "userSubscription": {
     "createdAt": {
-      "label": "Created At",
+      "label": "Создана",
       "value": "{{createdAt,shortdate}}"
     },
     "endedAt": {
-      "label": "Ended At",
+      "label": "Завершена",
       "value": "{{endedAt,shortdate}}"
     },
     "currentPeriodStart": {
-      "label": "Current Period Start",
+      "label": "Начало текущего периода",
       "value": "{{currentPeriodStart,shortdate}}"
     },
     "currentPeriodEnd": {
-      "label": "Current Period End",
+      "label": "Конец текущего периода",
       "value": "{{currentPeriodEnd,shortdate}}"
     },
     "trialStart": {
-      "label": "Trial Start",
+      "label": "Начало пробного периода",
       "value": "{{trialStart,shortdate}}"
     },
     "trialEnd": {
-      "label": "Trial End",
+      "label": "Конец пробного периода",
       "value": "{{trialEnd,shortdate}}"
     },
     "lastUpdate": {
-      "label": "Last Update",
+      "label": "Последнее обновление",
       "value": "{{lastUpdate,shortdate}}"
     },
     "subscriptionPlatform": {
       "label": "",
       "value": "{{subscriptionPlatform}} - {{role}}"
     },
-    "planId": "Plan Id",
-    "cancel": "Cancel Your Subscription",
-    "renew": "Renew Your Subscription",
+    "planId": "ID плана",
+    "cancel": "Отменить подписку",
+    "renew": "Продлить подписку",
     "platform": {
       "ios": {
-        "title": "App Store Subscription",
-        "manageSubscription": "Manage this App Store subscription ",
+        "title": "Подписка App Store",
+        "manageSubscription": "Управлять этой подпиской App Store ",
         "platformLink": "itms-apps://apps.apple.com/account/subscriptions",
         "link": "https://apps.apple.com/account/subscriptions",
         "icon": "https://static.pokebattler.com/images/pokebattler_raid_party.png"
       },
       "android": {
-        "title": "Play Store Subscription",
-        "manageSubscription": "Manage this Play Store subscription",
+        "title": "Подписка Play Маркета",
+        "manageSubscription": "Управлять этой подпиской Play Маркета",
         "platformLink": "https://play.google.com/store/account/subscriptions",
         "link": "https://play.google.com/store/account/subscriptions",
         "icon": "https://static.pokebattler.com/images/pokebattler_raid_party.png"
       },
       "stripe": {
-        "title": "Website Subscription",
-        "manageSubscription": "Manage this Stripe subscription on the website.",
+        "title": "Подписка на сайте",
+        "manageSubscription": "Управляйте этой подпиской Stripe на сайте.",
         "platformLink": "https://www.pokebattler.com/user/subscription",
         "link": "https://www.pokebattler.com/user/subscription",
         "icon": "https://static.pokebattler.com/images/pokebattler_raid_party.png"
       },
       "patreon": {
-        "title": "Patreon Subscription",
-        "manageSubscription": "Manage this Patreon subscription",
+        "title": "Подписка Patreon",
+        "manageSubscription": "Управлять этой подпиской Patreon",
         "platformLink": "https://www.patreon.com/pokebattler",
         "link": "https://www.patreon.com/pokebattler",
         "icon": "https://static.pokebattler.com/images/pokebattler_square.png"
@@ -365,30 +369,30 @@
     },
     "statuses": {
       "trialing": {
-        "title": "Free Trial Period",
-        "description": "Your Pokebattler subscription comes with a trial period to allow you the option to cancel with no charge if you are not happy with the service.",
-        "cancelled": "Your Pokebattler subscription was cancelled. Why not try us again?"
+        "title": "Бесплатный пробный период",
+        "description": "Подписка Pokebattler включает пробный период, чтобы вы могли бесплатно отменить её, если сервис вам не понравится.",
+        "cancelled": "Ваша подписка Pokebattler отменена. Почему бы не попробовать нас снова?"
       },
       "active": {
-        "title": "Active Membership",
-        "description": "Your Pokebattler membership is started.  Your membership is set to renew at {{currentPeriodEnd}}",
-        "cancelled": "Your Pokebattler membership will cancel as of {{currentPeriodEnd}}. Please continue to enjoy your subscription until then!"
+        "title": "Активное членство",
+        "description": "Ваше членство Pokebattler началось.  Оно будет продлено {{currentPeriodEnd}}",
+        "cancelled": "Ваше членство Pokebattler будет отменено {{currentPeriodEnd}}. До этого времени продолжайте пользоваться подпиской!"
       },
       "incomplete": {
-        "title": "Incomplete Membership",
-        "description": "Your Pokebattler membership requires action by you to complete.  You need to confirm your subscription with your payment provider."
+        "title": "Незавершённое членство",
+        "description": "Чтобы завершить оформление членства Pokebattler, нужно ваше действие.  Подтвердите подписку у своего платёжного провайдера."
       },
       "incomplete_expired": {
-        "title": "Incomplete Membership",
-        "description": "Your Pokebattler membership required action by you to complete but that time has passed. You will need to subscribe again."
+        "title": "Незавершённое членство",
+        "description": "Для завершения членства Pokebattler требовалось ваше действие, но время вышло. Нужно оформить подписку заново."
       },
       "past_due": {
-        "title": "Past Due Membership",
-        "description": "Your Pokebattler membership did not go through.  You will need to update your payment information and subscribe again"
+        "title": "Просроченное членство",
+        "description": "Оплата членства Pokebattler не прошла.  Обновите платёжные данные и оформите подписку заново"
       },
       "canceled": {
-        "title": "Canceled Membership",
-        "description": "Your Pokebattler membership was canceled.  Your last membership date was {{currentPeriodEnd}}.",
+        "title": "Отменённое членство",
+        "description": "Ваше членство Pokebattler отменено.  Последняя дата членства: {{currentPeriodEnd}}.",
         "cancelled": "$t(userSubscription.statuses.canceled.description)"
       },
       "cancelled": {
@@ -399,97 +403,177 @@
     }
   },
   "sponsor": {
-    "title": "Support {{app}}",
+    "title": "Поддержать {{app}}",
     "meta": {
-      "description": "Assign a percentage of your Pokebattler membership to {{app}}"
+      "description": "Направьте часть своей подписки Pokebattler на {{app}}"
     },
-    "description": "Pokebattler now offers a way to sponsor selected Pokebattler partners who provide valuable services for the community. Pokebattler hopes you consider supporting these creators to help keep the community alive and thriving",
-    "cancel": "Cancel Sponsorship",
+    "description": "Теперь в Pokebattler можно спонсировать избранных партнёров Pokebattler, которые делают полезные сервисы для сообщества. Pokebattler надеется, что вы поддержите этих авторов, чтобы сообщество жило и процветало",
+    "cancel": "Отменить спонсорство",
     "how": {
-      "title": "How it works",
-      "description": "If you choose to sponsor a creator, they will receive a percentage of your subscription before any taxes, fees or discounts.  The higher your subscription level, the higher the percentage.  At the beginning of each month, Pokebattler cuts a check to each creator based on the active subscriptions for the month.  The creators are provided a list of sponsors along with a portion of their public profile information and subscription level.",
-      "description2": "This sponsorship does not cost anything extra and  does not change the terms of your Pokebattler subscription in any way."
+      "title": "Как это работает",
+      "description": "Если вы решите спонсировать автора, он получит процент от вашей подписки до вычета налогов, комиссий и скидок.  Чем выше уровень подписки, тем больше процент.  В начале каждого месяца Pokebattler выплачивает каждому автору деньги на основе активных подписок за месяц.  Авторы получают список спонсоров с частью информации их открытого профиля и уровнем подписки.",
+      "description2": "Это спонсорство не стоит ничего дополнительно и никак не меняет условия вашей подписки Pokebattler."
     },
     "legal": {
-      "title": "Legal",
-      "description": "Sponsoring a 3rd party authorizes Pokebattler to share public profile data with that third party including user id, trainer name and discord name as well as non-public data regarding subscription dates and levels. Email address and account ids are not shared with sponsored creators. Sponsorship applies to Stripe, Apple and Google subscriptions only, Patreon subscriptions are not included."
+      "title": "Юридическая информация",
+      "description": "Спонсируя стороннюю организацию, вы разрешаете Pokebattler передавать ей данные открытого профиля, включая ID пользователя, имя тренера и имя в Discord, а также неоткрытые данные о датах и уровнях подписки. Адрес электронной почты и ID аккаунтов не передаются спонсируемым авторам. Спонсорство распространяется только на подписки Stripe, Apple и Google; подписки Patreon не включены."
     },
     "button": {
-      "title": "Sponsor {{name}}"
+      "title": "Спонсировать {{name}}"
     },
-    "currentSponsored": "Currently Sponsoring {{name}} ({{app}})",
-    "notSubscribed": "You are not currently subscribed to Pokebattler. You will need to subscribe in order to support {{app}}",
+    "currentSponsored": "Вы спонсируете: {{name}} ({{app}})",
+    "notSubscribed": "Сейчас у вас нет подписки на Pokebattler. Чтобы поддерживать {{app}}, нужно оформить подписку",
     "sponsored": {
       "pokenav": {
-        "description": "PokeNav is a Pokemon Go Discord Bot for raiding, trading and more. It provides Pokebattler counters and raid parties to Discord servers",
-        "quote": "Sponsoring PokeNav helps support its development and cover it's ongoing costs",
-        "thanks": "Thank you for sponsoring PokeNav! Your contribution helps cover its ongoing costs and development.",
+        "description": "PokeNav — Discord-бот Pokemon Go для рейдов, обменов и не только. Он даёт Discord-серверам контр-атакующих и рейдовые отряды Pokebattler",
+        "quote": "Спонсируя PokeNav, вы помогаете его развитию и покрытию текущих расходов",
+        "thanks": "Спасибо за спонсорство PokeNav! Ваш вклад помогает покрывать текущие расходы и развивать его.",
         "name": "IVpips",
         "app": "Pokenav",
         "iconUrl": "https://pokenavbot.com/assets/images/logo.png"
       },
       "clembotdark": {
-        "description": "Clembot Dark is a Pokemon Go Discord Bot for raiding",
-        "quote": "Pokebattler is an amazing resource to all your answers related to raiding (customizable per user). Pokebattler integration with Clembot is aimed to bring all that information on discord servers as well, so excited!",
-        "thanks": "Thank you so much for supporting Clembot.",
+        "description": "Clembot Dark — Discord-бот Pokemon Go для рейдов",
+        "quote": "Pokebattler — потрясающий источник ответов на все вопросы о рейдах (с настройкой под каждого пользователя). Интеграция Pokebattler с Clembot должна принести всю эту информацию и на Discord-серверы — очень рады!",
+        "thanks": "Большое спасибо за поддержку Clembot.",
         "name": "B!",
         "app": "Clembot Dark",
         "iconUrl": "https://cdn.discordapp.com/app-icons/363917328880107522/2f4e04668ff5ef15d309faaec40f9418.png?size=256"
       },
       "pvpoke": {
-        "description": "Pvpoke is open-source tool for simulating, ranking, and building teams for Pokemon GO PvP (player versus player) battles",
-        "quote": "I'm very excited to partner with Pokebattler to help bring the best of battle simulation! With a Pokebattler subscription, you'll be able to store hundreds of your PvP Pokemon to analyze on Pokebattler and PvPoke.com.",
-        "thanks": "Thanks so much for subscribing and for your support for PvPoke! I'll see you in the arena!",
+        "description": "Pvpoke — инструмент с открытым исходным кодом для симуляций, рейтингов и сбора команд для боёв PvP (игрок против игрока) в Pokemon GO",
+        "quote": "Я очень рад партнёрству с Pokebattler — вместе мы принесём лучшее из симуляции боёв! С подпиской Pokebattler вы сможете хранить сотни своих PvP-покемонов и анализировать их на Pokebattler и PvPoke.com.",
+        "thanks": "Большое спасибо за подписку и поддержку PvPoke! Увидимся на арене!",
         "name": "Matt",
         "app": "PvPoke.com",
         "iconUrl": "https://pvpoke.com/img/app_192.png"
       },
       "nexus": {
-        "description": "Nexus is a discord bot for coordinating raids, trades and getting useful information for Pokémon Go",
-        "quote": "By sponsoring Nexus you are helping to cover costs as the application grows",
-        "thanks": "Thank you for sponsoring Nexus! You make it possible to keep the bot up and running",
+        "description": "Nexus — Discord-бот для координации рейдов, обменов и получения полезной информации по Pokémon Go",
+        "quote": "Спонсируя Nexus, вы помогаете покрывать расходы по мере роста приложения",
+        "thanks": "Спасибо за спонсорство Nexus! Благодаря вам бот продолжает работать",
         "name": "10Criz",
         "app": "Nexus",
         "iconUrl": "https://static.pokebattler.com/images/nexus_logo.png"
       },
       "minpoke": {
-        "description": "Minpoke is a Pokémon Go website that provides is a discord bot for coordinating raids, trades and getting useful information for Pokémon Go",
-        "quote": "By sponsoring Minpoke you are helping to cover costs as the application grows",
-        "thanks": "Thank you for sponsoring Minpoke! You make it possible to keep the website up and running",
+        "description": "Minpoke — сайт по Pokémon Go с Discord-ботом для координации рейдов, обменов и получения полезной информации по Pokémon Go",
+        "quote": "Спонсируя Minpoke, вы помогаете покрывать расходы по мере роста приложения",
+        "thanks": "Спасибо за спонсорство Minpoke! Благодаря вам сайт продолжает работать",
         "name": "Minpoke",
         "app": "Minpoke",
         "iconUrl": "https://static.pokebattler.com/images/minpokelogo.png"
       },
       "leekduck": {
-        "iconUrl": "https://leekduck.com/assets/img/favicon/apple-touch-icon.png"
+        "iconUrl": "https://leekduck.com/assets/img/favicon/apple-touch-icon.png",
+        "description": "LeekDuck.com — главный источник расписаний событий Pokémon GO, списков рейд-боссов, исследовательских заданий и пулов яиц",
+        "quote": "Рад объединиться с Pokebattler! Ваша подписка помогает сохранять гиды по событиям и инструменты LeekDuck бесплатными для всех тренеров.",
+        "thanks": "Спасибо за спонсорство LeekDuck! Благодаря вашей поддержке гиды по событиям продолжают выходить.",
+        "name": "LeekDuck",
+        "app": "LeekDuck.com"
       }
     }
   },
   "countryCodes": {
-    "AR": "Argentina",
-    "AU": "Australia",
-    "AT": "Austria",
-    "BE": "Belgium",
-    "BG": "Bulgaria",
-    "CA": "Canada",
-    "DK": "Denmark",
-    "FI": "Finland",
-    "FR": "France",
-    "DE": "Germany",
-    "HK": "Hong Kong",
-    "HU": "Hungary",
-    "IE": "Ireland",
-    "IT": "Italy",
-    "JP": "Japan",
-    "LU": "Luxembourg",
-    "NL": "Netherlands",
-    "NZ": "New Zealand",
-    "NO": "Norway",
-    "PT": "Portugal",
-    "ES": "Spain",
-    "SE": "Sweden",
-    "CH": "Switzerland",
-    "GB": "United Kingdom",
-    "US": "United States"
+    "AR": "Аргентина",
+    "AU": "Австралия",
+    "AT": "Австрия",
+    "BE": "Бельгия",
+    "BG": "Болгария",
+    "CA": "Канада",
+    "DK": "Дания",
+    "FI": "Финляндия",
+    "FR": "Франция",
+    "DE": "Германия",
+    "HK": "Гонконг",
+    "HU": "Венгрия",
+    "IE": "Ирландия",
+    "IT": "Италия",
+    "JP": "Япония",
+    "LU": "Люксембург",
+    "NL": "Нидерланды",
+    "NZ": "Новая Зеландия",
+    "NO": "Норвегия",
+    "PT": "Португалия",
+    "ES": "Испания",
+    "SE": "Швеция",
+    "CH": "Швейцария",
+    "GB": "Великобритания",
+    "US": "США"
+  },
+  "ads": {
+    "watchToEarn": "Посмотрите рекламу и получите монеты: {{coins}}",
+    "rewardPending": "Начисляем монеты…",
+    "rewardGranted": "Вы получили монеты: {{coins}}!",
+    "notReady": "Реклама ещё не готова. Попробуйте чуть позже.",
+    "failed": "Не удалось показать рекламу. Попробуйте позже.",
+    "primer": {
+      "title": "В Pokebattler появилась реклама",
+      "body1": "С ростом сообщества расходы Pokebattler на серверы заметно выросли. Мы добавили рекламу, чтобы покрывать их и поддерживать работу Pokebattler.",
+      "body2": "На следующем экране iOS спросит, разрешить ли отслеживание. Согласие позволит нам показывать более релевантную рекламу — это приносит больше дохода и помогает Pokebattler оставаться доступным и бесплатным для всех. Это можно изменить в любое время в «Настройки» > «Конфиденциальность и безопасность» > «Отслеживание».",
+      "continue": "Продолжить"
+    }
+  },
+  "coinHistory": {
+    "title": "История монет",
+    "recent": "Недавние операции",
+    "empty": "Операций пока нет.",
+    "loading": "Загрузка…",
+    "types": {
+      "earnedAds": "Просмотр рекламы",
+      "payment": "Покупка монет",
+      "refund": "Возврат",
+      "incomingVote": "Получена оценка",
+      "outgoingVote": "Поставлена оценка",
+      "joinEarly": "Ранний вход в рейд",
+      "hostBoost": "Продвижение рейда"
+    }
+  },
+  "store": {
+    "coins": {
+      "title": "Купить монеты",
+      "description": "Монеты открывают продвижение ваших рейдов и многое другое. Получайте их бесплатно за лайки или просмотр рекламы. Поддержите приложение, купив набор.  Чем больше набор, тем выгоднее скидка!",
+      "bonus": "+{{percent}}% бонус",
+      "save": "Выгода {{percent}}%",
+      "unavailable": "Наборы монет сейчас недоступны. Попробуйте позже.",
+      "purchaseComplete": "Добавлено монет: {{coins}}!",
+      "disclosure": "Монеты — это расходуемая виртуальная валюта для использования только в Pokebattler Raid Party. Они не имеют денежной стоимости, не подлежат возврату и не могут быть обменены на деньги."
+    }
+  },
+  "account": {
+    "title": "Ваш аккаунт",
+    "email": "Эл. почта",
+    "noEmail": "Эл. почта не указана",
+    "linkedAccounts": "Привязанные аккаунты",
+    "linked": "Привязан",
+    "notLinked": "Не привязан",
+    "noneLinked": "К этому аккаунту пока не привязан ни один способ входа. Привяжите его ниже, чтобы не потерять свой Pokebox при смене устройства.",
+    "providers": {
+      "google": "Google",
+      "apple": "Apple",
+      "facebook": "Facebook",
+      "discord": "Discord",
+      "patreon": "Patreon",
+      "device": "Только это устройство"
+    }
+  },
+  "mcp": {
+    "title": "Доступ Claude MCP",
+    "subtitle": "Используйте симуляции Pokebattler прямо в своём Claude",
+    "description": "Подписчики могут подключить Claude (Claude Code или Claude Desktop) напрямую к симулятору боёв Pokebattler. Спрашивайте у Claude контр-атакующих для рейдов, симуляции боёв, наборы атак и матчапы типов — на том же движке, что и этот сайт.",
+    "generateButton": "Создать токен MCP",
+    "tokenLabel": "Ваш токен MCP",
+    "commandLabel": "Команда настройки Claude Code",
+    "geminiCommandLabel": "Команда настройки Gemini CLI",
+    "codexConfigLabel": "Настройка OpenAI Codex — добавьте в ~/.codex/config.toml",
+    "expires": "Этот токен действует до",
+    "keepSecret": "Обращайтесь с ним как с паролем: любой, у кого есть этот токен, может пользоваться вашей подпиской. Чтобы заменить его, создайте новый токен.",
+    "subscribePrompt": "Доступ MCP входит в подписки уровня «Стандартный» и выше.",
+    "error": "Не удалось создать токен. Попробуйте ещё раз или напишите в поддержку."
+  },
+  "lostAccess": {
+    "title": "Потеряли доступ к аккаунту или платите, но не видите подписку?",
+    "description": "Если вы оформляли подписку раньше, а здесь ничего не отображается, или вы больше не можете войти в почту или аккаунт, с которыми подписывались, мы можем всё найти — пожалуйста, напишите нам, прежде чем оспаривать платёж в банке. Укажите что-нибудь из чека (номер чека, номер счёта или последние 4 цифры карты), и мы найдём вашу подписку и перенесём её на текущий аккаунт, отменим или вернём деньги. Обычно мы отвечаем в течение 24 часов.",
+    "emailSubject": "Помогите найти мой аккаунт или подписку Pokebattler"
   }
 }

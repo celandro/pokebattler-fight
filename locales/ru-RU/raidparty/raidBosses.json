@@ -2,66 +2,67 @@
   "title": "Рэйд Боссы",
   "selectWeather": "Выберите погоду",
   "countersTitle": "Ваши Атакующие",
-  "createParty": "Host Party",
-  "loadParty": "View Raid Party #{{id}}",
+  "createParty": "Создать отряд",
+  "loadParty": "Открыть рейдовый отряд №{{id}}",
   "raidParties": "$t(raidParties:title)",
-  "joinParty": "Join Party",
-  "joinPrivate": "Join Private Party",
-  "leaveParty": "Leave Party",
-  "finishParty": "Finish Raid",
-  "copyTrainers": "Copy Trainers",
-  "confirmFriend": "Confirm Friend",
-  "viewParty": "View Party",
-  "remote": "Remote",
-  "ready": "Local",
-  "remoteReady": "Remote ✅",
-  "needsFriend": "Friend Invite Sent",
-  "customBoss": "Customize",
-  "actionButtonsDescription": "Simulate your raid party group",
+  "joinParty": "В отряд",
+  "joinPrivate": "Войти в частный отряд",
+  "leaveParty": "Покинуть отряд",
+  "finishParty": "Завершить рейд",
+  "copyTrainers": "Копировать тренеров",
+  "confirmFriend": "Подтвердить друга",
+  "viewParty": "Открыть отряд",
+  "remote": "Удалённо",
+  "ready": "На месте",
+  "remoteReady": "Удалённо ✅",
+  "needsFriend": "Запрос отправлен",
+  "customBoss": "Настроить",
+  "actionButtonsDescription": "Симулируйте свой рейдовый отряд",
   "quickSettings": {
-    "title": "Quick Settings"
+    "title": "Быстрые настройки"
   },
   "summary": {
-    "title": "{{defender}} Raid Simulation",
-    "tab": "Summary",
+    "title": "{{defender}}: симуляция рейда",
+    "tab": "Сводка",
     "tabIcon": "poll",
-    "description": "These are your top 6 counters to defeat a {{tier}} {{defender}} raid boss. Click Create RaidParty or Join Raid Party to get help vs. this boss!",
-    "rejoin": "Rejoined in {{rejoinSeconds}}s",
+    "description": "Это ваши 6 лучших контр-атакующих против рейд-босса {{tier}} {{defender}}. Нажмите «Создать рейдовый отряд» или «Присоединиться к отряду», чтобы получить помощь против этого босса!",
+    "rejoin": "Повторный вход за {{rejoinSeconds}} с",
     "settings": {
-      "suggestPokebox": "Once you get a hang of things, you should tweak your settings to use your Pokebox which you can quickly fill on the alternative tab",
-      "BATTLE_PARTY_LEVEL_20": "Using best level 20 counters. This is a great default setting to get started.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_25": "Using best level 25 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_30": "Using best level 30 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_35": "Using best level 35 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_40": "Using best level 40 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_45": "Using best level 45 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_50": "Using best level 50 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_POKEBOX": "Using your best counters. Don't see what you have here? Add Pokemon in your Pokebox which you can quickly fill on the counters tab"
+      "suggestPokebox": "Когда освоитесь, измените настройки, чтобы использовать свой Pokebox: его можно быстро заполнить на соседней вкладке",
+      "BATTLE_PARTY_LEVEL_20": "Используются лучшие контр-атакующие 20 уровня. Отличная настройка по умолчанию для начала.  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_25": "Используются лучшие контр-атакующие 25 уровня.  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_30": "Используются лучшие контр-атакующие 30 уровня.  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_35": "Используются лучшие контр-атакующие 35 уровня.  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_40": "Используются лучшие контр-атакующие 40 уровня.  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_45": "Используются лучшие контр-атакующие 45 уровня.  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_50": "Используются лучшие контр-атакующие 50 уровня.  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_POKEBOX": "Используются ваши лучшие контр-атакующие. Не видите тех, что у вас есть? Добавьте покемонов в Pokebox: его можно быстро заполнить на вкладке контр-атакующих"
     },
-    "emptyPokebox": "Custom results will be here after you add Pokemon to your Pokebox. Try adding pokemon that you have on the 3rd tab."
+    "emptyPokebox": "Личные результаты появятся здесь после добавления покемонов в Pokebox. Попробуйте добавить своих покемонов на 3-й вкладке."
   },
   "counters": {
     "settings": {
       "suggestPokebox": "Pokebox предлагает персональные рекомендации для рейдов"
     },
-    "title": "{{defender}} Counters",
-    "tab": "Counters",
-    "description": "These are your top 6 counters to defeat a {{tier}} {{defender}} raid boss. Add alternative Pokemon to your party below!"
+    "title": "Контр-атакующие против {{defender}}",
+    "tab": "Контры",
+    "description": "Это ваши 6 лучших контр-атакующих против рейд-босса {{tier}} {{defender}}. Добавьте запасных покемонов в отряд ниже!"
   },
   "combatants": {
-    "title": "{{defender}} Raid Party",
-    "tab": "Party",
-    "description": "Pokebattler performed 200 simulations of the raid battle for each possible counter to choose which Pokemon to use. The top 6 were then run in 200 simulations as a party. The following is the combatant details from a typical result."
+    "title": "Рейдовый отряд: {{defender}}",
+    "tab": "Отряд",
+    "description": "Pokebattler провёл 200 симуляций рейда для каждого возможного контр-атакующего, чтобы выбрать, каких покемонов использовать. Затем топ-6 прогнали в 200 симуляциях одним отрядом. Ниже — данные участников из типичного результата."
   },
   "joinPartyDialog": {
-    "title": "Join Party",
-    "description": "Enter your friend's party id to see your raid party results",
-    "partyIdPlaceholder": "Pokebattler Raid Party #",
-    "join": "Join",
-    "cancel": "Cancel",
-    "fetch": "Fetch",
+    "title": "Присоединиться к отряду",
+    "description": "Введите ID отряда друга, чтобы увидеть результаты своего рейдового отряда",
+    "partyIdPlaceholder": "Рейдовый отряд Pokebattler №",
+    "join": "Войти",
+    "cancel": "Отмена",
+    "fetch": "Получить",
     "errors": {
-      "pokemonMismatch": "Raid Party {{id}} is for {{raidPartyPokemon}} not {{pokemon}}."
+      "pokemonMismatch": "Рейдовый отряд {{id}} — для {{raidPartyPokemon}}, а не для {{pokemon}}.",
+      "notFound": "Рейдовый отряд №{{id}} не найден. Проверьте код отряда и попробуйте ещё раз."
     }
   },
   "multiParty": {
@@ -70,39 +71,89 @@
   "raidPartyCard": {
     "title": "{{defender}}",
     "id": "$t(raidBosses:joinParty) #{{id}}",
-    "summary": "{{numReadyPlayers}} out of {{players}} players are ready. {{ownerName}}'s party was created at {{createdAt}}",
-    "emptyPokebox": "Empty Pokebox, Using Defaults",
-    "egg": "Egg"
+    "summary": "Готовы игроков: {{numReadyPlayers}} из {{players}}. Отряд игрока {{ownerName}} создан {{createdAt}}",
+    "emptyPokebox": "Pokebox пуст, используются значения по умолчанию",
+    "egg": "Яйцо",
+    "maxComposition": {
+      "DPS": "{{num}} АТК",
+      "TANK": "{{num}} ЩИТ",
+      "HEALER": "{{num}} ЛЕЧ"
+    }
   },
   "raidPartyPlayer": {
     "title": "{{name}}",
     "id": "#{{id}}",
-    "addFriendCode": "Add Friend Code",
-    "userLevel": "Level {{level}}"
+    "addFriendCode": "Добавить код друга",
+    "userLevel": "Уровень {{level}}"
   },
   "errors": {
-    "failed": "Failed to get raid bosses!",
-    "party": "Failed to find optimal party",
-    "rankings": "Failed to retrieve attacker rankings"
+    "failed": "Не удалось получить рейд-боссов!",
+    "party": "Не удалось подобрать оптимальный отряд",
+    "rankings": "Не удалось получить рейтинги атакующих"
   },
   "chips": {
     "estimator": "Players Needed",
-    "power": "Group Damage",
-    "deaths": "Pokemon Faints",
-    "tdo": "Damage Dealt",
-    "win": "Chance To Win",
-    "time": "Combat Time"
+    "power": "Урон группы",
+    "deaths": "Обмороки покемонов",
+    "tdo": "Нанесённый урон",
+    "win": "Шанс победы",
+    "time": "Время боя"
   },
   "breakingNews": {
-    "from": "From",
-    "until": "Until",
-    "localTime": "Local Time"
+    "from": "С",
+    "until": "До",
+    "localTime": "Местное время"
   },
-  "autocomplete": "Choose Custom Raid Boss",
+  "autocomplete": "Выберите своего рейд-босса",
   "advice": {
     "colImprove": "Δ",
     "colLevel": "Lv",
     "colXl": "XL",
-    "vs": "vs."
+    "vs": "vs.",
+    "analyzeCta": "Проанализировать рейды",
+    "analyzeHint": "Проверьте свой Pokebox против всех текущих рейдов: {{count}}.",
+    "analyzing": "Анализируем ваш Pokebox…",
+    "apply": "Применить",
+    "biggestTop6": "Самое большое улучшение в топ-6 покемонов: {{pct}}% Estimator",
+    "budgetHint": "Советы пересчитываются с этим бюджетом.",
+    "budgetTitle": "Ресурсы на усиление",
+    "candy": "Конфеты",
+    "colCandy": "Конфеты",
+    "colDust": "Пыль",
+    "colEstimator": "Est",
+    "colNow": "сейчас",
+    "current": "Сейчас",
+    "detailError": "Не удалось загрузить советы по усилению для этого покемона.",
+    "detailFootnote2": "Нажмите на строку, чтобы выбрать целевой уровень, затем «Применить». Δ — изменение Estimator относительно текущего; затраты суммируются.",
+    "detailNone": "Нет доступных шагов усиления.",
+    "detailTitle": "Советы по усилению",
+    "excludeFuture": "Без будущих рейдов",
+    "filterHint": "Действует на вкладках «Текущие рейды» и «Мои покемоны».",
+    "filterTitle": "Фильтр рейдов",
+    "ifMaxed": "с усил.",
+    "ifPoweredUp": "Если усилить",
+    "noBox": "Добавьте покемонов в Pokebox, чтобы получать личные советы.",
+    "noRaids": "Сейчас нет рейдов, по которым можно дать советы.",
+    "none": "В вашем Pokebox нет подходящих контр-атакующих против этого босса.",
+    "perMonHint": "Ваши покемоны по числу текущих рейдов, где они среди лучших контр-атакующих. Нажмите, чтобы увидеть позиции и усиления.",
+    "processing": "Обрабатываем улучшения от усиления {{done}}/{{total}}…",
+    "progress": "Анализ рейдов: {{done}} из {{total}}…",
+    "progressImprove": "Рассчитываем улучшения от усиления {{done}}/{{total}}…",
+    "rankN": "место №{{n}}",
+    "stardust": "Звёздная пыль",
+    "tabPerBoss": "Текущие рейды",
+    "tabPerMon": "Мои покемоны",
+    "tabPickBoss": "Анализ",
+    "title": "Советы по рейдам",
+    "topFor": "Лучший контр-атакующий в рейдах: {{n}} из {{total}}",
+    "xlCandy": "Конфеты XL"
+  },
+  "roleBadge": {
+    "ATTACK": "Атакующий",
+    "DPS": "Атакующий",
+    "TANK": "Щитоносец",
+    "SHIELD": "Щитоносец",
+    "HEAL": "Лекарь",
+    "HEALER": "Лекарь"
   }
 }

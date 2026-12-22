@@ -7,7 +7,7 @@
       },
       "title": "О данном анализе",
       "description": "Данный совет по рейду был основан на симуляции битвы с защищающимся {{defender.pokemon}} с {{defender.cp}} CP и {{attackers}}. Симуляция была проведена с учётом {{attackStrategy}} атакующей стратегии и {{defenseStrategy}} типе симуляции. Всего было проведено {{numSims}} симуляций с каждым возможным набором атак {{defender.pokemon}} против каждого отдельного покемона с каждым возможным набором атак. Здесь отображены 20 лучших атакующих с их лучшими наборами атак {{sort}}. Вы можете нажать на любого атакующего чтобы просмотреть результаты проведённых с ним симуляций и испробовать различные наборы атак.",
-      "numParty": "Party power is complicated to simulate, the results below are estimates."
+      "numParty": "Party Power сложно симулировать, результаты ниже приблизительные."
     },
     "title": "{{defender}} Атакующие",
     "calculating": "Рассчитываем результаты рейда",
@@ -32,11 +32,19 @@
       "link": "Просмотрите все преимущества, которые Вы можете получить зарегистрировавшись"
     },
     "meta": {
-      "description": "The best Pokemon Go {{defender}} counters are {{counter1}}, {{counter2}}, {{counter3}}, {{counter4}}, {{counter5}} & {{counter6}}. Login to see your custom results!",
+      "description": "Лучшие контр-атакующие против {{defender}} в Pokemon Go: {{counter1}}, {{counter2}}, {{counter3}}, {{counter4}}, {{counter5}} и {{counter6}}. Войдите, чтобы увидеть личные результаты!",
       "image": "{{infographicShareURL}}"
     },
     "related": {
-      "title": "Related Counters"
+      "title": "Похожие контр-атакующие"
+    },
+    "superMegaWarning": {
+      "title": "Предупреждение о рейде Super Mega",
+      "invulnerable": "Во время ярости босс НЕУЯЗВИМ, пока остаётся хотя бы один щит: ни один покемон не может нанести ему урон, пока не разбиты все щиты.",
+      "shieldBreaking": "Щит может разбить только мощная атака настоящей мегаэволюции, и каждый игрок может разбить не более одного щита за одну ярость. Праформы НЕЛЬЗЯ использовать для этого: Прото Граудон и Прото Кайогр не разбивают щиты, поэтому исключены из предложенных контр-атакующих.",
+      "playersNeeded": "С 11 июля для разбития щита в рейдах с Мега Мьюту нужно 10 игроков с Мега.",
+      "megaMewtwoX": "Исключение: Мега Мьюту X с атакой Динамический Удар разбивает ДВА щита вместо одного.",
+      "research": "Пожалуйста, делитесь журналами рейдов и находками в канале исследований Discord Pokebattler Raid Party:"
     }
   },
   "title": "Гид по рейдам",
@@ -46,7 +54,7 @@
     "common": {
       "boss": "Босс",
       "raidTier": "Уровень рейда",
-      "difficulty": "Difficulty"
+      "difficulty": "Сложность"
     },
     "RAID_LEVEL_1": {
       "title": "Уровень 1",
@@ -116,294 +124,324 @@
     "RAID_LEVEL_6": {
       "subtitle": "Легендарный рейд - бонусное здоровье",
       "intro": "В этих рейдах босс имеет больше здоровья по сравнению с обычным Tier 5 рейдом. Пока неизвестно, будет ли это действовать на все остальные рейды Tier 5. Обычно такого рейд босса можно победить группой из 6-10 человек с 30-40 уровнями. Самые бесстрашные эксперты могут победить такого босса в 2-5 человек.",
-      "title": "Tier 6"
+      "title": "Уровень 6"
     },
-    "raidTier": "Raid Tier",
-    "guessTier": "Guess Tier",
+    "raidTier": "Уровень рейда",
+    "guessTier": "Угадать уровень",
     "RAID_LEVEL_NEWS": {
-      "title": "News",
-      "subtitle": "Scheduled Raids",
-      "intro": "Currently scheduled Pokemon Go raids."
+      "title": "Новости",
+      "subtitle": "Запланированные рейды",
+      "intro": "Запланированные сейчас рейды Pokemon Go."
     },
     "RAID_LEVEL_BREAKING_NEWS": {
-      "title": "News",
-      "subtitle": "Scheduled Raids",
-      "intro": "Currently scheduled Pokemon Go raids."
+      "title": "Новости",
+      "subtitle": "Запланированные рейды",
+      "intro": "Запланированные сейчас рейды Pokemon Go."
     },
     "RAID_LEVEL_REMOTE": {
-      "title": "Remote",
-      "subtitle": "Multi-person raids",
-      "intro": "Difficult Pokemon Go raids, designed for 2 or more players."
+      "title": "Удалённые",
+      "subtitle": "Групповые рейды",
+      "intro": "Сложные рейды Pokemon Go для 2 и более игроков."
     },
     "RAID_LEVEL_MAX": {
-      "title": "Max",
-      "subtitle": "In person Dynamax and Gigantamax Raids raids",
-      "intro": "Very difficult max battles you can only fight with Max Pokemon that reward Max Pokemon"
+      "title": "Макс",
+      "subtitle": "Очные рейды Динамакс и Гигантамакс",
+      "intro": "Очень сложные Макс-битвы, в которых можно сражаться только Макс-покемонами и получить Макс-покемонов в награду"
     },
     "RAID_LEVEL_SHADOW": {
-      "title": "Shadow",
-      "subtitle": "In person shadow raids",
-      "intro": "More difficult raids that reward Shadow Pokemon"
+      "title": "Теневые",
+      "subtitle": "Очные теневые рейды",
+      "intro": "Более сложные рейды, в награду за которые дают теневых покемонов"
     },
     "RAID_LEVEL_LOCAL": {
-      "title": "Local",
-      "subtitle": "Local raids",
-      "intro": "Easy Pokemon Go raids, designed to be defeated by a single player."
+      "title": "Местные",
+      "subtitle": "Местные рейды",
+      "intro": "Простые рейды Pokemon Go, рассчитанные на одного игрока."
     },
     "RAID_LEVEL_ALL_RAIDS": {
-      "title": "Raids",
-      "subtitle": "Standard raids",
-      "intro": "The original Pokemon Go raids, uses a standard raid pass or remote raid pass."
+      "title": "Рейды",
+      "subtitle": "Обычные рейды",
+      "intro": "Классические рейды Pokemon Go: нужен обычный или удалённый пропуск на рейд."
     },
     "RAID_LEVEL_MEGAS": {
-      "title": "Megas",
-      "subtitle": "Mega raids",
-      "intro": "Mega and super mega raids only."
+      "title": "Меги",
+      "subtitle": "Мега-рейды",
+      "intro": "Только мега- и супер-мега-рейды."
     },
     "RAID_LEVEL_NO_MEGAS": {
-      "title": "Non-Mega",
-      "subtitle": "Non-mega raids",
-      "intro": "All standard raids except megas."
+      "title": "Без Мега",
+      "subtitle": "Рейды без Мега",
+      "intro": "Все обычные рейды, кроме мега."
     },
     "RAID_LEVEL_4_5": {
-      "title": "Tier 4.5",
-      "subtitle": "Easy Legendary Raid",
-      "intro": "Tier 4.5 raids are easier versions of legendary bosses intended at groups of 2-4 level 30-40 players. They are typically seen during short duration events."
+      "title": "Уровень 4.5",
+      "subtitle": "Простой легендарный рейд",
+      "intro": "Рейды уровня 4.5 — это упрощённые версии легендарных боссов, рассчитанные на группы из 2–4 игроков 30–40 уровня. Обычно они появляются во время коротких событий."
     },
     "RAID_LEVEL_MEGA": {
-      "title": "Mega Tier",
-      "subtitle": "Easy Mega Raid",
-      "intro": "The current mega raids are the best way to obtain mega energy to power up the strongest pokemon! They are often done with groups of 2-3 level 30-40 players. "
+      "title": "Мега-уровень",
+      "subtitle": "Простой мега-рейд",
+      "intro": "Текущие мега-рейды — лучший способ получить мега-энергию для усиления самых сильных покемонов! Их часто проходят группами из 2–3 игроков 30–40 уровня. "
     },
     "RAID_LEVEL_MEGA_5": {
-      "title": "Mega Legendary Tier",
-      "subtitle": "Mega Legendary Raid",
-      "intro": "The current mega raids are the best way to obtain mega energy to power up the strongest pokemon! They are often done with groups of 6-10 level 30-40 players. Some intrepid experts have done some of these raids with as few as 2-5 players."
+      "title": "Легендарный мега-уровень",
+      "subtitle": "Легендарный мега-рейд",
+      "intro": "Текущие мега-рейды — лучший способ получить мега-энергию для усиления самых сильных покемонов! Их часто проходят группами из 6–10 игроков 30–40 уровня. Некоторые отважные эксперты проходили такие рейды всего вдвоём — впятером."
     },
     "RAID_LEVEL_PRIMAL": {
-      "title": "Primal Tier",
-      "subtitle": "Primal Raid",
-      "intro": "Primal raids feature Primal Reversion pokemon and are among the most difficult raids available. They are typically done with groups of 6-10 level 30-40 players."
+      "title": "Прото-уровень",
+      "subtitle": "Прото-рейд",
+      "intro": "В прото-рейдах участвуют покемоны в Праформе, и это одни из самых сложных рейдов. Обычно их проходят группами из 6–10 игроков 30–40 уровня."
     },
     "RAID_LEVEL_ULTRA_BEAST": {
-      "title": "Ultra Beast Tier",
-      "subtitle": "Ultra Beast Raid",
-      "intro": "Ultra Beast raids are equivalent to the legendary tier in difficulty"
+      "title": "Уровень Ультрачудовищ",
+      "subtitle": "Рейд Ультрачудовища",
+      "intro": "Рейды Ультрачудовищ по сложности равны легендарному уровню"
     },
     "RAID_LEVEL_ELITE": {
-      "title": "Elite Tier",
-      "subtitle": "Elite Raid - Bonus Hp",
-      "intro": "These raids have bonus hp and stats compared to Tier 5 raids.   These are in person raids typically done with groups of 6-12 players."
+      "title": "Элитный уровень",
+      "subtitle": "Элитный рейд - бонусное здоровье",
+      "intro": "У этих рейдов бонусные HP и характеристики по сравнению с рейдами 5 уровня.   Это очные рейды, которые обычно проходят группами из 6–12 игроков."
     },
     "RAID_LEVEL_1_SHADOW": {
-      "title": "Shadow Tier 1",
-      "subtitle": "Easy Shadow Raid",
-      "intro": "Shadow Tier 1 raids are fairly easy to defeat by yourself. A level 20 player with imperfect pokemon should be able to beat this by themselves. These raids are a good way to collect candy for pokemon that are not common in your area."
+      "title": "Теневой уровень 1",
+      "subtitle": "Простой теневой рейд",
+      "intro": "Теневые рейды 1 уровня довольно легко пройти в одиночку. С ними должен справиться игрок 20 уровня с неидеальными покемонами. Такие рейды — хороший способ набрать конфеты для покемонов, редких в вашей местности."
     },
     "RAID_LEVEL_3_SHADOW": {
-      "title": "Shadow Tier 3",
-      "subtitle": "Easy Group Shadow Raid",
-      "intro": "Shadow Tier 3 raids are targeted at groups of 2 level 30-40 players. They can be soloed by a level 40+ player with a little luck and perfect play with awesome Pokemon."
+      "title": "Теневой уровень 3",
+      "subtitle": "Простой групповой теневой рейд",
+      "intro": "Теневые рейды 3 уровня рассчитаны на группы из 2 игроков 30–40 уровня. Игрок 40+ уровня может пройти их в одиночку, если немного повезёт, он сыграет идеально и возьмёт отличных покемонов."
     },
     "RAID_LEVEL_5_SHADOW": {
-      "title": "Shadow Tier 5",
-      "subtitle": "Shadow Legendary Raid",
-      "intro": "Shadow Legendary raids are extremely difficult but are the best way to obtain strong pokemon! They are in person only raids that are often done with groups of 5-10 level 30-50 players. Some intrepid experts have done some of these raids with as few as 2-3 players. The Campfire feature is a great way to find other players for these very difficult raids"
+      "title": "Теневой уровень 5",
+      "subtitle": "Теневой легендарный рейд",
+      "intro": "Теневые легендарные рейды чрезвычайно сложны, но это лучший способ получить сильных покемонов! Это только очные рейды, которые часто проходят группами из 5–10 игроков 30–50 уровня. Некоторые отважные эксперты проходили такие рейды всего вдвоём или втроём. Функция Campfire — отличный способ найти других игроков для этих очень сложных рейдов"
     },
     "RAID_LEVEL_1_MAX": {
-      "title": "Max Tier 1",
-      "subtitle": "Easy Dynamax Max Battle",
-      "intro": "Max Tier 1 Dynamax raids are fairly easy to defeat by yourself but you can only use Dynamax pokemon. A level 20 player with imperfect pokemon should be able to beat this by themselves. These raids are a good way to begin your dynamax pokemon collection."
+      "title": "Макс-уровень 1",
+      "subtitle": "Простая Макс-битва Динамакс",
+      "intro": "Рейды Динамакс Макс-уровня 1 довольно легко пройти в одиночку, но использовать можно только покемонов с Динамаксом. С ними должен справиться игрок 20 уровня с неидеальными покемонами. Такие рейды — хороший способ начать коллекцию покемонов с Динамаксом."
     },
     "RAID_LEVEL_2_MAX": {
-      "title": "Max Tier 2",
-      "subtitle": "Difficult Dynamax Max Battle",
-      "intro": "Max Tier 2 Dynamax raids are possible to defeat by yourself but you can only use Dynamax pokemon. A level 20 player with imperfect evolved pokemon should be able to beat this by themselves. These raids are a good way to begin your dynamax pokemon collection."
+      "title": "Макс-уровень 2",
+      "subtitle": "Сложная Макс-битва Динамакс",
+      "intro": "Рейды Динамакс Макс-уровня 2 можно пройти в одиночку, но использовать можно только покемонов с Динамаксом. С ними должен справиться игрок 20 уровня с неидеальными эволюционировавшими покемонами. Такие рейды — хороший способ начать коллекцию покемонов с Динамаксом."
     },
     "RAID_LEVEL_3_MAX": {
-      "title": "Max Tier 3",
-      "subtitle": "Easy Group Dynamax Max Battle",
-      "intro": "Max Tier 3 Dynamax raids are targeted at groups of 2-4 in person level 30-40 players with 3x lvl 30-40 powered up Dynamax Pokemon. They can typically be soloed by a level 40+ player with dodging and awesome Pokemon."
+      "title": "Макс-уровень 3",
+      "subtitle": "Простая групповая Макс-битва Динамакс",
+      "intro": "Рейды Динамакс Макс-уровня 3 рассчитаны на группы из 2–4 игроков 30–40 уровня, участвующих очно, с тремя покемонами Динамакс, усиленными до 30–40 уровня. Игрок 40+ уровня обычно может пройти их в одиночку, уклоняясь и используя отличных покемонов."
     },
     "RAID_LEVEL_4_MAX": {
-      "title": "Max Event Tier 4",
-      "subtitle": "Event Dynamax Group Max Battle",
-      "intro": "Max Tier 4 Event Dynamax battles are found in special events! They are in person only raids that are often done with groups of 2-4 level 30-50 players. The Campfire feature is a great way to find other players for these very difficult raids"
+      "title": "Макс-уровень 4 (событие)",
+      "subtitle": "Событийная групповая Макс-битва Динамакс",
+      "intro": "Событийные битвы Динамакс Макс-уровня 4 встречаются во время особых событий! Это только очные рейды, которые часто проходят группами из 2–4 игроков 30–50 уровня. Функция Campfire — отличный способ найти других игроков для этих очень сложных рейдов"
     },
     "RAID_LEVEL_5_MAX": {
-      "title": "Legendary Max Tier 5",
-      "subtitle": "Group Legendary Max Battle",
-      "intro": "Max Tier 5 Legendary battles are difficult but are the best way to obtain strong Dynamax Pokemon! They are in person only raids that are often done with groups of 2-8 level 30-50 players. The Campfire feature is a great way to find other players for these very difficult raids"
+      "title": "Легендарный Макс-уровень 5",
+      "subtitle": "Групповая легендарная Макс-битва",
+      "intro": "Легендарные битвы Макс-уровня 5 сложны, но это лучший способ получить сильных покемонов с Динамаксом! Это только очные рейды, которые часто проходят группами из 2–8 игроков 30–50 уровня. Функция Campfire — отличный способ найти других игроков для этих очень сложных рейдов"
     },
     "RAID_LEVEL_6_MAX": {
-      "title": "G-Max Tier 6",
-      "subtitle": "Group Gigantamax Max Battle",
-      "intro": "Max Tier 6 Gigantamax battles are difficult but are the source of  Gigantamax Pokemon! They are in person only raids that are often done with groups of 5-20 level 30-40 players. The Campfire feature is a great way to find other players for these very difficult raids"
+      "title": "G-Макс уровень 6",
+      "subtitle": "Групповая Макс-битва Гигантамакс",
+      "intro": "Битвы Гигантамакс Макс-уровня 6 сложны, но именно в них получают покемонов с Гигантамаксом! Это только очные рейды, которые часто проходят группами из 5–20 игроков 30–40 уровня. Функция Campfire — отличный способ найти других игроков для этих очень сложных рейдов"
     },
     "RAID_LEVEL_6_5_MAX": {
-      "title": "G-Max Tier 6.5",
-      "subtitle": "Difficult Group Gigantamax Max Battle",
-      "intro": "Max Tier 6.5 Gigantamax battles are even more difficult! They are in person only raids that are often done with groups of 10-30 level 30-40 players. The Campfire feature is a great way to find other players for these very difficult raids"
+      "title": "G-Макс уровень 6.5",
+      "subtitle": "Сложная групповая Макс-битва Гигантамакс",
+      "intro": "Битвы Гигантамакс Макс-уровня 6.5 ещё сложнее! Это только очные рейды, которые часто проходят группами из 10–30 игроков 30–40 уровня. Функция Campfire — отличный способ найти других игроков для этих очень сложных рейдов"
     },
     "RAID_LEVEL_4_5_LEGACY": {
-      "title": "Legacy Tier 4.5",
-      "subtitle": "Easy Legendary Raid",
-      "intro": "These are previously seen easy legendary raid bosses."
+      "title": "Прошедшие: уровень 4.5",
+      "subtitle": "Простой легендарный рейд",
+      "intro": "Простые легендарные рейд-боссы, которые уже появлялись раньше."
     },
     "RAID_LEVEL_MEGA_LEGACY": {
-      "title": "Legacy Mega Tier",
-      "subtitle": "Easy Mega Raid",
-      "intro": "These mega raids are no longer available in raids."
+      "title": "Прошедшие: мега-уровень",
+      "subtitle": "Простой мега-рейд",
+      "intro": "Эти мега-рейды больше не доступны."
     },
     "RAID_LEVEL_MEGA_5_LEGACY": {
-      "title": "Legacy Legendary Mega Tier",
-      "subtitle": "Mega Raid",
-      "intro": "These legendary mega raids are no longer available in raids."
+      "title": "Прошедшие: легендарные Меги",
+      "subtitle": "Мега-рейд",
+      "intro": "Эти легендарные мега-рейды больше не доступны."
     },
     "RAID_LEVEL_ULTRA_BEAST_LEGACY": {
-      "title": "Legacy Ultra Beast Tier",
-      "subtitle": "Ultra Beast Raid",
-      "intro": "Ultra Beast raids have been datamined but information is not currently available. Current assumption is they are equivalent to the mega legendary tier in difficulty"
+      "title": "Прошедшие: Ультрачудовища",
+      "subtitle": "Рейд Ультрачудовища",
+      "intro": "Рейды Ультрачудовищ найдены в данных игры, но информация о них пока недоступна. Сейчас предполагается, что по сложности они равны легендарному мега-уровню"
     },
     "RAID_LEVEL_6_LEGACY": {
-      "title": "Legacy Tier 6",
-      "subtitle": "Legendary Raid - Bonus Hp",
-      "intro": "These legendary raids with bonus hp have been available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "Прошедшие: уровень 6",
+      "subtitle": "Легендарный рейд - бонусное здоровье",
+      "intro": "Эти легендарные рейды с бонусными HP проводились раньше, но сейчас не входят в ротацию рейдов. Они могут вернуться во время особых событий."
     },
     "RAID_LEVEL_ELITE_LEGACY": {
-      "title": "Legacy Elite Tier",
-      "subtitle": "Elite Raid - Bonus Hp",
-      "intro": "These elite raids have been available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "Прошедшие: элитный уровень",
+      "subtitle": "Элитный рейд - бонусное здоровье",
+      "intro": "Эти элитные рейды проводились раньше, но сейчас не входят в ротацию рейдов. Они могут вернуться во время особых событий."
     },
     "RAID_LEVEL_1_SHADOW_LEGACY": {
-      "title": "Legacy Shadow Tier 1",
-      "subtitle": "Easy Shadow Raid",
-      "intro": "These Shadow Tier 1 raids  were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "Прошедшие: теневой уровень 1",
+      "subtitle": "Простой теневой рейд",
+      "intro": "Эти теневые рейды 1 уровня проводились раньше, но сейчас не входят в ротацию рейдов. Они могут вернуться во время особых событий."
     },
     "RAID_LEVEL_3_SHADOW_LEGACY": {
-      "title": "Legacy Shadow Tier 3",
-      "subtitle": "Easy Group Shadow Raid",
-      "intro": "These Shadow Tier 3 raids were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "Прошедшие: теневой уровень 3",
+      "subtitle": "Простой групповой теневой рейд",
+      "intro": "Эти теневые рейды 3 уровня проводились раньше, но сейчас не входят в ротацию рейдов. Они могут вернуться во время особых событий."
     },
     "RAID_LEVEL_5_SHADOW_LEGACY": {
-      "title": "Legacy Shadow Tier 5",
-      "subtitle": "Shadow Legendary Raid",
-      "intro": "These Shadow Legendary raids  were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "Прошедшие: теневой уровень 5",
+      "subtitle": "Теневой легендарный рейд",
+      "intro": "Эти теневые легендарные рейды проводились раньше, но сейчас не входят в ротацию рейдов. Они могут вернуться во время особых событий."
     },
     "RAID_LEVEL_1_MAX_LEGACY": {
-      "title": "Legacy Max Tier 1",
-      "subtitle": "Easy Max Dynamax Battle",
-      "intro": "These Max Tier 1 Dynamax battles  were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "Прошедшие: Макс-уровень 1",
+      "subtitle": "Простая Макс-битва Динамакс",
+      "intro": "Эти битвы Динамакс Макс-уровня 1 проводились раньше, но сейчас не входят в ротацию рейдов. Они могут вернуться во время особых событий."
     },
     "RAID_LEVEL_2_MAX_LEGACY": {
-      "title": "Legacy Max Tier 2",
-      "subtitle": "Difficult Dynamax Max Battle",
-      "intro": "These Max Tier 2 Dynamax battles  were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "Прошедшие: Макс-уровень 2",
+      "subtitle": "Сложная Макс-битва Динамакс",
+      "intro": "Эти битвы Динамакс Макс-уровня 2 проводились раньше, но сейчас не входят в ротацию рейдов. Они могут вернуться во время особых событий."
     },
     "RAID_LEVEL_3_MAX_LEGACY": {
-      "title": "Legacy Max Tier 3",
-      "subtitle": "Easy Group Dynamax Max Battle",
-      "intro": "These Max Tier 3 Dynamax battles were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "Прошедшие: Макс-уровень 3",
+      "subtitle": "Простая групповая Макс-битва Динамакс",
+      "intro": "Эти битвы Динамакс Макс-уровня 3 проводились раньше, но сейчас не входят в ротацию рейдов. Они могут вернуться во время особых событий."
     },
     "RAID_LEVEL_4_MAX_LEGACY": {
-      "title": "Legacy Max Event Tier 4",
-      "subtitle": "Event Dynamax Group Max Battle",
-      "intro": "Max Tier 4 Event Dynamax battles are found in special events! They are in person only raids that are often done with groups of 4-8 level 30-50 players. The Campfire feature is a great way to find other players for these very difficult raids"
+      "title": "Прошедшие: Макс-уровень 4 (событие)",
+      "subtitle": "Событийная групповая Макс-битва Динамакс",
+      "intro": "Событийные битвы Динамакс Макс-уровня 4 встречаются во время особых событий! Это только очные рейды, которые часто проходят группами из 4–8 игроков 30–50 уровня. Функция Campfire — отличный способ найти других игроков для этих очень сложных рейдов"
     },
     "RAID_LEVEL_5_MAX_LEGACY": {
-      "title": "Legacy Max Tier 5",
-      "subtitle": "Legendary Group Dynamax Max Battle",
-      "intro": "These Legendaary Max Tier 5 Dynamax battles were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "Прошедшие: Макс-уровень 5",
+      "subtitle": "Легендарная групповая Макс-битва Динамакс",
+      "intro": "Эти легендарные битвы Динамакс Макс-уровня 5 проводились раньше, но сейчас не входят в ротацию рейдов. Они могут вернуться во время особых событий."
     },
     "RAID_LEVEL_6_MAX_LEGACY": {
-      "title": "Legacy G-Max Tier 6",
-      "subtitle": "Group Gigantamax Max Battle",
-      "intro": "These Tier 6 Gigantamax battles were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "Прошедшие: G-Макс уровень 6",
+      "subtitle": "Групповая Макс-битва Гигантамакс",
+      "intro": "Эти битвы Гигантамакс 6 уровня проводились раньше, но сейчас не входят в ротацию рейдов. Они могут вернуться во время особых событий."
     },
     "RAID_LEVEL_6_5_MAX_LEGACY": {
-      "title": "Legacy Difficult G-Max Tier 6.5",
-      "subtitle": "Difficult Group Gigantamax Max Battle",
-      "intro": "These Tier 6.5 Gigantamax battles were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "Прошедшие: сложный G-Макс уровень 6.5",
+      "subtitle": "Сложная групповая Макс-битва Гигантамакс",
+      "intro": "Эти битвы Гигантамакс 6.5 уровня проводились раньше, но сейчас не входят в ротацию рейдов. Они могут вернуться во время особых событий."
     },
     "RAID_LEVEL_4_5_FUTURE": {
-      "title": "Future Tier 4.5",
-      "subtitle": "Easy Legendary Raid",
-      "intro": "These are  easy legendary raid bosses that are not in the game yet. Their stats and moves are still subject to change"
+      "title": "Будущие: уровень 4.5",
+      "subtitle": "Простой легендарный рейд",
+      "intro": "Это простые легендарные рейд-боссы, которых ещё нет в игре. Их характеристики и атаки могут измениться"
     },
     "RAID_LEVEL_6_FUTURE": {
-      "title": "Future Tier 6",
-      "subtitle": "Legendary Raid - Bonus Hp",
-      "intro": "These legendary raids with bonus hp are not in the game yet! Their stats and moves are still subject to change."
+      "title": "Будущие: уровень 6",
+      "subtitle": "Легендарный рейд - бонусное здоровье",
+      "intro": "Этих легендарных рейдов с бонусными HP ещё нет в игре! Их характеристики и атаки могут измениться."
     },
     "RAID_LEVEL_ELITE_FUTURE": {
-      "title": "Future Elite Tier",
-      "subtitle": "Elite Raid - Bonus Hp",
-      "intro": "These elite raids are not in the game yet! Their stats and moves are still subject to change."
+      "title": "Будущие: элитный уровень",
+      "subtitle": "Элитный рейд - бонусное здоровье",
+      "intro": "Этих элитных рейдов ещё нет в игре! Их характеристики и атаки могут измениться."
     },
     "RAID_LEVEL_MEGA_FUTURE": {
-      "title": "Future Mega Tier",
-      "subtitle": "Mega Raid",
-      "intro": "These mega raids are not in the game yet."
+      "title": "Будущие: мега-уровень",
+      "subtitle": "Мега-рейд",
+      "intro": "Этих мега-рейдов ещё нет в игре."
     },
     "RAID_LEVEL_MEGA_5_FUTURE": {
-      "title": "Future Mega Legendary Tier",
-      "subtitle": "Mega Legendary Raid",
-      "intro": "These mega legendary raids are not in the game yet."
+      "title": "Будущие: легендарные Меги",
+      "subtitle": "Легендарный мега-рейд",
+      "intro": "Этих легендарных мега-рейдов ещё нет в игре."
     },
     "RAID_LEVEL_ULTRA_BEAST_FUTURE": {
-      "title": "Future Ultra Beast Tier",
-      "subtitle": "Ultra Beast Raid",
-      "intro": "Ultra Beast raids have been datamined but information is not currently available. They are equivalent to the mega legendary tier in difficulty"
+      "title": "Будущие: Ультрачудовища",
+      "subtitle": "Рейд Ультрачудовища",
+      "intro": "Рейды Ультрачудовищ найдены в данных игры, но информация о них пока недоступна. По сложности они равны легендарному мега-уровню"
     },
     "RAID_LEVEL_1_SHADOW_FUTURE": {
-      "title": "Future Shadow Tier 1",
-      "subtitle": "Easy Shadow Raid",
-      "intro": "These Shadow Tier 1 raids are not in the game yet. They may appear in the future for special events."
+      "title": "Будущие: теневой уровень 1",
+      "subtitle": "Простой теневой рейд",
+      "intro": "Этих теневых рейдов 1 уровня ещё нет в игре. Они могут появиться во время особых событий."
     },
     "RAID_LEVEL_3_SHADOW_FUTURE": {
-      "title": "Future Shadow Tier 3",
-      "subtitle": "Easy Group Shadow Raid",
-      "intro": "These Shadow Tier 3 raids are not in the game yet. They may appear in the future for special events."
+      "title": "Будущие: теневой уровень 3",
+      "subtitle": "Простой групповой теневой рейд",
+      "intro": "Этих теневых рейдов 3 уровня ещё нет в игре. Они могут появиться во время особых событий."
     },
     "RAID_LEVEL_5_SHADOW_FUTURE": {
-      "title": "Future Shadow Tier 5",
-      "subtitle": "Shadow Legendary Raid",
-      "intro": "These Shadow Tier 5 raids are not in the game yet. They may appear in the future for special events."
+      "title": "Будущие: теневой уровень 5",
+      "subtitle": "Теневой легендарный рейд",
+      "intro": "Этих теневых рейдов 5 уровня ещё нет в игре. Они могут появиться во время особых событий."
     },
     "RAID_LEVEL_1_MAX_FUTURE": {
-      "title": "Future Max Tier 1",
-      "subtitle": "Easy Dynamax Max Battle",
-      "intro": "These Max Tier 1 Dynamax battles are not in the game yet. They may appear in the future for special events."
+      "title": "Будущие: Макс-уровень 1",
+      "subtitle": "Простая Макс-битва Динамакс",
+      "intro": "Этих битв Динамакс Макс-уровня 1 ещё нет в игре. Они могут появиться во время особых событий."
     },
     "RAID_LEVEL_2_MAX_FUTURE": {
-      "title": "Future Max Tier 2",
-      "subtitle": "Difficult Dynamax Max Battle",
-      "intro": "These Max Tier 2 Dynamax battles are not in the game yet. They may appear in the future for special events."
+      "title": "Будущие: Макс-уровень 2",
+      "subtitle": "Сложная Макс-битва Динамакс",
+      "intro": "Этих битв Динамакс Макс-уровня 2 ещё нет в игре. Они могут появиться во время особых событий."
     },
     "RAID_LEVEL_3_MAX_FUTURE": {
-      "title": "Future Max Tier 3",
-      "subtitle": "Easy Dynamax Group Max Battle",
-      "intro": "These Max Tier 3 Dynamax battles are not in the game yet. They may appear in the future for special events."
+      "title": "Будущие: Макс-уровень 3",
+      "subtitle": "Простая групповая Макс-битва Динамакс",
+      "intro": "Этих битв Динамакс Макс-уровня 3 ещё нет в игре. Они могут появиться во время особых событий."
     },
     "RAID_LEVEL_4_MAX_FUTURE": {
-      "title": "Future Max Event Tier 4",
-      "subtitle": "Event Dynamax Group Max Battle",
-      "intro": "These Max Tier 4 Dynamax battles that are found in special events! They are in person only raids that are often done with groups of 2-8 level 30-50 players. The Campfire feature is a great way to find other players for these very difficult raids"
+      "title": "Будущие: Макс-уровень 4 (событие)",
+      "subtitle": "Событийная групповая Макс-битва Динамакс",
+      "intro": "Эти битвы Динамакс Макс-уровня 4 встречаются во время особых событий! Это только очные рейды, которые часто проходят группами из 2–8 игроков 30–50 уровня. Функция Campfire — отличный способ найти других игроков для этих очень сложных рейдов"
     },
     "RAID_LEVEL_5_MAX_FUTURE": {
-      "title": "Future Legendary Max Tier 5",
-      "subtitle": "Difficult Group Legendary Max Battle",
-      "intro": "These Max Tier 5 Legendary battles are not in the game yet. They may appear in the future for special events."
+      "title": "Будущие: легендарный Макс-уровень 5",
+      "subtitle": "Сложная групповая легендарная Макс-битва",
+      "intro": "Этих легендарных битв Макс-уровня 5 ещё нет в игре. Они могут появиться во время особых событий."
     },
     "RAID_LEVEL_6_MAX_FUTURE": {
-      "title": "Future G-Max Tier 6",
-      "subtitle": "Difficult Group Gigantamax Max Battle",
-      "intro": "These Max Tier 6 Gigantamax battles are not in the game yet. They may appear in the future for special events."
+      "title": "Будущие: G-Макс уровень 6",
+      "subtitle": "Сложная групповая Макс-битва Гигантамакс",
+      "intro": "Этих битв Гигантамакс Макс-уровня 6 ещё нет в игре. Они могут появиться во время особых событий."
     },
     "RAID_LEVEL_6_5_MAX_FUTURE": {
-      "title": "Future G-Max Tier 6.5",
-      "subtitle": "Difficult Group Gigantamax Max Battle",
-      "intro": "These Max Tier 6 Gigantamax battles are not in the game yet. They may appear in the future for special events."
+      "title": "Будущие: G-Макс уровень 6.5",
+      "subtitle": "Сложная групповая Макс-битва Гигантамакс",
+      "intro": "Этих битв Гигантамакс Макс-уровня 6 ещё нет в игре. Они могут появиться во время особых событий."
+    },
+    "RAID_LEVEL_MEGA_ENHANCED_4": {
+      "title": "Уровень Super Mega",
+      "subtitle": "Рейд Super Mega",
+      "intro": "Рейды Super Mega — это рейды 7 уровня. Их механика всё ещё активно исследуется, и предположения могут меняться по мере проверки данных."
+    },
+    "RAID_LEVEL_MEGA_ENHANCED_5": {
+      "title": "Легендарный уровень Super Mega",
+      "subtitle": "Легендарный рейд Super Mega",
+      "intro": "В легендарных рейдах Super Mega (7 уровень) 12 щитов, и под щитами босс неуязвим. Разбивать щиты и наносить урон могут только Мега-покемоны, поэтому Мега обязательна — Праформы не разбивают щиты и исключены из всех результатов рейдов."
+    },
+    "RAID_LEVEL_MEGA_ENHANCED_4_LEGACY": {
+      "title": "Прошедшие: Super Mega",
+      "subtitle": "Рейд Super Mega",
+      "intro": "Эти рейды Super Mega больше не доступны."
+    },
+    "RAID_LEVEL_MEGA_ENHANCED_5_LEGACY": {
+      "title": "Прошедшие: легендарные Super Mega",
+      "subtitle": "Легендарный рейд Super Mega",
+      "intro": "Эти легендарные рейды Super Mega больше не доступны."
+    },
+    "RAID_LEVEL_MEGA_ENHANCED_4_FUTURE": {
+      "title": "Будущие: Super Mega",
+      "subtitle": "Рейд Super Mega",
+      "intro": "Этих рейдов Super Mega ещё нет в игре."
+    },
+    "RAID_LEVEL_MEGA_ENHANCED_5_FUTURE": {
+      "title": "Будущие: легендарные Super Mega",
+      "subtitle": "Легендарный рейд Super Mega",
+      "intro": "Этих легендарных рейдов Super Mega ещё нет в игре."
     }
   },
   "custom": {
@@ -438,35 +476,75 @@
     }
   },
   "battle": {
-    "resultLink": "Просмотреть результаты battle party"
+    "resultLink": "Просмотреть результаты battle party",
+    "soloAttemptsLink": "Симулировать одиночные попытки с лучшим контр-атакующим",
+    "soloTechniquesLink": "Продвинутые приёмы соло-рейдов"
   },
   "helpLink": "Просмотрите обучающее видео по рейдам",
   "breakingNews": {
     "title": "Срочные новости",
-    "subtitle": "Popular Raids In Pokemon Go",
-    "header": "$t(constants:pokemon.{{pokemonId}}) Counters"
+    "subtitle": "Популярные рейды в Pokemon Go",
+    "header": "Контр-атакующие против $t(constants:pokemon.{{pokemonId}})",
+    "maxLink": "Текущие Макс-битвы"
   },
   "meta": {
     "description": "Узнайте лучших покемонов для рейда с учетом погоды, уровня дружбы, и оценивая именно ваших покемонов. Получите 30 лучших контеров вместе с настраиваемым рейд гайдом №1 в мире.",
     "image": "https://static.pokebattler.com/images/og_raid_counters.jpg"
   },
   "articles": {
-    "title": "Latest Raid News!",
-    "subtitle": "Articles and Videos About Pokemon Go Raids From Top Players And Researchers"
+    "title": "Свежие новости о рейдах!",
+    "subtitle": "Статьи и видео о рейдах Pokemon Go от лучших игроков и исследователей"
   },
   "guide": {
-    "title": "Pokebattler $t(constants:pokemon.{{pokemonId}}) Raid Counter Guides",
-    "subtitle": "How To Defeat $t(constants:pokemon.{{pokemonId}}) in Pokemon Go",
-    "infographicDownload": "Download $t(constants:pokemon.{{pokemonId}}) Infographic",
-    "infographicDownloadButton": "Download High Resolution Infographic",
-    "article": "Read The Full $t(constants:pokemon.{{pokemonId}}) Raid Counter Guide Below"
+    "title": "Гайды Pokebattler по контр-атакующим: $t(constants:pokemon.{{pokemonId}})",
+    "subtitle": "Как победить $t(constants:pokemon.{{pokemonId}}) в Pokemon Go",
+    "infographicDownload": "Скачать инфографику: $t(constants:pokemon.{{pokemonId}})",
+    "infographicDownloadButton": "Скачать инфографику в высоком разрешении",
+    "article": "Читайте полный гайд по рейду $t(constants:pokemon.{{pokemonId}}) ниже"
   },
   "raidAttackers": {
-    "title": "Best Raid Attackers Pokemon GO - {{type}} {{move}} | Pokebattler",
+    "title": "Лучшие атакующие для рейдов Pokemon GO - {{type}} {{move}} | Pokebattler",
     "meta": {
       "description": "The best Pokemon Go {{type}} {{move}} raid attackers are {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}} & {{top6}}. Find the best attackers for all raid bosses with Pokebattler!"
     },
-    "details": "Attackers are aggregated using a ranking algorithm that gives points based on performance, at level 40 with no friend or weather boost ordered by estimator. 5 points are given for a first place showing, 4 points for a second place, 3 points for a fourth place, 2 points for an 8th place, 1 point for a 16th place. Points are then weighted by the tier, (10x for tier 5/mega, 4x for tier 3 and 0x for tier 1)"
+    "details": "Атакующие объединены по алгоритму рейтинга, который начисляет очки за результат на 40 уровне без бонусов дружбы и погоды с сортировкой по Estimator. 5 очков даётся за первое место, 4 очка за второе, 3 очка за четвёртое, 2 очка за 8-е и 1 очко за 16-е место. Затем очки взвешиваются по уровню рейда (10x для 5 уровня/мега, 4x для 3 уровня и 0x для 1 уровня)",
+    "pokemonTypeFilterLabel": "Тип покемона",
+    "moveTypeFilterLabel": "Тип атаки",
+    "filterHints": {
+      "pokemonType": "Подходит любой из двух типов",
+      "moveType": "Быстрая или заряженная атака должна быть этого типа"
+    },
+    "pageTitles": {
+      "all": "Лучшие атакующие для рейдов в Pokémon GO",
+      "pokemon": "Лучшие атакующие для рейдов в Pokémon GO: тип {{typeNamePokemon}}",
+      "move": "Лучшие атакующие для рейдов с атаками типа {{typeNameMove}}",
+      "both": "Лучшие атакующие для рейдов: тип {{typeNamePokemon}}, атаки типа {{typeNameMove}}"
+    },
+    "intros": {
+      "all": "Лучшие атакующие для рейдов Pokemon Go по всем рейд-боссам: {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}} и {{top6}}.",
+      "pokemon": "Лучшие атакующие типа {{typeNamePokemon}} для рейдов Pokemon Go: {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}} и {{top6}}.",
+      "move": "Лучшие атакующие с атакой типа {{typeNameMove}} для рейдов Pokemon Go: {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}} и {{top6}}.",
+      "both": "Лучшие атакующие типа {{typeNamePokemon}} с атакой типа {{typeNameMove}} для рейдов Pokemon Go: {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}} и {{top6}}."
+    },
+    "seo": {
+      "titles": {
+        "all": "Лучшие атакующие для рейдов в Pokémon GO (все типы) | Pokebattler",
+        "pokemon": "Лучшие атакующие типа {{typeNamePokemon}} для рейдов в Pokémon GO | Pokebattler",
+        "move": "Лучшие атакующие для рейдов с атаками типа {{typeNameMove}} | Pokémon GO | Pokebattler",
+        "both": "Лучшие атакующие типа {{typeNamePokemon}} с атаками типа {{typeNameMove}} | Pokebattler"
+      },
+      "descriptions": {
+        "all": "Рейтинг атакующих для рейдов Pokémon GO без фильтра по типу. Лучшие: {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}} и {{top6}}. Сравнивайте по очкам, матчапам или Estimator на Pokebattler.",
+        "pokemon": "Атакующие для рейдов Pokémon GO среди покемонов типа {{typeNamePokemon}} (любой из двух типов). Лидеры: {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}}, {{top6}}. Отдельная страница — не то же самое, что рейтинги по типу атаки.",
+        "move": "Атакующие для рейдов Pokémon GO хотя бы с одной быстрой или заряженной атакой типа {{typeNameMove}}. Лидеры: {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}}, {{top6}}. Отдельная страница — не то же самое, что рейтинги по типу покемона.",
+        "both": "Атакующие типа {{typeNamePokemon}} с атаками типа {{typeNameMove}} для рейдов Pokémon GO. Лидеры: {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}}, {{top6}}. Отфильтрованы и по типу покемона, и по типу атаки."
+      }
+    },
+    "superMega": {
+      "helpTitle": "Как победить в рейдах Super Mega",
+      "helpBody": "Боссы Super Mega в середине боя приходят в ярость и поднимают щиты. Пока щиты подняты, босс неуязвим, и урон ему может нанести ТОЛЬКО мощная атака настоящей мегаэволюции (например, Мега Райкваза — Праформы, такие как Прото Граудон и Прото Кайогр, НЕ считаются). Возьмите Мега в последний слот команды, чтобы она автоматически вышла, когда босс разъярится, и разбила щит мощной атакой. Праформы и обычные покемоны всё равно наносят отличный урон, но щиты разбить не могут, поэтому мифическому боссу Super Mega примерно с 12 щитами нужно полное лобби из 12 и более игроков, и все с Мега.",
+      "primalNote": "Примечание: в списке предложенных контр-атакующих нет Праформ. Праформы наносят большой урон, но не могут разбить щиты босса Super Mega — это могут только настоящие мегаэволюции."
+    }
   },
   "raidAttackerDetails": {
     "title": "{{attackerName}} Raid Attacker Analysis",
@@ -475,128 +553,239 @@
       "title": "Raid Attacker - {{attackerName}} {{move1Name}} {{move2Name}}",
       "description": "The best raid bosses for {{attackerName}} to defeat in Pokemon Go using {{move1Name}} and {{move2Name}} are {{counter1}}, {{counter2}}, {{counter3}}, {{counter4}}, {{counter5}} & {{counter6}}. Find the best raid bosses for {{attackerName}} to defeat in Pokemon Go using {{move1Name}} and {{move2Name}}. Find out exactly how useful {{attackerName}} is in Pokemon Go raids!"
     },
-    "availableMoves": "Available Moves",
-    "counters": "Counters"
+    "availableMoves": "Доступные атаки",
+    "counters": "Контр-атакующие"
   },
   "raidParty": {
     "title": "Pokebattler Raid Party",
     "meta": {
-      "description": "Pokebattler Raid Party v1.0 is here!  Designed to help you raid with confidence and minimal effort to defeat those raid bosses the first try. Pokebattler Raid Party App was created by Pokebattler.com to help organize and promote Pokemon Go raids by providing key features that are not provided by the game.",
+      "description": "Pokebattler Raid Party v1.0 уже здесь!  Приложение помогает уверенно и без лишних усилий побеждать рейд-боссов с первой попытки. Pokebattler Raid Party App создано сайтом Pokebattler.com, чтобы помогать организовывать и продвигать рейды Pokemon Go: в нём есть важные функции, которых нет в самой игре.",
       "image": "https://static.pokebattler.com/images/pokebattler_raid_party.png"
     },
     "result": {
-      "title": "Pokebattler Raid Party #{{raidPartyId}}",
-      "info": "Pokebattler Raid Party is currently only available in app form. Website version coming soon! To see this raid party, simply download the app, login and reload this page.",
-      "deepLink": "If you have the app installed, this page should automatically open the app. On IOS, you may need to open this link in Safari and pull down the page for the open in Pokebattler Raid Party to appear.",
-      "deepLink2": "If you are having trouble, you can manually join raid party #{{raidPartyId}}."
+      "title": "Рейдовый отряд Pokebattler №{{raidPartyId}}",
+      "info": "Pokebattler Raid Party пока доступен только в приложении. Веб-версия скоро появится! Чтобы увидеть этот рейдовый отряд, просто скачайте приложение, войдите и обновите эту страницу.",
+      "deepLink": "Если приложение установлено, эта страница должна открыть его автоматически. На IOS может понадобиться открыть ссылку в Safari и потянуть страницу вниз, чтобы появилась кнопка открытия в Pokebattler Raid Party.",
+      "deepLink2": "Если что-то не получается, присоединитесь к рейдовому отряду №{{raidPartyId}} вручную."
     },
     "download": {
-      "installation": "Download the Pokebattler Raid Party App for your device",
+      "installation": "Скачайте приложение Pokebattler Raid Party для своего устройства",
       "android": {
         "title": "Android",
-        "subtitle": "Download from the Play Store"
+        "subtitle": "Скачать из Play Маркета"
       },
       "ios": {
         "title": "iOS",
-        "subtitle": "Download from the Apple App Store"
+        "subtitle": "Скачать из Apple App Store"
       }
     },
     "screenshots": {
-      "title": "Prepare for remote raids with friends",
-      "description": "Here are just a few of the features in the Pokebattler Raid Party App. Additional functionality is being added rapidly, download the app to see the newest features"
+      "title": "Готовьтесь к удалённым рейдам с друзьями",
+      "description": "Вот лишь некоторые функции приложения Pokebattler Raid Party. Новые возможности добавляются быстро — скачайте приложение, чтобы увидеть самые свежие"
     }
   },
   "raidPartyResult": {
-    "title": "Pokebattler Raid Party #{{raidPartyId}}",
+    "title": "Рейдовый отряд Pokebattler №{{raidPartyId}}",
     "meta": {
-      "description": "Join the Pokebattler Raid Party #{{raidPartyId}} to see if your group will win. Download the app and raid with confidence with just one click!",
+      "description": "Присоединяйтесь к рейдовому отряду Pokebattler №{{raidPartyId}} и узнайте, победит ли ваша группа. Скачайте приложение и идите в рейд уверенно — всего в один клик!",
       "image": "https://static.pokebattler.com/images/pokebattler_raid_party.png"
     },
-    "info": "Pokebattler Raid Party is currently only available in app form. Website version coming soon! To see this raid party, simply download the app, login and reload this page.",
-    "deepLink": "If you have the app installed, this page should automatically open the app. On IOS, you may need to open this link in Safari and pull down the page for the open in Pokebattler Raid Party to appear.",
-    "deepLink2": "If you are having trouble, you can manually join raid party #{{raidPartyId}}.",
-    "deepLink3": "Discord users: You will need to change your Discord settings for Browser to open in Safari or Chrome",
-    "customLink": "Open in App"
+    "info": "Pokebattler Raid Party пока доступен только в приложении. Веб-версия скоро появится! Чтобы увидеть этот рейдовый отряд, просто скачайте приложение, войдите и обновите эту страницу.",
+    "deepLink": "Если приложение установлено, эта страница должна открыть его автоматически. На IOS может понадобиться открыть ссылку в Safari и потянуть страницу вниз, чтобы появилась кнопка открытия в Pokebattler Raid Party.",
+    "deepLink2": "Если что-то не получается, присоединитесь к рейдовому отряду №{{raidPartyId}} вручную.",
+    "deepLink3": "Пользователям Discord: в настройках Discord нужно изменить браузер, чтобы ссылки открывались в Safari или Chrome",
+    "customLink": "Открыть в приложении"
   },
   "raidNetworkDiscords": {
-    "title": "Raid Network",
-    "info": "Discord servers in the Pokebattler Raid Network are available to join in the Pokebattler Raid Party app if they do not fill up. You can join their servers directly to fill raids sooner!",
-    "join": "Have a raiding discord and interested in joining the Pokebattler Raid Network? Join the Pokebattler Raid App discord and ping an admin",
-    "discordLink": "Go to {{guildName}} Discord server",
+    "title": "Сеть рейдов",
+    "info": "К Discord-серверам из Pokebattler Raid Network можно присоединиться в приложении Pokebattler Raid Party, если они не заполняются. Вы можете вступить на их серверы напрямую, чтобы быстрее набирать участников в рейды!",
+    "join": "У вас есть рейдовый Discord-сервер и вы хотите присоединиться к Pokebattler Raid Network? Вступите в Discord Pokebattler Raid App и отметьте администратора",
+    "discordLink": "Перейти на Discord-сервер {{guildName}}",
     "properties": {
-      "activeRaidersCount": "Avg Raiders",
-      "raidsCreated": "# Raids",
-      "yesterday": "Yesterday",
-      "lastWeek": "Last Week",
-      "lastMonth": "Last Month",
-      "lastYear": "Last Year",
-      "country": "Country",
-      "language": "Language",
+      "activeRaidersCount": "Ср. рейдеров",
+      "raidsCreated": "Рейдов",
+      "yesterday": "Вчера",
+      "lastWeek": "За неделю",
+      "lastMonth": "За месяц",
+      "lastYear": "За год",
+      "country": "Страна",
+      "language": "Язык",
       "name": "$t(common:name)"
     }
   },
   "infographics": {
-    "title": "Infographics",
-    "subTitle": "Pokemon Go Raid Counter Infographics",
+    "title": "Инфографика",
+    "subTitle": "Инфографика по контр-атакующим в рейдах Pokemon Go",
     "meta": {
-      "description": "Get your Pokemon Go Raid Infographics from CaptGoldfish and JaceMakings. These infographics are intended for new players and do not include megas or shadow. These raid counters will help you beat the raid boss with the fewest number of trainers!",
+      "description": "Инфографика по рейдам Pokemon Go от CaptGoldfish и JaceMakings. Она рассчитана на новичков и не включает Мега и теневых покемонов. Эти контр-атакующие помогут победить рейд-босса наименьшим числом тренеров!",
       "image": "https://static.pokebattler.com/images/og_raid_counters.jpg"
     },
     "articles": {
-      "title": "Pokemon Go Raid Infographics",
-      "subtitle": "High quality counters with hand drawn graphics"
+      "title": "Инфографика по рейдам Pokemon Go",
+      "subtitle": "Качественные подборки контр-атакующих с нарисованной от руки графикой"
     },
     "authors": {
       "captgoldfish": {
         "name": "CaptGoldfish",
         "link": "https://twitter.com/CaptGoldfish",
-        "title": "CaptGoldfish's Raid Counter Infographics",
+        "title": "Инфографика по контр-атакующим от CaptGoldfish",
         "button": {
           "title": "CaptGoldfish",
-          "subtitle": "Hand drawn Pokemon Go raid boss infographics designed for portrait mode"
+          "subtitle": "Нарисованная от руки инфографика по рейд-боссам Pokemon Go для книжной ориентации"
         },
         "meta": {
-          "description": "Pokemon Go Raid Infographics from CaptGoldfish! These infographics are intended for new players and do not include megas or shadow. These raid counters will help you beat the raid boss with the fewest number of trainers!",
+          "description": "Инфографика по рейдам Pokemon Go от CaptGoldfish! Она рассчитана на новичков и не включает Мега и теневых покемонов. Эти контр-атакующие помогут победить рейд-босса наименьшим числом тренеров!",
           "image": "https://static.pokebattler.com/CaptGoldfish/icon.png"
         }
       },
       "jace": {
         "name": "Jace",
         "link": "https://twitter.com/JaceMakings",
-        "title": "Jace's Raid Counter Infographics",
+        "title": "Инфографика по контр-атакующим от Jace",
         "button": {
           "title": "Jace",
-          "subtitle": "High quality Pokemon Go raid boss infographics designed for landscape mode"
+          "subtitle": "Качественная инфографика по рейд-боссам Pokemon Go для альбомной ориентации"
         },
         "meta": {
-          "description": "Pokemon Go Raid Infographics from Jace! These infographics are intended for new players and do not include megas or shadow. These raid counters will help you beat the raid boss with the fewest number of trainers!",
+          "description": "Инфографика по рейдам Pokemon Go от Jace! Она рассчитана на новичков и не включает Мега и теневых покемонов. Эти контр-атакующие помогут победить рейд-босса наименьшим числом тренеров!",
           "image": "https://static.pokebattler.com/graphics/Jace.jpg"
         }
       }
     }
   },
   "silph": {
-    "text": "Current raid boss list provided by",
+    "text": "Список текущих рейд-боссов предоставлен",
     "link": "The Silph Road"
   },
   "guides": {
     "meta": {
-      "image": "https://static.pokebattler.com/images/professor_geekbeek_generic.jpg"
+      "image": "https://static.pokebattler.com/images/professor_geekbeek_generic.jpg",
+      "description": "Гайды по рейдам Pokemon Go от Профессора Geekbeak. Эти наглядные гайды помогают подготовиться к рейд-боссам с лучшими контр-атакующими и стратегиями!"
     },
     "author": {
       "meta": {
-        "image": "https://static.pokebattler.com/images/professor_geekbeek_generic.jpg"
-      }
+        "image": "https://static.pokebattler.com/images/professor_geekbeek_generic.jpg",
+        "description": "Гайды по рейдам Pokemon Go от Профессора Geekbeak! Эти наглядные гайды помогают подготовиться к рейд-боссам с лучшими контр-атакующими и стратегиями!"
+      },
+      "name": "Профессор Geekbeak",
+      "title": "Гайды по рейдам Профессора Geekbeak"
+    },
+    "title": "Гайды",
+    "subTitle": "Гайды по рейдам Pokemon Go от Профессора Geekbeak",
+    "articles": {
+      "title": "Гайды по рейдам Pokemon Go",
+      "subtitle": "Наглядные гайды по рейдам от Профессора Geekbeak"
     }
   },
   "max": {
     "meta": {
-      "image": "https://static.pokebattler.com/images/og_raid_counters.jpg"
+      "image": "https://static.pokebattler.com/images/og_raid_counters.jpg",
+      "description": "Найдите контр-атакующих для Макс-битв Динамакс и Гигантамакс в Pokemon Go. Подберите лучших атакующих, лекарей и щитоносцев с настраиваемым гидом по Макс-битвам №1 в мире."
     },
     "boss": {
       "meta": {
-        "image": "https://static.pokebattler.com/images/og_raid_counters.jpg"
-      }
+        "image": "https://static.pokebattler.com/images/og_raid_counters.jpg",
+        "description": "Найдите лучших контр-атакующих, лекарей и щитоносцев для Макс-битвы против {{pokemon}} в Pokemon Go с настраиваемым гидом по Макс-битвам №1 в мире."
+      },
+      "title": "Контр-атакующие для Макс-битвы: {{pokemon}} ({{tier}})",
+      "intro": "Лучшие контр-атакующие для Макс-битвы против {{pokemon}}. Выберите ниже роль атакующего, защитника, зарядчика, лекаря или щитоносца, чтобы увидеть лучших покемонов для команды, а затем перейдите к полному списку личных контр-атакующих.",
+      "rankings": {
+        "attack": {
+          "label": "Атакующие",
+          "description": "Большой урон в Макс-фазе"
+        },
+        "charge": {
+          "label": "Защитники",
+          "description": "Заряжают шкалу, держат удар"
+        },
+        "meterCharge": {
+          "label": "Зарядчики",
+          "description": "Быстрая шкала, держат удары по всем"
+        },
+        "heal": {
+          "label": "Лекари",
+          "description": "Лечат команду"
+        },
+        "shield": {
+          "label": "Щитоносцы",
+          "description": "Щиты и провокация"
+        },
+        "party": {
+          "label": "Лобби",
+          "description": "Соберите лобби из 4 тренеров и симулируйте бой."
+        }
+      },
+      "counters": {
+        "attack": "Лучшие атакующие против {{pokemon}}",
+        "charge": "Лучшие защитники против {{pokemon}}",
+        "meterCharge": "Лучшие зарядчики против {{pokemon}}",
+        "heal": "Лучшие лекари против {{pokemon}}",
+        "shield": "Лучшие щитоносцы против {{pokemon}}"
+      },
+      "party": {
+        "title": "Лобби Макс-битвы: {{pokemon}}",
+        "description": "В лобби Макс-битвы до 4 тренеров, у каждого по 3 покемона: атакующий берёт 2 зарядчиков и 1 атакующего, оборонительный тренер — 2 защитников и 1 атакующего, лекарь — 1 лекаря и 2 защитников, щитоносец — 3 щитоносцев. Выберите свою роль и роли остальных тренеров (или оставьте место пустым для меньшего лобби) и посмотрите, как всё лобби справится с {{pokemon}}.",
+        "roles": {
+          "attack": "Атакующий",
+          "defensive": "Оборона",
+          "heal": "Лекарь",
+          "shield": "Щитоносец",
+          "none": "Нет"
+        },
+        "slotRoles": {
+          "attack": "Атакующий",
+          "charge": "Защитник",
+          "meter_charge": "Зарядчик",
+          "shield": "Щитоносец",
+          "heal": "Лекарь"
+        },
+        "slotHints": {
+          "attack": "Только Макс-фаза",
+          "charge": "Заряжает Макс-шкалу",
+          "meter_charge": "Быстро заполняет Макс-шкалу",
+          "shield": "Прикрывает команду щитом",
+          "heal": "Лечит команду"
+        },
+        "you": "Вы",
+        "trainer": "Тренер {{number}}",
+        "yourRole": "Ваша роль",
+        "theirRole": "Роль игрока",
+        "lobbyNote": "Остальные тренеры симулируются как типовые команды для выбранной им роли.",
+        "swapNote": "Зарядчики быстро заполняют Макс-шкалу и переживают два удара по всем; защитники заряжают её медленнее, но дольше держатся в бою. Атакующий выходит только на Макс-фазу, а затем меняется обратно.",
+        "teamUnavailable": "Сейчас не удалось подобрать команду для роли «{{role}}» против этого босса.",
+        "teamFailed": "Не удалось загрузить команду для роли «{{role}}». Попробуйте ещё раз.",
+        "error": "Не удалось симулировать это лобби. Попробуйте позже.",
+        "openSimulator": "Настроить в симуляторе Макс-битв",
+        "viewLog": "Журнал боя",
+        "emptySeat": "Это место пусто.",
+        "genericFallback": "Типовой выбор",
+        "alternatives": "Заменить",
+        "unavailable": "Сейчас не удалось собрать вашу команду против этого босса. Попробуйте через минуту.",
+        "retry": "Повторить",
+        "tankUptime": "Время щитоносца в бою"
+      },
+      "pokeboxToggle": "Мой Pokebox",
+      "fullCounters": "Все контр-атакующие против {{pokemon}}"
+    },
+    "title": "Контр-атакующие для Макс-битв",
+    "linkLabel": "Контры для Макс-битв",
+    "raidsLink": "Текущие рейды",
+    "breakingNews": {
+      "title": "Новости Макс-битв",
+      "subtitle": "Макс-битвы, которые идут сейчас или начнутся в течение недели"
+    },
+    "intro": "Макс-битвы уже здесь! Узнайте, какие покемоны лучше всего противостоят боссам Динамакс и Гигантамакс, с самым точным настраиваемым гидом по Макс-битвам Pokemon Go в мире. Просто выберите босса Макс-битвы ниже, чтобы увидеть лучших контр-атакующих против каждого набора атак!",
+    "current": {
+      "title": "Текущие Макс-битвы",
+      "description": "Боссы Динамакс и Гигантамакс, которые сейчас появляются на Местах силы."
+    },
+    "upcoming": {
+      "title": "Предстоящие Макс-битвы",
+      "description": "Боссы Динамакс и Гигантамакс, которые скоро появятся на Местах силы."
+    },
+    "legacy": {
+      "title": "Прошедшие Макс-битвы",
+      "description": "Боссы Динамакс и Гигантамакс, которые раньше появлялись на Местах силы."
     }
   }
 }

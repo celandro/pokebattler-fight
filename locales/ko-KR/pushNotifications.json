@@ -1,14 +1,14 @@
 {
   "CREATE_PARTY": {
-    "title": "{{attackerName}} Created {{tier}} {{defender}}",
-    "subtitle": "Raid Party #{{raidPartyId}}",
+    "title": "{{attackerName}}님이 {{tier}} {{defender}} 파티를 만들었습니다",
+    "subtitle": "레이드 파티 #{{raidPartyId}}",
     "line1": "$t(pushNotifications:defaultBody.line1)",
     "line2": "$t(pushNotifications:defaultBody.line2)",
     "line3": "$t(pushNotifications:defaultBody.line3)",
     "line4": "$t(pushNotifications:defaultBody.line4)"
   },
   "ADD_USER": {
-    "title": "{{attackerName}} Joined {{defender}} Raid",
+    "title": "{{attackerName}}님이 {{defender}} 레이드에 참가했습니다",
     "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
     "line1": "$t(pushNotifications:defaultBody.line1)",
     "line2": "$t(pushNotifications:defaultBody.line2)",
@@ -16,7 +16,7 @@
     "line4": "$t(pushNotifications:defaultBody.line4)"
   },
   "REMOVE_USER": {
-    "title": "{{attackerName}} Left {{defender}} Raid",
+    "title": "{{attackerName}}님이 {{defender}} 레이드에서 나갔습니다",
     "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
     "line1": "$t(pushNotifications:defaultBody.line1)",
     "line2": "$t(pushNotifications:defaultBody.line2)",
@@ -24,7 +24,7 @@
     "line4": "$t(pushNotifications:defaultBody.line4)"
   },
   "UPDATE_USER": {
-    "title": "{{defender}} Raid Party Update",
+    "title": "{{defender}} 레이드 파티 업데이트",
     "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
     "line1": "$t(pushNotifications:defaultBody.line1)",
     "line2": "$t(pushNotifications:defaultBody.line2)",
@@ -32,7 +32,7 @@
     "line4": "$t(pushNotifications:defaultBody.line4)"
   },
   "UPDATE_PARTY": {
-    "title": "{{defender}} Raid Party Update",
+    "title": "{{defender}} 레이드 파티 업데이트",
     "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
     "line1": "$t(pushNotifications:defaultBody.line1)",
     "line2": "$t(pushNotifications:defaultBody.line2)",
@@ -40,7 +40,7 @@
     "line4": "$t(pushNotifications:defaultBody.line4)"
   },
   "UPDATE_PRIVACY": {
-    "title": "{{defender}} Raid Party Global",
+    "title": "{{defender}} 레이드 파티 전체 공개",
     "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
     "line1": "$t(pushNotifications:defaultBody.line1)",
     "line2": "$t(pushNotifications:defaultBody.line2)",
@@ -48,8 +48,8 @@
     "line4": "$t(pushNotifications:defaultBody.line4)"
   },
   "RAID_STARTING": {
-    "title": "{{defender}} Raid Starting In {{timeUntilRaidSeconds}} Seconds",
-    "subtitle": "Look for the invite in game",
+    "title": "{{defender}} 레이드가 {{timeUntilRaidSeconds}}초 후 시작",
+    "subtitle": "게임에서 초대를 확인하세요",
     "line1": "$t(pushNotifications:defaultBody.line1)",
     "line2": "$t(pushNotifications:defaultBody.line2)",
     "line3": "$t(pushNotifications:defaultBody.line3)",
@@ -57,42 +57,42 @@
   },
   "RAID_STARTING_NOW": {
     "title": "레이드가 지금 시작됩니다!",
-    "subtitle": "Look for the invite in game",
+    "subtitle": "게임에서 초대를 확인하세요",
     "line1": "",
     "line2": "",
     "line3": "",
     "line4": ""
   },
   "RAID_INVITING_NOW": {
-    "title": "Send Raid Invites Now!",
+    "title": "지금 레이드 초대를 보내세요!",
     "subtitle": "",
-    "line1": "First copy trainer names with the Copy Trainers Button in the Pokebattler Raid Party App",
-    "line2": "Then in Pokemon Go, join the raid, click invite friends, paste the trainer names",
+    "line1": "먼저 Pokebattler Raid Party 앱의 트레이너 복사 버튼으로 트레이너 이름을 복사하세요",
+    "line2": "그런 다음 Pokemon Go에서 레이드에 참가하고 친구 초대를 눌러 트레이너 이름을 붙여넣으세요",
     "line3": "",
     "line4": ""
   },
   "RAID_DONE": {
-    "title": "{{defender}} Raid Complete",
+    "title": "{{defender}} 레이드 완료",
     "subtitle": "",
-    "line1": "Thanks for raiding with Pokebattler Raid Party",
+    "line1": "Pokebattler Raid Party로 레이드해 주셔서 감사합니다",
     "line2": "",
     "line3": "",
     "line4": ""
   },
   "KICKED_USER": {
-    "title": "You have been kicked from the {{defender}} raid",
-    "subtitle": "The host has removed you.",
-    "line1": "Hosts can remove you for a variety of reasons. The most common are:",
-    "line2": "1. You have not sent the friend invite to the host",
-    "line3": "2. Trainer name or level does not match your settings",
-    "line4": "3. The boss is too difficult for someone of your level"
+    "title": "{{defender}} 레이드에서 추방되었습니다",
+    "subtitle": "호스트가 회원님을 내보냈습니다.",
+    "line1": "호스트는 여러 가지 이유로 내보낼 수 있습니다. 가장 흔한 이유는 다음과 같습니다:",
+    "line2": "1. 호스트에게 친구 신청을 보내지 않았습니다",
+    "line3": "2. 트레이너 이름이나 레벨이 설정과 다릅니다",
+    "line4": "3. 회원님 레벨에는 보스가 너무 어렵습니다"
   },
   "defaultBody": {
     "subtitle": "{{tier}} {{defender}} #{{raidPartyId}}",
     "line1": "{{numAttackers}}명 중 {{numReadyAttackers}}명 준비 완료",
-    "line2": "{{winPercent}}% Chance to Win",
-    "line3": "{{powerPercent}}% Group Damage",
-    "line4": "{{estimator}} Players Needed"
+    "line2": "승리 확률 {{winPercent}}%",
+    "line3": "그룹 데미지 {{powerPercent}}%",
+    "line4": "필요 인원 {{estimator}}명"
   },
   "discordLine": "#{{discordChannel}} - {{discordServerName}}",
   "globalRaidNetwork": {
@@ -100,24 +100,24 @@
     "username": "Pokebattler Raid Network",
     "title": "{{discordFlag}}**{{defender}}** - {{tier}} ({{discordLanguage}})",
     "titleUnknownLanguage": "{{discordFlag}}**{{defender}}** - {{tier}}",
-    "description": "{{remoteSlotsEmoji}} slots open - {{hostName}} ({{hostKarma}}:+1:)\n\n>>> 1-Click Join using the [Pokebattler Raid Party App](https://www.pokebattler.com/raidParty/{{raidPartyId}}/join) or by permanently joining the Discord server.\n",
-    "descriptionNonDiscord": "{{remoteSlotsEmoji}} slots open - {{hostName}} ({{hostKarma}}:+1:)\n",
+    "description": "{{remoteSlotsEmoji}} 자리 남음 - {{hostName}} ({{hostKarma}}:+1:)\n\n>>> [Pokebattler Raid Party 앱](https://www.pokebattler.com/raidParty/{{raidPartyId}}/join)으로 원클릭 참가하거나 Discord 서버에 정식으로 가입해 참가하세요.\n",
+    "descriptionNonDiscord": "{{remoteSlotsEmoji}} 자리 남음 - {{hostName}} ({{hostKarma}}:+1:)\n",
     "url": "https://www.pokebattler.com/raidParty/{{raidPartyId}}",
     "field1": {
-      "name": "Join Discord Server",
+      "name": "Discord 서버 참가",
       "value": "[{{discordGuildName}}]({{discordGuildInviteUrl}})"
     },
     "field2": {
-      "name": "Discord Raid Link",
+      "name": "Discord 레이드 링크",
       "value": "[via {{botName}}](https://discord.com/channels/{{discordGuildId}}/{{discordChannelId}}/{{discordMessageId}})"
     },
     "field3": {
-      "name": "1-Click Join",
-      "value": "[via Pokebattler Raid Network](https://www.pokebattler.com/raidParty/{{raidPartyId}}/join)"
+      "name": "원클릭 참가",
+      "value": "[Pokebattler Raid Network에서 참가](https://www.pokebattler.com/raidParty/{{raidPartyId}}/join)"
     },
     "field1NonDiscord": {
-      "name": "Only available in app",
-      "value": "[Pokebattler Raid Party App](https://www.pokebattler.com/raidParty/{{raidPartyId}}/join)"
+      "name": "앱에서만 가능",
+      "value": "[Pokebattler Raid Party 앱](https://www.pokebattler.com/raidParty/{{raidPartyId}}/join)"
     },
     "thumbnail": "{{pokemonIcon}}",
     "author": {
@@ -125,9 +125,22 @@
       "icon_url": "{{botIcon}}"
     },
     "appAuthor": {
-      "name": "Pokebattler Raid Party App",
+      "name": "Pokebattler Raid Party 앱",
       "icon_url": "https://static.pokebattler.com/images/pokebattler_raid_party_logo.png"
     },
-    "footer": "{{numAttackers}} Players - $t(pushNotifications:defaultBody.line2) - $t(pushNotifications:defaultBody.line3) - $t(pushNotifications:defaultBody.line4)"
+    "footer": "플레이어 {{numAttackers}}명 - $t(pushNotifications:defaultBody.line2) - $t(pushNotifications:defaultBody.line3) - $t(pushNotifications:defaultBody.line4)"
+  },
+  "actions": {
+    "start": "시작",
+    "open": "열기",
+    "ready": "준비 완료",
+    "goodHost": "좋은 호스트",
+    "badHost": "나쁜 호스트",
+    "upvoteAll": "모두 추천",
+    "ratePlayers": "플레이어 평가"
+  },
+  "actionFailed": {
+    "title": "처리되지 않았습니다",
+    "body": "탭해서 레이드 파티 #{{raidPartyId}}을(를) 열고 다시 시도하세요."
   }
 }

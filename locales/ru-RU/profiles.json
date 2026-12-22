@@ -1,27 +1,27 @@
 {
   "search": {
-    "title": "Pokebattler Public Profiles",
-    "description": "Find your friends! You may search by trainer name or by Pokebattler user id.  This feature is designed to allow you to quickly share with your friends the contents of your pokebox!",
+    "title": "Открытые профили Pokebattler",
+    "description": "Найдите друзей! Искать можно по имени тренера или по ID пользователя Pokebattler.  Эта функция позволяет быстро показать друзьям содержимое своего Pokebox!",
     "meta": {
-      "description": "View the public profile of other Pokebattler users.",
+      "description": "Смотрите открытые профили других пользователей Pokebattler.",
       "image": "https://static.pokebattler.com/images/og_home.png"
     },
     "input": {
-      "title": "Find your friend",
-      "subtitle": "User Id can be found in the upper right corner",
-      "label": "Pokebattler User # or Trainer Name"
+      "title": "Найдите друга",
+      "subtitle": "ID пользователя указан в правом верхнем углу",
+      "label": "№ пользователя Pokebattler или имя тренера"
     },
     "results": {
-      "empty": "No trainers match that search",
-      "title": "{{totalElements}} Trainers Found",
-      "subtitle": "Page {{currentPage}}/ {{totalPages}}"
+      "empty": "По этому запросу тренеры не найдены",
+      "title": "Найдено тренеров: {{totalElements}}",
+      "subtitle": "Страница {{currentPage}}/ {{totalPages}}"
     }
   },
   "profile": {
-    "title": "User #{{profileId}} Public Profile",
-    "description": "Pokebattler profiles are now shareable. For now, all you can do is show your friends the pokemon that you have but more to come! ",
+    "title": "Открытый профиль пользователя №{{profileId}}",
+    "description": "Профилями Pokebattler теперь можно делиться. Пока можно лишь показать друзьям своих покемонов, но это только начало! ",
     "meta": {
-      "description": "View the public profile for User #{{profileId}}. See what pokemon {{name}} is using",
+      "description": "Открытый профиль пользователя №{{profileId}}. Посмотрите, какими покемонами пользуется {{name}}",
       "image": "https://static.pokebattler.com/images/og_home.png"
     }
   }

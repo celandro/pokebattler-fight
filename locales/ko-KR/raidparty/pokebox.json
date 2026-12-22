@@ -1,51 +1,51 @@
 {
   "title": "Pokebox",
-  "addPokemon": "Add Pokemon",
+  "addPokemon": "포켓몬 추가",
   "errors": {
-    "failed": "Couldn't load Pokebox"
+    "failed": "Pokebox를 불러오지 못했습니다"
   },
   "add": {
-    "title": "New Pokemon",
-    "failed": "Could not add this pokemon",
-    "full": "Your pokebox is full. Subscribe for more server storage",
-    "autocomplete": "Enter Pokemon Name Or Type"
+    "title": "새 포켓몬",
+    "failed": "이 포켓몬을 추가하지 못했습니다",
+    "full": "Pokebox가 가득 찼습니다. 구독하고 서버 저장 공간을 늘리세요",
+    "autocomplete": "포켓몬 이름 또는 타입 입력"
   },
   "edit": {
-    "title": "Edit Pokemon",
-    "full": "Your pokebox is overflowing. Resubscribe or delete excess Pokemon",
-    "failed": "Sadly editing this pokemon failed"
+    "title": "포켓몬 편집",
+    "full": "Pokebox 용량을 초과했습니다. 다시 구독하거나 남는 포켓몬을 삭제하세요",
+    "failed": "아쉽게도 이 포켓몬을 편집하지 못했습니다"
   },
   "delete": {
-    "title": "Delete Pokemon",
-    "failed": "Sadly deleting this pokemon failed"
+    "title": "포켓몬 삭제",
+    "failed": "아쉽게도 이 포켓몬을 삭제하지 못했습니다"
   },
   "bulkImport": {
-    "title": "Bulk Import Pokemon",
-    "failed": "Sadly bulk importing pokemon failed",
-    "selectAll": "Select All",
-    "clearSelection": "Clear Selection",
-    "importNPokemon": "Import {{count}}/{{total}}",
-    "beginImport": "Begin Import",
-    "paste": "Paste",
+    "title": "포켓몬 일괄 가져오기",
+    "failed": "아쉽게도 포켓몬 일괄 가져오기에 실패했습니다",
+    "selectAll": "모두 선택",
+    "clearSelection": "선택 해제",
+    "importNPokemon": "가져오기 {{count}}/{{total}}",
+    "beginImport": "가져오기 시작",
+    "paste": "붙여넣기",
     "errors": {
-      "parse": "Pasted data was not a supported format. Please make sure to include a header row.",
-      "pokemonId": "$t(common:pokemon) is not valid.",
-      "quickMove": "$t(pokeform.quickMove.label) is not valid.",
-      "cinematicMove": "$t(pokeform.cinematicMove.label) is not valid.",
-      "cinematicMove2": "$t(pokeform.cinematicMove2.label) is not valid.",
-      "level": "$t(pokeform.level.label) is not  is not a number between 1 and 41",
-      "individualAttack": "$t(pokeform.individualAttack.label) is not a number between 0 and 15.",
-      "individualDefense": "$t(pokeform.individualDefense.label) is not a number between 0 and 15",
-      "individualStamina": "$t(pokeform.individualStamina.label) is not a number between 0 and 15",
-      "cp": "$t(pokeform.cp.label) is not a number"
+      "parse": "붙여넣은 데이터는 지원하지 않는 형식입니다. 머리글 행을 포함했는지 확인해 주세요.",
+      "pokemonId": "$t(common:pokemon)이(가) 올바르지 않습니다.",
+      "quickMove": "$t(pokeform.quickMove.label)이(가) 올바르지 않습니다.",
+      "cinematicMove": "$t(pokeform.cinematicMove.label)이(가) 올바르지 않습니다.",
+      "cinematicMove2": "$t(pokeform.cinematicMove2.label)이(가) 올바르지 않습니다.",
+      "level": "$t(pokeform.level.label)이(가) 1에서 41 사이의 숫자가 아닙니다",
+      "individualAttack": "$t(pokeform.individualAttack.label)이(가) 0에서 15 사이의 숫자가 아닙니다.",
+      "individualDefense": "$t(pokeform.individualDefense.label)이(가) 0에서 15 사이의 숫자가 아닙니다",
+      "individualStamina": "$t(pokeform.individualStamina.label)이(가) 0에서 15 사이의 숫자가 아닙니다",
+      "cp": "$t(pokeform.cp.label)이(가) 숫자가 아닙니다"
     }
   },
   "bulkDelete": {
-    "title": "Bulk Delete Pokemon",
-    "failed": "Sadly bulk deleting pokemon failed",
-    "selectAll": "Select All",
-    "clearSelection": "Clear Selection",
-    "deleteNPokemon": "Delete {{count}} pokemon"
+    "title": "포켓몬 일괄 삭제",
+    "failed": "아쉽게도 포켓몬 일괄 삭제에 실패했습니다",
+    "selectAll": "모두 선택",
+    "clearSelection": "선택 해제",
+    "deleteNPokemon": "포켓몬 {{count}}마리 삭제"
   },
   "pokeform": {
     "cp": {
@@ -53,35 +53,35 @@
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "nickname": {
-      "label": "Nickname",
+      "label": "별명",
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "quickMove": {
-      "label": "Quick Move",
+      "label": "노말 어택",
       "placeholder": "$t(common:placeholders.dropdown.required)"
     },
     "cinematicMove": {
-      "label": "Charge Move",
+      "label": "스페셜 어택",
       "placeholder": "$t(common:placeholders.dropdown.required)"
     },
     "cinematicMove2": {
-      "label": "Second Charge Move",
+      "label": "두 번째 스페셜 어택",
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "individualAttack": {
-      "label": "Attack",
+      "label": "공격",
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "individualDefense": {
-      "label": "Defense",
+      "label": "방어",
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "individualStamina": {
-      "label": "Stamina",
+      "label": "체력",
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "level": {
-      "label": "Level",
+      "label": "레벨",
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "submit": {
@@ -91,17 +91,36 @@
       "label": "$t(common:save)"
     },
     "megaLevel": {
-      "placeholder": "$t(common:placeholders.dropdown.optional)"
+      "placeholder": "$t(common:placeholders.dropdown.optional)",
+      "label": "메가 레벨"
+    },
+    "megaFormLevel": {
+      "label": "{{form}} 레벨"
     }
   },
   "poketile": {
     "cp": "$t(cp)",
-    "temporary": "Saving to server"
+    "temporary": "서버에 저장 중"
   },
   "noPokemon": {
-    "title": "No Pokemon Found",
-    "clearFilter": "Clear Search Filter",
-    "description": "Pokebattler Raid Party requires you to add your best Pokemon in order to find the best counters! The more you add, the more accurate the raid party suggestions will be!",
-    "addPokemon": "The fastest way to add Pokemon is by clicking the plus button on the boss counters page. You can also add Pokemon one by one or by using the bulk import functionality."
+    "title": "포켓몬이 없습니다",
+    "clearFilter": "검색 필터 지우기",
+    "description": "Pokebattler Raid Party에서 최고의 카운터를 찾으려면 가장 좋은 포켓몬을 추가해야 합니다! 많이 추가할수록 레이드 파티 추천이 더 정확해집니다!",
+    "addPokemon": "포켓몬을 가장 빠르게 추가하는 방법은 보스 카운터 페이지의 + 버튼을 누르는 것입니다. 하나씩 추가하거나 일괄 가져오기 기능을 사용할 수도 있습니다."
+  },
+  "verify": {
+    "title": "인증",
+    "helpBody": "인증할 포켓몬을 선택하고 검색 문자열을 복사해 Pokémon GO의 박스 검색에 붙여넣은 다음, 결과를 스크린샷으로 찍어 여기에 업로드하세요. 인증에는 {{coins}}코인이 들며 {{days}}일 동안 유효합니다 — 유효 기간에는 다시 스캔해도 무료입니다.",
+    "helpBodyVerified": "계정이 인증되었습니다. 포켓몬을 선택하고 검색 문자열을 복사한 뒤, Pokémon GO에서 필터링한 박스를 스크린샷으로 찍어 업로드하세요 — 인증이 유효한 동안에는 다시 스캔해도 무료입니다.",
+    "copySearchString": "검색어 복사",
+    "searchStringCopied": "검색 문자열을 복사했습니다 — Pokémon GO의 박스 검색에 붙여넣고 스크린샷을 찍으세요.",
+    "numSelected": "{{count}}개 선택됨",
+    "clearSelection": "지우기",
+    "uploadButton": "스크린샷 업로드 및 인증({{count}})",
+    "noPermission": "스크린샷을 업로드하려면 사진 보관함 권한이 필요합니다.",
+    "success": "포켓몬 {{count}}마리를 인증했습니다! ✓",
+    "noneMatched": "서버가 해당 스크린샷에서 선택한 포켓몬을 하나도 찾지 못했습니다. 별명을 지우고 CP가 보이는지 확인한 뒤 다시 시도하세요.",
+    "notEnoughCoins": "인증에 필요한 코인이 부족합니다.",
+    "failed": "인증에 실패했습니다. 다시 시도해 주세요."
   }
 }

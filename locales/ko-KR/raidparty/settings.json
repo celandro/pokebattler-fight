@@ -1,115 +1,132 @@
 {
-  "title": "Settings",
+  "title": "설정",
   "form": {
-    "playerName": "Trainer Name",
-    "playerLevel": "Level",
-    "playerFaction": "Faction",
+    "playerName": "트레이너 이름",
+    "playerLevel": "레벨",
+    "playerFaction": "팀",
     "autoRaidParty": "Auto Raid Party",
-    "discordUsername": "Discord Username",
-    "language": "Language",
-    "title": "Global Raid Setup",
-    "subtitle": "Required player information",
-    "basics": "Basics",
-    "includeShadow": "Shadow",
-    "includeLegendary": "Legendary",
-    "includeMegas": "Megas",
-    "weather": "Weather",
-    "sort": "Sort",
-    "karma": "Karma",
-    "coins": "Coins",
-    "numRemoteInvites": "Remote Invites",
-    "randomAssistants": "Additional Players",
-    "friendLevel": "Friendship",
-    "theme": "Theme",
+    "discordUsername": "Discord 사용자 이름",
+    "language": "언어",
+    "title": "글로벌 레이드 설정",
+    "subtitle": "필수 플레이어 정보",
+    "basics": "기본",
+    "includeShadow": "그림자",
+    "includeLegendary": "전설",
+    "includeMegas": "메가",
+    "weather": "날씨",
+    "sort": "정렬",
+    "karma": "카르마",
+    "coins": "코인",
+    "numRemoteInvites": "원격 초대",
+    "randomAssistants": "추가 플레이어",
+    "friendLevel": "우정 레벨",
+    "theme": "테마",
     "themeOptions": {
-      "system": "System Default",
-      "light": "Light",
-      "dark": "Dark"
+      "system": "시스템 기본값",
+      "light": "라이트",
+      "dark": "다크"
     },
     "themeWarnings": {
       "light": "",
       "dark": "",
-      "system": "Requires app restart"
+      "system": "앱 재시작 필요"
     },
     "artStyleWarnings": {
-      "default": ""
+      "default": "",
+      "goldfish": "일부 포켓몬에 스타일 아트 제공"
     },
-    "disclaimerText": "Having issues linking? Email admin@pokebattler.com both of your Pokebattler user ids",
-    "raidCounterSettings": "Raid Counter Settings",
-    "pushNotificationSettings": "Push Notification Settings",
-    "friendCode": "Friend Code",
-    "discordConnect": "Pokebattler Raid Party Network includes raids that are coordinated using Discord. To join a Discord raid connect your Pokebattler account with a new or existing Discord account.",
-    "correctness": "Correct Trainer Name and Friend Code are required for smooth Raid Party coordination",
-    "friendCodeHint": "Paste your friend code here. It should be 12 digits, no spaces"
+    "disclaimerText": "연결에 문제가 있나요? admin@pokebattler.com으로 두 Pokebattler 사용자 ID를 이메일로 보내 주세요",
+    "raidCounterSettings": "레이드 카운터 설정",
+    "pushNotificationSettings": "푸시 알림 설정",
+    "friendCode": "친구 코드",
+    "discordConnect": "Pokebattler Raid Party Network에는 Discord로 조율하는 레이드가 포함됩니다. Discord 레이드에 참가하려면 Pokebattler 계정을 새 Discord 계정이나 기존 계정과 연결하세요.",
+    "correctness": "원활한 레이드 파티 조율을 위해 정확한 트레이너 이름과 친구 코드가 필요합니다",
+    "friendCodeHint": "친구 코드를 여기에 붙여넣으세요. 공백 없이 숫자 12자리여야 합니다",
+    "maxBattleRole": "맥스배틀 역할",
+    "megaPokemon": "내 메가",
+    "megaAuto": "자동(최고 순위)",
+    "megaLevel": "메가 레벨",
+    "artStyle": "포켓몬 아트",
+    "artStyleOptions": {
+      "default": "클래식",
+      "goldfish": "CaptGoldfish"
+    },
+    "hostNeedsFriendCode": "레이드를 열려면 트레이너 이름과 친구 코드가 필요합니다. 참가하는 모든 사람이 친구 신청을 보냅니다.",
+    "backToHosting": "레이드 열기로 돌아가기"
   },
   "autoRaidPartyOptions": {
     "BATTLE_PARTY_POKEBOX": "Pokebox",
-    "BATTLE_PARTY_LEVEL_20": "Level 20",
-    "BATTLE_PARTY_LEVEL_25": "Level 25",
-    "BATTLE_PARTY_LEVEL_30": "Level 30",
-    "BATTLE_PARTY_LEVEL_35": "Level 35",
-    "BATTLE_PARTY_LEVEL_40": "Level 40",
-    "BATTLE_PARTY_LEVEL_45": "Level 45",
-    "BATTLE_PARTY_LEVEL_50": "Level 50"
+    "BATTLE_PARTY_LEVEL_20": "레벨 20",
+    "BATTLE_PARTY_LEVEL_25": "레벨 25",
+    "BATTLE_PARTY_LEVEL_30": "레벨 30",
+    "BATTLE_PARTY_LEVEL_35": "레벨 35",
+    "BATTLE_PARTY_LEVEL_40": "레벨 40",
+    "BATTLE_PARTY_LEVEL_45": "레벨 45",
+    "BATTLE_PARTY_LEVEL_50": "레벨 50"
   },
   "updateSetting": {
-    "success": "User settings updated correctly",
+    "success": "사용자 설정을 업데이트했습니다",
     "errors": {
-      "updateSettingGeneral": "There was an error updating your settings",
-      "friendCodeLength": "Friend code must be exactly 12 numbers long",
-      "themeSaveFailed": "Failed to save theme preference"
+      "updateSettingGeneral": "설정을 업데이트하는 중 오류가 발생했습니다",
+      "friendCodeLength": "친구 코드는 정확히 숫자 12자리여야 합니다",
+      "themeSaveFailed": "테마 설정을 저장하지 못했습니다"
     },
-    "autoBattleParty": "Switching counters to your Pokebox"
+    "autoBattleParty": "카운터를 Pokebox로 전환하는 중"
   },
   "notifications": {
     "groups": {
       "raidParty": {
-        "name": "Raid party",
-        "description": "Informs you of raids you are interested in"
+        "name": "레이드 파티",
+        "description": "관심 있는 레이드를 알려 드립니다"
       }
     },
     "channels": {
       "createParty": {
-        "name": "Create raid party",
-        "description": "Raid party creation by your friends."
+        "name": "레이드 파티 생성",
+        "description": "친구의 레이드 파티 생성."
       },
       "updateParty": {
-        "name": "Update raid party",
-        "description": "Setting changes for your Raid Parties."
+        "name": "레이드 파티 업데이트",
+        "description": "내 레이드 파티의 설정 변경."
       },
       "deleteParty": {
-        "name": "Cancel raid party",
-        "description": "Raid party cancelled."
+        "name": "레이드 파티 취소",
+        "description": "레이드 파티가 취소됨."
       },
       "addUser": {
-        "name": "User joined party",
-        "description": "User joined  your raid party."
+        "name": "파티 참가",
+        "description": "사용자가 내 레이드 파티에 참가했습니다."
       },
       "removeUser": {
-        "name": "User left party",
-        "description": "User left your raid party."
+        "name": "파티 나가기",
+        "description": "사용자가 내 레이드 파티에서 나갔습니다."
       },
       "updateUser": {
-        "name": "User updated party",
-        "description": "User in your party updated their settings."
+        "name": "파티원 업데이트",
+        "description": "내 파티의 사용자가 설정을 변경했습니다."
       },
       "kickedUser": {
-        "name": "Kicked User",
-        "description": "User was kicked from party."
+        "name": "추방된 사용자",
+        "description": "사용자가 파티에서 추방되었습니다."
       },
       "raidInvitingNow": {
-        "name": "Raid Inviting",
-        "description": "Raid invites going out now"
+        "name": "레이드 초대",
+        "description": "지금 레이드 초대를 보냅니다"
       },
       "raidStartingNow": {
-        "name": "Raid Starting",
-        "description": "Raid starting now"
+        "name": "레이드 시작",
+        "description": "지금 레이드가 시작됩니다"
+      },
+      "raidMarket": {
+        "name": "레이드 수요와 공급",
+        "description": "호스트가 필요한 보스, 알림을 요청한 레이드 및 기타 레이드 현황 소식."
       }
     },
     "liveStatus": {
       "name": "실시간 레이드 상태",
       "description": "잠금 화면과 Dynamic Island에 레이드 파티의 진행 상황을 표시합니다."
-    }
+    },
+    "pausedOffline": "레이드 페이지에서 오프라인인 동안 일시 중지됩니다 — 그곳의 토글을 켜면 레이드 알림이 다시 옵니다."
   },
   "simulationSettings": {
     "title": "시뮬레이션 설정",
@@ -218,5 +235,45 @@
       "partySize": "{{count}}인 파티",
       "soloTechniques": "솔로 테크닉 {{count}}개"
     }
+  },
+  "megaLevelOptions": {
+    "1": "레벨 1",
+    "2": "레벨 2",
+    "3": "레벨 3",
+    "4": "레벨 4"
+  },
+  "maxBattleRoleOptions": {
+    "ANY": "아무거나",
+    "DPS": "공격수(DPS)",
+    "TANK": "실더",
+    "HEALER": "힐러"
+  },
+  "adventureEffects": {
+    "title": "어드벤처 효과",
+    "BEHEMOTH_BLADE": {
+      "label": "거수참(검왕 자시안)",
+      "description": "레이드에서 주는 데미지 +10%, 맥스배틀에서 +5%"
+    },
+    "BEHEMOTH_BASH": {
+      "label": "거수탄(방패왕 자마젠타)",
+      "description": "레이드에서 방어 +10%, 맥스배틀에서 +5%"
+    }
+  },
+  "betaProgram": {
+    "title": "베타 프로그램",
+    "useBetaServers": "베타 서버 사용",
+    "hosts": "현재 {{api}} 및 {{auth}} 사용 중",
+    "warning": "베타 서버는 새 기능을 먼저 받지만 느리거나 부정확하거나 접속되지 않을 수 있습니다. 문제가 있어 보이면 정식 서버로 돌아가세요.",
+    "restartRequired": "변경 사항을 적용하려면 앱을 다시 시작하세요.",
+    "join": {
+      "title": "앱 베타 참여",
+      "description": "베타 앱 빌드는 스토어 출시보다 며칠 또는 몇 주 먼저 제공됩니다. 위의 서버 전환과는 별개입니다.",
+      "ios": "iPhone / iPad — TestFlight",
+      "iosInstructions": "App Store에서 Apple의 무료 TestFlight 앱을 설치한 다음, 아래 초대를 열어 '수락'을 누르고 '설치'를 누르세요. 새 베타 빌드가 준비되면 TestFlight가 알려 줍니다.",
+      "android": "Android — Google Play",
+      "androidInstructions": "Pokebattler에 사용하는 계정으로 Google Play에 로그인한 상태에서 아래 초대를 열고 '테스터 되기'를 누른 뒤, Play 스토어에서 Pokebattler를 업데이트하세요. 그 후에는 Play가 자동으로 베타 빌드를 유지합니다.",
+      "link": "초대 열기"
+    },
+    "unreachable": "베타 서버에 연결할 수 없어 이번 세션은 정식 서버를 사용합니다. 정식 서버를 계속 사용하려면 스위치를 끄세요."
   }
 }

@@ -1,302 +1,307 @@
 {
   "news": {
-    "title": "Pokemon GO Battle League PvP News",
-    "description": "What's happening in Pokemon Go PvP right now. GO Battle League and Silph Cups are the most popular way to pvp. Pokebattler has analysis from top Pokemon Go PvP Trainers for competitive PvP. Learn from the best on how to beat your friends in head to head combat!",
+    "title": "포켓몬 GO 배틀리그 PvP 소식",
+    "description": "지금 포켓몬 고 PvP에서 벌어지는 일들. GO배틀리그와 실프 컵은 가장 인기 있는 PvP 방식입니다. 포케배틀러는 최고의 포켓몬 고 PvP 트레이너들의 경쟁 PvP 분석을 제공합니다. 최고에게 배워 1:1 대결에서 친구들을 이겨 보세요!",
     "meta": {
       "description": "$t(pvp:news.description)",
       "image": "https://static.pokebattler.com/images/og_news_rankings.PNG"
     },
-    "join": "Calling all Pokemon GO Battle League PvP influencers and aspiring influencers: Get your voice heard by featuring your videos, articles, and infographics on Pokebattler.com.",
-    "joinCTA": "Contact us for details"
+    "join": "포켓몬 GO 배틀리그 PvP 인플루언서와 지망생 여러분을 모십니다. Pokebattler.com에 영상, 글, 인포그래픽을 소개해 여러분의 목소리를 알리세요.",
+    "joinCTA": "자세한 내용은 문의하세요"
   },
   "matrix": {
-    "title": "PvP Matrix Simulator",
-    "description": "See the results of your team of Pokemon battling an opposing team of Pokemon",
-    "loggedOut": "This feature is for logged in users only for performance reasons. It allows you to investigate every possible combination of results of two sets of pokemon. Create a free account in seconds to try this exciting new feature!",
-    "benefits": "Subscribers are able to run matrix simulations on a larger number of Pokemon and combinations of moves among other benefits.",
-    "zeroTypes": "Your subscription level does not allow for Matrix simulations by type. Upgrade today!",
+    "title": "PvP 매트릭스 시뮬레이터",
+    "description": "내 포켓몬 팀이 상대 포켓몬 팀과 배틀한 결과를 확인하세요",
+    "loggedOut": "이 기능은 성능상의 이유로 로그인한 사용자만 사용할 수 있습니다. 두 포켓몬 그룹의 가능한 모든 조합 결과를 살펴볼 수 있습니다. 몇 초 만에 무료 계정을 만들고 이 새로운 기능을 사용해 보세요!",
+    "benefits": "구독자는 더 많은 포켓몬과 기술 조합으로 매트릭스 시뮬레이션을 실행할 수 있는 것 등의 혜택이 있습니다.",
+    "zeroTypes": "현재 구독 등급에서는 타입별 매트릭스 시뮬레이션을 사용할 수 없습니다. 지금 업그레이드하세요!",
     "meta": {
       "description": "$t(pvp:matrix.description)",
       "image": "https://static.pokebattler.com/images/og_pvp_matrix.PNG"
     },
-    "submit": "Calculate",
-    "swap": "Swap",
-    "copy": "Copy",
+    "submit": "계산",
+    "swap": "교체",
+    "copy": "복사",
     "results": {
-      "description": "The attackers that were chosen are shown on the left in order of {{sort}}. The matchups for each of the attackers then follow, with the best matchups first and the worst matchups last.  The numbers in the ovals are the {{sort}} for the matchup, with blue being favorable, red being unfavorable and white being an even matchup",
+      "description": "선택한 공격자는 {{sort}} 순으로 왼쪽에 표시됩니다. 이어서 각 공격자의 매치업이 가장 좋은 것부터 가장 나쁜 것 순으로 나옵니다.  타원 안의 숫자는 해당 매치업의 {{sort}}이며, 파란색은 유리, 빨간색은 불리, 흰색은 대등한 매치업입니다",
       "error": {
-        "title": "No Results Returned",
-        "description": "No pokemon matched your result. Only relavant Pokemon are covered by this tool. You likely need to change your League type or pick Pokemon closer to the maximum CP for this league."
+        "title": "결과 없음",
+        "description": "일치하는 포켓몬이 없습니다. 이 도구는 관련성 있는 포켓몬만 다룹니다. 리그 종류를 바꾸거나 이 리그의 최대 CP에 가까운 포켓몬을 선택해야 할 수 있습니다."
       },
       "shared": {
-        "title": "Custom Matrix Result",
-        "subtitle": "Created on {{date}}",
-        "description": "This result was created by user #{{userId}}. You can check out different matchups by running your own free matrix simulations!",
-        "params": "Below were the parameters used to create this result. You can create your own result by logging in and running a matrix simulation"
+        "title": "맞춤 매트릭스 결과",
+        "subtitle": "{{date}}에 생성",
+        "description": "이 결과는 사용자 #{{userId}}이(가) 만들었습니다. 직접 무료 매트릭스 시뮬레이션을 실행해 다른 매치업도 확인해 보세요!",
+        "params": "이 결과를 만드는 데 사용한 설정은 아래와 같습니다. 로그인 후 매트릭스 시뮬레이션을 실행하면 나만의 결과를 만들 수 있습니다"
       },
       "share": {
-        "title": "Your Custom Matrix Result",
-        "subtitle": "Created on {{date}}",
-        "description": "This result was created by you. You can share this result with your friends who don't have Pokebattler accounts!",
-        "params": "Modify your simulation settings below to see other matchups"
+        "title": "내 맞춤 매트릭스 결과",
+        "subtitle": "{{date}}에 생성",
+        "description": "이 결과는 회원님이 만들었습니다. 포케배틀러 계정이 없는 친구에게도 공유할 수 있습니다!",
+        "params": "아래 시뮬레이션 설정을 바꿔 다른 매치업을 확인하세요"
       }
     },
     "params": {
-      "addPokemon": "Add Pokemon",
-      "showMoveTypes": "Show Move Types",
-      "showPokemonTypes": "Show Pokemon Types",
-      "chooseParty": "Choose Battle Party",
+      "addPokemon": "포켓몬 추가",
+      "showMoveTypes": "기술 타입 표시",
+      "showPokemonTypes": "포켓몬 타입 표시",
+      "chooseParty": "배틀 파티 선택",
       "requiresSubscription": {
-        "title": "Maximum Matrix Size Reached",
-        "description": "Support Pokebattler for higher limits"
+        "title": "매트릭스 최대 크기에 도달",
+        "description": "한도를 늘리려면 포케배틀러를 후원하세요"
       },
       "attackerLeague": {
-        "title": "Choose Attackers",
-        "subtitle": "Matrix limits are based on your subscription",
+        "title": "공격자 선택",
+        "subtitle": "매트릭스 한도는 구독에 따라 다릅니다",
         "pokemonCategory": {
-          "title": "Choose Your Pokemon",
-          "subtitle": "{{numPokemon}}/{{maxPokemon}} Pokemon",
-          "description": "Touch a Pokemon to customize the moves or stats."
+          "title": "포켓몬 선택",
+          "subtitle": "포켓몬 {{numPokemon}}/{{maxPokemon}}",
+          "description": "포켓몬을 터치해 기술이나 능력치를 설정하세요."
         },
         "pokemonType": {
-          "title": "Choose Your Types",
-          "subtitle": "{{numTypes}}/{{maxTypes}} Types",
-          "description": "Add all Pokemon of these types to your attackers."
+          "title": "타입 선택",
+          "subtitle": "타입 {{numTypes}}/{{maxTypes}}",
+          "description": "선택한 타입의 모든 포켓몬을 공격자에 추가합니다."
         }
       },
       "defenderLeague": {
-        "title": "Choose Defenders",
-        "subtitle": "Upgrade for larger matrix sims",
+        "title": "방어자 선택",
+        "subtitle": "업그레이드하면 더 큰 매트릭스 시뮬레이션 가능",
         "pokemonCategory": {
-          "title": "Choose Their Pokemon",
-          "subtitle": "{{numPokemon}}/{{maxPokemon}} Pokemon",
-          "description": "Touch a Pokemon to customize the moves or stats."
+          "title": "상대 포켓몬 선택",
+          "subtitle": "포켓몬 {{numPokemon}}/{{maxPokemon}}",
+          "description": "포켓몬을 터치해 기술이나 능력치를 설정하세요."
         },
         "pokemonType": {
-          "title": "Choose Their Types",
-          "subtitle": "{{numTypes}}/{{maxTypes}} Types",
-          "description": "Add all Pokemon of these types to your defenders."
+          "title": "상대 타입 선택",
+          "subtitle": "타입 {{numTypes}}/{{maxTypes}}",
+          "description": "선택한 타입의 모든 포켓몬을 방어자에 추가합니다."
         }
       }
     }
   },
   "rankings": {
-    "title": "PvP Rankings",
-    "description": "Pokemon GO Battle League PvP Rankings of which Pokemon are the strongest.",
+    "title": "PvP 랭킹",
+    "description": "어떤 포켓몬이 가장 강한지 보여 주는 포켓몬 GO 배틀리그 PvP 랭킹.",
     "meta": {
-      "description": "Pokebattler's Pokemon GO Battle League PvP rankings finds the best PvP Pokemon in Pvp! Find out who is strongest in Great League, Master League, Ultra League and all the Silph Cups!",
+      "description": "포케배틀러의 포켓몬 GO 배틀리그 PvP 랭킹은 PvP 최고의 포켓몬을 찾아 줍니다! 슈퍼리그, 마스터리그, 하이퍼리그와 모든 실프 컵에서 누가 가장 강한지 알아보세요!",
       "image": "https://static.pokebattler.com/images/og_pvp_rankings.PNG"
     },
     "welcome": {
-      "title": "Pokemon GO Battle League PvP is upon us!",
-      "paragraph1": "Pokebattler supports both GO Battle League and Silph Arena Cups. Our Random Shield settings are a great way to quickly analyze which Pokemon have the advantage over others. But dive in to see all the different shield scenarios. ",
-      "paragraph2": "The Top 30 rankings give you an idea of what wins against the general field. The Counters rankings lets you know which Pokemon beat the Top 30 mons.  Finally, current meta and predicted meta matrix links allow you to see how the top 24 most popular Pokemon fair against a short list of meta Pokemon.  Pokemon GO Battle League PVP is very complex but these rankings should get you started!",
-      "closing": "We hope you are as excited as we are about what PvP brings to Pokemon Go. We hope these lists help guide you to building a strong team. Pokebattler will continue working on providing more refined lists and additional PvP features as time goes on.",
-      "link": "Older Silph Cup Rankings"
+      "title": "포켓몬 GO 배틀리그 PvP가 시작됩니다!",
+      "paragraph1": "포케배틀러는 GO배틀리그와 실프 아레나 컵을 모두 지원합니다. 랜덤 실드 설정은 어떤 포켓몬이 유리한지 빠르게 분석하기에 좋습니다. 더 깊이 들어가 다양한 실드 상황도 확인해 보세요. ",
+      "paragraph2": "상위 30 랭킹은 전체 상대에게 잘 이기는 포켓몬을 알려 줍니다. 카운터 랭킹은 상위 30 포켓몬을 이기는 포켓몬을 알려 줍니다.  마지막으로 현재 메타와 예측 메타 매트릭스 링크에서는 가장 인기 있는 24마리가 주요 메타 포켓몬을 상대로 어떤 성적을 내는지 볼 수 있습니다.  포켓몬 GO 배틀리그 PvP는 매우 복잡하지만 이 랭킹이 좋은 출발점이 될 것입니다!",
+      "closing": "PvP가 포켓몬 고에 가져올 것들에 대해 여러분도 저희만큼 설레길 바랍니다. 이 목록이 강한 팀을 만드는 데 도움이 되길 바랍니다. 포케배틀러는 앞으로도 더 정교한 목록과 PvP 기능을 계속 추가하겠습니다.",
+      "link": "지난 실프 컵 랭킹"
     },
     "old": {
-      "title": "Old Silph Cups!",
-      "paragraph1": "Silph Leagues are in person Pokemon Go PvP tournaments with rules that rotate each season. They have different rules each month and the Pokemon that are the best changes quite a bit month to month!",
-      "paragraph2": "Below are the older Silph Leagues that Pokebattler still supports",
-      "closing": "Silph Leagues are a lot of fun! Hope these old Silph Cup rankings help you see what types of Pokemon can be the best given different rules",
-      "link": "Current Pokemon GO Pvp Rankings"
+      "title": "지난 실프 컵!",
+      "paragraph1": "실프 리그는 시즌마다 규칙이 바뀌는 오프라인 포켓몬 고 PvP 토너먼트입니다. 매달 규칙이 다르고 강한 포켓몬도 달마다 크게 달라집니다!",
+      "paragraph2": "아래는 포케배틀러가 계속 지원하는 지난 실프 리그입니다",
+      "closing": "실프 리그는 정말 재미있습니다! 지난 실프 컵 랭킹이 규칙에 따라 어떤 타입의 포켓몬이 강한지 파악하는 데 도움이 되길 바랍니다",
+      "link": "현재 포켓몬 GO PvP 랭킹"
     },
     "buttons": {
-      "attacker": "Well Rounded",
-      "defender": "Counters",
-      "gotoRankings": "Go to Ranking",
+      "attacker": "올라운더",
+      "defender": "카운터",
+      "gotoRankings": "랭킹 보기",
       "predicted": {
-        "label": "Predicted Meta",
-        "description": "Matrix Analysis of the Top Tier Pokemon "
+        "label": "예측 메타",
+        "description": "최상위 포켓몬의 매트릭스 분석 "
       },
       "current": {
-        "label": "Current Meta",
-        "description": "Matrix Analysis of the Top Tier Pokemon "
+        "label": "현재 메타",
+        "description": "최상위 포켓몬의 매트릭스 분석 "
       },
       "defenders": {
-        "label": "Top 30",
-        "description": "Toughest Pokemon To Beat Overall"
+        "label": "상위 30",
+        "description": "전반적으로 가장 이기기 어려운 포켓몬"
       },
       "attackers": {
-        "label": "Counters",
-        "description": "Best Counters to the Top 30"
+        "label": "카운터",
+        "description": "상위 30의 최고 카운터"
       },
       "pokedex": {
-        "label": "Pokedex",
-        "description": "Matchups and Counters to every Pokemon"
+        "label": "도감",
+        "description": "모든 포켓몬의 매치업과 카운터"
       }
     },
     "featured": {
       "title": {
-        "attacker": "Avg Combat Stats Vs. Top 30 Well Rounded Pokemon",
-        "defender": "Avg Combat Stats Vs. All Possible Pokemon"
+        "attacker": "상위 30 올라운더 상대 평균 전투 성적",
+        "defender": "모든 가능한 포켓몬 상대 평균 전투 성적"
       },
-      "deepLink": "See more details for {{pokemon}}"
+      "deepLink": "{{pokemon}} 자세히 보기"
     },
     "list": {
-      "title": "PvP {{league}} Rankings - {{typeSelection}}",
-      "titleBar": "PvP {{league}} Rankings",
-      "subtitle": "Top 30 {{typeSelection}}",
+      "title": "PvP {{league}} 랭킹 - {{typeSelection}}",
+      "titleBar": "PvP {{league}} 랭킹",
+      "subtitle": "상위 30 {{typeSelection}}",
       "meta": {
-        "description": "See The Pokemon GO {{typeSelection}} For {{league}} PvP With Pokebattler's Custom Simulation Based PvP Rankings!",
+        "description": "포케배틀러의 시뮬레이션 기반 맞춤 PvP 랭킹으로 {{league}} PvP의 포켓몬 고 {{typeSelection}}을(를) 확인하세요!",
         "image": "https://static.pokebattler.com/images/og_pvp_rankings.png"
       },
       "descriptions": {
-        "title": "About these Rankings",
-        "text": "This PvP {{type}} ranking is based off simulating combat with {{league}} Pokemon. The ranking simulation was run with the {{strategies.attack}} attack strategy. $t(common:simulation, {'count': {{numSims}}}) performed with {{details}}.",
-        "help1": "You can click on any of the Pokemon below to see the results for different movesets or click the grouping icon second from the right in the top right to see them ungrouped. Sort order can be changed by clicking the top right sort icon and selecting the type of sort you prefer.",
-        "helpAlert": "Don't have all these moves? Change the Move Meta above to see non-dual and non-tm rankings!",
-        "attackers": "counters",
-        "defenders": "well rounded",
+        "title": "이 랭킹 정보",
+        "text": "이 PvP {{type}} 랭킹은 {{league}} 포켓몬의 전투를 시뮬레이션해 만들었습니다. 랭킹 시뮬레이션은 {{strategies.attack}} 공격 전략으로 행해졌습니다. {{details}} $t(common:simulation, {'count': {{numSims}}}) 행해졌습니다.",
+        "help1": "아래 포켓몬을 클릭하면 다른 기술조합의 결과를 볼 수 있고, 오른쪽 위의 오른쪽에서 두 번째 그룹 아이콘을 클릭하면 그룹 해제해서 볼 수 있습니다. 오른쪽 위의 정렬 아이콘을 클릭해 원하는 정렬 방식을 고르면 순서를 바꿀 수 있습니다.",
+        "helpAlert": "이 기술들이 없으신가요? 위의 기술 메타를 바꾸면 스페셜 어택 1개·기술머신 없는 랭킹을 볼 수 있습니다!",
+        "attackers": "카운터",
+        "defenders": "올라운더",
         "details": {
-          "attackers": "every currently available Pokemon with every possible moveset simulated against the top 30 well rounded Pokemon with every possible moveset. The best 30 counters with their best moveset based on {{sort}} with all Pokemon who each {{shieldStrategy}} were kept and are displayed here.",
-          "defenders": "each possible moveset simulated against Pokemon with every possible moveset. The results of all possible combats were averaged and the best 30 well rounded Pokemon with their best moveset based on {{sort}} with all Pokemon who each {{shieldStrategy}} were kept and are displayed here."
+          "attackers": "현재 사용 가능한 모든 포켓몬의 모든 기술조합을, 모든 기술조합을 가진 상위 30 올라운더를 상대로 시뮬레이션했습니다. {{shieldStrategy}} 조건에서 {{sort}} 기준 최고의 카운터 30마리와 최고 기술조합을 저장해 여기에 표시합니다.",
+          "defenders": "각 기술조합을 모든 기술조합의 포켓몬을 상대로 시뮬레이션했습니다. 가능한 모든 전투 결과를 평균 내어, {{shieldStrategy}} 조건에서 {{sort}} 기준 최고의 올라운더 30마리와 최고 기술조합을 저장해 여기에 표시합니다."
         }
       },
-      "loading": "Generating {{type}} ranking results. Many millions of simulations were required to perform this analysis but the results will be soon. Please do not reload your browser.",
+      "loading": "{{type}} 랭킹 결과를 생성하는 중입니다. 이 분석에는 수백만 번의 시뮬레이션이 필요했지만 곧 결과가 나옵니다. 브라우저를 새로고침하지 마세요.",
       "typeSelection": {
-        "label": "Ranking Type",
-        "attacker": "Counters",
-        "defender": "Well Rounded",
+        "label": "랭킹 종류",
+        "attacker": "카운터",
+        "defender": "올라운더",
         "attackers": "$t(pvp:rankings.list.typeSelection.attacker)",
         "defenders": "$t(pvp:rankings.list.typeSelection.defender)"
       },
       "settings": {
-        "level": "Pokemon Levels"
+        "level": "포켓몬 레벨"
       }
     }
   },
   "pokedex": {
-    "title": "{{league}} Pokedex",
+    "title": "{{league}} 도감",
     "meta": {
-      "description": "Pokemon GO Battle League {{league}} Pokedex is a customizable guide to what Pokemon counter {{defender}} and what Pokemon {{defender}} has the best attack matchups against in PVP.",
+      "description": "포켓몬 GO 배틀리그 {{league}} 도감은 PvP에서 어떤 포켓몬이 {{defender}}의 카운터인지, {{defender}}의 공격 매치업이 가장 좋은 상대가 누구인지 알려 주는 맞춤 가이드입니다.",
       "image": "https://static.pokebattler.com/images/og_pvp_pokedex.jpg"
     },
-    "intro": "Welcome to the Pokebattler Pokemon Go Battle League PvP Pokedex for {{defender}}. You can find {{defender}}'s best PvP movesets as well as their matchups against the most common defenders in {{league}}. You can also find the best counters to {{defender}} as well as the moves that help defend best against those counters. Feel free to change the options below to see the effect of different combat situations or to change the ordering to your liking. As always, the results on this page are generated by the Pokebattler Pokemon Go PvP Simulator. You can drill down to any individual simulation by simply clicking on the image of the pokemon opponent",
-    "loading": "Generating detailed PvP analysis for {{defender}}. More than a million simulations are required to generate this page. It won't take long though.",
-    "invalid": "{{defender}} is not considered part of {{league}} by Pokebattler. Either its CP is too low to be useful or it is not possible to obtain one that has a low enough CP to qualify or it is in the ban list. The results below are for entertainment value only.",
+    "intro": "{{defender}}의 포케배틀러 포켓몬 GO 배틀리그 PvP 도감에 오신 것을 환영합니다. {{defender}}의 최고 PvP 기술조합과 {{league}}에서 가장 흔한 방어자를 상대로 한 매치업을 확인할 수 있습니다. {{defender}}의 최고 카운터와 그 카운터를 가장 잘 막는 기술도 찾을 수 있습니다. 아래 옵션을 바꿔 다양한 전투 상황의 효과를 보거나 원하는 대로 정렬해 보세요. 항상 그렇듯 이 페이지의 결과는 포케배틀러 포켓몬 고 PvP 시뮬레이터가 생성합니다. 상대 포켓몬 이미지를 클릭하면 각 시뮬레이션을 자세히 볼 수 있습니다",
+    "loading": "{{defender}}의 상세 PvP 분석을 생성하는 중입니다. 이 페이지를 만들려면 백만 번 이상의 시뮬레이션이 필요하지만 오래 걸리지는 않습니다.",
+    "invalid": "포케배틀러는 {{defender}}을(를) {{league}}의 대상으로 보지 않습니다. CP가 너무 낮아 쓸모가 없거나, 참가 가능한 낮은 CP의 개체를 얻을 수 없거나, 금지 목록에 있습니다. 아래 결과는 재미로만 참고하세요.",
     "about": {
-      "title": "About this Pokemon GO Battle League PvP {{league}} Analysis",
-      "text1": "This analysis for {{pokemon}} is based off simulating {{league}} PvP combat. The ranking simulation was run using {{shieldStrategy}} based on the Monte Carlo simulation type. Every possible Pokemon with every possible moveset was considered to find the best counters to beat {{defender}}. Up to 10 simulations were performed against each of the best movesets for those counters/matchups for a total of {{simulationCount}} simulations. The best 30 counters as well as the results of the matchups against the {{league}} well rounded defenders is shown here based on {{sort}} are displayed here.",
-      "text2": "You can click on any of the attackers to see the results of additional movesets. Sort order can be changed by clicking the sort icon in the top right of each result and selecting the type of sort you prefer",
+      "title": "이 포켓몬 GO 배틀리그 PvP {{league}} 분석 정보",
+      "text1": "{{pokemon}}에 대한 이 분석은 {{league}} PvP 전투 시뮬레이션에 기초합니다. 랭킹 시뮬레이션은 몬테카를로 시뮬레이션 방식을 바탕으로 {{shieldStrategy}}(으)로 행해졌습니다. {{defender}}을(를) 이길 최고의 카운터를 찾기 위해 모든 기술조합을 가진 모든 포켓몬을 고려했습니다. 각 카운터/매치업의 최고 기술조합마다 최대 10번, 총 {{simulationCount}}번의 시뮬레이션을 행했습니다. {{sort}} 기준의 최고 카운터 30마리와 {{league}} 올라운더 방어자 상대 매치업 결과를 여기에 표시합니다.",
+      "text2": "공격자를 클릭하면 다른 기술조합의 결과를 볼 수 있습니다. 각 결과 오른쪽 위의 정렬 아이콘을 클릭해 원하는 정렬 방식을 고르면 순서를 바꿀 수 있습니다",
       "text3": {
-        "text": "TBD Additional information can be found in the {{link}}",
-        "link": "help section"
+        "text": "추후 작성 예정. 추가 정보는 {{link}}에서 확인할 수 있습니다",
+        "link": "도움말"
       }
     },
     "bestAttack": {
-      "title": "Best General Movesets",
+      "title": "최고 범용 기술조합",
       "subtitle": "By {{sort}}",
-      "rankingTitle": "Avg Combat Stats Vs. Well Rounded Defenders"
+      "rankingTitle": "올라운더 방어자 상대 평균 전투 성적"
     },
     "bestDefense": {
-      "title": "Best Defensive Movesets",
+      "title": "최고 방어 기술조합",
       "subtitle": "By {{sort}}",
-      "rankingTitle": "Avg Combat Stats of Top 6 Counters Vs {{defender}} "
+      "rankingTitle": "{{defender}} 상대 상위 6 카운터의 평균 전투 성적 "
     },
     "attackMatchups": {
-      "title": "General Matchups",
+      "title": "일반 매치업",
       "subtitle": "By {{sort}}",
-      "text": "Below you can find the matchups for {{defender}} versus the most well rounded {{league}} opponents. This ranking show the best matchups in terms of {{sort}} first."
+      "text": "아래에서 가장 뛰어난 {{league}} 올라운더 상대들에 대한 {{defender}}의 매치업을 확인할 수 있습니다. 이 랭킹은 {{sort}} 기준으로 가장 좋은 매치업부터 보여 줍니다."
     },
     "bestCounters": {
-      "title": "{{defender}} Counters",
+      "title": "{{defender}} 카운터",
       "subtitle": "By {{sort}}",
-      "text": "The best counters for {{defender}} in {{league}} are below. You will find the best counters in terms of {{sort}} at the top of this list. These Pokemon might not be great in general but they are the best for defeating {{defender}} "
+      "text": "아래는 {{league}}에서 {{defender}}의 최고 카운터입니다. 목록 상단에 {{sort}} 기준 최고의 카운터가 있습니다. 이 포켓몬들은 일반적으로는 강하지 않을 수 있지만 {{defender}}을(를) 이기는 데는 최고입니다 "
     }
   },
   "rankingTypes": {
-    "label": "Ranking Type",
+    "label": "랭킹 종류",
     "attackers": {
-      "label": "Counters",
-      "description": "The best counters against the top 30 well rounded Pokemon"
+      "label": "카운터",
+      "description": "상위 30 올라운더를 상대하는 최고 카운터"
     },
     "defenders": {
-      "label": "Well Rounded",
-      "description": "The top 30 well rounded Pokemon against every possible opponent and moveset"
+      "label": "올라운더",
+      "description": "가능한 모든 상대와 기술조합을 상대로 한 상위 30 올라운더"
     }
   },
   "articles": {
-    "title": "Latest PvP News!",
-    "subtitle": "Articles and Videos From Top PvP Players"
+    "title": "최신 PvP 소식!",
+    "subtitle": "상위 PvP 플레이어의 글과 영상"
   },
   "navigation": {
     "leagues": {
       "COMBAT_LEAGUE_DEFAULT_GREAT": {
-        "title": "Great League",
-        "intro": "Pokemon GO Battle League begins each season with Great League. It is mostly free of legendaries and has a wide array of possible Pokemon. It is dominated by low attack defensive Pokemon like Galarian Stunfisk and Azumarill."
+        "title": "슈퍼리그",
+        "intro": "포켓몬 GO 배틀리그는 매 시즌 슈퍼리그로 시작합니다. 전설의 포켓몬이 거의 없고 선택할 수 있는 포켓몬이 다양합니다. 가라르 메더나 마릴리처럼 공격은 낮고 방어가 높은 포켓몬이 강세입니다."
       },
       "COMBAT_LEAGUE_DEFAULT_ULTRA": {
-        "title": "Ultra League",
-        "intro": "Pokemon GO Battle League continues with Ultra League second in each season. Ultra league is a Pokemon Go PvP format that favors defensive heavy hitters such as Giratina and Cresselia. Most competitive Pokemon are expensive to power up but there are some lower stardust options."
+        "title": "하이퍼리그",
+        "intro": "포켓몬 GO 배틀리그는 매 시즌 두 번째로 하이퍼리그가 이어집니다. 하이퍼리그는 기라티나와 크레세리아처럼 방어가 높고 강력한 포켓몬에게 유리한 포켓몬 고 PvP 형식입니다. 경쟁력 있는 포켓몬은 대부분 강화 비용이 많이 들지만 별의모래가 덜 드는 선택지도 있습니다."
       },
       "COMBAT_LEAGUE_DEFAULT_MASTER": {
-        "title": "Master League",
-        "intro": "Pokemon GO Battle League will then have Master League third in each season. Master League is a Pokemon Go PvP format without any limits and is dominated by level 40 defensive Legendaries and dragon types with dual charge moves. This is a very expensive league to be competitive in and is not recommended for beginners."
+        "title": "마스터리그",
+        "intro": "포켓몬 GO 배틀리그는 매 시즌 세 번째로 마스터리그가 열립니다. 마스터리그는 제한이 없는 포켓몬 고 PvP 형식으로, 레벨 40의 방어형 전설의 포켓몬과 스페셜 어택 2개를 가진 드래곤 타입이 강세입니다. 경쟁력을 갖추는 데 비용이 매우 많이 드는 리그여서 초보자에게는 추천하지 않습니다."
       },
       "COMBAT_LEAGUE_PREMIER_CUP": {
-        "title": "Premier Cup",
-        "intro": "Pokemon GO Battle League has added Premier Cup to run at the same time as Master League. Premier Cup is like Master League but does not allow Mythical or Legendary Pokemon. It  is dominated by level 40 pseudo-legendaries with dual charge moves. This is a slightly more affordable league than Master league but is also not recommended for beginners."
+        "title": "프리미어컵",
+        "intro": "포켓몬 GO 배틀리그에 마스터리그와 동시에 열리는 프리미어컵이 추가되었습니다. 프리미어컵은 마스터리그와 비슷하지만 환상이나 전설의 포켓몬을 사용할 수 없습니다. 스페셜 어택 2개를 가진 레벨 40의 준전설 포켓몬이 강세입니다. 마스터리그보다는 비용이 조금 덜 들지만 역시 초보자에게는 추천하지 않습니다."
       },
       "COMBAT_LEAGUE_ULTRA_PREMIER_CUP": {
-        "title": "Ultra Premier Cup",
-        "intro": "Pokemon GO Battle League has added an Ultra League version of Premier Cup to run at the same time as Ultra League. Ultra Premier Cup is like Ultra League but does not allow Mythical or Legendary Pokemon.  It is dominated by community day Pokemon with powerful legacy moves that are not available without elite TMs."
+        "title": "하이퍼 프리미어컵",
+        "intro": "포켓몬 GO 배틀리그에 하이퍼리그와 동시에 열리는 프리미어컵의 하이퍼리그 버전이 추가되었습니다. 하이퍼 프리미어컵은 하이퍼리그와 비슷하지만 환상이나 전설의 포켓몬을 사용할 수 없습니다.  대단한기술머신 없이는 배울 수 없는 강력한 레거시 기술을 가진 커뮤니티 데이 포켓몬이 강세입니다."
       },
       "COMBAT_LEAGUE_VS_SEEKER_MASTER_PREMIER_CLASSIC": {
-        "title": "Premier Cup Classic",
-        "intro": "Pokemon GO Battle League has added Premier Cup to run at the same time as Master League. Premier Cup is like Master League but does not allow Mythical or Legendary Pokemon. It  is dominated by level 40 pseudo-legendaries with dual charge moves. This is a slightly more affordable league than Master league but is also not recommended for beginners."
+        "title": "프리미어컵 클래식",
+        "intro": "포켓몬 GO 배틀리그에 마스터리그와 동시에 열리는 프리미어컵이 추가되었습니다. 프리미어컵은 마스터리그와 비슷하지만 환상이나 전설의 포켓몬을 사용할 수 없습니다. 스페셜 어택 2개를 가진 레벨 40의 준전설 포켓몬이 강세입니다. 마스터리그보다는 비용이 조금 덜 들지만 역시 초보자에게는 추천하지 않습니다."
       },
       "COMBAT_LEAGUE_VS_SEEKER_ULTRA_PREMIER_CLASSIC": {
-        "title": "Ultra Premier Cup Classic",
-        "intro": "Pokemon GO Battle League has added an Ultra League version of Premier Cup to run at the same time as Ultra League. Ultra Premier Cup is like Ultra League but does not allow Mythical or Legendary Pokemon.  It is dominated by community day Pokemon with powerful legacy moves that are not available without elite TMs."
+        "title": "하이퍼 프리미어컵 클래식",
+        "intro": "포켓몬 GO 배틀리그에 하이퍼리그와 동시에 열리는 프리미어컵의 하이퍼리그 버전이 추가되었습니다. 하이퍼 프리미어컵은 하이퍼리그와 비슷하지만 환상이나 전설의 포켓몬을 사용할 수 없습니다.  대단한기술머신 없이는 배울 수 없는 강력한 레거시 기술을 가진 커뮤니티 데이 포켓몬이 강세입니다."
       },
       "COMBAT_LEAGUE_VS_SEEKER_GREAT_REMIX": {
-        "title": "Great League Remix",
-        "intro": "A special form of Great League with the 10 most popular Pokemon for Pokemon GO Battle League have been banned"
+        "title": "슈퍼리그 리믹스",
+        "intro": "포켓몬 GO 배틀리그에서 가장 인기 있는 포켓몬 10마리를 금지한 특별한 형식의 슈퍼리그"
       },
       "COMBAT_LEAGUE_VS_SEEKER_GREAT_ELEMENT": {
-        "title": "Great League Element",
-        "intro": "A restricted cup with a maximum cp of 500."
+        "title": "슈퍼리그 엘리먼트",
+        "intro": "최대 CP 500의 제한 컵."
       },
       "COMBAT_LEAGUE_VS_SEEKER_GREAT_BIDOOF": {
-        "title": "Great League Bidoof",
-        "intro": "Bidoof? Bidoof!"
+        "title": "슈퍼리그 비버니",
+        "intro": "비버니? 비버니!"
       },
       "COMBAT_LEAGUE_SILPH_SUNRISE_CUP": {
         "title": "{{title}}",
-        "intro": "The Silph Arena Season 3 cup for October featuring Pokemon that are Flying, Grass, Fire, Ground or Normal types that are not Rock types, or Megas. The Silph Arena is a monthly set of community tournaments that has different rules each month.  For more information, visit https://silph.gg/."
+        "intro": "10월의 실프 아레나 시즌 3 컵입니다. 비행, 풀, 불꽃, 땅, 노말 타입 포켓몬이 출전할 수 있으며, 바위 타입과 메가는 제외됩니다. 실프 아레나는 매달 규칙이 달라지는 월간 커뮤니티 토너먼트입니다.  자세한 내용은 다음 주소를 방문하세요: https://silph.gg/."
       },
       "COMBAT_LEAGUE_SILPH_MARSH_CUP": {
         "title": "{{title}}",
-        "intro": "The Silph Arena Season 3 cup for November featuring Pokemon that are Poison, Ghost, Bug, Grass or Water types except for Tropius, Abomasnow and Megas. The Silph Arena is a monthly set of community tournaments that has different rules each month.  For more information, visit https://silph.gg/."
+        "intro": "11월의 실프 아레나 시즌 3 컵입니다. 독, 고스트, 벌레, 풀, 물 타입 포켓몬이 출전할 수 있으며, 트로피우스, 눈설왕, 메가는 제외됩니다. 실프 아레나는 매달 규칙이 달라지는 월간 커뮤니티 토너먼트입니다.  자세한 내용은 다음 주소를 방문하세요: https://silph.gg/."
       },
       "COMBAT_LEAGUE_SILPH_LABYRINTH_CUP": {
         "title": "{{title}}",
-        "intro": "The Silph Arena Season 3 cup for February requiring all Pokemon be of different types, and banning the strongest Pokemon. The Silph Arena is a monthly set of community tournaments that has different rules each month.  For more information, visit https://silph.gg/."
+        "intro": "2월의 실프 아레나 시즌 3 컵입니다. 모든 포켓몬의 타입이 서로 달라야 하며 가장 강한 포켓몬은 금지됩니다. 실프 아레나는 매달 규칙이 달라지는 월간 커뮤니티 토너먼트입니다.  자세한 내용은 다음 주소를 방문하세요: https://silph.gg/."
       },
       "COMBAT_LEAGUE_VS_SEEKER_GREAT_HALLOWEEN": {
-        "title": "Halloween Cup",
-        "intro": "The Great League Halloween Cup is the first official typed cup from Niantic. Only Pokemon that are Poison, Bug, Ghost, Dark or Fairy type are allowed. It will be held from October 26th to November 3rd from 6pm til midnight."
+        "title": "할로윈컵",
+        "intro": "슈퍼리그 할로윈컵은 Niantic의 첫 번째 공식 타입 컵입니다. 독, 벌레, 고스트, 악, 페어리 타입 포켓몬만 참가할 수 있습니다. 10월 26일부터 11월 3일까지 오후 6시부터 자정까지 열립니다."
       },
       "COMBAT_LEAGUE_VS_SEEKER_GREAT_FLYING": {
-        "title": "Flying Cup",
-        "intro": "The Great League Flying Cup is the second official typed cup from Niantic. Only Pokemon that can fly are allowed It will be held on November 5th from 6pm til midnight."
+        "title": "플라잉컵",
+        "intro": "슈퍼리그 플라잉컵은 Niantic의 두 번째 공식 타입 컵입니다. 날 수 있는 포켓몬만 참가할 수 있습니다. 11월 5일 오후 6시부터 자정까지 열립니다."
       },
       "COMBAT_LEAGUE_VS_SEEKER_GREAT_KANTO": {
-        "title": "Kanto Cup",
-        "intro": "The Great League Kanto Cup is an official typed cup from Niantic from November 16 to November 23. Only Kanto region Pokemon with pokedex numbers between 1 and 151 are eligible."
+        "title": "관동컵",
+        "intro": "슈퍼리그 관동컵은 11월 16일부터 11월 23일까지 열리는 Niantic의 공식 타입 컵입니다. 도감 번호 1번부터 151번까지의 관동지방 포켓몬만 참가할 수 있습니다."
       },
       "COMBAT_LEAGUE_VS_SEEKER_GREAT_HOLIDAY": {
-        "title": "Holiday Cup",
-        "intro": "The Great League Holiday Cup is an official typed cup from Niantic from December 28 to January 4. Only Pokemon that are Normal, Grass, Electric, Ice, Flying, and Ghost types are eligible."
+        "title": "홀리데이컵",
+        "intro": "슈퍼리그 홀리데이컵은 12월 28일부터 1월 4일까지 열리는 Niantic의 공식 타입 컵입니다. 노말, 풀, 전기, 얼음, 비행, 고스트 타입 포켓몬만 참가할 수 있습니다."
       }
     },
     "pokemonCondition": {
-      "WITH_POKEMON_CP_LIMIT": "Max CP",
-      "WITH_POKEMON_TYPE": "Pokemon Types",
-      "WITH_POKEMON_CATEGORY": "Category",
-      "WITH_POKEDEX_GENERATION": "Generations",
-      "NONE": "No Limits"
+      "WITH_POKEMON_CP_LIMIT": "최대 CP",
+      "WITH_POKEMON_TYPE": "포켓몬 타입",
+      "WITH_POKEMON_CATEGORY": "분류",
+      "WITH_POKEDEX_GENERATION": "세대",
+      "NONE": "제한 없음"
     }
+  },
+  "maintenance": {
+    "title": "GoFest 동안 PvP 점검 중",
+    "body": "GoFest 동안 서버를 레이드에 집중하고 있어 PvP 랭킹과 배틀 시뮬레이터를 일시적으로 사용할 수 없습니다. 그동안 PvP 랭킹은 pvpoke.com을 추천합니다.",
+    "cta": "pvpoke.com으로 이동"
   }
 }

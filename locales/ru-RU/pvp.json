@@ -1,302 +1,307 @@
 {
   "news": {
-    "title": "Pokemon GO Battle League PvP News",
-    "description": "What's happening in Pokemon Go PvP right now. GO Battle League and Silph Cups are the most popular way to pvp. Pokebattler has analysis from top Pokemon Go PvP Trainers for competitive PvP. Learn from the best on how to beat your friends in head to head combat!",
+    "title": "Новости PvP Лиги боёв GO",
+    "description": "Что происходит в PvP Pokemon Go прямо сейчас. Лига боёв GO и кубки Silph — самые популярные виды PvP. На Pokebattler есть разборы от лучших PvP-тренеров Pokemon Go для соревновательной игры. Учитесь у лучших, как побеждать друзей в боях один на один!",
     "meta": {
       "description": "$t(pvp:news.description)",
       "image": "https://static.pokebattler.com/images/og_news_rankings.PNG"
     },
-    "join": "Calling all Pokemon GO Battle League PvP influencers and aspiring influencers: Get your voice heard by featuring your videos, articles, and infographics on Pokebattler.com.",
-    "joinCTA": "Contact us for details"
+    "join": "Обращаемся ко всем инфлюенсерам Лиги боёв GO и тем, кто хочет ими стать: заявите о себе, опубликовав свои видео, статьи и инфографику на Pokebattler.com.",
+    "joinCTA": "Напишите нам, чтобы узнать подробности"
   },
   "matrix": {
-    "title": "PvP Matrix Simulator",
-    "description": "See the results of your team of Pokemon battling an opposing team of Pokemon",
-    "loggedOut": "This feature is for logged in users only for performance reasons. It allows you to investigate every possible combination of results of two sets of pokemon. Create a free account in seconds to try this exciting new feature!",
-    "benefits": "Subscribers are able to run matrix simulations on a larger number of Pokemon and combinations of moves among other benefits.",
-    "zeroTypes": "Your subscription level does not allow for Matrix simulations by type. Upgrade today!",
+    "title": "Матричный симулятор PvP",
+    "description": "Посмотрите результаты боя вашей команды покемонов против команды соперника",
+    "loggedOut": "Из соображений производительности эта функция доступна только вошедшим пользователям. Она позволяет изучить результаты всех возможных сочетаний двух наборов покемонов. Создайте бесплатный аккаунт за несколько секунд и опробуйте эту новую функцию!",
+    "benefits": "Помимо прочих преимуществ, подписчики могут запускать матричные симуляции с большим числом покемонов и сочетаний атак.",
+    "zeroTypes": "Ваш уровень подписки не позволяет проводить матричные симуляции по типам. Улучшите подписку!",
     "meta": {
       "description": "$t(pvp:matrix.description)",
       "image": "https://static.pokebattler.com/images/og_pvp_matrix.PNG"
     },
-    "submit": "Calculate",
-    "swap": "Swap",
-    "copy": "Copy",
+    "submit": "Рассчитать",
+    "swap": "Поменять",
+    "copy": "Копировать",
     "results": {
-      "description": "The attackers that were chosen are shown on the left in order of {{sort}}. The matchups for each of the attackers then follow, with the best matchups first and the worst matchups last.  The numbers in the ovals are the {{sort}} for the matchup, with blue being favorable, red being unfavorable and white being an even matchup",
+      "description": "Выбранные атакующие показаны слева в порядке по критерию {{sort}}. Далее идут матчапы каждого атакующего: сначала лучшие, в конце худшие.  Числа в овалах — это значение {{sort}} для матчапа: синий — выгодный, красный — невыгодный, белый — равный",
       "error": {
-        "title": "No Results Returned",
-        "description": "No pokemon matched your result. Only relavant Pokemon are covered by this tool. You likely need to change your League type or pick Pokemon closer to the maximum CP for this league."
+        "title": "Нет результатов",
+        "description": "Ни один покемон не подходит под ваш запрос. Этот инструмент охватывает только актуальных покемонов. Вероятно, нужно сменить тип лиги или выбрать покемонов ближе к максимальному CP этой лиги."
       },
       "shared": {
-        "title": "Custom Matrix Result",
-        "subtitle": "Created on {{date}}",
-        "description": "This result was created by user #{{userId}}. You can check out different matchups by running your own free matrix simulations!",
-        "params": "Below were the parameters used to create this result. You can create your own result by logging in and running a matrix simulation"
+        "title": "Свой матричный результат",
+        "subtitle": "Создано {{date}}",
+        "description": "Этот результат создал пользователь №{{userId}}. Вы можете посмотреть другие матчапы, запустив собственные бесплатные матричные симуляции!",
+        "params": "Ниже указаны параметры, с которыми получен этот результат. Чтобы получить свой, войдите и запустите матричную симуляцию"
       },
       "share": {
-        "title": "Your Custom Matrix Result",
-        "subtitle": "Created on {{date}}",
-        "description": "This result was created by you. You can share this result with your friends who don't have Pokebattler accounts!",
-        "params": "Modify your simulation settings below to see other matchups"
+        "title": "Ваш матричный результат",
+        "subtitle": "Создано {{date}}",
+        "description": "Этот результат создали вы. Им можно поделиться с друзьями, у которых нет аккаунта Pokebattler!",
+        "params": "Измените настройки симуляции ниже, чтобы посмотреть другие матчапы"
       }
     },
     "params": {
-      "addPokemon": "Add Pokemon",
-      "showMoveTypes": "Show Move Types",
-      "showPokemonTypes": "Show Pokemon Types",
-      "chooseParty": "Choose Battle Party",
+      "addPokemon": "Добавить покемона",
+      "showMoveTypes": "Показывать типы атак",
+      "showPokemonTypes": "Показывать типы покемонов",
+      "chooseParty": "Выберите боевой отряд",
       "requiresSubscription": {
-        "title": "Maximum Matrix Size Reached",
-        "description": "Support Pokebattler for higher limits"
+        "title": "Достигнут максимальный размер матрицы",
+        "description": "Поддержите Pokebattler, чтобы увеличить лимиты"
       },
       "attackerLeague": {
-        "title": "Choose Attackers",
-        "subtitle": "Matrix limits are based on your subscription",
+        "title": "Выберите атакующих",
+        "subtitle": "Лимиты матрицы зависят от вашей подписки",
         "pokemonCategory": {
-          "title": "Choose Your Pokemon",
-          "subtitle": "{{numPokemon}}/{{maxPokemon}} Pokemon",
-          "description": "Touch a Pokemon to customize the moves or stats."
+          "title": "Выберите своих покемонов",
+          "subtitle": "Покемоны: {{numPokemon}}/{{maxPokemon}}",
+          "description": "Коснитесь покемона, чтобы изменить атаки или характеристики."
         },
         "pokemonType": {
-          "title": "Choose Your Types",
-          "subtitle": "{{numTypes}}/{{maxTypes}} Types",
-          "description": "Add all Pokemon of these types to your attackers."
+          "title": "Выберите свои типы",
+          "subtitle": "Типы: {{numTypes}}/{{maxTypes}}",
+          "description": "Добавьте всех покемонов этих типов в атакующие."
         }
       },
       "defenderLeague": {
-        "title": "Choose Defenders",
-        "subtitle": "Upgrade for larger matrix sims",
+        "title": "Выберите защитников",
+        "subtitle": "Улучшите подписку для больших матриц",
         "pokemonCategory": {
-          "title": "Choose Their Pokemon",
-          "subtitle": "{{numPokemon}}/{{maxPokemon}} Pokemon",
-          "description": "Touch a Pokemon to customize the moves or stats."
+          "title": "Выберите покемонов соперника",
+          "subtitle": "Покемоны: {{numPokemon}}/{{maxPokemon}}",
+          "description": "Коснитесь покемона, чтобы изменить атаки или характеристики."
         },
         "pokemonType": {
-          "title": "Choose Their Types",
-          "subtitle": "{{numTypes}}/{{maxTypes}} Types",
-          "description": "Add all Pokemon of these types to your defenders."
+          "title": "Выберите типы соперника",
+          "subtitle": "Типы: {{numTypes}}/{{maxTypes}}",
+          "description": "Добавьте всех покемонов этих типов в защитники."
         }
       }
     }
   },
   "rankings": {
-    "title": "PvP Rankings",
-    "description": "Pokemon GO Battle League PvP Rankings of which Pokemon are the strongest.",
+    "title": "Рейтинги PvP",
+    "description": "Рейтинги PvP Лиги боёв GO: какие покемоны самые сильные.",
     "meta": {
-      "description": "Pokebattler's Pokemon GO Battle League PvP rankings finds the best PvP Pokemon in Pvp! Find out who is strongest in Great League, Master League, Ultra League and all the Silph Cups!",
+      "description": "Рейтинги PvP Лиги боёв GO от Pokebattler находят лучших покемонов для PvP! Узнайте, кто сильнее всех в Суперлиге, Мастерлиге, Гиперлиге и всех кубках Silph!",
       "image": "https://static.pokebattler.com/images/og_pvp_rankings.PNG"
     },
     "welcome": {
-      "title": "Pokemon GO Battle League PvP is upon us!",
-      "paragraph1": "Pokebattler supports both GO Battle League and Silph Arena Cups. Our Random Shield settings are a great way to quickly analyze which Pokemon have the advantage over others. But dive in to see all the different shield scenarios. ",
-      "paragraph2": "The Top 30 rankings give you an idea of what wins against the general field. The Counters rankings lets you know which Pokemon beat the Top 30 mons.  Finally, current meta and predicted meta matrix links allow you to see how the top 24 most popular Pokemon fair against a short list of meta Pokemon.  Pokemon GO Battle League PVP is very complex but these rankings should get you started!",
-      "closing": "We hope you are as excited as we are about what PvP brings to Pokemon Go. We hope these lists help guide you to building a strong team. Pokebattler will continue working on providing more refined lists and additional PvP features as time goes on.",
-      "link": "Older Silph Cup Rankings"
+      "title": "PvP Лиги боёв GO уже здесь!",
+      "paragraph1": "Pokebattler поддерживает и Лигу боёв GO, и кубки Silph Arena. Настройка случайных щитов — отличный способ быстро понять, у каких покемонов преимущество. Но загляните глубже и посмотрите все сценарии со щитами. ",
+      "paragraph2": "Рейтинг «Топ-30» даёт представление о том, кто побеждает в общем поле. Рейтинг «Контр-атакующие» показывает, какие покемоны бьют топ-30.  Наконец, ссылки на матрицы текущей и прогнозируемой меты позволяют увидеть, как 24 самых популярных покемона справляются с коротким списком мета-покемонов.  PvP в Лиге боёв GO очень сложен, но эти рейтинги помогут вам начать!",
+      "closing": "Надеемся, вы так же, как и мы, рады тому, что PvP приносит в Pokemon Go. Надеемся, эти списки помогут вам собрать сильную команду. Со временем Pokebattler продолжит уточнять списки и добавлять новые PvP-функции.",
+      "link": "Старые рейтинги кубков Silph"
     },
     "old": {
-      "title": "Old Silph Cups!",
-      "paragraph1": "Silph Leagues are in person Pokemon Go PvP tournaments with rules that rotate each season. They have different rules each month and the Pokemon that are the best changes quite a bit month to month!",
-      "paragraph2": "Below are the older Silph Leagues that Pokebattler still supports",
-      "closing": "Silph Leagues are a lot of fun! Hope these old Silph Cup rankings help you see what types of Pokemon can be the best given different rules",
-      "link": "Current Pokemon GO Pvp Rankings"
+      "title": "Старые кубки Silph!",
+      "paragraph1": "Лиги Silph — это очные PvP-турниры по Pokemon Go, правила которых меняются каждый сезон. Каждый месяц правила разные, и набор лучших покемонов заметно меняется от месяца к месяцу!",
+      "paragraph2": "Ниже — старые лиги Silph, которые Pokebattler всё ещё поддерживает",
+      "closing": "Лиги Silph — это очень весело! Надеемся, эти старые рейтинги кубков Silph помогут понять, какие покемоны могут быть лучшими при разных правилах",
+      "link": "Текущие PvP-рейтинги Pokemon GO"
     },
     "buttons": {
-      "attacker": "Well Rounded",
-      "defender": "Counters",
-      "gotoRankings": "Go to Ranking",
+      "attacker": "Универсалы",
+      "defender": "Контр-атакующие",
+      "gotoRankings": "К рейтингу",
       "predicted": {
-        "label": "Predicted Meta",
-        "description": "Matrix Analysis of the Top Tier Pokemon "
+        "label": "Прогноз меты",
+        "description": "Матричный анализ покемонов высшего уровня "
       },
       "current": {
-        "label": "Current Meta",
-        "description": "Matrix Analysis of the Top Tier Pokemon "
+        "label": "Текущая мета",
+        "description": "Матричный анализ покемонов высшего уровня "
       },
       "defenders": {
-        "label": "Top 30",
-        "description": "Toughest Pokemon To Beat Overall"
+        "label": "Топ-30",
+        "description": "Самые трудные для победы покемоны"
       },
       "attackers": {
-        "label": "Counters",
-        "description": "Best Counters to the Top 30"
+        "label": "Контр-атакующие",
+        "description": "Лучшие контр-атакующие против топ-30"
       },
       "pokedex": {
-        "label": "Pokedex",
-        "description": "Matchups and Counters to every Pokemon"
+        "label": "Покедекс",
+        "description": "Матчапы и контр-атакующие для каждого покемона"
       }
     },
     "featured": {
       "title": {
-        "attacker": "Avg Combat Stats Vs. Top 30 Well Rounded Pokemon",
-        "defender": "Avg Combat Stats Vs. All Possible Pokemon"
+        "attacker": "Средние боевые показатели против топ-30 универсальных покемонов",
+        "defender": "Средние боевые показатели против всех возможных покемонов"
       },
-      "deepLink": "See more details for {{pokemon}}"
+      "deepLink": "Подробнее о {{pokemon}}"
     },
     "list": {
-      "title": "PvP {{league}} Rankings - {{typeSelection}}",
-      "titleBar": "PvP {{league}} Rankings",
-      "subtitle": "Top 30 {{typeSelection}}",
+      "title": "Рейтинги PvP {{league}} - {{typeSelection}}",
+      "titleBar": "Рейтинги PvP {{league}}",
+      "subtitle": "Топ-30: {{typeSelection}}",
       "meta": {
-        "description": "See The Pokemon GO {{typeSelection}} For {{league}} PvP With Pokebattler's Custom Simulation Based PvP Rankings!",
+        "description": "Смотрите рейтинг «{{typeSelection}}» для PvP в {{league}} Pokemon GO — собственные PvP-рейтинги Pokebattler на основе симуляций!",
         "image": "https://static.pokebattler.com/images/og_pvp_rankings.png"
       },
       "descriptions": {
-        "title": "About these Rankings",
-        "text": "This PvP {{type}} ranking is based off simulating combat with {{league}} Pokemon. The ranking simulation was run with the {{strategies.attack}} attack strategy. $t(common:simulation, {'count': {{numSims}}}) performed with {{details}}.",
-        "help1": "You can click on any of the Pokemon below to see the results for different movesets or click the grouping icon second from the right in the top right to see them ungrouped. Sort order can be changed by clicking the top right sort icon and selecting the type of sort you prefer.",
-        "helpAlert": "Don't have all these moves? Change the Move Meta above to see non-dual and non-tm rankings!",
-        "attackers": "counters",
-        "defenders": "well rounded",
+        "title": "Об этих рейтингах",
+        "text": "Этот PvP-рейтинг «{{type}}» основан на симуляции боёв покемонов ({{league}}). Симуляция рейтинга проводилась со стратегией атаки {{strategies.attack}}. $t(common:simulation, {'count': {{numSims}}}) выполнено: {{details}}.",
+        "help1": "Нажмите на любого покемона ниже, чтобы увидеть результаты с разными наборами атак, или на значок группировки (второй справа в правом верхнем углу), чтобы показать их без группировки. Порядок сортировки меняется значком в правом верхнем углу — выберите нужный тип.",
+        "helpAlert": "Нет всех этих атак? Измените «Мету атак» выше, чтобы увидеть рейтинги без второй атаки и без TM!",
+        "attackers": "контр-атакующие",
+        "defenders": "универсалы",
         "details": {
-          "attackers": "every currently available Pokemon with every possible moveset simulated against the top 30 well rounded Pokemon with every possible moveset. The best 30 counters with their best moveset based on {{sort}} with all Pokemon who each {{shieldStrategy}} were kept and are displayed here.",
-          "defenders": "each possible moveset simulated against Pokemon with every possible moveset. The results of all possible combats were averaged and the best 30 well rounded Pokemon with their best moveset based on {{sort}} with all Pokemon who each {{shieldStrategy}} were kept and are displayed here."
+          "attackers": "каждый доступный сейчас покемон со всеми возможными наборами атак симулирован против топ-30 универсальных покемонов со всеми возможными наборами атак. Оставлены и показаны здесь 30 лучших контр-атакующих с их лучшим набором атак по критерию {{sort}}; все покемоны используют щиты по стратегии {{shieldStrategy}}.",
+          "defenders": "каждый возможный набор атак симулирован против покемонов со всеми возможными наборами атак. Результаты всех возможных боёв усреднены, оставлены и показаны здесь 30 лучших универсальных покемонов с их лучшим набором атак по критерию {{sort}}; все покемоны используют щиты по стратегии {{shieldStrategy}}."
         }
       },
-      "loading": "Generating {{type}} ranking results. Many millions of simulations were required to perform this analysis but the results will be soon. Please do not reload your browser.",
+      "loading": "Готовим результаты рейтинга «{{type}}». Для этого анализа нужны многие миллионы симуляций, но результаты скоро будут. Пожалуйста, не перезагружайте страницу.",
       "typeSelection": {
-        "label": "Ranking Type",
-        "attacker": "Counters",
-        "defender": "Well Rounded",
+        "label": "Тип рейтинга",
+        "attacker": "Контр-атакующие",
+        "defender": "Универсалы",
         "attackers": "$t(pvp:rankings.list.typeSelection.attacker)",
         "defenders": "$t(pvp:rankings.list.typeSelection.defender)"
       },
       "settings": {
-        "level": "Pokemon Levels"
+        "level": "Уровни покемонов"
       }
     }
   },
   "pokedex": {
-    "title": "{{league}} Pokedex",
+    "title": "Покедекс: {{league}}",
     "meta": {
-      "description": "Pokemon GO Battle League {{league}} Pokedex is a customizable guide to what Pokemon counter {{defender}} and what Pokemon {{defender}} has the best attack matchups against in PVP.",
+      "description": "Покедекс Лиги боёв GO ({{league}}) — настраиваемый гид о том, какие покемоны противостоят {{defender}} и против каких покемонов у {{defender}} лучшие матчапы в атаке в PvP.",
       "image": "https://static.pokebattler.com/images/og_pvp_pokedex.jpg"
     },
-    "intro": "Welcome to the Pokebattler Pokemon Go Battle League PvP Pokedex for {{defender}}. You can find {{defender}}'s best PvP movesets as well as their matchups against the most common defenders in {{league}}. You can also find the best counters to {{defender}} as well as the moves that help defend best against those counters. Feel free to change the options below to see the effect of different combat situations or to change the ordering to your liking. As always, the results on this page are generated by the Pokebattler Pokemon Go PvP Simulator. You can drill down to any individual simulation by simply clicking on the image of the pokemon opponent",
-    "loading": "Generating detailed PvP analysis for {{defender}}. More than a million simulations are required to generate this page. It won't take long though.",
-    "invalid": "{{defender}} is not considered part of {{league}} by Pokebattler. Either its CP is too low to be useful or it is not possible to obtain one that has a low enough CP to qualify or it is in the ban list. The results below are for entertainment value only.",
+    "intro": "Добро пожаловать в PvP-Покедекс Лиги боёв GO от Pokebattler о покемоне {{defender}}. Здесь вы найдёте лучшие PvP-наборы атак {{defender}} и матчапы против самых частых защитников в {{league}}. Здесь же — лучшие контр-атакующие против {{defender}} и атаки, которые лучше всего помогают от них защищаться. Меняйте настройки ниже, чтобы увидеть влияние разных боевых ситуаций или изменить порядок по своему вкусу. Как всегда, результаты на этой странице получены PvP-симулятором Pokemon Go от Pokebattler. Любую отдельную симуляцию можно открыть, просто нажав на изображение покемона-противника",
+    "loading": "Готовим подробный PvP-анализ: {{defender}}. Для этой страницы нужно больше миллиона симуляций, но это не займёт много времени.",
+    "invalid": "Pokebattler не считает, что {{defender}} участвует в {{league}}. Либо CP этого покемона слишком мал, чтобы быть полезным, либо невозможно получить экземпляр с достаточно низким CP, либо он в списке запрещённых. Результаты ниже — только для развлечения.",
     "about": {
-      "title": "About this Pokemon GO Battle League PvP {{league}} Analysis",
-      "text1": "This analysis for {{pokemon}} is based off simulating {{league}} PvP combat. The ranking simulation was run using {{shieldStrategy}} based on the Monte Carlo simulation type. Every possible Pokemon with every possible moveset was considered to find the best counters to beat {{defender}}. Up to 10 simulations were performed against each of the best movesets for those counters/matchups for a total of {{simulationCount}} simulations. The best 30 counters as well as the results of the matchups against the {{league}} well rounded defenders is shown here based on {{sort}} are displayed here.",
-      "text2": "You can click on any of the attackers to see the results of additional movesets. Sort order can be changed by clicking the sort icon in the top right of each result and selecting the type of sort you prefer",
+      "title": "Об этом PvP-анализе Лиги боёв GO ({{league}})",
+      "text1": "Этот анализ для {{pokemon}} основан на симуляции PvP-боёв в {{league}}. Симуляция рейтинга проводилась со стратегией щитов {{shieldStrategy}} по типу симуляции Монте-Карло. Чтобы найти лучших контр-атакующих против {{defender}}, рассмотрены все возможные покемоны со всеми возможными наборами атак. Против каждого из лучших наборов атак этих контр-атакующих/матчапов проведено до 10 симуляций — всего {{simulationCount}} симуляций. Здесь по критерию {{sort}} показаны 30 лучших контр-атакующих и результаты матчапов против универсальных защитников {{league}}.",
+      "text2": "Нажмите на любого атакующего, чтобы увидеть результаты с другими наборами атак. Порядок сортировки можно изменить: нажмите значок сортировки в правом верхнем углу результата и выберите нужный тип",
       "text3": {
-        "text": "TBD Additional information can be found in the {{link}}",
-        "link": "help section"
+        "text": "TBD Дополнительную информацию можно найти здесь: {{link}}",
+        "link": "раздел помощи"
       }
     },
     "bestAttack": {
-      "title": "Best General Movesets",
+      "title": "Лучшие общие наборы атак",
       "subtitle": "By {{sort}}",
-      "rankingTitle": "Avg Combat Stats Vs. Well Rounded Defenders"
+      "rankingTitle": "Средние боевые показатели против универсальных защитников"
     },
     "bestDefense": {
-      "title": "Best Defensive Movesets",
+      "title": "Лучшие защитные наборы атак",
       "subtitle": "By {{sort}}",
-      "rankingTitle": "Avg Combat Stats of Top 6 Counters Vs {{defender}} "
+      "rankingTitle": "Средние боевые показатели 6 лучших контр-атакующих против {{defender}} "
     },
     "attackMatchups": {
-      "title": "General Matchups",
+      "title": "Общие матчапы",
       "subtitle": "By {{sort}}",
-      "text": "Below you can find the matchups for {{defender}} versus the most well rounded {{league}} opponents. This ranking show the best matchups in terms of {{sort}} first."
+      "text": "Ниже — матчапы {{defender}} против самых универсальных соперников в {{league}}. Сначала показаны лучшие матчапы по критерию {{sort}}."
     },
     "bestCounters": {
-      "title": "{{defender}} Counters",
+      "title": "Контр-атакующие против {{defender}}",
       "subtitle": "By {{sort}}",
-      "text": "The best counters for {{defender}} in {{league}} are below. You will find the best counters in terms of {{sort}} at the top of this list. These Pokemon might not be great in general but they are the best for defeating {{defender}} "
+      "text": "Ниже — лучшие контр-атакующие против {{defender}} в {{league}}. В начале списка — лучшие по критерию {{sort}}. Возможно, в целом эти покемоны не так уж хороши, но против {{defender}} они лучшие "
     }
   },
   "rankingTypes": {
-    "label": "Ranking Type",
+    "label": "Тип рейтинга",
     "attackers": {
-      "label": "Counters",
-      "description": "The best counters against the top 30 well rounded Pokemon"
+      "label": "Контр-атакующие",
+      "description": "Лучшие контр-атакующие против топ-30 универсальных покемонов"
     },
     "defenders": {
-      "label": "Well Rounded",
-      "description": "The top 30 well rounded Pokemon against every possible opponent and moveset"
+      "label": "Универсалы",
+      "description": "30 лучших универсальных покемонов против всех возможных соперников и наборов атак"
     }
   },
   "articles": {
-    "title": "Latest PvP News!",
-    "subtitle": "Articles and Videos From Top PvP Players"
+    "title": "Свежие новости PvP!",
+    "subtitle": "Статьи и видео от лучших PvP-игроков"
   },
   "navigation": {
     "leagues": {
       "COMBAT_LEAGUE_DEFAULT_GREAT": {
-        "title": "Great League",
-        "intro": "Pokemon GO Battle League begins each season with Great League. It is mostly free of legendaries and has a wide array of possible Pokemon. It is dominated by low attack defensive Pokemon like Galarian Stunfisk and Azumarill."
+        "title": "Суперлига",
+        "intro": "Лига боёв GO начинает каждый сезон с Суперлиги. В ней почти нет легендарных покемонов и много возможных вариантов. Здесь доминируют защитные покемоны с низкой атакой, например галарский Станфиск и Азумарилл."
       },
       "COMBAT_LEAGUE_DEFAULT_ULTRA": {
-        "title": "Ultra League",
-        "intro": "Pokemon GO Battle League continues with Ultra League second in each season. Ultra league is a Pokemon Go PvP format that favors defensive heavy hitters such as Giratina and Cresselia. Most competitive Pokemon are expensive to power up but there are some lower stardust options."
+        "title": "Гиперлига",
+        "intro": "Вторая в каждом сезоне Лиги боёв GO — Гиперлига. Это формат PvP Pokemon Go, где выигрывают крепкие силачи, такие как Гиратина и Крессилия. Большинство соревновательных покемонов дорого усиливать, но есть и варианты подешевле по звёздной пыли."
       },
       "COMBAT_LEAGUE_DEFAULT_MASTER": {
-        "title": "Master League",
-        "intro": "Pokemon GO Battle League will then have Master League third in each season. Master League is a Pokemon Go PvP format without any limits and is dominated by level 40 defensive Legendaries and dragon types with dual charge moves. This is a very expensive league to be competitive in and is not recommended for beginners."
+        "title": "Мастерлига",
+        "intro": "Третьей в каждом сезоне Лиги боёв GO идёт Мастерлига. Это формат PvP Pokemon Go без ограничений, где доминируют защитные легендарные покемоны 40 уровня и драконьи типы с двумя мощными атаками. Чтобы быть здесь конкурентоспособным, нужны большие затраты, поэтому новичкам лига не рекомендуется."
       },
       "COMBAT_LEAGUE_PREMIER_CUP": {
-        "title": "Premier Cup",
-        "intro": "Pokemon GO Battle League has added Premier Cup to run at the same time as Master League. Premier Cup is like Master League but does not allow Mythical or Legendary Pokemon. It  is dominated by level 40 pseudo-legendaries with dual charge moves. This is a slightly more affordable league than Master league but is also not recommended for beginners."
+        "title": "Премьер-кубок",
+        "intro": "Лига боёв GO добавила Премьер-кубок, который проходит одновременно с Мастерлигой. Премьер-кубок похож на Мастерлигу, но не допускает мифических и легендарных покемонов. Здесь доминируют псевдолегендарные покемоны 40 уровня с двумя мощными атаками. Эта лига чуть доступнее Мастерлиги, но новичкам тоже не рекомендуется."
       },
       "COMBAT_LEAGUE_ULTRA_PREMIER_CUP": {
-        "title": "Ultra Premier Cup",
-        "intro": "Pokemon GO Battle League has added an Ultra League version of Premier Cup to run at the same time as Ultra League. Ultra Premier Cup is like Ultra League but does not allow Mythical or Legendary Pokemon.  It is dominated by community day Pokemon with powerful legacy moves that are not available without elite TMs."
+        "title": "Ультра Премьер-кубок",
+        "intro": "Лига боёв GO добавила версию Премьер-кубка для Гиперлиги, которая проходит одновременно с ней. Ультра Премьер-кубок похож на Гиперлигу, но не допускает мифических и легендарных покемонов.  Здесь доминируют покемоны Community Day с мощными эксклюзивными атаками, недоступными без элитных TM."
       },
       "COMBAT_LEAGUE_VS_SEEKER_MASTER_PREMIER_CLASSIC": {
-        "title": "Premier Cup Classic",
-        "intro": "Pokemon GO Battle League has added Premier Cup to run at the same time as Master League. Premier Cup is like Master League but does not allow Mythical or Legendary Pokemon. It  is dominated by level 40 pseudo-legendaries with dual charge moves. This is a slightly more affordable league than Master league but is also not recommended for beginners."
+        "title": "Премьер-кубок Классика",
+        "intro": "Лига боёв GO добавила Премьер-кубок, который проходит одновременно с Мастерлигой. Премьер-кубок похож на Мастерлигу, но не допускает мифических и легендарных покемонов. Здесь доминируют псевдолегендарные покемоны 40 уровня с двумя мощными атаками. Эта лига чуть доступнее Мастерлиги, но новичкам тоже не рекомендуется."
       },
       "COMBAT_LEAGUE_VS_SEEKER_ULTRA_PREMIER_CLASSIC": {
-        "title": "Ultra Premier Cup Classic",
-        "intro": "Pokemon GO Battle League has added an Ultra League version of Premier Cup to run at the same time as Ultra League. Ultra Premier Cup is like Ultra League but does not allow Mythical or Legendary Pokemon.  It is dominated by community day Pokemon with powerful legacy moves that are not available without elite TMs."
+        "title": "Ультра Премьер-кубок Классика",
+        "intro": "Лига боёв GO добавила версию Премьер-кубка для Гиперлиги, которая проходит одновременно с ней. Ультра Премьер-кубок похож на Гиперлигу, но не допускает мифических и легендарных покемонов.  Здесь доминируют покемоны Community Day с мощными эксклюзивными атаками, недоступными без элитных TM."
       },
       "COMBAT_LEAGUE_VS_SEEKER_GREAT_REMIX": {
-        "title": "Great League Remix",
-        "intro": "A special form of Great League with the 10 most popular Pokemon for Pokemon GO Battle League have been banned"
+        "title": "Суперлига - Ремикс",
+        "intro": "Особый вариант Суперлиги, где запрещены 10 самых популярных покемонов Лиги боёв GO"
       },
       "COMBAT_LEAGUE_VS_SEEKER_GREAT_ELEMENT": {
-        "title": "Great League Element",
-        "intro": "A restricted cup with a maximum cp of 500."
+        "title": "Суперлига - Элемент",
+        "intro": "Ограниченный кубок с максимальным CP 500."
       },
       "COMBAT_LEAGUE_VS_SEEKER_GREAT_BIDOOF": {
-        "title": "Great League Bidoof",
-        "intro": "Bidoof? Bidoof!"
+        "title": "Суперлига - Бидуф",
+        "intro": "Бидуф? Бидуф!"
       },
       "COMBAT_LEAGUE_SILPH_SUNRISE_CUP": {
         "title": "{{title}}",
-        "intro": "The Silph Arena Season 3 cup for October featuring Pokemon that are Flying, Grass, Fire, Ground or Normal types that are not Rock types, or Megas. The Silph Arena is a monthly set of community tournaments that has different rules each month.  For more information, visit https://silph.gg/."
+        "intro": "Кубок 3 сезона Silph Arena за октябрь: покемоны летающего, травяного, огненного, земляного или обычного типа, кроме каменных и Мега. Silph Arena — это ежемесячные турниры сообщества с новыми правилами каждый месяц.  Подробнее: https://silph.gg/."
       },
       "COMBAT_LEAGUE_SILPH_MARSH_CUP": {
         "title": "{{title}}",
-        "intro": "The Silph Arena Season 3 cup for November featuring Pokemon that are Poison, Ghost, Bug, Grass or Water types except for Tropius, Abomasnow and Megas. The Silph Arena is a monthly set of community tournaments that has different rules each month.  For more information, visit https://silph.gg/."
+        "intro": "Кубок 3 сезона Silph Arena за ноябрь: покемоны ядовитого, призрачного, жучиного, травяного или водяного типа, кроме Тропиуса, Абомасноу и Мега. Silph Arena — это ежемесячные турниры сообщества с новыми правилами каждый месяц.  Подробнее: https://silph.gg/."
       },
       "COMBAT_LEAGUE_SILPH_LABYRINTH_CUP": {
         "title": "{{title}}",
-        "intro": "The Silph Arena Season 3 cup for February requiring all Pokemon be of different types, and banning the strongest Pokemon. The Silph Arena is a monthly set of community tournaments that has different rules each month.  For more information, visit https://silph.gg/."
+        "intro": "Кубок 3 сезона Silph Arena за февраль: все покемоны должны быть разных типов, а самые сильные запрещены. Silph Arena — это ежемесячные турниры сообщества с новыми правилами каждый месяц.  Подробнее: https://silph.gg/."
       },
       "COMBAT_LEAGUE_VS_SEEKER_GREAT_HALLOWEEN": {
-        "title": "Halloween Cup",
-        "intro": "The Great League Halloween Cup is the first official typed cup from Niantic. Only Pokemon that are Poison, Bug, Ghost, Dark or Fairy type are allowed. It will be held from October 26th to November 3rd from 6pm til midnight."
+        "title": "Хэллоуин кубок",
+        "intro": "Хэллоуинский кубок Суперлиги — первый официальный типовой кубок от Niantic. Допускаются только покемоны ядовитого, жучиного, призрачного, тёмного или волшебного типа. Проходит с 26 октября по 3 ноября с 18:00 до полуночи."
       },
       "COMBAT_LEAGUE_VS_SEEKER_GREAT_FLYING": {
-        "title": "Flying Cup",
-        "intro": "The Great League Flying Cup is the second official typed cup from Niantic. Only Pokemon that can fly are allowed It will be held on November 5th from 6pm til midnight."
+        "title": "Летающий кубок",
+        "intro": "Летающий кубок Суперлиги — второй официальный типовой кубок от Niantic. Допускаются только покемоны, умеющие летать. Проходит 5 ноября с 18:00 до полуночи."
       },
       "COMBAT_LEAGUE_VS_SEEKER_GREAT_KANTO": {
-        "title": "Kanto Cup",
-        "intro": "The Great League Kanto Cup is an official typed cup from Niantic from November 16 to November 23. Only Kanto region Pokemon with pokedex numbers between 1 and 151 are eligible."
+        "title": "Кубок Канто",
+        "intro": "Кубок Канто Суперлиги — официальный типовой кубок от Niantic с 16 по 23 ноября. Участвуют только покемоны региона Канто с номерами в Покедексе от 1 до 151."
       },
       "COMBAT_LEAGUE_VS_SEEKER_GREAT_HOLIDAY": {
-        "title": "Holiday Cup",
-        "intro": "The Great League Holiday Cup is an official typed cup from Niantic from December 28 to January 4. Only Pokemon that are Normal, Grass, Electric, Ice, Flying, and Ghost types are eligible."
+        "title": "Праздничный кубок",
+        "intro": "Праздничный кубок Суперлиги — официальный типовой кубок от Niantic с 28 декабря по 4 января. Участвуют только покемоны обычного, травяного, электрического, ледяного, летающего и призрачного типов."
       }
     },
     "pokemonCondition": {
-      "WITH_POKEMON_CP_LIMIT": "Max CP",
-      "WITH_POKEMON_TYPE": "Pokemon Types",
-      "WITH_POKEMON_CATEGORY": "Category",
-      "WITH_POKEDEX_GENERATION": "Generations",
-      "NONE": "No Limits"
+      "WITH_POKEMON_CP_LIMIT": "Макс. CP",
+      "WITH_POKEMON_TYPE": "Типы покемонов",
+      "WITH_POKEMON_CATEGORY": "Категория",
+      "WITH_POKEDEX_GENERATION": "Поколения",
+      "NONE": "Без ограничений"
     }
+  },
+  "maintenance": {
+    "title": "PvP отключён на обслуживание на время GoFest",
+    "body": "Во время GoFest наши серверы заняты рейдами, поэтому рейтинги PvP и симулятор боёв временно недоступны. Пока за рейтингами PvP рекомендуем заглянуть на pvpoke.com.",
+    "cta": "Перейти на pvpoke.com"
   }
 }

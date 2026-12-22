@@ -3182,7 +3182,7 @@
     "POKEMON_TYPE_DARK": "악",
     "POKEMON_TYPE_FAIRY": "페어리",
     "POKEMON_TYPE_NONE": "알수없음",
-    "POKEMON_TYPE_ALL": "All"
+    "POKEMON_TYPE_ALL": "전체"
   },
   "strategies": {
     "attack": {
@@ -3221,6 +3221,30 @@
       "undefined": {
         "label": "알수없음",
         "description": "이것은 일어나면 안됩니다. 이것이 발생했다는 것을 저희에게 알려주세요!"
+      },
+      "PVP_POKE": {
+        "label": "PvPoke AI",
+        "description": "PvPoke 배틀 AI: 실드 유도와 기술 최적화를 Pokébattler 몬테카를로 시뮬레이션으로 구동합니다."
+      },
+      "BAIT_NONE": {
+        "label": "PvPoke AI - 유도 안 함",
+        "description": "실드 유도를 하지 않는 PvPoke 배틀 AI: 항상 가장 강한 스페셜 어택을 사용합니다."
+      },
+      "BAIT_17": {
+        "label": "PvPoke AI - 유도 17%",
+        "description": "시뮬레이션의 17%에서 실드를 유도하는 PvPoke 배틀 AI."
+      },
+      "BAIT_33": {
+        "label": "PvPoke AI - 유도 33%",
+        "description": "시뮬레이션의 33%에서 실드를 유도하는 PvPoke 배틀 AI."
+      },
+      "BAIT_50": {
+        "label": "PvPoke AI - 유도 50%",
+        "description": "시뮬레이션의 50%에서 실드를 유도하는 PvPoke 배틀 AI."
+      },
+      "LEGACY_RAID_STRATEGY": {
+        "label": "최적",
+        "description": "이 전략은 버그를 피합니다. https://www.reddit.com/r/TheSilphRoad/comments/1rrf4ef/_/ 참고"
       }
     },
     "dodge": {
@@ -3281,44 +3305,44 @@
         "description": "모든 포켓몬이 해방 없이 최고의 스페셜 어택을 사용합니다. 최고의 기술조합만이 고려됩니다"
       },
       "DUAL_MOVE_6": {
-        "label": "Dual Charge Moves - Top 6",
-        "description": "All Pokemon use the best charge move combinations. Up to 6 movesets are considered"
+        "label": "스페셜 어택 2개 - 상위 6",
+        "description": "모든 포켓몬이 최고의 스페셜 어택 조합을 사용합니다. 최대 6개의 기술조합을 고려합니다"
       },
       "SINGLE_MOVE_6": {
-        "label": "Single Charge Move - Top 6 ",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 6 movesets are considered"
+        "label": "스페셜 어택 1개 - 상위 6 ",
+        "description": "모든 포켓몬이 두 번째 기술을 배우지 않고 최고의 스페셜 어택을 사용합니다. 최대 6개의 기술조합을 고려합니다"
       },
       "CURRENT_DUAL_MOVE": {
-        "label": "Current Dual Charge Moves",
-        "description": "All Pokemon use the best charge move combinations. Up to 30 currently available movesets are returned."
+        "label": "현재 스페셜 어택 2개",
+        "description": "모든 포켓몬이 최고의 스페셜 어택 조합을 사용합니다. 현재 사용 가능한 기술조합을 최대 30개까지 표시합니다."
       },
       "CURRENT_SINGLE_MOVE": {
-        "label": "Current Single Charge Moves",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 12 currently available movesets are returned."
+        "label": "현재 스페셜 어택 1개",
+        "description": "모든 포켓몬이 두 번째 기술을 배우지 않고 최고의 스페셜 어택을 사용합니다. 현재 사용 가능한 기술조합을 최대 12개까지 표시합니다."
       },
       "CURRENT_DUAL_MOVE_6": {
-        "label": "Dual Charge Moves - Current 6",
-        "description": "All Pokemon use the best charge move combinations. Up to 6currently available  movesets are considered"
+        "label": "스페셜 어택 2개 - 현재 6",
+        "description": "모든 포켓몬이 최고의 스페셜 어택 조합을 사용합니다. 현재 사용 가능한 기술조합을 최대 6개까지 고려합니다"
       },
       "CURRENT_SINGLE_MOVE_6": {
-        "label": "Single Charge Move - Current 6 ",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 6 currently available movesets are considered"
+        "label": "스페셜 어택 1개 - 현재 6 ",
+        "description": "모든 포켓몬이 두 번째 기술을 배우지 않고 최고의 스페셜 어택을 사용합니다. 현재 사용 가능한 기술조합을 최대 6개까지 고려합니다"
       },
       "CURRENT_DUAL_MOVE_3": {
-        "label": "Dual Charge Moves - Current 3",
-        "description": "All Pokemon use the best charge move combinations. Up to 3 currently available movesets are considered"
+        "label": "스페셜 어택 2개 - 현재 3",
+        "description": "모든 포켓몬이 최고의 스페셜 어택 조합을 사용합니다. 현재 사용 가능한 기술조합을 최대 3개까지 고려합니다"
       },
       "CURRENT_SINGLE_MOVE_3": {
-        "label": "Single Charge Move - Current 3 ",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 3 currently available movesets are considered"
+        "label": "스페셜 어택 1개 - 현재 3 ",
+        "description": "모든 포켓몬이 두 번째 기술을 배우지 않고 최고의 스페셜 어택을 사용합니다. 현재 사용 가능한 기술조합을 최대 3개까지 고려합니다"
       },
       "CURRENT_DUAL_MOVE_1": {
-        "label": "Top Current Dual Charge Moves",
-        "description": "All Pokemon use the best charge move combinations. Only the best moveset currently available is considered"
+        "label": "현재 최고 스페셜 어택 2개",
+        "description": "모든 포켓몬이 최고의 스페셜 어택 조합을 사용합니다. 현재 사용 가능한 최고의 기술조합만 고려합니다"
       },
       "CURRENT_SINGLE_MOVE_1": {
-        "label": "Top Current Single Charge Move",
-        "description": "All Pokemon use the best charge moves without learning a second move. Only the best moveset currently available is considered"
+        "label": "현재 최고 스페셜 어택 1개",
+        "description": "모든 포켓몬이 두 번째 기술을 배우지 않고 최고의 스페셜 어택을 사용합니다. 현재 사용 가능한 최고의 기술조합만 고려합니다"
       }
     },
     "shield": {
@@ -3379,7 +3403,7 @@
       }
     },
     "defenderShield": {
-      "label": "Defender Shield Strategy",
+      "label": "방어자 실드 전략",
       "SHIELD_RANDOM": {
         "label": "$t(strategies.shield.SHIELD_RANDOM.label)",
         "description": "$t(strategies.shield.SHIELD_RANDOM.description)"
@@ -3399,45 +3423,45 @@
     },
     "max": {
       "shield": {
-        "label": "Max Shield Level",
+        "label": "다이월 레벨",
         "MAX_SHIELD0": {
-          "label": "No Shield"
+          "label": "실드 없음"
         },
         "MAX_SHIELD1": {
-          "label": "Level 1"
+          "label": "레벨 1"
         },
         "MAX_SHIELD2": {
-          "label": "Level 2"
+          "label": "레벨 2"
         },
         "MAX_SHIELD3": {
-          "label": "Max!"
+          "label": "맥스!"
         }
       },
       "heal": {
-        "label": "Max Heal Level",
+        "label": "다이스피릿 레벨",
         "MAX_HEAL0": {
-          "label": "No Heal"
+          "label": "회복 없음"
         },
         "MAX_HEAL1": {
-          "label": "Level 1"
+          "label": "레벨 1"
         },
         "MAX_HEAL2": {
-          "label": "Level 2"
+          "label": "레벨 2"
         },
         "MAX_HEAL3": {
-          "label": "Max!"
+          "label": "맥스!"
         }
       },
       "power": {
-        "label": "Max Power Level",
+        "label": "다이어택 레벨",
         "MAX_POWER1": {
-          "label": "Level 1"
+          "label": "레벨 1"
         },
         "MAX_POWER2": {
-          "label": "Level 2"
+          "label": "레벨 2"
         },
         "MAX_POWER3": {
-          "label": "Max!"
+          "label": "맥스!"
         }
       }
     }
@@ -3473,16 +3497,16 @@
       "description": "승리에 필요한 대략적인 플레이어 수"
     },
     "WEATHER": {
-      "label": "Weather",
-      "description": "Best in weather"
+      "label": "날씨",
+      "description": "날씨에서 최고"
     },
     "DODGE_SPECIALS": {
-      "label": "Dodge Specials",
-      "description": "Best when dodging"
+      "label": "특수 회피",
+      "description": "회피 시 최고"
     },
     "40+W+F": {
-      "label": "40 + Boosts",
-      "description": "Level 40, Weather, Best Friends"
+      "label": "40 + 부스트",
+      "description": "레벨 40, 날씨, 베스트 프렌드"
     }
   },
   "weatherConditions": {
@@ -3602,161 +3626,171 @@
       "description": "제한 없는 포켓몬 3마리."
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_FLYING": {
-      "label": "Flying Cup",
-      "description": "3 Flying Pokemon with a maximum CP of 1500."
+      "label": "플라잉컵",
+      "description": "최대 CP 1500의 비행 타입 포켓몬 3마리."
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_HALLOWEEN": {
-      "label": "Halloween Cup",
-      "description": "3 Pokemon of Poison, Bug, Ghost, Dark or Fairy types with a maximum CP of 1500."
+      "label": "할로윈컵",
+      "description": "최대 CP 1500의 독, 벌레, 고스트, 악, 페어리 타입 포켓몬 3마리."
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_KANTO": {
-      "label": "Kanto Cup",
-      "description": "3 Pokemon from Gen 1 with a maximum CP of 1500."
+      "label": "관동컵",
+      "description": "최대 CP 1500의 1세대 포켓몬 3마리."
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_HOLIDAY": {
-      "label": "Holiday Cup",
-      "description": "3 Pokemon of Normal, Grass, Electric, Ice, Flying, or Ghost types with a maximum CP of 1500."
+      "label": "홀리데이컵",
+      "description": "최대 CP 1500의 노말, 풀, 전기, 얼음, 비행, 고스트 타입 포켓몬 3마리."
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_REMIX": {
-      "label": "Great League - Remix",
-      "description": "10 most popular Great League Pokemon are banned with a maximum CP of 1500."
+      "label": "슈퍼리그 - 리믹스",
+      "description": "슈퍼리그에서 가장 인기 있는 포켓몬 10마리가 금지되며 최대 CP는 1500입니다."
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_ELEMENT": {
-      "label": "Great League - Element",
-      "description": "A restricted cup with a maximum CP of 500."
+      "label": "슈퍼리그 - 엘리먼트",
+      "description": "최대 CP 500의 제한 컵."
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_BIDOOF": {
-      "label": "Great League - Bidoof",
-      "description": "Bidoof? Bidoof!"
+      "label": "슈퍼리그 - 비버니",
+      "description": "비버니? 비버니!"
     },
     "COMBAT_LEAGUE_PREMIER_CUP": {
-      "label": "Premier Cup",
-      "description": "3 non-legendary, non-mythical Pokemon."
+      "label": "프리미어컵",
+      "description": "전설이나 환상이 아닌 포켓몬 3마리."
     },
     "COMBAT_LEAGUE_ULTRA_PREMIER_CUP": {
-      "label": "Ultra Premier Cup",
-      "description": "3 non-legendary, non-mythical Pokemon with a maximum CP of 2500."
+      "label": "하이퍼 프리미어컵",
+      "description": "전설이나 환상이 아닌 최대 CP 2500의 포켓몬 3마리."
     },
     "COMBAT_LEAGUE_VS_SEEKER_MASTER_PREMIER_CLASSIC": {
-      "label": "Premier Cup Classic",
-      "description": "3 non-legendary, non-mythical Pokemon."
+      "label": "프리미어컵 클래식",
+      "description": "전설이나 환상이 아닌 포켓몬 3마리."
     },
     "COMBAT_LEAGUE_VS_SEEKER_ULTRA_PREMIER_CLASSIC": {
-      "label": "Ultra Premier Cup Classic",
-      "description": "3 non-legendary, non-mythical Pokemon with a maximum CP of 2500."
+      "label": "하이퍼 프리미어컵 클래식",
+      "description": "전설이나 환상이 아닌 최대 CP 2500의 포켓몬 3마리."
     },
     "COMBAT_LEAGUE_SILPH_SUNRISE_CUP": {
-      "label": "Silph Arena Sunrise Cup",
-      "description": "The October Silph Arena Season 3 Cup tournament."
+      "label": "실프 아레나 선라이즈컵",
+      "description": "10월 실프 아레나 시즌 3 컵 토너먼트."
     },
     "COMBAT_LEAGUE_SILPH_MARSH_CUP": {
-      "label": "Silph Arena Marsh Cup",
-      "description": "The November Silph Arena Season 3 Cup tournament."
+      "label": "실프 아레나 마시컵",
+      "description": "11월 실프 아레나 시즌 3 컵 토너먼트."
     },
     "COMBAT_LEAGUE_SILPH_NIGHTFALL_CUP": {
-      "label": "Silph Arena Nightfall Cup",
-      "description": "The December Silph Arena Season 3 Cup tournament."
+      "label": "실프 아레나 나이트폴컵",
+      "description": "12월 실프 아레나 시즌 3 컵 토너먼트."
     },
     "COMBAT_LEAGUE_SILPH_LABYRINTH_CUP": {
-      "label": "Silph Arena Labyrinth Cup",
-      "description": "The February Silph Arena Season 3 Cup tournament."
+      "label": "실프 아레나 라비린스컵",
+      "description": "2월 실프 아레나 시즌 3 컵 토너먼트."
     }
   },
-  "levelVs": "{{공격자레벨}} 레벨 공격자 Vs. {{방어자 레벨}} 레벨 방어자",
-  "levelVsPokebox": "{{공격자레벨}} 레벨 공격자 Vs. 포케박스 {{사용자Id}} 방어자",
-  "pokeboxVsLevel": "포케박스 {{사용자Id}} 공격수 Vs. {{방어자 레벨}} 레벨 방어자",
+  "levelVs": "레벨 {{attackerLevel}} 공격자 vs. 레벨 {{defenderLevel}} 방어자",
+  "levelVsPokebox": "레벨 {{attackerLevel}} 공격자 vs. Pokebox {{userId}} 방어자",
+  "pokeboxVsLevel": "Pokebox {{userId}} 공격자 vs. 레벨 {{defenderLevel}} 방어자",
   "generations": {
-    "label": "Generations",
+    "label": "세대",
     "GEN_1": {
-      "label": "Gen 1"
+      "label": "1세대"
     },
     "GEN_2": {
-      "label": "Gen 2"
+      "label": "2세대"
     },
     "GEN_3": {
-      "label": "Gen 3"
+      "label": "3세대"
     },
     "GEN_4": {
-      "label": "Gen 4"
+      "label": "4세대"
     },
     "GEN_5": {
-      "label": "Gen 5"
+      "label": "5세대"
     },
     "GEN_6": {
-      "label": "Gen 6"
+      "label": "6세대"
     },
     "GEN_7": {
-      "label": "Gen 7"
+      "label": "7세대"
     },
     "GEN_8": {
-      "label": "Gen 8"
+      "label": "8세대"
     }
   },
   "levels": {
-    "20": "Level 20",
-    "25": "Level 25",
-    "30": "Level 30",
-    "35": "Level 35",
-    "40": "Level 40",
-    "40+W+F": "40 + Boosts"
+    "20": "레벨 20",
+    "25": "레벨 25",
+    "30": "레벨 30",
+    "35": "레벨 35",
+    "40": "레벨 40",
+    "40+W+F": "40 + 부스트"
   },
   "autoBattlePartyTypes": {
-    "label": "Auto Raid Party",
+    "label": "자동 레이드 파티",
     "BATTLE_PARTY_POKEBOX": {
       "label": "Pokebox",
-      "description": "Use the best Pokemon from your Pokebox"
+      "description": "Pokebox에서 최고의 포켓몬 사용"
     },
     "BATTLE_PARTY_LEVEL_20": {
-      "label": "Level 20",
-      "description": "Use the best level 20 Pokemon"
+      "label": "레벨 20",
+      "description": "레벨 20 최고 포켓몬 사용"
     },
     "BATTLE_PARTY_LEVEL_25": {
-      "label": "Level 25",
-      "description": "Use the best level 25 Pokemon"
+      "label": "레벨 25",
+      "description": "레벨 25 최고 포켓몬 사용"
     },
     "BATTLE_PARTY_LEVEL_30": {
-      "label": "Level 30",
-      "description": "Use the best level 30 Pokemon"
+      "label": "레벨 30",
+      "description": "레벨 30 최고 포켓몬 사용"
     },
     "BATTLE_PARTY_LEVEL_35": {
-      "label": "Level 35",
-      "description": "Use the best level 35 Pokemon"
+      "label": "레벨 35",
+      "description": "레벨 35 최고 포켓몬 사용"
     },
     "BATTLE_PARTY_LEVEL_40": {
-      "label": "Level 40",
-      "description": "Use the best level 40 Pokemon"
+      "label": "레벨 40",
+      "description": "레벨 40 최고 포켓몬 사용"
     },
     "BATTLE_PARTY_LEVEL_45": {
-      "label": "Level 45",
-      "description": "Use the best level 45 Pokemon"
+      "label": "레벨 45",
+      "description": "레벨 45 최고 포켓몬 사용"
     },
     "BATTLE_PARTY_LEVEL_50": {
-      "label": "Level 50",
-      "description": "Use the best level 50 Pokemon"
+      "label": "레벨 50",
+      "description": "레벨 50 최고 포켓몬 사용"
     }
   },
   "privacy": {
     "PRIVATE": {
-      "label": "Private",
-      "description": "A raid that can only be joined by people who know the raid party id"
+      "label": "비공개",
+      "description": "레이드 파티 ID를 아는 사람만 참가할 수 있는 레이드"
     },
     "FRIEND": {
-      "label": "Friend",
-      "description": "A raid for your friends to join. A push notification will be sent to your friends"
+      "label": "친구",
+      "description": "친구들이 참가하는 레이드입니다. 친구들에게 푸시 알림이 전송됩니다"
     },
     "GLOBAL": {
-      "label": "Global",
-      "description": "A raid for anyone to join"
+      "label": "전체 공개",
+      "description": "누구나 참가할 수 있는 레이드"
     }
   },
   "resists": {
-    "title": "{{name}} Weaknesses in Pokemon Go",
-    "subtitle": "{{name}} is weak to {{types}} attacks",
-    "resistAlt": "{{name}} is {{resistType}} weak to {{resist}} attacks`}",
+    "title": "포켓몬 고 {{name}}의 약점",
+    "subtitle": "{{name}}의 약점은 {{types}} 공격입니다",
+    "resistAlt": "{{name}}은(는) {{resist}} 공격에 {{resistType}} 약합니다",
     "types": {
       "1_600000": "1.6 ×",
       "2_560000": "2.56 ×",
       "4_096000": "4.096 ×"
+    }
+  },
+  "adventureEffects": {
+    "BEHEMOTH_BLADE": {
+      "label": "거수참(자시안)",
+      "description": "레이드에서 주는 데미지 +10%, 맥스배틀에서 +5%."
+    },
+    "BEHEMOTH_BASH": {
+      "label": "거수탄(자마젠타)",
+      "description": "레이드에서 방어 +10%, 맥스배틀에서 +5%."
     }
   }
 }

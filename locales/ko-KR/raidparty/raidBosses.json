@@ -1,67 +1,68 @@
 {
-  "title": "Raid Bosses",
-  "selectWeather": "Pick weather",
-  "countersTitle": "Your Counters",
-  "createParty": "Host Party",
-  "loadParty": "View Raid Party #{{id}}",
+  "title": "레이드 보스",
+  "selectWeather": "날씨 선택",
+  "countersTitle": "내 카운터",
+  "createParty": "파티 열기",
+  "loadParty": "레이드 파티 #{{id}} 보기",
   "raidParties": "$t(raidParties:title)",
-  "joinParty": "Join Party",
-  "joinPrivate": "Join Private Party",
-  "leaveParty": "Leave Party",
-  "finishParty": "Finish Raid",
-  "copyTrainers": "Copy Trainers",
-  "confirmFriend": "Confirm Friend",
-  "viewParty": "View Party",
-  "remote": "Remote",
-  "ready": "Local",
-  "remoteReady": "Remote ✅",
-  "needsFriend": "Friend Invite Sent",
-  "customBoss": "Customize",
-  "actionButtonsDescription": "Simulate your raid party group",
+  "joinParty": "파티 참가",
+  "joinPrivate": "비공개 파티 참가",
+  "leaveParty": "파티 나가기",
+  "finishParty": "레이드 종료",
+  "copyTrainers": "트레이너 복사",
+  "confirmFriend": "친구 확인",
+  "viewParty": "파티 보기",
+  "remote": "원격",
+  "ready": "현장",
+  "remoteReady": "원격 ✅",
+  "needsFriend": "친구 신청 보냄",
+  "customBoss": "맞춤 설정",
+  "actionButtonsDescription": "레이드 파티 그룹을 시뮬레이션하세요",
   "quickSettings": {
-    "title": "Quick Settings"
+    "title": "빠른 설정"
   },
   "summary": {
-    "title": "{{defender}} Raid Simulation",
-    "tab": "Summary",
+    "title": "{{defender}} 레이드 시뮬레이션",
+    "tab": "요약",
     "tabIcon": "poll",
-    "description": "These are your top 6 counters to defeat a {{tier}} {{defender}} raid boss. Click Create RaidParty or Join Raid Party to get help vs. this boss!",
-    "rejoin": "Rejoined in {{rejoinSeconds}}s",
+    "description": "{{tier}} {{defender}} 레이드 보스를 이기기 위한 상위 6 카운터입니다. 이 보스를 상대로 도움을 받으려면 레이드 파티 만들기 또는 레이드 파티 참가를 누르세요!",
+    "rejoin": "{{rejoinSeconds}}초 만에 재참가",
     "settings": {
-      "suggestPokebox": "Once you get a hang of things, you should tweak your settings to use your Pokebox which you can quickly fill on the alternative tab",
-      "BATTLE_PARTY_LEVEL_20": "Using best level 20 counters. This is a great default setting to get started.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_25": "Using best level 25 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_30": "Using best level 30 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_35": "Using best level 35 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_40": "Using best level 40 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_45": "Using best level 45 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_50": "Using best level 50 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_POKEBOX": "Using your best counters. Don't see what you have here? Add Pokemon in your Pokebox which you can quickly fill on the counters tab"
+      "suggestPokebox": "익숙해지면 설정을 바꿔 Pokebox를 사용해 보세요. 다른 탭에서 빠르게 채울 수 있습니다",
+      "BATTLE_PARTY_LEVEL_20": "레벨 20 최고 카운터를 사용합니다. 처음 시작하기 좋은 기본 설정입니다.  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_25": "레벨 25 최고 카운터를 사용합니다.  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_30": "레벨 30 최고 카운터를 사용합니다.  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_35": "레벨 35 최고 카운터를 사용합니다.  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_40": "레벨 40 최고 카운터를 사용합니다.  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_45": "레벨 45 최고 카운터를 사용합니다.  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_50": "레벨 50 최고 카운터를 사용합니다.  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_POKEBOX": "내 최고 카운터를 사용합니다. 가지고 있는 포켓몬이 안 보이나요? 카운터 탭에서 빠르게 채울 수 있는 Pokebox에 포켓몬을 추가하세요"
     },
-    "emptyPokebox": "Custom results will be here after you add Pokemon to your Pokebox. Try adding pokemon that you have on the 3rd tab."
+    "emptyPokebox": "Pokebox에 포켓몬을 추가하면 여기에 맞춤 결과가 나옵니다. 세 번째 탭에서 가지고 있는 포켓몬을 추가해 보세요."
   },
   "counters": {
     "settings": {
       "suggestPokebox": "Pokebox가 맞춤 레이드 추천을 제공합니다"
     },
-    "title": "{{defender}} Counters",
-    "tab": "Counters",
-    "description": "These are your top 6 counters to defeat a {{tier}} {{defender}} raid boss. Add alternative Pokemon to your party below!"
+    "title": "{{defender}} 카운터",
+    "tab": "카운터",
+    "description": "{{tier}} {{defender}} 레이드 보스를 이기기 위한 상위 6 카운터입니다. 아래에서 파티에 다른 포켓몬을 추가하세요!"
   },
   "combatants": {
-    "title": "{{defender}} Raid Party",
-    "tab": "Party",
-    "description": "Pokebattler performed 200 simulations of the raid battle for each possible counter to choose which Pokemon to use. The top 6 were then run in 200 simulations as a party. The following is the combatant details from a typical result."
+    "title": "{{defender}} 레이드 파티",
+    "tab": "파티",
+    "description": "포케배틀러는 어떤 포켓몬을 사용할지 고르기 위해 가능한 각 카운터에 대해 레이드 배틀을 200번 시뮬레이션했습니다. 그런 다음 상위 6마리를 파티로 200번 시뮬레이션했습니다. 다음은 대표적인 결과의 전투 상세입니다."
   },
   "joinPartyDialog": {
-    "title": "Join Party",
-    "description": "Enter your friend's party id to see your raid party results",
-    "partyIdPlaceholder": "Pokebattler Raid Party #",
-    "join": "Join",
-    "cancel": "Cancel",
-    "fetch": "Fetch",
+    "title": "파티 참가",
+    "description": "친구의 파티 ID를 입력해 레이드 파티 결과를 확인하세요",
+    "partyIdPlaceholder": "Pokebattler 레이드 파티 #",
+    "join": "참가",
+    "cancel": "취소",
+    "fetch": "가져오기",
     "errors": {
-      "pokemonMismatch": "Raid Party {{id}} is for {{raidPartyPokemon}} not {{pokemon}}."
+      "pokemonMismatch": "레이드 파티 {{id}}은(는) {{pokemon}}이(가) 아니라 {{raidPartyPokemon}} 파티입니다.",
+      "notFound": "레이드 파티 #{{id}}을(를) 찾을 수 없습니다. 파티 코드를 확인하고 다시 시도하세요."
     }
   },
   "multiParty": {
@@ -70,39 +71,89 @@
   "raidPartyCard": {
     "title": "{{defender}}",
     "id": "$t(raidBosses:joinParty) #{{id}}",
-    "summary": "{{numReadyPlayers}} out of {{players}} players are ready. {{ownerName}}'s party was created at {{createdAt}}",
-    "emptyPokebox": "Empty Pokebox, Using Defaults",
-    "egg": "Egg"
+    "summary": "플레이어 {{players}}명 중 {{numReadyPlayers}}명이 준비되었습니다. {{ownerName}}님의 파티는 {{createdAt}}에 만들어졌습니다",
+    "emptyPokebox": "Pokebox가 비어 있어 기본값 사용",
+    "egg": "알",
+    "maxComposition": {
+      "DPS": "공격 {{num}}",
+      "TANK": "실드 {{num}}",
+      "HEALER": "힐 {{num}}"
+    }
   },
   "raidPartyPlayer": {
     "title": "{{name}}",
     "id": "#{{id}}",
-    "addFriendCode": "Add Friend Code",
-    "userLevel": "Level {{level}}"
+    "addFriendCode": "친구 코드 추가",
+    "userLevel": "레벨 {{level}}"
   },
   "errors": {
-    "failed": "Failed to get raid bosses!",
-    "party": "Failed to find optimal party",
-    "rankings": "Failed to retrieve attacker rankings"
+    "failed": "레이드 보스를 가져오지 못했습니다!",
+    "party": "최적의 파티를 찾지 못했습니다",
+    "rankings": "공격자 랭킹을 가져오지 못했습니다"
   },
   "chips": {
     "estimator": "Players Needed",
-    "power": "Group Damage",
-    "deaths": "Pokemon Faints",
-    "tdo": "Damage Dealt",
-    "win": "Chance To Win",
-    "time": "Combat Time"
+    "power": "그룹 데미지",
+    "deaths": "포켓몬 기절",
+    "tdo": "준 데미지",
+    "win": "승리 확률",
+    "time": "전투 시간"
   },
   "breakingNews": {
-    "from": "From",
-    "until": "Until",
-    "localTime": "Local Time"
+    "from": "시작",
+    "until": "종료",
+    "localTime": "현지 시간"
   },
-  "autocomplete": "Choose Custom Raid Boss",
+  "autocomplete": "맞춤 레이드 보스 선택",
   "advice": {
     "colImprove": "Δ",
     "colLevel": "Lv",
     "colXl": "XL",
-    "vs": "vs."
+    "vs": "vs.",
+    "analyzeCta": "현재 레이드 분석",
+    "analyzeHint": "현재 레이드 {{count}}개 전체를 기준으로 Pokébox를 확인하세요.",
+    "analyzing": "Pokébox 분석 중…",
+    "apply": "적용",
+    "biggestTop6": "상위 6 포켓몬 중 가장 큰 개선: Estimator {{pct}}%",
+    "budgetHint": "이 예산으로 조언을 다시 계산합니다.",
+    "budgetTitle": "강화에 쓸 수 있는 자원",
+    "candy": "사탕",
+    "colCandy": "사탕",
+    "colDust": "모래",
+    "colEstimator": "Est",
+    "colNow": "현재",
+    "current": "현재",
+    "detailError": "이 포켓몬의 강화 조언을 불러오지 못했습니다.",
+    "detailFootnote2": "행을 탭해 목표 레벨을 고른 뒤 적용을 누르세요. Δ = 현재 대비 Estimator 변화이며 비용은 누적입니다.",
+    "detailNone": "가능한 강화 단계가 없습니다.",
+    "detailTitle": "강화 조언",
+    "excludeFuture": "미래 레이드 제외",
+    "filterHint": "현재 레이드와 내 포켓몬 탭에 적용됩니다.",
+    "filterTitle": "레이드 필터",
+    "ifMaxed": "강화 시",
+    "ifPoweredUp": "강화하면",
+    "noBox": "맞춤 조언을 받으려면 Pokébox에 포켓몬을 추가하세요.",
+    "noRaids": "지금은 조언할 현재 레이드가 없습니다.",
+    "none": "Pokébox에 이 보스에게 쓸 만한 카운터가 없습니다.",
+    "perMonHint": "현재 레이드에서 최고 카운터인 횟수 순으로 정렬한 내 포켓몬입니다. 탭하면 순위와 강화를 볼 수 있습니다.",
+    "processing": "강화 개선 처리 중 {{done}}/{{total}}…",
+    "progress": "레이드 {{total}}개 중 {{done}}개 분석 중…",
+    "progressImprove": "강화 개선 계산 중 {{done}}/{{total}}…",
+    "rankN": "{{n}}위",
+    "stardust": "별의모래",
+    "tabPerBoss": "현재 레이드",
+    "tabPerMon": "내 포켓몬",
+    "tabPickBoss": "분석",
+    "title": "레이드 조언",
+    "topFor": "레이드 {{total}}개 중 {{n}}개에서 최고 카운터",
+    "xlCandy": "XL사탕"
+  },
+  "roleBadge": {
+    "ATTACK": "공격수",
+    "DPS": "공격수",
+    "TANK": "실더",
+    "SHIELD": "실더",
+    "HEAL": "힐러",
+    "HEALER": "힐러"
   }
 }
