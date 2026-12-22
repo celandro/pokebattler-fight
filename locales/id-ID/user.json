@@ -1,295 +1,299 @@
 {
-  "title": "Log in to Pokebattler",
+  "title": "Masuk ke Pokebattler",
   "meta": {
-    "description": "Pokebattler stores your Pokemon Go Pokemon in its Pokedex for fast raid counters and more!"
+    "description": "Pokebattler menyimpan Pokémon dari Pokémon GO-mu di Pokédex-nya untuk counter raid cepat dan lainnya!"
   },
-  "description": "Create a free account to access your Pokebox and get free personalized counters!",
-  "explanation": "Pokebattler does not and can not log in to your Pokemon Go account. We do not connect to Niantic servers in any way. Pokebattler only uses this login to know who you are across all your devices. You can login on your phone or tablet or computer and see all the Pokemon that you have entered into our site. We do not share your information or use it for marketing purposes or any other way.",
-  "privacy": "For more information, see our privacy policy",
-  "loading": "Fetching Pokebattler Data",
-  "user": "User",
+  "description": "Buat akun gratis untuk mengakses Pokebox-mu dan dapatkan counter personal gratis!",
+  "explanation": "Pokebattler tidak dan tidak bisa masuk ke akun Pokémon GO-mu. Kami tidak terhubung ke server Niantic dengan cara apa pun. Pokebattler hanya memakai login ini untuk mengenali siapa kamu di semua perangkatmu. Kamu bisa masuk di ponsel, tablet, atau komputer dan melihat semua Pokémon yang sudah kamu masukkan ke situs kami. Kami tidak membagikan informasimu atau memakainya untuk tujuan pemasaran atau cara lain apa pun.",
+  "privacy": "Untuk informasi lebih lanjut, lihat kebijakan privasi kami",
+  "loading": "Mengambil Data Pokebattler",
+  "user": "Pengguna",
   "defaultName": "$t(user:user) #{{userId}}",
   "login": {
-    "connect": "Connect Your Account",
-    "autoCreate": "Authenticating will automatically create your Pokebattler account and log you in",
-    "google": "Sign in with Google",
-    "facebook": "Continue with Facebook",
-    "discord": "Log in with Discord",
-    "patreon": "Log in with Patreon",
-    "patreonDescription": "Pokebattler now supports direct Stripe subscriptions! We highly encourage current Patreon subscribers to migrate to the new subscription plans. Users from countries that Stripe does not support such as Brazil and Mexico as well as users who want to pay through Paypal should continue to use Patreon.",
-    "device": "Skip",
-    "loginReason": "Log in to enable cross device and platform functionality for your account on the Pokebattler.com website and with third party apps such as discord bots",
-    "emailReason": "Pokebattler uses your email address for account linking and customer support purposes only.",
+    "connect": "Hubungkan Akunmu",
+    "autoCreate": "Autentikasi akan otomatis membuat akun Pokebattler-mu dan memasukkanmu",
+    "google": "Masuk dengan Google",
+    "facebook": "Lanjutkan dengan Facebook",
+    "discord": "Masuk dengan Discord",
+    "patreon": "Masuk dengan Patreon",
+    "patreonDescription": "Pokebattler sekarang mendukung langganan Stripe langsung! Kami sangat menyarankan pelanggan Patreon saat ini untuk pindah ke paket langganan baru. Pengguna dari negara yang tidak didukung Stripe seperti Brasil dan Meksiko serta pengguna yang ingin membayar lewat Paypal sebaiknya tetap memakai Patreon.",
+    "device": "Lewati",
+    "loginReason": "Masuk untuk mengaktifkan fungsi lintas perangkat dan platform bagi akunmu di situs Pokebattler.com dan dengan aplikasi pihak ketiga seperti bot Discord",
+    "emailReason": "Pokebattler memakai alamat emailmu hanya untuk menautkan akun dan dukungan pelanggan.",
     "success": {
-      "title": "Logged in Successfully",
-      "fromApi": "$t(login.success.title)! Please wait a moment to continue."
-    }
+      "title": "Berhasil Masuk",
+      "fromApi": "$t(login.success.title)! Harap tunggu sebentar untuk melanjutkan."
+    },
+    "appleUnknownError": "Masuk dengan Apple tidak bisa diselesaikan. Pastikan kamu sudah masuk ke iCloud dengan Apple ID di Pengaturan, lalu coba lagi.",
+    "incomplete": "Proses masuk belum selesai. Silakan ketuk tombol masuk dan coba lagi."
   },
   "link": {
-    "shortTitle": "Connect Accounts",
-    "title": "Connect Your Social Logins",
-    "description": "You can link your Pokebattler account with multiple login methods. When you perform this action, the account you attempt to link to will be merged into the current account. Make sure you are logged in with the account you wish to keep!",
-    "google": "Connect Google Account",
-    "facebook": "Connect Facebook Account",
-    "discord": "Connect Discord Account",
-    "patreon": "Connect Patreon Account",
-    "allLinked": "Wow! You have linked all your accounts. Congratulations on becoming a Pokebattler Account Master!",
+    "shortTitle": "Hubungkan Akun",
+    "title": "Hubungkan Login Sosialmu",
+    "description": "Kamu bisa menautkan akun Pokebattler-mu dengan beberapa metode login. Saat melakukan ini, akun yang kamu coba tautkan akan digabungkan ke akun saat ini. Pastikan kamu masuk dengan akun yang ingin dipertahankan!",
+    "google": "Hubungkan Akun Google",
+    "facebook": "Hubungkan Akun Facebook",
+    "discord": "Hubungkan Akun Discord",
+    "patreon": "Hubungkan Akun Patreon",
+    "allLinked": "Wow! Kamu sudah menautkan semua akunmu. Selamat, kamu menjadi Master Akun Pokebattler!",
     "success": {
-      "title": "Account Linked Successfully"
+      "title": "Akun Berhasil Ditautkan"
     }
   },
   "settings": {
-    "showListImages": "Show Images"
+    "showListImages": "Tampilkan Gambar"
   },
   "details": {
-    "welcome": "Welcome",
-    "description": "Your trainer information below will be used to customize the site and will be displayed to other users."
+    "welcome": "Selamat datang",
+    "description": "Informasi Trainer-mu di bawah akan dipakai untuk menyesuaikan situs dan akan ditampilkan ke pengguna lain."
   },
   "raidParty": {
-    "title": "Raid Party Settings",
-    "description": "Settings for the Pokebattler Raid Party App."
+    "title": "Pengaturan Raid Party",
+    "description": "Pengaturan untuk Aplikasi Pokebattler Raid Party."
   },
   "loggedIn": {
-    "title": "Public Profile",
-    "description": "You have successfully logged in. Fill out your trainer information below, then click on the Pokebox to add your Pokemon for custom results. Then create Battle Parties for use for custom raid results.",
+    "title": "Profil Publik",
+    "description": "Kamu berhasil masuk. Isi informasi Trainer-mu di bawah, lalu klik Pokebox untuk menambahkan Pokémon-mu agar dapat hasil kustom. Kemudian buat Tim Pertarungan untuk dipakai pada hasil raid kustom.",
     "meta": {
-      "description": "Store your Pokemon Go User Info and Pokemon."
+      "description": "Simpan Info Pengguna Pokémon GO dan Pokémon-mu."
     },
-    "profileButton": "Your Profile",
+    "profileButton": "Profilmu",
     "discordLink": {
-      "instructions": "To link your discord account, log out and log back in using the discord login option and the email address tied to this account.",
-      "linkAccounts": "Link your Discord account to this Pokebattler account to enable the Pokebattler Raid Network",
-      "error": "Having issues linking? Email admin@pokebattler.com both of your Pokebattler user ids."
+      "instructions": "Untuk menautkan akun Discord-mu, keluar lalu masuk lagi memakai opsi login Discord dan alamat email yang terkait dengan akun ini.",
+      "linkAccounts": "Tautkan akun Discord-mu ke akun Pokebattler ini untuk mengaktifkan Pokebattler Raid Network",
+      "error": "Bermasalah saat menautkan? Kirim kedua ID pengguna Pokebattler-mu lewat email ke admin@pokebattler.com."
     }
   },
   "logout": {
-    "title": "Logged out",
+    "title": "Sudah keluar",
     "meta": {
-      "description": "You have successfully logged out of Pokebattler."
+      "description": "Kamu berhasil keluar dari Pokebattler."
     },
-    "description": "You have been successfully logged out. Come back later on any device and your Pokebox will be there waiting for you!",
-    "back": "Back to login",
-    "connectAccount": "Connect Account",
-    "button": "Logout"
+    "description": "Kamu berhasil keluar. Kembali lagi nanti di perangkat apa pun dan Pokebox-mu akan menunggumu!",
+    "back": "Kembali ke halaman masuk",
+    "connectAccount": "Hubungkan Akun",
+    "button": "Keluar"
   },
   "delete": {
-    "title": "Remove your Pokebattler account",
-    "privacy": "Pokebattler protects your privacy. The only personal data collected for your account is your email address. We only use the email address for account support and linking accounts, never for spam emails. ",
-    "description": "Not using your account and never coming back? You can delete your account from the Pokebattler servers. This will NOT affect your actual Pokemon Go account because we aren't Niantic",
-    "confirmation": "Account removal is permanent and can not be undone! Are you sure?",
-    "success": "Your account has been successfully deleted. You can recreate an empty account by logging back in again.",
-    "back": "Back to Pokebattler",
-    "button": "Delete Account"
+    "title": "Hapus akun Pokebattler-mu",
+    "privacy": "Pokebattler melindungi privasimu. Satu-satunya data pribadi yang dikumpulkan untuk akunmu adalah alamat emailmu. Kami hanya memakai alamat email untuk dukungan akun dan penautan akun, tidak pernah untuk email spam. ",
+    "description": "Tidak memakai akunmu dan tidak akan kembali lagi? Kamu bisa menghapus akunmu dari server Pokebattler. Ini TIDAK akan memengaruhi akun Pokémon GO aslimu karena kami bukan Niantic",
+    "confirmation": "Penghapusan akun bersifat permanen dan tidak bisa dibatalkan! Apakah kamu yakin?",
+    "success": "Akunmu berhasil dihapus. Kamu bisa membuat ulang akun kosong dengan masuk lagi.",
+    "back": "Kembali ke Pokebattler",
+    "button": "Hapus Akun"
   },
   "subscribed": {
-    "title": "Thank You For Your Support",
+    "title": "Terima Kasih Atas Dukunganmu",
     "meta": {
-      "description": "Pokebattler is made free to use for all through the generous subscriptions of people just like you! Your subscription disables advertisements and unlocks powerful features to help you beat that raid boss or your friends in pvp!"
+      "description": "Pokebattler gratis dipakai semua orang berkat langganan dermawan dari orang-orang seperti kamu! Langgananmu menonaktifkan iklan dan membuka fitur hebat untuk membantumu mengalahkan Bos Raid atau temanmu di PvP!"
     },
-    "patreon": "Patreon subscribers are encouraged to switch to the Stripe based options below for lower prices and better support.  You may email admin@pokebattler.com to receive a coupon applied to your subscription when you switch. Coupon amount will be based on your remaining Patreon subscription. Users in countries Stripe does not support such as Brazil and Mexico as well as users who wish to pay using Paypal should continue using Patreon.",
-    "chooseProduct": "Change Your Subscription",
-    "currentSubscription": "Current Subscription Information",
-    "choosePlan": "Choose Your Plan",
-    "purchase": "Update Your Duration",
-    "currentPlan": "Current Plan",
-    "chargeAmount": "You will be immediately charged a prorated amount of ${{chargeAmount}} immediately. The full amount will be charged at the beginning of each billing cycle.",
+    "patreon": "Pelanggan Patreon dianjurkan beralih ke opsi berbasis Stripe di bawah untuk harga lebih murah dan dukungan lebih baik. Kamu bisa mengirim email ke admin@pokebattler.com untuk menerima kupon yang diterapkan ke langgananmu saat beralih. Jumlah kupon didasarkan pada sisa langganan Patreon-mu. Pengguna di negara yang tidak didukung Stripe seperti Brasil dan Meksiko serta pengguna yang ingin membayar dengan Paypal sebaiknya tetap memakai Patreon.",
+    "chooseProduct": "Ubah Langgananmu",
+    "currentSubscription": "Informasi Langganan Saat Ini",
+    "choosePlan": "Pilih Paketmu",
+    "purchase": "Perbarui Durasimu",
+    "currentPlan": "Paket Saat Ini",
+    "chargeAmount": "Kamu akan langsung ditagih jumlah prorata sebesar ${{chargeAmount}} saat itu juga. Jumlah penuh akan ditagih di awal tiap siklus penagihan.",
     "duringTrial": {
-      "button": "Change Subscription",
-      "description": "During your trial, you may change your subscription freely"
+      "button": "Ubah Langganan",
+      "description": "Selama masa uji coba, kamu bebas mengubah langgananmu"
     },
     "upgradeSubscription": {
-      "button": "Upgrade Subscription",
-      "description": "Upgrade your subscription immediately."
+      "button": "Upgrade Langganan",
+      "description": "Upgrade langgananmu segera."
     },
     "downgradeSubscription": {
-      "button": "Downgrade Subscription",
-      "description": "Downgrade your subscription at the end of your current subscription."
+      "button": "Turunkan Langganan",
+      "description": "Turunkan langgananmu di akhir masa langganan saat ini."
     },
     "changeCreditCard": {
-      "title": "Change Your Payment Information",
-      "button": "Update Information"
+      "title": "Ubah Informasi Pembayaranmu",
+      "button": "Perbarui Informasi"
     }
   },
   "subscription": {
-    "title": "Subscribe to Pokebattler",
+    "title": "Berlangganan Pokebattler",
     "meta": {
-      "description": "Pokebattler is made free to use for all through the generous subscriptions of people just like you! Subscribing disables advertisements and unlocks powerful features to help you beat that raid boss or your friends in pvp!",
+      "description": "Pokebattler gratis dipakai semua orang berkat langganan dermawan dari orang-orang seperti kamu! Berlangganan menonaktifkan iklan dan membuka fitur hebat untuk membantumu mengalahkan Bos Raid atau temanmu di PvP!",
       "image": "https://static.pokebattler.com/images/og_user_subscription.png"
     },
     "app": {
-      "description": "Pokebattler subscriptions are connected to your account and provide enhanced functionality and more detailed analytics across all your devices, app, mobile web and desktop.",
-      "allDevices": "Features",
-      "desktopOnly": "Desktop Only Features",
+      "description": "Langganan Pokebattler terhubung ke akunmu dan memberikan fungsi tambahan serta analitik lebih rinci di semua perangkatmu, aplikasi, web seluler, dan desktop.",
+      "allDevices": "Fitur",
+      "desktopOnly": "Fitur Khusus Desktop",
       "support": {
-        "description": "Having problems with your subscription?  Pokebattler subscriptions are connected to the account you were logged in with at purchase time. Contact support with your old and new Pokebattler ids to merge your accounts",
-        "restorePurchases": "Restore Purchases",
-        "contactSupport": "Contact Support"
+        "description": "Bermasalah dengan langgananmu? Langganan Pokebattler terhubung ke akun yang kamu pakai saat membeli. Hubungi dukungan dengan ID Pokebattler lama dan barumu untuk menggabungkan akunmu",
+        "restorePurchases": "Pulihkan Pembelian",
+        "contactSupport": "Hubungi Dukungan"
       },
       "restore": {
-        "begin": "Reprocessing transactions",
-        "complete": "Reprocessing complete",
-        "noneFound": "No prior purchases on this Apple Id"
+        "begin": "Memproses ulang transaksi",
+        "complete": "Pemrosesan ulang selesai",
+        "noneFound": "Tidak ada pembelian sebelumnya pada Apple Id ini"
       },
-      "freeTrial": "Your account will be charged after the free trial period ends. You may cancel your subscription before the free trial ends to avoid any charges."
+      "freeTrial": "Akunmu akan ditagih setelah masa uji coba gratis berakhir. Kamu bisa membatalkan langganan sebelum uji coba gratis berakhir agar tidak dikenai biaya."
     },
-    "paymentRequest": "One Click Subscribe",
-    "paymentRequestDescription": "One Click Subscribe is supported on most mobile devices. You can also choose to enter in your information below instead",
-    "currentProduct": "Current Benefits",
-    "chooseProduct": "Choose Your Plan",
-    "choosePlan": "Choose Your Duration",
-    "purchase": "Start Your Free Trial!",
-    "creditCard": "Enter your credit card information",
-    "paymentType": "Payment Type",
-    "name": "First and Last Name",
+    "paymentRequest": "Langganan Satu Klik",
+    "paymentRequestDescription": "Langganan Satu Klik didukung di sebagian besar perangkat seluler. Kamu juga bisa memilih memasukkan informasimu di bawah",
+    "currentProduct": "Keuntungan Saat Ini",
+    "chooseProduct": "Pilih Paketmu",
+    "choosePlan": "Pilih Durasimu",
+    "purchase": "Mulai Uji Coba Gratismu!",
+    "creditCard": "Masukkan informasi kartu kreditmu",
+    "paymentType": "Jenis Pembayaran",
+    "name": "Nama Depan dan Belakang",
     "email": "Email",
-    "line1": "Address Line 1",
-    "line2": "Address Line 2",
-    "city": "City",
-    "state": "State",
-    "country": "Country",
-    "idealBank": "iDEAL Bank",
-    "description": "Your credit card information is securely handled by Stripe and never sent to Pokebattler. Stripe processes your subscriptions and informs Pokebattler of your subscription status.",
-    "multiMonth": "Save with a multi month plan!",
-    "requiresLogin": "You Must Log In To Subscribe",
-    "ibanDescription": "By providing your IBAN and confirming this payment, you are authorizing Pokebattler.com and Stripe, our payment service provider, to send instructions to your bank to debit your account and your bank to debit your account in accordance with those instructions. You are entitled to a refund from your bank under the terms and conditions of your agreement with your bank. A refund must be claimed within 8 weeks starting from the date on which your account was debited.",
-    "notNeccessary": "The following fields are usually not required. You only need to fill these out if your payment is declined.",
-    "freeTrial": "{{trialPeriodDays}} Day Free Trial",
+    "line1": "Baris Alamat 1",
+    "line2": "Baris Alamat 2",
+    "city": "Kota",
+    "state": "Provinsi",
+    "country": "Negara",
+    "idealBank": "Bank iDEAL",
+    "description": "Informasi kartu kreditmu ditangani dengan aman oleh Stripe dan tidak pernah dikirim ke Pokebattler. Stripe memproses langgananmu dan memberi tahu Pokebattler tentang status langgananmu.",
+    "multiMonth": "Hemat dengan paket beberapa bulan!",
+    "requiresLogin": "Kamu Harus Masuk untuk Berlangganan",
+    "ibanDescription": "Dengan memberikan IBAN-mu dan mengonfirmasi pembayaran ini, kamu memberi wewenang kepada Pokebattler.com dan Stripe, penyedia layanan pembayaran kami, untuk mengirim instruksi ke bankmu agar mendebit rekeningmu, dan kepada bankmu untuk mendebit rekeningmu sesuai instruksi tersebut. Kamu berhak atas pengembalian dana dari bankmu berdasarkan syarat dan ketentuan perjanjianmu dengan bankmu. Pengembalian dana harus diajukan dalam 8 minggu terhitung sejak tanggal rekeningmu didebit.",
+    "notNeccessary": "Kolom berikut biasanya tidak wajib. Kamu hanya perlu mengisinya jika pembayaranmu ditolak.",
+    "freeTrial": "Uji Coba Gratis {{trialPeriodDays}} Hari",
     "paymentTypes": {
-      "creditCard": "Credit Card",
+      "creditCard": "Kartu Kredit",
       "iban": "IBAN",
       "ideal": "IDEAL"
     },
     "confirmation": {
-      "button": "Subscribe",
+      "button": "Berlangganan",
       "description": "$t(user:subscription.choosePlan)"
     },
     "plans": {
       "1month": {
-        "title": "1 month - ${{intervalCost}}/mo",
-        "subtitle": "You will be charged ${{cost}} each month after your {{trialPeriodDays}} day free trial.",
-        "discount": "Save by selecting a multi month plan",
-        "shortTitle": "1 Month",
-        "monthlyPrice": "Buy a single month. Save by selecting a multi month plan!"
+        "title": "1 bulan - ${{intervalCost}}/bln",
+        "subtitle": "Kamu akan ditagih ${{cost}} tiap bulan setelah uji coba gratis {{trialPeriodDays}} hari.",
+        "discount": "Hemat dengan memilih paket beberapa bulan",
+        "shortTitle": "1 Bulan",
+        "monthlyPrice": "Beli satu bulan. Hemat dengan memilih paket beberapa bulan!"
       },
       "3month": {
-        "title": "3 months - ${{intervalCost}}/mo",
-        "subtitle": "You will be charged ${{cost}} every 3 months after your {{trialPeriodDays}} day free trial.",
-        "discount": "Save {{discount}}% - {{trialPeriodDays}} Day Free Trial",
-        "shortTitle": "3 Month",
+        "title": "3 bulan - ${{intervalCost}}/bln",
+        "subtitle": "Kamu akan ditagih ${{cost}} tiap 3 bulan setelah uji coba gratis {{trialPeriodDays}} hari.",
+        "discount": "Hemat {{discount}}% - Uji Coba Gratis {{trialPeriodDays}} Hari",
+        "shortTitle": "3 Bulan",
         "shortDiscount": "-{{discount}}%",
-        "monthlyPrice": "Buy 3 months upfront for {{currency}}{{intervalCost}} per month."
+        "monthlyPrice": "Beli 3 bulan di muka seharga {{currency}}{{intervalCost}} per bulan."
       },
       "6month": {
-        "title": "6 months - ${{intervalCost}}/mo",
-        "subtitle": "You will be charged ${{cost}} every 6 months after your {{trialPeriodDays}} day free trial.",
-        "discount": "Save {{discount}}% - {{trialPeriodDays}} Day Free Trial",
-        "shortTitle": "6 Month",
+        "title": "6 bulan - ${{intervalCost}}/bln",
+        "subtitle": "Kamu akan ditagih ${{cost}} tiap 6 bulan setelah uji coba gratis {{trialPeriodDays}} hari.",
+        "discount": "Hemat {{discount}}% - Uji Coba Gratis {{trialPeriodDays}} Hari",
+        "shortTitle": "6 Bulan",
         "shortDiscount": "-{{discount}}%",
-        "monthlyPrice": "Buy 6 months upfront for {{currency}}{{intervalCost}} per month."
+        "monthlyPrice": "Beli 6 bulan di muka seharga {{currency}}{{intervalCost}} per bulan."
       }
     },
     "products": {
       "ROLE_BASIC": {
-        "title": "Basic Plan",
-        "subtitle": "An affordable subscription that provides great value"
+        "title": "Paket Basic",
+        "subtitle": "Langganan terjangkau dengan nilai yang bagus"
       },
       "ROLE_STANDARD": {
-        "title": "Standard Plan",
-        "subtitle": "Recommended subscription level for most players"
+        "title": "Paket Standard",
+        "subtitle": "Tingkat langganan yang disarankan untuk kebanyakan pemain"
       },
       "ROLE_BATTLER": {
-        "title": "Battler Plan",
-        "subtitle": "A higher tier for more analytical players"
+        "title": "Paket Battler",
+        "subtitle": "Tingkat lebih tinggi untuk pemain yang lebih analitis"
       },
       "ROLE_CHAMPION": {
-        "title": "Champion Plan",
-        "subtitle": "The best subscription level for the hard core player"
+        "title": "Paket Champion",
+        "subtitle": "Tingkat langganan terbaik untuk pemain hardcore"
       },
       "ROLE_USER": {
-        "title": "Non-Subscriber",
-        "subtitle": "Free benefits for all users"
+        "title": "Non-Pelanggan",
+        "subtitle": "Keuntungan gratis untuk semua pengguna"
       },
       "ROLE_ADMIN": {
-        "title": "Pokebattler Admin",
-        "subtitle": "You could subscribe but it would be a downgrade"
+        "title": "Admin Pokebattler",
+        "subtitle": "Kamu bisa saja berlangganan, tapi itu malah turun tingkat"
       },
       "ROLE_FAN": {
         "title": "Patreon Fan",
-        "subtitle": "If you subscribe below, please remember to cancel your Patreon donations"
+        "subtitle": "Jika kamu berlangganan di bawah, jangan lupa batalkan donasi Patreon-mu"
       },
       "ROLE_SUPPORTER": {
         "title": "Patreon Supporter",
-        "subtitle": "If you subscribe below, please remember to cancel your Patreon donations"
+        "subtitle": "Jika kamu berlangganan di bawah, jangan lupa batalkan donasi Patreon-mu"
       },
       "ROLE_PATREON": {
         "title": "Patreon Patreon",
-        "subtitle": "If you subscribe below, please remember to cancel your Patreon donations"
+        "subtitle": "Jika kamu berlangganan di bawah, jangan lupa batalkan donasi Patreon-mu"
       },
       "ROLE_FANATIC": {
         "title": "Patreon Fanatic",
-        "subtitle": "If you subscribe below, please remember to cancel your Patreon donations"
+        "subtitle": "Jika kamu berlangganan di bawah, jangan lupa batalkan donasi Patreon-mu"
       },
       "ROLE_CONTEST": {
-        "title": "Contest Winner",
-        "subtitle": "Equivalent to a Champion plan below"
+        "title": "Pemenang Kontes",
+        "subtitle": "Setara dengan paket Champion di bawah"
       },
       "ROLE_PATREON_USER": {
-        "title": "Patreon User",
-        "subtitle": "Notice: Your level will revert to a non-subscriber soon"
+        "title": "Pengguna Patreon",
+        "subtitle": "Perhatian: Tingkatmu akan segera kembali menjadi non-pelanggan"
       },
       "ROLE_SUPPORTER2": {
         "title": "Patreon Supporter",
-        "subtitle": "If you subscribe below, please remember to cancel your Patreon donations"
+        "subtitle": "Jika kamu berlangganan di bawah, jangan lupa batalkan donasi Patreon-mu"
       }
     },
     "upsell": {
-      "rankingByType": "Subscribers have access to ranking features that are too expensive to give to everyone including party power, ranking by type and primal boosts!",
-      "premium": "Premium ranking features"
+      "rankingByType": "Pelanggan punya akses ke fitur peringkat yang terlalu mahal untuk diberikan ke semua orang, termasuk Party Power, peringkat menurut tipe, dan boost Primal!",
+      "premium": "Fitur peringkat premium"
     },
     "transaction": {
-      "start": "Processing subscription",
-      "verify": "Upgrading your account",
-      "confirm": "Account successfully upgraded",
-      "complete": "Thank you for your support",
-      "restore": "Restoring your subscriptions. This may take some time"
+      "start": "Memproses langganan",
+      "verify": "Meng-upgrade akunmu",
+      "confirm": "Akun berhasil di-upgrade",
+      "complete": "Terima kasih atas dukunganmu",
+      "restore": "Memulihkan langgananmu. Ini mungkin butuh waktu"
     },
     "error": {
-      "playLogin": "Could not complete transaction. Please log in to Google Play and try again",
-      "unknown": "Could not complete transaction! Please contact admin@pokebattler.com",
-      "cancelled": "Subscription cancelled",
-      "verification": "Could not verify transaction! Please contact admin@pokebattler.com",
-      "store": "Error connecting to store",
-      "restore": "Could not restore transactions! Please contact admin@pokebattler.com",
-      "transactionRestore": "Can not apply transaction. Please log in on original account or contact admin@pokebattler.com"
-    }
+      "playLogin": "Tidak bisa menyelesaikan transaksi. Silakan masuk ke Google Play dan coba lagi",
+      "unknown": "Tidak bisa menyelesaikan transaksi! Silakan hubungi admin@pokebattler.com",
+      "cancelled": "Langganan dibatalkan",
+      "verification": "Tidak bisa memverifikasi transaksi! Silakan hubungi admin@pokebattler.com",
+      "store": "Gagal terhubung ke toko",
+      "restore": "Tidak bisa memulihkan transaksi! Silakan hubungi admin@pokebattler.com",
+      "transactionRestore": "Tidak bisa menerapkan transaksi. Silakan masuk dengan akun asli atau hubungi admin@pokebattler.com",
+      "differentAccount": "Pembelian ini milik akun Pokebattler lain, jadi tidak dipulihkan."
+    },
+    "pending": "Pembayaranmu masih tertunda. Pembelianmu akan diterapkan otomatis setelah selesai."
   },
   "roles": {
-    "title": "Account Information",
-    "heading": "Current Benefits",
-    "description": "Contribute to Pokebattler for premium benefits including a larger Pokebox and an ad free experience. Pokebattler is only possible by the generous support of people just like you, contributing to the increasing server costs of hosting this site.",
-    "maxPokemon": "Max Pokemon",
-    "maxBattleParties": "Max Battle Parties",
-    "maxNumParty": "Max Party Power Size",
-    "globalRaidHeadStartMs": "Global Raid Head Start",
-    "quality": "Simulation Quality",
-    "thanks": "Thank you for supporting Pokebattler! Your contributions are greatly appreciated.",
-    "support": "Support Pokebattler",
-    "matrixMaxPokemon": "Matrix - Max Pokemon",
-    "matrixMaxType": "Matrix - Max Types",
-    "matrixMetaTypes": "Matrix - Meta Types",
-    "hideAds": "Ad Free Experience",
-    "enabled": "Enabled",
-    "disabled": "Disabled",
-    "rankingByType": "Ranking Filter By Types",
+    "title": "Informasi Akun",
+    "heading": "Keuntungan Saat Ini",
+    "description": "Berkontribusilah ke Pokebattler untuk keuntungan premium, termasuk Pokebox lebih besar dan pengalaman bebas iklan. Pokebattler hanya bisa ada berkat dukungan dermawan dari orang-orang seperti kamu, yang membantu menanggung biaya server yang terus naik untuk menjalankan situs ini.",
+    "maxPokemon": "Maks Pokémon",
+    "maxBattleParties": "Maks Tim Pertarungan",
+    "maxNumParty": "Ukuran Maks Party Power",
+    "globalRaidHeadStartMs": "Start Duluan Raid Global",
+    "quality": "Kualitas Simulasi",
+    "thanks": "Terima kasih sudah mendukung Pokebattler! Kontribusimu sangat kami hargai.",
+    "support": "Dukung Pokebattler",
+    "matrixMaxPokemon": "Matrix - Maks Pokémon",
+    "matrixMaxType": "Matrix - Maks Tipe",
+    "matrixMetaTypes": "Matrix - Tipe Meta",
+    "hideAds": "Pengalaman Bebas Iklan",
+    "enabled": "Aktif",
+    "disabled": "Nonaktif",
+    "rankingByType": "Filter Peringkat Menurut Tipe",
     "role": {
-      "ROLE_USER": "Pokebattler User",
-      "ROLE_ADMIN": "Pokebattler Admin",
+      "ROLE_USER": "Pengguna Pokebattler",
+      "ROLE_ADMIN": "Admin Pokebattler",
       "ROLE_FAN": "Pokebattler Fan",
       "ROLE_SUPPORTER": "Pokebattler Supporter (Legacy)",
       "ROLE_PATREON": "Pokebattler Patreon",
       "ROLE_FANATIC": "Pokebattler Fanatic",
-      "ROLE_CONTEST": "Pokebattler Contest Winner",
-      "ROLE_PATREON_USER": "Pokebattler Patreon User",
+      "ROLE_CONTEST": "Pemenang Kontes Pokebattler",
+      "ROLE_PATREON_USER": "Pengguna Patreon Pokebattler",
       "ROLE_SUPPORTER2": "Pokebattler Supporter",
       "ROLE_BASIC": "Basic",
       "ROLE_STANDARD": "Standard",
@@ -299,65 +303,65 @@
   },
   "userSubscription": {
     "createdAt": {
-      "label": "Created At",
+      "label": "Dibuat Pada",
       "value": "{{createdAt,shortdate}}"
     },
     "endedAt": {
-      "label": "Ended At",
+      "label": "Berakhir Pada",
       "value": "{{endedAt,shortdate}}"
     },
     "currentPeriodStart": {
-      "label": "Current Period Start",
+      "label": "Awal Periode Saat Ini",
       "value": "{{currentPeriodStart,shortdate}}"
     },
     "currentPeriodEnd": {
-      "label": "Current Period End",
+      "label": "Akhir Periode Saat Ini",
       "value": "{{currentPeriodEnd,shortdate}}"
     },
     "trialStart": {
-      "label": "Trial Start",
+      "label": "Awal Uji Coba",
       "value": "{{trialStart,shortdate}}"
     },
     "trialEnd": {
-      "label": "Trial End",
+      "label": "Akhir Uji Coba",
       "value": "{{trialEnd,shortdate}}"
     },
     "lastUpdate": {
-      "label": "Last Update",
+      "label": "Pembaruan Terakhir",
       "value": "{{lastUpdate,shortdate}}"
     },
     "subscriptionPlatform": {
       "label": "",
       "value": "{{subscriptionPlatform}} - {{role}}"
     },
-    "planId": "Plan Id",
-    "cancel": "Cancel Your Subscription",
-    "renew": "Renew Your Subscription",
+    "planId": "ID Paket",
+    "cancel": "Batalkan Langgananmu",
+    "renew": "Perpanjang Langgananmu",
     "platform": {
       "ios": {
-        "title": "App Store Subscription",
-        "manageSubscription": "Manage this App Store subscription ",
+        "title": "Langganan App Store",
+        "manageSubscription": "Kelola langganan App Store ini ",
         "platformLink": "itms-apps://apps.apple.com/account/subscriptions",
         "link": "https://apps.apple.com/account/subscriptions",
         "icon": "https://static.pokebattler.com/images/pokebattler_raid_party.png"
       },
       "android": {
-        "title": "Play Store Subscription",
-        "manageSubscription": "Manage this Play Store subscription",
+        "title": "Langganan Play Store",
+        "manageSubscription": "Kelola langganan Play Store ini",
         "platformLink": "https://play.google.com/store/account/subscriptions",
         "link": "https://play.google.com/store/account/subscriptions",
         "icon": "https://static.pokebattler.com/images/pokebattler_raid_party.png"
       },
       "stripe": {
-        "title": "Website Subscription",
-        "manageSubscription": "Manage this Stripe subscription on the website.",
+        "title": "Langganan Situs Web",
+        "manageSubscription": "Kelola langganan Stripe ini di situs web.",
         "platformLink": "https://www.pokebattler.com/user/subscription",
         "link": "https://www.pokebattler.com/user/subscription",
         "icon": "https://static.pokebattler.com/images/pokebattler_raid_party.png"
       },
       "patreon": {
-        "title": "Patreon Subscription",
-        "manageSubscription": "Manage this Patreon subscription",
+        "title": "Langganan Patreon",
+        "manageSubscription": "Kelola langganan Patreon ini",
         "platformLink": "https://www.patreon.com/pokebattler",
         "link": "https://www.patreon.com/pokebattler",
         "icon": "https://static.pokebattler.com/images/pokebattler_square.png"
@@ -365,30 +369,30 @@
     },
     "statuses": {
       "trialing": {
-        "title": "Free Trial Period",
-        "description": "Your Pokebattler subscription comes with a trial period to allow you the option to cancel with no charge if you are not happy with the service.",
-        "cancelled": "Your Pokebattler subscription was cancelled. Why not try us again?"
+        "title": "Masa Uji Coba Gratis",
+        "description": "Langganan Pokebattler-mu dilengkapi masa uji coba agar kamu bisa membatalkan tanpa biaya jika tidak puas dengan layanannya.",
+        "cancelled": "Langganan Pokebattler-mu dibatalkan. Mau coba kami lagi?"
       },
       "active": {
-        "title": "Active Membership",
-        "description": "Your Pokebattler membership is started.  Your membership is set to renew at {{currentPeriodEnd}}",
-        "cancelled": "Your Pokebattler membership will cancel as of {{currentPeriodEnd}}. Please continue to enjoy your subscription until then!"
+        "title": "Keanggotaan Aktif",
+        "description": "Keanggotaan Pokebattler-mu sudah dimulai. Keanggotaanmu akan diperpanjang pada {{currentPeriodEnd}}",
+        "cancelled": "Keanggotaan Pokebattler-mu akan berakhir per {{currentPeriodEnd}}. Silakan terus nikmati langgananmu sampai saat itu!"
       },
       "incomplete": {
-        "title": "Incomplete Membership",
-        "description": "Your Pokebattler membership requires action by you to complete.  You need to confirm your subscription with your payment provider."
+        "title": "Keanggotaan Belum Lengkap",
+        "description": "Keanggotaan Pokebattler-mu memerlukan tindakanmu agar selesai. Kamu perlu mengonfirmasi langgananmu dengan penyedia pembayaranmu."
       },
       "incomplete_expired": {
-        "title": "Incomplete Membership",
-        "description": "Your Pokebattler membership required action by you to complete but that time has passed. You will need to subscribe again."
+        "title": "Keanggotaan Belum Lengkap",
+        "description": "Keanggotaan Pokebattler-mu memerlukan tindakanmu agar selesai, tetapi waktunya sudah lewat. Kamu perlu berlangganan lagi."
       },
       "past_due": {
-        "title": "Past Due Membership",
-        "description": "Your Pokebattler membership did not go through.  You will need to update your payment information and subscribe again"
+        "title": "Keanggotaan Menunggak",
+        "description": "Pembayaran keanggotaan Pokebattler-mu tidak berhasil. Kamu perlu memperbarui informasi pembayaran dan berlangganan lagi"
       },
       "canceled": {
-        "title": "Canceled Membership",
-        "description": "Your Pokebattler membership was canceled.  Your last membership date was {{currentPeriodEnd}}.",
+        "title": "Keanggotaan Dibatalkan",
+        "description": "Keanggotaan Pokebattler-mu dibatalkan. Tanggal terakhir keanggotaanmu adalah {{currentPeriodEnd}}.",
         "cancelled": "$t(userSubscription.statuses.canceled.description)"
       },
       "cancelled": {
@@ -399,69 +403,74 @@
     }
   },
   "sponsor": {
-    "title": "Support {{app}}",
+    "title": "Dukung {{app}}",
     "meta": {
-      "description": "Assign a percentage of your Pokebattler membership to {{app}}"
+      "description": "Alokasikan persentase dari keanggotaan Pokebattler-mu untuk {{app}}"
     },
-    "description": "Pokebattler now offers a way to sponsor selected Pokebattler partners who provide valuable services for the community. Pokebattler hopes you consider supporting these creators to help keep the community alive and thriving",
-    "cancel": "Cancel Sponsorship",
+    "description": "Pokebattler kini menawarkan cara untuk mensponsori mitra Pokebattler terpilih yang menyediakan layanan berharga bagi komunitas. Pokebattler berharap kamu mempertimbangkan untuk mendukung para kreator ini agar komunitas tetap hidup dan berkembang",
+    "cancel": "Batalkan Sponsor",
     "how": {
-      "title": "How it works",
-      "description": "If you choose to sponsor a creator, they will receive a percentage of your subscription before any taxes, fees or discounts.  The higher your subscription level, the higher the percentage.  At the beginning of each month, Pokebattler cuts a check to each creator based on the active subscriptions for the month.  The creators are provided a list of sponsors along with a portion of their public profile information and subscription level.",
-      "description2": "This sponsorship does not cost anything extra and  does not change the terms of your Pokebattler subscription in any way."
+      "title": "Cara kerjanya",
+      "description": "Jika kamu memilih mensponsori seorang kreator, mereka akan menerima persentase dari langgananmu sebelum pajak, biaya, atau diskon apa pun. Makin tinggi tingkat langgananmu, makin tinggi persentasenya. Di awal tiap bulan, Pokebattler mengirim pembayaran ke tiap kreator berdasarkan langganan aktif pada bulan itu. Para kreator diberi daftar sponsor beserta sebagian informasi profil publik dan tingkat langganan mereka.",
+      "description2": "Sponsor ini tidak menambah biaya apa pun dan tidak mengubah ketentuan langganan Pokebattler-mu dengan cara apa pun."
     },
     "legal": {
-      "title": "Legal",
-      "description": "Sponsoring a 3rd party authorizes Pokebattler to share public profile data with that third party including user id, trainer name and discord name as well as non-public data regarding subscription dates and levels. Email address and account ids are not shared with sponsored creators. Sponsorship applies to Stripe, Apple and Google subscriptions only, Patreon subscriptions are not included."
+      "title": "Hukum",
+      "description": "Mensponsori pihak ketiga berarti memberi wewenang kepada Pokebattler untuk membagikan data profil publik kepada pihak ketiga tersebut, termasuk ID pengguna, nama Trainer, dan nama Discord, serta data non-publik mengenai tanggal dan tingkat langganan. Alamat email dan ID akun tidak dibagikan kepada kreator yang disponsori. Sponsor hanya berlaku untuk langganan Stripe, Apple, dan Google, langganan Patreon tidak termasuk."
     },
     "button": {
-      "title": "Sponsor {{name}}"
+      "title": "Sponsori {{name}}"
     },
-    "currentSponsored": "Currently Sponsoring {{name}} ({{app}})",
-    "notSubscribed": "You are not currently subscribed to Pokebattler. You will need to subscribe in order to support {{app}}",
+    "currentSponsored": "Saat Ini Mensponsori {{name}} ({{app}})",
+    "notSubscribed": "Kamu saat ini tidak berlangganan Pokebattler. Kamu perlu berlangganan untuk mendukung {{app}}",
     "sponsored": {
       "pokenav": {
-        "description": "PokeNav is a Pokemon Go Discord Bot for raiding, trading and more. It provides Pokebattler counters and raid parties to Discord servers",
-        "quote": "Sponsoring PokeNav helps support its development and cover it's ongoing costs",
-        "thanks": "Thank you for sponsoring PokeNav! Your contribution helps cover its ongoing costs and development.",
+        "description": "PokeNav adalah Bot Discord Pokémon GO untuk raid, pertukaran, dan lainnya. Bot ini menyediakan counter Pokebattler dan raid party ke server Discord",
+        "quote": "Mensponsori PokeNav membantu mendukung pengembangannya dan menutup biaya operasionalnya",
+        "thanks": "Terima kasih sudah mensponsori PokeNav! Kontribusimu membantu menutup biaya operasional dan pengembangannya.",
         "name": "IVpips",
         "app": "Pokenav",
         "iconUrl": "https://pokenavbot.com/assets/images/logo.png"
       },
       "clembotdark": {
-        "description": "Clembot Dark is a Pokemon Go Discord Bot for raiding",
-        "quote": "Pokebattler is an amazing resource to all your answers related to raiding (customizable per user). Pokebattler integration with Clembot is aimed to bring all that information on discord servers as well, so excited!",
-        "thanks": "Thank you so much for supporting Clembot.",
+        "description": "Clembot Dark adalah Bot Discord Pokémon GO untuk raid",
+        "quote": "Pokebattler adalah sumber luar biasa untuk semua jawabanmu seputar raid (bisa disesuaikan per pengguna). Integrasi Pokebattler dengan Clembot bertujuan membawa semua informasi itu ke server Discord juga, seru sekali!",
+        "thanks": "Terima kasih banyak sudah mendukung Clembot.",
         "name": "B!",
         "app": "Clembot Dark",
         "iconUrl": "https://cdn.discordapp.com/app-icons/363917328880107522/2f4e04668ff5ef15d309faaec40f9418.png?size=256"
       },
       "pvpoke": {
-        "description": "Pvpoke is open-source tool for simulating, ranking, and building teams for Pokemon GO PvP (player versus player) battles",
-        "quote": "I'm very excited to partner with Pokebattler to help bring the best of battle simulation! With a Pokebattler subscription, you'll be able to store hundreds of your PvP Pokemon to analyze on Pokebattler and PvPoke.com.",
-        "thanks": "Thanks so much for subscribing and for your support for PvPoke! I'll see you in the arena!",
+        "description": "Pvpoke adalah alat sumber terbuka untuk menyimulasikan, memeringkat, dan menyusun tim untuk pertarungan PvP (pemain lawan pemain) Pokémon GO",
+        "quote": "Aku sangat senang bermitra dengan Pokebattler untuk membantu menghadirkan simulasi pertarungan terbaik! Dengan langganan Pokebattler, kamu bisa menyimpan ratusan Pokémon PvP-mu untuk dianalisis di Pokebattler dan PvPoke.com.",
+        "thanks": "Terima kasih banyak sudah berlangganan dan atas dukunganmu untuk PvPoke! Sampai jumpa di arena!",
         "name": "Matt",
         "app": "PvPoke.com",
         "iconUrl": "https://pvpoke.com/img/app_192.png"
       },
       "nexus": {
-        "description": "Nexus is a discord bot for coordinating raids, trades and getting useful information for Pokémon Go",
-        "quote": "By sponsoring Nexus you are helping to cover costs as the application grows",
-        "thanks": "Thank you for sponsoring Nexus! You make it possible to keep the bot up and running",
+        "description": "Nexus adalah bot Discord untuk mengoordinasikan raid, pertukaran, dan mendapatkan informasi berguna untuk Pokémon GO",
+        "quote": "Dengan mensponsori Nexus, kamu membantu menutup biaya seiring aplikasinya berkembang",
+        "thanks": "Terima kasih sudah mensponsori Nexus! Kamu membuat bot ini bisa terus berjalan",
         "name": "10Criz",
         "app": "Nexus",
         "iconUrl": "https://static.pokebattler.com/images/nexus_logo.png"
       },
       "minpoke": {
-        "description": "Minpoke is a Pokémon Go website that provides is a discord bot for coordinating raids, trades and getting useful information for Pokémon Go",
-        "quote": "By sponsoring Minpoke you are helping to cover costs as the application grows",
-        "thanks": "Thank you for sponsoring Minpoke! You make it possible to keep the website up and running",
+        "description": "Minpoke adalah situs web Pokémon GO yang menyediakan bot Discord untuk mengoordinasikan raid, pertukaran, dan mendapatkan informasi berguna untuk Pokémon GO",
+        "quote": "Dengan mensponsori Minpoke, kamu membantu menutup biaya seiring aplikasinya berkembang",
+        "thanks": "Terima kasih sudah mensponsori Minpoke! Kamu membuat situs webnya bisa terus berjalan",
         "name": "Minpoke",
         "app": "Minpoke",
         "iconUrl": "https://static.pokebattler.com/images/minpokelogo.png"
       },
       "leekduck": {
-        "iconUrl": "https://leekduck.com/assets/img/favicon/apple-touch-icon.png"
+        "iconUrl": "https://leekduck.com/assets/img/favicon/apple-touch-icon.png",
+        "description": "LeekDuck.com adalah sumber andalan untuk jadwal event Pokémon GO, daftar Bos Raid, tugas riset, dan isi Telur",
+        "quote": "Senang bisa bekerja sama dengan Pokebattler! Langgananmu membantu menjaga panduan event dan alat LeekDuck tetap gratis untuk setiap Trainer.",
+        "thanks": "Terima kasih sudah mensponsori LeekDuck! Dukunganmu membuat panduan event terus hadir.",
+        "name": "LeekDuck",
+        "app": "LeekDuck.com"
       }
     }
   },
@@ -469,27 +478,102 @@
     "AR": "Argentina",
     "AU": "Australia",
     "AT": "Austria",
-    "BE": "Belgium",
+    "BE": "Belgia",
     "BG": "Bulgaria",
-    "CA": "Canada",
+    "CA": "Kanada",
     "DK": "Denmark",
-    "FI": "Finland",
-    "FR": "France",
-    "DE": "Germany",
+    "FI": "Finlandia",
+    "FR": "Prancis",
+    "DE": "Jerman",
     "HK": "Hong Kong",
-    "HU": "Hungary",
-    "IE": "Ireland",
-    "IT": "Italy",
-    "JP": "Japan",
-    "LU": "Luxembourg",
-    "NL": "Netherlands",
-    "NZ": "New Zealand",
-    "NO": "Norway",
+    "HU": "Hungaria",
+    "IE": "Irlandia",
+    "IT": "Italia",
+    "JP": "Jepang",
+    "LU": "Luksemburg",
+    "NL": "Belanda",
+    "NZ": "Selandia Baru",
+    "NO": "Norwegia",
     "PT": "Portugal",
-    "ES": "Spain",
-    "SE": "Sweden",
-    "CH": "Switzerland",
-    "GB": "United Kingdom",
-    "US": "United States"
+    "ES": "Spanyol",
+    "SE": "Swedia",
+    "CH": "Swiss",
+    "GB": "Britania Raya",
+    "US": "Amerika Serikat"
+  },
+  "ads": {
+    "watchToEarn": "Tonton iklan untuk mendapat {{coins}} koin",
+    "rewardPending": "Menambahkan koinmu…",
+    "rewardGranted": "Kamu mendapat {{coins}} koin!",
+    "notReady": "Belum ada iklan yang siap. Silakan coba lagi sebentar.",
+    "failed": "Iklan tidak bisa ditampilkan. Silakan coba lagi nanti.",
+    "primer": {
+      "title": "Pokebattler sekarang menampilkan iklan",
+      "body1": "Biaya server Pokebattler naik signifikan seiring berkembangnya komunitas. Kami menambahkan iklan untuk membantu menutupnya dan menjaga Pokebattler tetap berjalan.",
+      "body2": "Di layar berikutnya, iOS akan menanyakan apakah pelacakan diizinkan. Mengizinkannya membuat kami bisa menampilkan iklan yang lebih relevan — yang menghasilkan lebih banyak dan membantu menjaga Pokebattler tetap berjalan dan gratis untuk semua orang. Kamu bisa mengubahnya kapan saja di Pengaturan > Privasi & Keamanan > Pelacakan.",
+      "continue": "Lanjutkan"
+    }
+  },
+  "coinHistory": {
+    "title": "Riwayat Koin",
+    "recent": "Transaksi terbaru",
+    "empty": "Belum ada transaksi.",
+    "loading": "Memuat…",
+    "types": {
+      "earnedAds": "Menonton iklan",
+      "payment": "Membeli koin",
+      "refund": "Pengembalian dana",
+      "incomingVote": "Menerima suara",
+      "outgoingVote": "Memberi suara",
+      "joinEarly": "Gabung raid lebih awal",
+      "hostBoost": "Boost raid"
+    }
+  },
+  "store": {
+    "coins": {
+      "title": "Beli Koin",
+      "description": "Koin membuka boost tuan rumah raid dan lainnya. Dapatkan gratis dengan menerima jempol atau menonton iklan. Dukung aplikasi dengan membeli paket. Paket lebih besar diskonnya besar!",
+      "bonus": "Bonus +{{percent}}%",
+      "save": "Hemat {{percent}}%",
+      "unavailable": "Paket koin saat ini tidak tersedia. Silakan coba lagi nanti.",
+      "purchaseComplete": "{{coins}} koin ditambahkan!",
+      "disclosure": "Koin adalah mata uang virtual sekali pakai yang hanya digunakan di dalam Pokebattler Raid Party. Koin tidak memiliki nilai uang, tidak dapat dikembalikan dananya, dan tidak dapat ditukar dengan uang tunai."
+    }
+  },
+  "account": {
+    "title": "Akunmu",
+    "email": "Email",
+    "noEmail": "Tidak ada email tercatat",
+    "linkedAccounts": "Akun tertaut",
+    "linked": "Tertaut",
+    "notLinked": "Belum tertaut",
+    "noneLinked": "Belum ada login yang tertaut ke akun ini. Tautkan satu di bawah agar Pokebox-mu tidak hilang jika kamu ganti perangkat.",
+    "providers": {
+      "google": "Google",
+      "apple": "Apple",
+      "facebook": "Facebook",
+      "discord": "Discord",
+      "patreon": "Patreon",
+      "device": "Hanya perangkat ini"
+    }
+  },
+  "mcp": {
+    "title": "Akses Claude MCP",
+    "subtitle": "Pakai simulasi Pokebattler di dalam Claude-mu sendiri",
+    "description": "Pelanggan bisa menghubungkan Claude (Claude Code atau Claude Desktop) langsung ke simulator pertarungan Pokebattler. Tanyakan pada Claude soal counter raid, simulasi pertarungan, set serangan, dan matchup tipe — ditenagai mesin yang sama dengan situs ini.",
+    "generateButton": "Buat Token MCP",
+    "tokenLabel": "Token MCP-mu",
+    "commandLabel": "Perintah penyiapan Claude Code",
+    "geminiCommandLabel": "Perintah penyiapan Gemini CLI",
+    "codexConfigLabel": "Penyiapan OpenAI Codex — tambahkan ke ~/.codex/config.toml",
+    "expires": "Token ini berlaku sampai",
+    "keepSecret": "Perlakukan seperti kata sandi — siapa pun yang punya token ini bisa memakai langgananmu. Buat token baru untuk menggantinya.",
+    "subscribePrompt": "Akses MCP termasuk dalam langganan Standard ke atas.",
+    "error": "Tidak bisa membuat token. Silakan coba lagi atau hubungi dukungan."
+  },
+  "lostAccess": {
+    "title": "Kehilangan akses ke akunmu, atau sudah membayar tapi tidak melihat langganan?",
+    "description": "Jika kamu pernah berlangganan tetapi tidak ada yang muncul di sini, atau tidak bisa lagi masuk ke email atau akun yang dipakai berlangganan, kami bisa menemukannya — silakan kirim email ke kami sebelum mengajukan sengketa ke bank. Sertakan apa saja dari struk pembayaranmu (nomor struk, nomor faktur, atau 4 digit terakhir kartumu) dan kami akan mencari langgananmu lalu memindahkannya ke akunmu saat ini, membatalkannya, atau mengembalikan dananya. Kami biasanya membalas dalam 24 jam.",
+    "emailSubject": "Bantu saya menemukan akun atau langganan Pokebattler saya"
   }
 }

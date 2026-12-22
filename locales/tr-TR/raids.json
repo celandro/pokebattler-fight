@@ -1,443 +1,519 @@
 {
-  "title": "Raid Counters",
+  "title": "Akın Karşıtları",
   "meta": {
-    "description": "Find Pokemon Go raid counters with weather, friendship and even your own Pokebox. Get the 30 best counters with the world's #1 custom raid guide.",
+    "description": "Hava durumu, arkadaşlık ve hatta kendi Pokebox'ınla Pokémon GO akın karşıtlarını bul. Dünyanın 1 numaralı özel akın rehberiyle en iyi 30 karşıtı gör.",
     "image": "https://static.pokebattler.com/images/og_raid_counters.jpg"
   },
-  "linkLabel": "Raid Counters",
-  "intro": "Pokemon Go raids are here! Find out which Pokémon will counter raid bosses the best with the world's most accurate custom Pokemon Go Raid Guide. Just select the raid below to see the best counters for each moveset!",
+  "linkLabel": "Akın Karşıtları",
+  "intro": "Pokémon GO akınları burada! Dünyanın en isabetli özel Pokémon GO Akın Rehberi ile hangi Pokémon'ların akın patronlarına en iyi karşı koyacağını öğren. Her saldırı seti için en iyi karşıtları görmek üzere aşağıdan bir akın seç!",
   "breakingNews": {
-    "title": "Breaking News",
-    "subtitle": "Popular Raids In Pokemon Go",
-    "header": "$t(constants:pokemon.{{pokemonId}}) Counters"
+    "title": "Son Dakika",
+    "subtitle": "Pokémon GO'da Popüler Akınlar",
+    "header": "$t(constants:pokemon.{{pokemonId}}) Karşıtları",
+    "maxLink": "Güncel max savaşları"
   },
   "articles": {
-    "title": "Latest Raid News!",
-    "subtitle": "Articles and Videos About Pokemon Go Raids From Top Players And Researchers"
+    "title": "En Son Akın Haberleri!",
+    "subtitle": "En İyi Oyuncular ve Araştırmacılardan Pokémon GO Akınları Hakkında Makaleler ve Videolar"
   },
   "guide": {
-    "title": "Pokebattler $t(constants:pokemon.{{pokemonId}}) Raid Counter Guides",
-    "subtitle": "How To Defeat $t(constants:pokemon.{{pokemonId}}) in Pokemon Go",
-    "infographicDownload": "Download $t(constants:pokemon.{{pokemonId}}) Infographic",
-    "infographicDownloadButton": "Download High Resolution Infographic",
-    "article": "Read The Full $t(constants:pokemon.{{pokemonId}}) Raid Counter Guide Below"
+    "title": "Pokebattler $t(constants:pokemon.{{pokemonId}}) Akın Karşıtı Rehberleri",
+    "subtitle": "Pokémon GO'da $t(constants:pokemon.{{pokemonId}}) Nasıl Yenilir",
+    "infographicDownload": "$t(constants:pokemon.{{pokemonId}}) İnfografiğini İndir",
+    "infographicDownloadButton": "Yüksek Çözünürlüklü İnfografiği İndir",
+    "article": "$t(constants:pokemon.{{pokemonId}}) Akın Karşıtı Rehberinin Tamamını Aşağıda Oku"
   },
   "tierList": {
-    "raidTier": "Raid Tier",
-    "guessTier": "Guess Tier",
+    "raidTier": "Akın Kademesi",
+    "guessTier": "Tahmini Kademe",
     "common": {
-      "boss": "Boss",
-      "raidTier": "Raid Tier",
-      "difficulty": "Difficulty"
+      "boss": "Patron",
+      "raidTier": "Akın Kademesi",
+      "difficulty": "Zorluk"
     },
     "RAID_LEVEL_NEWS": {
-      "title": "News",
-      "subtitle": "Scheduled Raids",
-      "intro": "Currently scheduled Pokemon Go raids."
+      "title": "Haberler",
+      "subtitle": "Planlanan Akınlar",
+      "intro": "Şu anda planlanmış Pokémon GO akınları."
     },
     "RAID_LEVEL_BREAKING_NEWS": {
-      "title": "News",
-      "subtitle": "Scheduled Raids",
-      "intro": "Currently scheduled Pokemon Go raids."
+      "title": "Haberler",
+      "subtitle": "Planlanan Akınlar",
+      "intro": "Şu anda planlanmış Pokémon GO akınları."
     },
     "RAID_LEVEL_REMOTE": {
-      "title": "Remote",
-      "subtitle": "Multi-person raids",
-      "intro": "Difficult Pokemon Go raids, designed for 2 or more players."
+      "title": "Uzaktan",
+      "subtitle": "Çok oyunculu akınlar",
+      "intro": "2 veya daha fazla oyuncu için tasarlanmış zorlu Pokémon GO akınları."
     },
     "RAID_LEVEL_MAX": {
       "title": "Max",
-      "subtitle": "In person Dynamax and Gigantamax Raids raids",
-      "intro": "Very difficult max battles you can only fight with Max Pokemon that reward Max Pokemon"
+      "subtitle": "Yüz yüze Dynamax ve Gigantamax Akınları",
+      "intro": "Yalnızca Max Pokémon'larla savaşabileceğin ve Max Pokémon ödüllü çok zorlu max savaşları"
     },
     "RAID_LEVEL_SHADOW": {
-      "title": "Shadow",
-      "subtitle": "In person shadow raids",
-      "intro": "More difficult raids that reward Shadow Pokemon"
+      "title": "Gölge",
+      "subtitle": "Yüz yüze gölge akınları",
+      "intro": "Gölge Pokémon ödüllü daha zorlu akınlar"
     },
     "RAID_LEVEL_LOCAL": {
-      "title": "Local",
-      "subtitle": "Local raids",
-      "intro": "Easy Pokemon Go raids, designed to be defeated by a single player."
+      "title": "Yerel",
+      "subtitle": "Yerel akınlar",
+      "intro": "Tek oyuncunun yenebileceği şekilde tasarlanmış kolay Pokémon GO akınları."
     },
     "RAID_LEVEL_ALL_RAIDS": {
-      "title": "Raids",
-      "subtitle": "Standard raids",
-      "intro": "The original Pokemon Go raids, uses a standard raid pass or remote raid pass."
+      "title": "Akınlar",
+      "subtitle": "Standart akınlar",
+      "intro": "Orijinal Pokémon GO akınları; standart akın bileti veya uzaktan akın bileti kullanır."
     },
     "RAID_LEVEL_MEGAS": {
-      "title": "Megas",
-      "subtitle": "Mega raids",
-      "intro": "Mega and super mega raids only."
+      "title": "Megalar",
+      "subtitle": "Mega akınları",
+      "intro": "Yalnızca mega ve süper mega akınları."
     },
     "RAID_LEVEL_NO_MEGAS": {
-      "title": "Non-Mega",
-      "subtitle": "Non-mega raids",
-      "intro": "All standard raids except megas."
+      "title": "Mega Olmayan",
+      "subtitle": "Mega olmayan akınlar",
+      "intro": "Megalar hariç tüm standart akınlar."
     },
     "RAID_LEVEL_1": {
-      "title": "Tier 1",
-      "subtitle": "Solo Raid",
-      "intro": "Tier 1 raids are quite easy to defeat by yourself. A level 20 player with imperfect pokemon should be able to beat this by themselves. These raids are a good way to collect candy for pokemon that are not common in your area."
+      "title": "Kademe 1",
+      "subtitle": "Tek Kişilik Akın",
+      "intro": "Kademe 1 akınları tek başına yenmek oldukça kolaydır. Kusursuz olmayan Pokémon'lara sahip 20. seviye bir oyuncu bunu tek başına yenebilmeli. Bu akınlar, bölgende yaygın olmayan Pokémon'ların şekerini toplamak için iyi bir yoldur."
     },
     "RAID_LEVEL_2": {
-      "title": "Tier 2",
-      "subtitle": "Hard Solo Raid",
-      "intro": "Tier 2 raids are targeted at level 30-40 players who can easily defeat these Pokemon. Lower level players should team up to beat these Pokemon."
+      "title": "Kademe 2",
+      "subtitle": "Zor Tek Kişilik Akın",
+      "intro": "Kademe 2 akınları, bu Pokémon'ları kolayca yenebilen 30-40. seviye oyunculara yöneliktir. Daha düşük seviyeli oyuncular bu Pokémon'ları yenmek için ekip kurmalı."
     },
     "RAID_LEVEL_3": {
-      "title": "Tier 3",
-      "subtitle": "Group Raid",
-      "intro": "Tier 3 raids are targeted at groups of 2 level 30-40 players. They can be soloed by a level 40 player with a little luck and perfect play with awesome Pokemon."
+      "title": "Kademe 3",
+      "subtitle": "Grup Akını",
+      "intro": "Kademe 3 akınları 30-40. seviye 2 oyuncudan oluşan gruplara yöneliktir. 40. seviye bir oyuncu biraz şans ve harika Pokémon'larla kusursuz oynayarak bunları tek başına yenebilir."
     },
     "RAID_LEVEL_4": {
-      "title": "Tier 4",
-      "subtitle": "Hard Group Raid",
-      "intro": "Tier 4 raids are targeted at groups of 2-3 level 30-40 players with higher attack and defense than a legendary raid but lower hp"
+      "title": "Kademe 4",
+      "subtitle": "Zor Grup Akını",
+      "intro": "Kademe 4 akınları, efsanevi akından daha yüksek saldırı ve savunmaya ama daha düşük HP'ye sahip olup 30-40. seviye 2-3 oyunculuk gruplara yöneliktir"
     },
     "RAID_LEVEL_4_5": {
-      "title": "Tier 4.5",
-      "subtitle": "Easy Legendary Raid",
-      "intro": "Tier 4.5 raids are easier versions of legendary bosses intended at groups of 2-4 level 30-40 players. They are typically seen during short duration events."
+      "title": "Kademe 4.5",
+      "subtitle": "Kolay Efsanevi Akın",
+      "intro": "Kademe 4.5 akınları, 30-40. seviye 2-4 oyunculuk gruplara yönelik efsanevi patronların daha kolay sürümleridir. Genellikle kısa süreli etkinliklerde görülür."
     },
     "RAID_LEVEL_5": {
-      "title": "Tier 5",
-      "subtitle": "Legendary Raid",
-      "intro": "The current legendary raids are a great way to obtain strong pokemon! They are often done with groups of 4-10 level 30-40 players. Some intrepid experts have done some of these raids with as few as 2-3 players."
+      "title": "Kademe 5",
+      "subtitle": "Efsanevi Akın",
+      "intro": "Güncel efsanevi akınlar güçlü Pokémon'lar elde etmenin harika bir yolu! Genellikle 30-40. seviye 4-10 oyunculuk gruplarla yapılır. Bazı gözü pek uzmanlar bu akınların bazılarını yalnızca 2-3 oyuncuyla yaptı."
     },
     "RAID_LEVEL_MEGA": {
-      "title": "Mega Tier",
-      "subtitle": "Easy Mega Raid",
-      "intro": "The current mega raids are the best way to obtain mega energy to power up the strongest pokemon! They are often done with groups of 2-3 level 30-40 players. "
+      "title": "Mega Kademe",
+      "subtitle": "Kolay Mega Akın",
+      "intro": "Güncel mega akınlar, en güçlü Pokémon'ları güçlendirmek için mega enerji elde etmenin en iyi yolu! Genellikle 30-40. seviye 2-3 oyunculuk gruplarla yapılır. "
     },
     "RAID_LEVEL_MEGA_5": {
-      "title": "Mega Legendary Tier",
-      "subtitle": "Mega Legendary Raid",
-      "intro": "The current mega raids are the best way to obtain mega energy to power up the strongest pokemon! They are often done with groups of 6-10 level 30-40 players. Some intrepid experts have done some of these raids with as few as 2-5 players."
+      "title": "Mega Efsanevi Kademe",
+      "subtitle": "Mega Efsanevi Akın",
+      "intro": "Güncel mega akınlar, en güçlü Pokémon'ları güçlendirmek için mega enerji elde etmenin en iyi yolu! Genellikle 30-40. seviye 6-10 oyunculuk gruplarla yapılır. Bazı gözü pek uzmanlar bu akınların bazılarını yalnızca 2-5 oyuncuyla yaptı."
     },
     "RAID_LEVEL_PRIMAL": {
-      "title": "Primal Tier",
-      "subtitle": "Primal Raid",
-      "intro": "Primal raids feature Primal Reversion pokemon and are among the most difficult raids available. They are typically done with groups of 6-10 level 30-40 players."
+      "title": "Primal Kademe",
+      "subtitle": "Primal Akın",
+      "intro": "Primal akınlarda Primal Reversion Pokémon'ları bulunur ve mevcut en zor akınlar arasındadır. Genellikle 30-40. seviye 6-10 oyunculuk gruplarla yapılır."
     },
     "RAID_LEVEL_ULTRA_BEAST": {
-      "title": "Ultra Beast Tier",
-      "subtitle": "Ultra Beast Raid",
-      "intro": "Ultra Beast raids are equivalent to the legendary tier in difficulty"
+      "title": "Ultra Canavar Kademesi",
+      "subtitle": "Ultra Canavar Akını",
+      "intro": "Ultra Canavar akınları zorluk bakımından efsanevi kademeye denktir"
     },
     "RAID_LEVEL_6": {
-      "title": "Tier 6",
-      "subtitle": "Legendary Raid - Bonus Hp",
-      "intro": "These raids have bonus hp compared to Tier 5 raids.  These are in person raids typically done with groups of 5-10 players."
+      "title": "Kademe 6",
+      "subtitle": "Efsanevi Akın - Bonus HP",
+      "intro": "Bu akınlarda Kademe 5 akınlarına göre bonus HP vardır.  Genellikle 5-10 oyunculuk gruplarla yapılan yüz yüze akınlardır."
     },
     "RAID_LEVEL_ELITE": {
-      "title": "Elite Tier",
-      "subtitle": "Elite Raid - Bonus Hp",
-      "intro": "These raids have bonus hp and stats compared to Tier 5 raids.   These are in person raids typically done with groups of 6-12 players."
+      "title": "Elit Kademe",
+      "subtitle": "Elit Akın - Bonus HP",
+      "intro": "Bu akınlarda Kademe 5 akınlarına göre bonus HP ve değerler vardır.   Genellikle 6-12 oyunculuk gruplarla yapılan yüz yüze akınlardır."
     },
     "RAID_LEVEL_1_SHADOW": {
-      "title": "Shadow Tier 1",
-      "subtitle": "Easy Shadow Raid",
-      "intro": "Shadow Tier 1 raids are fairly easy to defeat by yourself. A level 20 player with imperfect pokemon should be able to beat this by themselves. These raids are a good way to collect candy for pokemon that are not common in your area."
+      "title": "Gölge Kademe 1",
+      "subtitle": "Kolay Gölge Akını",
+      "intro": "Gölge Kademe 1 akınları tek başına yenmek oldukça kolaydır. Kusursuz olmayan Pokémon'lara sahip 20. seviye bir oyuncu bunu tek başına yenebilmeli. Bu akınlar, bölgende yaygın olmayan Pokémon'ların şekerini toplamak için iyi bir yoldur."
     },
     "RAID_LEVEL_3_SHADOW": {
-      "title": "Shadow Tier 3",
-      "subtitle": "Easy Group Shadow Raid",
-      "intro": "Shadow Tier 3 raids are targeted at groups of 2 level 30-40 players. They can be soloed by a level 40+ player with a little luck and perfect play with awesome Pokemon."
+      "title": "Gölge Kademe 3",
+      "subtitle": "Kolay Grup Gölge Akını",
+      "intro": "Gölge Kademe 3 akınları 30-40. seviye 2 oyuncudan oluşan gruplara yöneliktir. 40+ seviye bir oyuncu biraz şans ve harika Pokémon'larla kusursuz oynayarak bunları tek başına yenebilir."
     },
     "RAID_LEVEL_5_SHADOW": {
-      "title": "Shadow Tier 5",
-      "subtitle": "Shadow Legendary Raid",
-      "intro": "Shadow Legendary raids are extremely difficult but are the best way to obtain strong pokemon! They are in person only raids that are often done with groups of 5-10 level 30-50 players. Some intrepid experts have done some of these raids with as few as 2-3 players. The Campfire feature is a great way to find other players for these very difficult raids"
+      "title": "Gölge Kademe 5",
+      "subtitle": "Gölge Efsanevi Akını",
+      "intro": "Gölge Efsanevi akınları son derece zordur ama güçlü Pokémon'lar elde etmenin en iyi yoludur! Yalnızca yüz yüze yapılan akınlardır ve genellikle 30-50. seviye 5-10 oyunculuk gruplarla yapılır. Bazı gözü pek uzmanlar bu akınların bazılarını yalnızca 2-3 oyuncuyla yaptı. Campfire özelliği, bu çok zorlu akınlar için başka oyuncular bulmanın harika bir yoludur"
     },
     "RAID_LEVEL_1_MAX": {
-      "title": "Max Tier 1",
-      "subtitle": "Easy Dynamax Max Battle",
-      "intro": "Max Tier 1 Dynamax raids are fairly easy to defeat by yourself but you can only use Dynamax pokemon. A level 20 player with imperfect pokemon should be able to beat this by themselves. These raids are a good way to begin your dynamax pokemon collection."
+      "title": "Max Kademe 1",
+      "subtitle": "Kolay Dynamax Max Savaşı",
+      "intro": "Max Kademe 1 Dynamax akınlarını tek başına yenmek oldukça kolaydır ama yalnızca Dynamax Pokémon kullanabilirsin. Kusursuz olmayan Pokémon'lara sahip 20. seviye bir oyuncu bunu tek başına yenebilmeli. Bu akınlar, dynamax Pokémon koleksiyonuna başlamak için iyi bir yoldur."
     },
     "RAID_LEVEL_2_MAX": {
-      "title": "Max Tier 2",
-      "subtitle": "Difficult Dynamax Max Battle",
-      "intro": "Max Tier 2 Dynamax raids are possible to defeat by yourself but you can only use Dynamax pokemon. A level 20 player with imperfect evolved pokemon should be able to beat this by themselves. These raids are a good way to begin your dynamax pokemon collection."
+      "title": "Max Kademe 2",
+      "subtitle": "Zorlu Dynamax Max Savaşı",
+      "intro": "Max Kademe 2 Dynamax akınlarını tek başına yenmek mümkündür ama yalnızca Dynamax Pokémon kullanabilirsin. Kusursuz olmayan evrimleşmiş Pokémon'lara sahip 20. seviye bir oyuncu bunu tek başına yenebilmeli. Bu akınlar, dynamax Pokémon koleksiyonuna başlamak için iyi bir yoldur."
     },
     "RAID_LEVEL_3_MAX": {
-      "title": "Max Tier 3",
-      "subtitle": "Easy Group Dynamax Max Battle",
-      "intro": "Max Tier 3 Dynamax raids are targeted at groups of 2-4 in person level 30-40 players with 3x lvl 30-40 powered up Dynamax Pokemon. They can typically be soloed by a level 40+ player with dodging and awesome Pokemon."
+      "title": "Max Kademe 3",
+      "subtitle": "Kolay Grup Dynamax Max Savaşı",
+      "intro": "Max Kademe 3 Dynamax akınları, 3 adet 30-40. seviye güçlendirilmiş Dynamax Pokémon'u olan, 30-40. seviye 2-4 kişilik yüz yüze gruplara yöneliktir. 40+ seviye bir oyuncu kaçınma ve harika Pokémon'larla genellikle tek başına yenebilir."
     },
     "RAID_LEVEL_4_MAX": {
-      "title": "Max Event Tier 4",
-      "subtitle": "Event Dynamax Group Max Battle",
-      "intro": "Max Tier 4 Event Dynamax battles are found in special events! They are in person only raids that are often done with groups of 2-4 level 30-50 players. The Campfire feature is a great way to find other players for these very difficult raids"
+      "title": "Max Etkinlik Kademe 4",
+      "subtitle": "Etkinlik Dynamax Grup Max Savaşı",
+      "intro": "Max Kademe 4 Etkinlik Dynamax savaşları özel etkinliklerde bulunur! Yalnızca yüz yüze yapılan akınlardır ve genellikle 30-50. seviye 2-4 oyunculuk gruplarla yapılır. Campfire özelliği, bu çok zorlu akınlar için başka oyuncular bulmanın harika bir yoludur"
     },
     "RAID_LEVEL_5_MAX": {
-      "title": "Legendary Max Tier 5",
-      "subtitle": "Group Legendary Max Battle",
-      "intro": "Max Tier 5 Legendary battles are difficult but are the best way to obtain strong Dynamax Pokemon! They are in person only raids that are often done with groups of 2-8 level 30-50 players. The Campfire feature is a great way to find other players for these very difficult raids"
+      "title": "Efsanevi Max Kademe 5",
+      "subtitle": "Grup Efsanevi Max Savaşı",
+      "intro": "Max Kademe 5 Efsanevi savaşları zordur ama güçlü Dynamax Pokémon'lar elde etmenin en iyi yoludur! Yalnızca yüz yüze yapılan akınlardır ve genellikle 30-50. seviye 2-8 oyunculuk gruplarla yapılır. Campfire özelliği, bu çok zorlu akınlar için başka oyuncular bulmanın harika bir yoludur"
     },
     "RAID_LEVEL_6_MAX": {
-      "title": "G-Max Tier 6",
-      "subtitle": "Group Gigantamax Max Battle",
-      "intro": "Max Tier 6 Gigantamax battles are difficult but are the source of  Gigantamax Pokemon! They are in person only raids that are often done with groups of 5-20 level 30-40 players. The Campfire feature is a great way to find other players for these very difficult raids"
+      "title": "G-Max Kademe 6",
+      "subtitle": "Grup Gigantamax Max Savaşı",
+      "intro": "Max Kademe 6 Gigantamax savaşları zordur ama Gigantamax Pokémon'ların kaynağıdır! Yalnızca yüz yüze yapılan akınlardır ve genellikle 30-40. seviye 5-20 oyunculuk gruplarla yapılır. Campfire özelliği, bu çok zorlu akınlar için başka oyuncular bulmanın harika bir yoludur"
     },
     "RAID_LEVEL_6_5_MAX": {
-      "title": "G-Max Tier 6.5",
-      "subtitle": "Difficult Group Gigantamax Max Battle",
-      "intro": "Max Tier 6.5 Gigantamax battles are even more difficult! They are in person only raids that are often done with groups of 10-30 level 30-40 players. The Campfire feature is a great way to find other players for these very difficult raids"
+      "title": "G-Max Kademe 6.5",
+      "subtitle": "Zorlu Grup Gigantamax Max Savaşı",
+      "intro": "Max Kademe 6.5 Gigantamax savaşları daha da zordur! Yalnızca yüz yüze yapılan akınlardır ve genellikle 30-40. seviye 10-30 oyunculuk gruplarla yapılır. Campfire özelliği, bu çok zorlu akınlar için başka oyuncular bulmanın harika bir yoludur"
     },
     "RAID_LEVEL_UNSET": {
-      "title": "Tier ?",
-      "subtitle": "Unknown Raids",
-      "intro": "These Pokemon may be parts of future Pokemon raid tiers. Use this if a new raid has come out and the site has not been updated yet. You can also use this section for analysis of what would happen if you had a legendary Magikarp raid too!"
+      "title": "Kademe ?",
+      "subtitle": "Bilinmeyen Akınlar",
+      "intro": "Bu Pokémon'lar gelecekteki Pokémon akın kademelerinin parçası olabilir. Yeni bir akın çıkmış ve site henüz güncellenmemişse burayı kullan. Efsanevi bir Magikarp akının olsaydı ne olacağını analiz etmek için de bu bölümü kullanabilirsin!"
     },
     "RAID_LEVEL_4_EVENTS": {
-      "title": "Special Tier 4",
-      "subtitle": "Special Event Raids",
-      "intro": "These Pokemon have been raids at past events such as Yokohama. They may come back again unannounced."
+      "title": "Özel Kademe 4",
+      "subtitle": "Özel Etkinlik Akınları",
+      "intro": "Bu Pokémon'lar Yokohama gibi geçmiş etkinliklerde akın patronu oldu. Haber verilmeden tekrar gelebilirler."
     },
     "RAID_LEVEL_1_LEGACY": {
-      "title": "Legacy Tier 1",
-      "subtitle": "Easy Solo Raid",
-      "intro": "These raids are not currently in the raid rotations."
+      "title": "Eski Kademe 1",
+      "subtitle": "Kolay Tek Kişilik Akın",
+      "intro": "Bu akınlar şu anda akın rotasyonunda değil."
     },
     "RAID_LEVEL_2_LEGACY": {
-      "title": "Legacy Tier 2",
-      "subtitle": "Hard Solo Raid",
-      "intro": "These raids are not currently in the raid rotations."
+      "title": "Eski Kademe 2",
+      "subtitle": "Zor Tek Kişilik Akın",
+      "intro": "Bu akınlar şu anda akın rotasyonunda değil."
     },
     "RAID_LEVEL_3_LEGACY": {
-      "title": "Legacy Tier 3",
-      "subtitle": "Easy Group Raid",
-      "intro": "These raids are not currently in the raid rotations."
+      "title": "Eski Kademe 3",
+      "subtitle": "Kolay Grup Akını",
+      "intro": "Bu akınlar şu anda akın rotasyonunda değil."
     },
     "RAID_LEVEL_4_LEGACY": {
-      "title": "Legacy Tier 4",
-      "subtitle": "Hard Group Raid",
-      "intro": "These raids are not currently in the raid rotations."
+      "title": "Eski Kademe 4",
+      "subtitle": "Zor Grup Akını",
+      "intro": "Bu akınlar şu anda akın rotasyonunda değil."
     },
     "RAID_LEVEL_4_5_LEGACY": {
-      "title": "Legacy Tier 4.5",
-      "subtitle": "Easy Legendary Raid",
-      "intro": "These are previously seen easy legendary raid bosses."
+      "title": "Eski Kademe 4.5",
+      "subtitle": "Kolay Efsanevi Akın",
+      "intro": "Bunlar daha önce görülmüş kolay efsanevi akın patronları."
     },
     "RAID_LEVEL_5_LEGACY": {
-      "title": "Legacy Tier 5",
-      "subtitle": "Legendary Raid",
-      "intro": "These raids have been available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "Eski Kademe 5",
+      "subtitle": "Efsanevi Akın",
+      "intro": "Bu akınlar geçmişte mevcuttu ama şu anda akın rotasyonunda değil. İleride özel etkinliklerde geri dönebilirler."
     },
     "RAID_LEVEL_MEGA_LEGACY": {
-      "title": "Legacy Mega Tier",
-      "subtitle": "Easy Mega Raid",
-      "intro": "These mega raids are no longer available in raids."
+      "title": "Eski Mega Kademe",
+      "subtitle": "Kolay Mega Akın",
+      "intro": "Bu mega akınlar artık akınlarda mevcut değil."
     },
     "RAID_LEVEL_MEGA_5_LEGACY": {
-      "title": "Legacy Legendary Mega Tier",
-      "subtitle": "Mega Raid",
-      "intro": "These legendary mega raids are no longer available in raids."
+      "title": "Eski Efsanevi Mega Kademe",
+      "subtitle": "Mega Akın",
+      "intro": "Bu efsanevi mega akınlar artık akınlarda mevcut değil."
     },
     "RAID_LEVEL_ULTRA_BEAST_LEGACY": {
-      "title": "Legacy Ultra Beast Tier",
-      "subtitle": "Ultra Beast Raid",
-      "intro": "Ultra Beast raids have been datamined but information is not currently available. Current assumption is they are equivalent to the mega legendary tier in difficulty"
+      "title": "Eski Ultra Canavar Kademesi",
+      "subtitle": "Ultra Canavar Akını",
+      "intro": "Ultra Canavar akınları oyun verilerinden çıkarıldı ama bilgi şu anda mevcut değil. Şimdiki varsayım, zorluk bakımından mega efsanevi kademeye denk olduklarıdır"
     },
     "RAID_LEVEL_6_LEGACY": {
-      "title": "Legacy Tier 6",
-      "subtitle": "Legendary Raid - Bonus Hp",
-      "intro": "These legendary raids with bonus hp have been available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "Eski Kademe 6",
+      "subtitle": "Efsanevi Akın - Bonus HP",
+      "intro": "Bonus HP'li bu efsanevi akınlar geçmişte mevcuttu ama şu anda akın rotasyonunda değil. İleride özel etkinliklerde geri dönebilirler."
     },
     "RAID_LEVEL_ELITE_LEGACY": {
-      "title": "Legacy Elite Tier",
-      "subtitle": "Elite Raid - Bonus Hp",
-      "intro": "These elite raids have been available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "Eski Elit Kademe",
+      "subtitle": "Elit Akın - Bonus HP",
+      "intro": "Bu elit akınlar geçmişte mevcuttu ama şu anda akın rotasyonunda değil. İleride özel etkinliklerde geri dönebilirler."
     },
     "RAID_LEVEL_1_SHADOW_LEGACY": {
-      "title": "Legacy Shadow Tier 1",
-      "subtitle": "Easy Shadow Raid",
-      "intro": "These Shadow Tier 1 raids  were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "Eski Gölge Kademe 1",
+      "subtitle": "Kolay Gölge Akını",
+      "intro": "Bu Gölge Kademe 1 akınları  geçmişte mevcuttu ama şu anda akın rotasyonunda değil. İleride özel etkinliklerde geri dönebilirler."
     },
     "RAID_LEVEL_3_SHADOW_LEGACY": {
-      "title": "Legacy Shadow Tier 3",
-      "subtitle": "Easy Group Shadow Raid",
-      "intro": "These Shadow Tier 3 raids were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "Eski Gölge Kademe 3",
+      "subtitle": "Kolay Grup Gölge Akını",
+      "intro": "Bu Gölge Kademe 3 akınları geçmişte mevcuttu ama şu anda akın rotasyonunda değil. İleride özel etkinliklerde geri dönebilirler."
     },
     "RAID_LEVEL_5_SHADOW_LEGACY": {
-      "title": "Legacy Shadow Tier 5",
-      "subtitle": "Shadow Legendary Raid",
-      "intro": "These Shadow Legendary raids  were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "Eski Gölge Kademe 5",
+      "subtitle": "Gölge Efsanevi Akını",
+      "intro": "Bu Gölge Efsanevi akınları  geçmişte mevcuttu ama şu anda akın rotasyonunda değil. İleride özel etkinliklerde geri dönebilirler."
     },
     "RAID_LEVEL_1_MAX_LEGACY": {
-      "title": "Legacy Max Tier 1",
-      "subtitle": "Easy Max Dynamax Battle",
-      "intro": "These Max Tier 1 Dynamax battles  were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "Eski Max Kademe 1",
+      "subtitle": "Kolay Max Dynamax Savaşı",
+      "intro": "Bu Max Kademe 1 Dynamax savaşları  geçmişte mevcuttu ama şu anda akın rotasyonunda değil. İleride özel etkinliklerde geri dönebilirler."
     },
     "RAID_LEVEL_2_MAX_LEGACY": {
-      "title": "Legacy Max Tier 2",
-      "subtitle": "Difficult Dynamax Max Battle",
-      "intro": "These Max Tier 2 Dynamax battles  were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "Eski Max Kademe 2",
+      "subtitle": "Zorlu Dynamax Max Savaşı",
+      "intro": "Bu Max Kademe 2 Dynamax savaşları  geçmişte mevcuttu ama şu anda akın rotasyonunda değil. İleride özel etkinliklerde geri dönebilirler."
     },
     "RAID_LEVEL_3_MAX_LEGACY": {
-      "title": "Legacy Max Tier 3",
-      "subtitle": "Easy Group Dynamax Max Battle",
-      "intro": "These Max Tier 3 Dynamax battles were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "Eski Max Kademe 3",
+      "subtitle": "Kolay Grup Dynamax Max Savaşı",
+      "intro": "Bu Max Kademe 3 Dynamax savaşları geçmişte mevcuttu ama şu anda akın rotasyonunda değil. İleride özel etkinliklerde geri dönebilirler."
     },
     "RAID_LEVEL_4_MAX_LEGACY": {
-      "title": "Legacy Max Event Tier 4",
-      "subtitle": "Event Dynamax Group Max Battle",
-      "intro": "Max Tier 4 Event Dynamax battles are found in special events! They are in person only raids that are often done with groups of 4-8 level 30-50 players. The Campfire feature is a great way to find other players for these very difficult raids"
+      "title": "Eski Max Etkinlik Kademe 4",
+      "subtitle": "Etkinlik Dynamax Grup Max Savaşı",
+      "intro": "Max Kademe 4 Etkinlik Dynamax savaşları özel etkinliklerde bulunur! Yalnızca yüz yüze yapılan akınlardır ve genellikle 30-50. seviye 4-8 oyunculuk gruplarla yapılır. Campfire özelliği, bu çok zorlu akınlar için başka oyuncular bulmanın harika bir yoludur"
     },
     "RAID_LEVEL_5_MAX_LEGACY": {
-      "title": "Legacy Max Tier 5",
-      "subtitle": "Legendary Group Dynamax Max Battle",
-      "intro": "These Legendaary Max Tier 5 Dynamax battles were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "Eski Max Kademe 5",
+      "subtitle": "Efsanevi Grup Dynamax Max Savaşı",
+      "intro": "Bu Efsanevi Max Kademe 5 Dynamax savaşları geçmişte mevcuttu ama şu anda akın rotasyonunda değil. İleride özel etkinliklerde geri dönebilirler."
     },
     "RAID_LEVEL_6_MAX_LEGACY": {
-      "title": "Legacy G-Max Tier 6",
-      "subtitle": "Group Gigantamax Max Battle",
-      "intro": "These Tier 6 Gigantamax battles were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "Eski G-Max Kademe 6",
+      "subtitle": "Grup Gigantamax Max Savaşı",
+      "intro": "Bu Kademe 6 Gigantamax savaşları geçmişte mevcuttu ama şu anda akın rotasyonunda değil. İleride özel etkinliklerde geri dönebilirler."
     },
     "RAID_LEVEL_6_5_MAX_LEGACY": {
-      "title": "Legacy Difficult G-Max Tier 6.5",
-      "subtitle": "Difficult Group Gigantamax Max Battle",
-      "intro": "These Tier 6.5 Gigantamax battles were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "Eski Zorlu G-Max Kademe 6.5",
+      "subtitle": "Zorlu Grup Gigantamax Max Savaşı",
+      "intro": "Bu Kademe 6.5 Gigantamax savaşları geçmişte mevcuttu ama şu anda akın rotasyonunda değil. İleride özel etkinliklerde geri dönebilirler."
     },
     "RAID_LEVEL_4_5_FUTURE": {
-      "title": "Future Tier 4.5",
-      "subtitle": "Easy Legendary Raid",
-      "intro": "These are  easy legendary raid bosses that are not in the game yet. Their stats and moves are still subject to change"
+      "title": "Gelecek Kademe 4.5",
+      "subtitle": "Kolay Efsanevi Akın",
+      "intro": "Bunlar  henüz oyunda olmayan kolay efsanevi akın patronları. Değerleri ve saldırıları hâlâ değişebilir"
     },
     "RAID_LEVEL_5_FUTURE": {
-      "title": "Future Tier 5",
-      "subtitle": "Legendary Raid",
-      "intro": "These tier 5 raids are not in the game yet! Their stats and moves are still subject to change."
+      "title": "Gelecek Kademe 5",
+      "subtitle": "Efsanevi Akın",
+      "intro": "Bu Kademe 5 akınları henüz oyunda yok! Değerleri ve saldırıları hâlâ değişebilir."
     },
     "RAID_LEVEL_6_FUTURE": {
-      "title": "Future Tier 6",
-      "subtitle": "Legendary Raid - Bonus Hp",
-      "intro": "These legendary raids with bonus hp are not in the game yet! Their stats and moves are still subject to change."
+      "title": "Gelecek Kademe 6",
+      "subtitle": "Efsanevi Akın - Bonus HP",
+      "intro": "Bonus HP'li bu efsanevi akınlar henüz oyunda yok! Değerleri ve saldırıları hâlâ değişebilir."
     },
     "RAID_LEVEL_ELITE_FUTURE": {
-      "title": "Future Elite Tier",
-      "subtitle": "Elite Raid - Bonus Hp",
-      "intro": "These elite raids are not in the game yet! Their stats and moves are still subject to change."
+      "title": "Gelecek Elit Kademe",
+      "subtitle": "Elit Akın - Bonus HP",
+      "intro": "Bu elit akınlar henüz oyunda yok! Değerleri ve saldırıları hâlâ değişebilir."
     },
     "RAID_LEVEL_MEGA_FUTURE": {
-      "title": "Future Mega Tier",
-      "subtitle": "Mega Raid",
-      "intro": "These mega raids are not in the game yet."
+      "title": "Gelecek Mega Kademe",
+      "subtitle": "Mega Akın",
+      "intro": "Bu mega akınlar henüz oyunda yok."
     },
     "RAID_LEVEL_MEGA_5_FUTURE": {
-      "title": "Future Mega Legendary Tier",
-      "subtitle": "Mega Legendary Raid",
-      "intro": "These mega legendary raids are not in the game yet."
+      "title": "Gelecek Mega Efsanevi Kademe",
+      "subtitle": "Mega Efsanevi Akın",
+      "intro": "Bu mega efsanevi akınlar henüz oyunda yok."
     },
     "RAID_LEVEL_ULTRA_BEAST_FUTURE": {
-      "title": "Future Ultra Beast Tier",
-      "subtitle": "Ultra Beast Raid",
-      "intro": "Ultra Beast raids have been datamined but information is not currently available. They are equivalent to the mega legendary tier in difficulty"
+      "title": "Gelecek Ultra Canavar Kademesi",
+      "subtitle": "Ultra Canavar Akını",
+      "intro": "Ultra Canavar akınları oyun verilerinden çıkarıldı ama bilgi şu anda mevcut değil. Zorluk bakımından mega efsanevi kademeye denktirler"
     },
     "RAID_LEVEL_1_SHADOW_FUTURE": {
-      "title": "Future Shadow Tier 1",
-      "subtitle": "Easy Shadow Raid",
-      "intro": "These Shadow Tier 1 raids are not in the game yet. They may appear in the future for special events."
+      "title": "Gelecek Gölge Kademe 1",
+      "subtitle": "Kolay Gölge Akını",
+      "intro": "Bu Gölge Kademe 1 akınları henüz oyunda yok. İleride özel etkinliklerde ortaya çıkabilirler."
     },
     "RAID_LEVEL_3_SHADOW_FUTURE": {
-      "title": "Future Shadow Tier 3",
-      "subtitle": "Easy Group Shadow Raid",
-      "intro": "These Shadow Tier 3 raids are not in the game yet. They may appear in the future for special events."
+      "title": "Gelecek Gölge Kademe 3",
+      "subtitle": "Kolay Grup Gölge Akını",
+      "intro": "Bu Gölge Kademe 3 akınları henüz oyunda yok. İleride özel etkinliklerde ortaya çıkabilirler."
     },
     "RAID_LEVEL_5_SHADOW_FUTURE": {
-      "title": "Future Shadow Tier 5",
-      "subtitle": "Shadow Legendary Raid",
-      "intro": "These Shadow Tier 5 raids are not in the game yet. They may appear in the future for special events."
+      "title": "Gelecek Gölge Kademe 5",
+      "subtitle": "Gölge Efsanevi Akını",
+      "intro": "Bu Gölge Kademe 5 akınları henüz oyunda yok. İleride özel etkinliklerde ortaya çıkabilirler."
     },
     "RAID_LEVEL_1_MAX_FUTURE": {
-      "title": "Future Max Tier 1",
-      "subtitle": "Easy Dynamax Max Battle",
-      "intro": "These Max Tier 1 Dynamax battles are not in the game yet. They may appear in the future for special events."
+      "title": "Gelecek Max Kademe 1",
+      "subtitle": "Kolay Dynamax Max Savaşı",
+      "intro": "Bu Max Kademe 1 Dynamax savaşları henüz oyunda yok. İleride özel etkinliklerde ortaya çıkabilirler."
     },
     "RAID_LEVEL_2_MAX_FUTURE": {
-      "title": "Future Max Tier 2",
-      "subtitle": "Difficult Dynamax Max Battle",
-      "intro": "These Max Tier 2 Dynamax battles are not in the game yet. They may appear in the future for special events."
+      "title": "Gelecek Max Kademe 2",
+      "subtitle": "Zorlu Dynamax Max Savaşı",
+      "intro": "Bu Max Kademe 2 Dynamax savaşları henüz oyunda yok. İleride özel etkinliklerde ortaya çıkabilirler."
     },
     "RAID_LEVEL_3_MAX_FUTURE": {
-      "title": "Future Max Tier 3",
-      "subtitle": "Easy Dynamax Group Max Battle",
-      "intro": "These Max Tier 3 Dynamax battles are not in the game yet. They may appear in the future for special events."
+      "title": "Gelecek Max Kademe 3",
+      "subtitle": "Kolay Dynamax Grup Max Savaşı",
+      "intro": "Bu Max Kademe 3 Dynamax savaşları henüz oyunda yok. İleride özel etkinliklerde ortaya çıkabilirler."
     },
     "RAID_LEVEL_4_MAX_FUTURE": {
-      "title": "Future Max Event Tier 4",
-      "subtitle": "Event Dynamax Group Max Battle",
-      "intro": "These Max Tier 4 Dynamax battles that are found in special events! They are in person only raids that are often done with groups of 2-8 level 30-50 players. The Campfire feature is a great way to find other players for these very difficult raids"
+      "title": "Gelecek Max Etkinlik Kademe 4",
+      "subtitle": "Etkinlik Dynamax Grup Max Savaşı",
+      "intro": "Özel etkinliklerde bulunan Max Kademe 4 Dynamax savaşları! Yalnızca yüz yüze yapılan akınlardır ve genellikle 30-50. seviye 2-8 oyunculuk gruplarla yapılır. Campfire özelliği, bu çok zorlu akınlar için başka oyuncular bulmanın harika bir yoludur"
     },
     "RAID_LEVEL_5_MAX_FUTURE": {
-      "title": "Future Legendary Max Tier 5",
-      "subtitle": "Difficult Group Legendary Max Battle",
-      "intro": "These Max Tier 5 Legendary battles are not in the game yet. They may appear in the future for special events."
+      "title": "Gelecek Efsanevi Max Kademe 5",
+      "subtitle": "Zorlu Grup Efsanevi Max Savaşı",
+      "intro": "Bu Max Kademe 5 Efsanevi savaşları henüz oyunda yok. İleride özel etkinliklerde ortaya çıkabilirler."
     },
     "RAID_LEVEL_6_MAX_FUTURE": {
-      "title": "Future G-Max Tier 6",
-      "subtitle": "Difficult Group Gigantamax Max Battle",
-      "intro": "These Max Tier 6 Gigantamax battles are not in the game yet. They may appear in the future for special events."
+      "title": "Gelecek G-Max Kademe 6",
+      "subtitle": "Zorlu Grup Gigantamax Max Savaşı",
+      "intro": "Bu Max Kademe 6 Gigantamax savaşları henüz oyunda yok. İleride özel etkinliklerde ortaya çıkabilirler."
     },
     "RAID_LEVEL_6_5_MAX_FUTURE": {
-      "title": "Future G-Max Tier 6.5",
-      "subtitle": "Difficult Group Gigantamax Max Battle",
-      "intro": "These Max Tier 6 Gigantamax battles are not in the game yet. They may appear in the future for special events."
+      "title": "Gelecek G-Max Kademe 6.5",
+      "subtitle": "Zorlu Grup Gigantamax Max Savaşı",
+      "intro": "Bu Max Kademe 6 Gigantamax savaşları henüz oyunda yok. İleride özel etkinliklerde ortaya çıkabilirler."
+    },
+    "RAID_LEVEL_MEGA_ENHANCED_4": {
+      "title": "Süper Mega Kademe",
+      "subtitle": "Süper Mega Akın",
+      "intro": "Süper Mega Akınları 7. Kademe akınlarıdır. Mekanikleri hâlâ aktif olarak araştırılıyor; daha fazla veri doğrulandıkça varsayımlar değişebilir."
+    },
+    "RAID_LEVEL_MEGA_ENHANCED_5": {
+      "title": "Süper Mega Efsanevi Kademe",
+      "subtitle": "Süper Mega Efsanevi Akın",
+      "intro": "Süper Mega Efsanevi Akınlarında (Kademe 7) 12 kalkan bulunur ve patron kalkanlıyken hasar almaz. Kalkanları yalnızca Mega Pokémon'lar kırıp hasar verebilir, bu yüzden bir Mega şarttır - Primal'ler kalkan kıramaz ve tüm akın sonuçlarının dışında tutulur."
+    },
+    "RAID_LEVEL_MEGA_ENHANCED_4_LEGACY": {
+      "title": "Eski Süper Mega Kademe",
+      "subtitle": "Süper Mega Akın",
+      "intro": "Bu Süper Mega Akınları artık akınlarda mevcut değil."
+    },
+    "RAID_LEVEL_MEGA_ENHANCED_5_LEGACY": {
+      "title": "Eski Süper Mega Efsanevi Kademe",
+      "subtitle": "Süper Mega Efsanevi Akın",
+      "intro": "Bu Süper Mega Efsanevi Akınları artık akınlarda mevcut değil."
+    },
+    "RAID_LEVEL_MEGA_ENHANCED_4_FUTURE": {
+      "title": "Gelecek Süper Mega Kademe",
+      "subtitle": "Süper Mega Akın",
+      "intro": "Bu Süper Mega Akınları henüz oyunda yok."
+    },
+    "RAID_LEVEL_MEGA_ENHANCED_5_FUTURE": {
+      "title": "Gelecek Süper Mega Efsanevi Kademe",
+      "subtitle": "Süper Mega Efsanevi Akın",
+      "intro": "Bu Süper Mega Efsanevi Akınları henüz oyunda yok."
     }
   },
   "custom": {
-    "title": "Custom Raid",
-    "levelsLabel": "Attacker Levels",
-    "buttonLabel": "Find best raider",
-    "attackersLabel": "Attackers"
+    "title": "Özel Akın",
+    "levelsLabel": "Saldırgan Seviyeleri",
+    "buttonLabel": "En iyi akıncıyı bul",
+    "attackersLabel": "Saldırganlar"
   },
   "results": {
-    "title": "{{defender}} Counters",
+    "title": "{{defender}} Karşıtları",
     "meta": {
-      "description": "The best Pokemon Go {{defender}} counters are {{counter1}}, {{counter2}}, {{counter3}}, {{counter4}}, {{counter5}} & {{counter6}}. Login to see your custom results!",
+      "description": "En iyi Pokémon GO {{defender}} karşıtları {{counter1}}, {{counter2}}, {{counter3}}, {{counter4}}, {{counter5}} ve {{counter6}}. Özel sonuçlarını görmek için giriş yap!",
       "image": "{{infographicShareURL}}"
     },
-    "calculating": "Calculating Raid Results",
+    "calculating": "Akın Sonuçları Hesaplanıyor",
     "counters": {
-      "title": "counters",
-      "subtitle": "Best Attackers by",
-      "description": "The following analysis shows the Pokemon that are the strongest raiders in terms of {{sort}} against {{pokemon}}.",
-      "moveSetOrderingDescription": "The move sets are ordered from hardest to raid against to the easiest, make sure to check multiple, the results can vary greatly!",
-      "difficultyNote": "Raid bosses are much harder than a normal battle, you should consider carefully your options.",
-      "chooseMovesetLabel": "Choose Moveset"
+      "title": "karşıtlar",
+      "subtitle": "En İyi Saldırganlar, sıralama:",
+      "description": "Aşağıdaki analiz, {{pokemon}} karşısında {{sort}} açısından en güçlü akıncı olan Pokémon'ları gösterir.",
+      "moveSetOrderingDescription": "Saldırı setleri, akında en zorundan en kolayına doğru sıralanmıştır; sonuçlar çok değişebileceği için birkaçına bakmayı unutma!",
+      "difficultyNote": "Akın patronları normal bir savaştan çok daha zordur; seçeneklerini dikkatlice değerlendirmelisin.",
+      "chooseMovesetLabel": "Saldırı Seti Seç"
     },
     "hardestMovesets": {
-      "title": "Most Difficult Raids",
-      "subtitle": "For {{pokemon}} by {{sort}}",
-      "tableTitle": "Hardest movesets to raid against",
-      "description": "Raid difficulty can vary greatly based on the moveset of the defending pokemon!"
+      "title": "En Zor Akınlar",
+      "subtitle": "{{pokemon}} için, sıralama: {{sort}}",
+      "tableTitle": "Akında en zor saldırı setleri",
+      "description": "Akın zorluğu, savunan Pokémon'un saldırı setine göre çok değişebilir!"
     },
     "analysis": {
-      "title": "About This Analysis",
-      "description": "This raid analysis was based off simulating combat with a defending {{defender.pokemon}} with {{defender.cp}} CP and {{attackers}}. The simulation was run with the {{attackStrategy}} attack strategy based on the {{defenseStrategy}} simulation type. {{numSims}} simulations were performed with each possible moveset of {{defender.pokemon}} simulated against every single Pokemon with every possible moveset. The best 30 attackers with their best moveset based on {{sort}} were kept and are displayed here. You can click on any of the attackers to see the simulation that was performed and to try different movesets.",
+      "title": "Bu Analiz Hakkında",
+      "description": "Bu akın analizi, {{defender.cp}} CP'lik savunan bir {{defender.pokemon}} ve {{attackers}} ile yapılan dövüş simülasyonuna dayanır. Simülasyon, {{defenseStrategy}} simülasyon türüne göre {{attackStrategy}} saldırı stratejisiyle çalıştırıldı. {{defender.pokemon}} için mümkün olan her saldırı setiyle, mümkün olan her saldırı setine sahip her Pokémon'a karşı {{numSims}} simülasyon yapıldı. {{sort}} ölçütüne göre en iyi saldırı setiyle en iyi 30 saldırgan tutuldu ve burada gösteriliyor. Yapılan simülasyonu görmek ve farklı saldırı setlerini denemek için saldırganlardan herhangi birine tıklayabilirsin.",
       "attackers": {
-        "byLevel": "level {{attackerLevel}} attackers",
-        "pokebox": "the custom Pokemon from user #{{userId}}'s pokebox"
+        "byLevel": "{{attackerLevel}}. seviye saldırganlar",
+        "pokebox": "#{{userId}} numaralı kullanıcının Pokebox'ındaki özel Pokémon'lar"
       },
-      "numParty": "Party power is complicated to simulate, the results below are estimates."
+      "numParty": "Grup gücünü simüle etmek karmaşıktır; aşağıdaki sonuçlar tahmindir."
     },
     "related": {
-      "title": "Related Counters"
+      "title": "İlgili Karşıtlar"
     },
-    "description": "Pokebattler's {{pokemon}} raid counters guide is designed to help you beat {{pokemon}} with your best counters. You can find the best counters overall to defeat {{pokemon}} in the infographic and article and use our customizable tool for results from millions of simulations of Pokemon, or your own Pokebox full of Pokemon for a truly personalized experience. ",
+    "description": "Pokebattler'ın {{pokemon}} akın karşıtları rehberi, {{pokemon}} karşısında en iyi karşıtlarınla kazanmana yardımcı olmak için tasarlandı. {{pokemon}} yenmek için genel en iyi karşıtları infografik ve makalede bulabilir, milyonlarca Pokémon simülasyonundan veya gerçekten kişisel bir deneyim için kendi Pokémon dolu Pokebox'ından sonuç almak üzere özelleştirilebilir aracımızı kullanabilirsin. ",
     "patreon": {
-      "description": "More accurate results for unknown movesets provided thanks to the support of subscribers. Subscribers receive additional pokebox space, even higher accuracy results for all movesets and more.",
-      "link": "See all the benefits you get for signing up",
-      "thanks": "Thanks for your support!"
+      "description": "Bilinmeyen saldırı setleri için daha isabetli sonuçlar, abonelerin desteği sayesinde sunuluyor. Aboneler ek Pokebox alanı, tüm saldırı setleri için daha da isabetli sonuçlar ve daha fazlasını alır.",
+      "link": "Kaydolunca elde edeceğin tüm avantajları gör",
+      "thanks": "Desteğin için teşekkürler!"
+    },
+    "superMegaWarning": {
+      "title": "Süper Mega Akın Uyarısı",
+      "invulnerable": "Öfke aşamasında patronun kalkanı kaldığı sürece HASAR ALMAZ — tüm kalkanlar kırılana kadar hiçbir Pokémon ona hasar veremez.",
+      "shieldBreaking": "Bir kalkanı yalnızca gerçek bir Mega Evrimin güçlü saldırısı kırabilir ve her oyuncu öfke başına en fazla bir kalkan kırabilir. Primal KULLANAMAZSIN: Primal Groudon ve Primal Kyogre kalkan kıramaz, bu yüzden önerilen karşıtların dışında tutulurlar.",
+      "playersNeeded": "11 Temmuz itibarıyla Mega Mewtwo akınlarında kalkanı kırmak için Mega kullanan 10 oyuncu gerekiyor.",
+      "megaMewtwoX": "İstisna: Dynamic Punch kullanan Mega Mewtwo X bir yerine İKİ kalkan kırar.",
+      "research": "Lütfen akın kayıtlarını ve bulgularını Pokebattler Raid Party Discord araştırma kanalında paylaş:"
     }
   },
   "raidAttackers": {
-    "title": "Best Raid Attackers Pokemon GO - {{type}} {{move}} | Pokebattler",
+    "title": "En İyi Akın Saldırganları Pokémon GO - {{type}} {{move}} | Pokebattler",
     "meta": {
       "description": "The best Pokemon Go {{type}} {{move}} raid attackers are {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}} & {{top6}}. Find the best attackers for all raid bosses with Pokebattler!"
     },
-    "details": "Attackers are aggregated using a ranking algorithm that gives points based on performance, at level 40 with no friend or weather boost ordered by estimator. 5 points are given for a first place showing, 4 points for a second place, 3 points for a fourth place, 2 points for an 8th place, 1 point for a 16th place. Points are then weighted by the tier, (10x for tier 5/mega, 4x for tier 3 and 0x for tier 1)"
+    "details": "Saldırganlar, 40. seviyede, arkadaşlık veya hava durumu bonusu olmadan ve estimator'a göre sıralanarak performansa dayalı puan veren bir sıralama algoritmasıyla toplanır. Birincilik 5 puan, ikincilik 4 puan, dördüncülük 3 puan, 8.'lik 2 puan, 16.'lık 1 puan kazandırır. Puanlar daha sonra kademeye göre ağırlıklandırılır (5. kademe/mega için 10 kat, 3. kademe için 4 kat, 1. kademe için 0 kat)",
+    "pokemonTypeFilterLabel": "Pokémon türü",
+    "moveTypeFilterLabel": "Saldırı türü",
+    "filterHints": {
+      "pokemonType": "Tür yuvalarından biri eşleşmeli",
+      "moveType": "Hızlı veya güçlü saldırı bu türden olmalı"
+    },
+    "pageTitles": {
+      "all": "Pokémon GO'da en iyi akın saldırganları",
+      "pokemon": "Pokémon GO'da en iyi {{typeNamePokemon}} akın saldırganları",
+      "move": "{{typeNameMove}} saldırıları kullanan en iyi akın saldırganları",
+      "both": "{{typeNameMove}} saldırıları kullanan en iyi {{typeNamePokemon}} akın saldırganları"
+    },
+    "intros": {
+      "all": "Akın patronları genelinde en iyi Pokémon GO akın saldırganları {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}} ve {{top6}}.",
+      "pokemon": "En iyi Pokémon GO {{typeNamePokemon}} akın saldırganları {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}} ve {{top6}}.",
+      "move": "{{typeNameMove}} saldırısı kullanan en iyi Pokémon GO akın saldırganları {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}} ve {{top6}}.",
+      "both": "{{typeNameMove}} saldırısı kullanan en iyi Pokémon GO {{typeNamePokemon}} akın saldırganları {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}} ve {{top6}}."
+    },
+    "seo": {
+      "titles": {
+        "all": "Pokémon GO'da En İyi Akın Saldırganları (tüm türler) | Pokebattler",
+        "pokemon": "Pokémon GO'da En İyi {{typeNamePokemon}} Akın Saldırganları | Pokebattler",
+        "move": "{{typeNameMove}} Saldırıları Kullanan En İyi Akın Saldırganları | Pokémon GO | Pokebattler",
+        "both": "{{typeNameMove}} Saldırıları Kullanan En İyi {{typeNamePokemon}} Akın Saldırganları | Pokebattler"
+      },
+      "descriptions": {
+        "all": "Tür filtresi olmadan Pokémon GO akın saldırganı sıralamaları. Öne çıkanlar: {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}} ve {{top6}}. Pokebattler'da puana, eşleşmelere veya estimator'a göre karşılaştır.",
+        "pokemon": "{{typeNamePokemon}} türlerine göre filtrelenmiş Pokémon GO akın saldırganları (iki tür yuvasından biri). Öne çıkanlar: {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}}, {{top6}}. Ayrı sayfa — saldırı türü sıralamalarıyla aynı değil.",
+        "move": "En az bir {{typeNameMove}} türü hızlı veya güçlü saldırısı olan Pokémon GO akın saldırganları. Öne çıkanlar: {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}}, {{top6}}. Ayrı sayfa — Pokémon türü sıralamalarıyla aynı değil.",
+        "both": "{{typeNameMove}} türü saldırılara sahip Pokémon GO {{typeNamePokemon}} akın saldırganları. Öne çıkanlar: {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}}, {{top6}}. Hem Pokémon türüne hem saldırı türüne göre filtrelendi."
+      }
+    },
+    "superMega": {
+      "helpTitle": "Süper Mega akınları nasıl yenilir",
+      "helpBody": "Süper Mega patronlar savaşın ortasında öfkelenir ve kalkan açar. Kalkanlar açıkken patron hasar almaz ve YALNIZCA gerçek bir Mega evrimin güçlü saldırısıyla hasar görebilir (örneğin Mega Rayquaza — Primal Groudon ve Primal Kyogre gibi Primal'ler SAYILMAZ). Son takım yuvana bir Mega koy; patron öfkelendiğinde otomatik olarak sahaya girip güçlü saldırısıyla bir kalkan kırsın. Primal'ler ve Mega olmayanlar yine de büyük hasar verir ama kalkan kıramaz; bu yüzden yaklaşık 12 kalkanlı mitik bir Süper Mega patron için hepsi Mega getiren yaklaşık 12 veya daha fazla oyunculu dolu bir lobi gerekir.",
+      "primalNote": "Not: Önerilen karşıt listesinde Primal'ler yoktur. Primal'ler yüksek hasar verir ama Süper Mega patronun kalkanlarını kıramaz — bunu yalnızca gerçek Mega evrimler yapabilir."
+    }
   },
   "raidAttackerDetails": {
     "title": "{{attackerName}} Raid Attacker Analysis",
@@ -446,157 +522,270 @@
       "title": "Raid Attacker - {{attackerName}} {{move1Name}} {{move2Name}}",
       "description": "The best raid bosses for {{attackerName}} to defeat in Pokemon Go using {{move1Name}} and {{move2Name}} are {{counter1}}, {{counter2}}, {{counter3}}, {{counter4}}, {{counter5}} & {{counter6}}. Find the best raid bosses for {{attackerName}} to defeat in Pokemon Go using {{move1Name}} and {{move2Name}}. Find out exactly how useful {{attackerName}} is in Pokemon Go raids!"
     },
-    "availableMoves": "Available Moves",
-    "counters": "Counters"
+    "availableMoves": "Mevcut Saldırılar",
+    "counters": "Karşıtlar"
   },
   "raidParty": {
     "title": "Pokebattler Raid Party",
     "meta": {
-      "description": "Pokebattler Raid Party v1.0 is here!  Designed to help you raid with confidence and minimal effort to defeat those raid bosses the first try. Pokebattler Raid Party App was created by Pokebattler.com to help organize and promote Pokemon Go raids by providing key features that are not provided by the game.",
+      "description": "Pokebattler Raid Party v1.0 burada!  Akın patronlarını ilk denemede yenmen için güvenle ve minimum çabayla akın yapmana yardımcı olmak üzere tasarlandı. Pokebattler Raid Party Uygulaması, Pokémon GO akınlarını oyunun sunmadığı temel özelliklerle düzenlemeye ve yaygınlaştırmaya yardımcı olmak için Pokebattler.com tarafından oluşturuldu.",
       "image": "https://static.pokebattler.com/images/pokebattler_raid_party.png"
     },
     "result": {
       "title": "Pokebattler Raid Party #{{raidPartyId}}",
-      "info": "Pokebattler Raid Party is currently only available in app form. Website version coming soon! To see this raid party, simply download the app, login and reload this page.",
-      "deepLink": "If you have the app installed, this page should automatically open the app. On IOS, you may need to open this link in Safari and pull down the page for the open in Pokebattler Raid Party to appear.",
-      "deepLink2": "If you are having trouble, you can manually join raid party #{{raidPartyId}}."
+      "info": "Pokebattler Raid Party şu anda yalnızca uygulama olarak mevcut. Web sitesi sürümü yakında! Bu akın grubunu görmek için uygulamayı indir, giriş yap ve bu sayfayı yenile.",
+      "deepLink": "Uygulama yüklüyse bu sayfa uygulamayı otomatik olarak açmalı. IOS'ta bu bağlantıyı Safari'de açıp Pokebattler Raid Party'de aç seçeneğinin görünmesi için sayfayı aşağı çekmen gerekebilir.",
+      "deepLink2": "Sorun yaşıyorsan #{{raidPartyId}} numaralı akın grubuna elle katılabilirsin."
     },
     "download": {
-      "installation": "Download the Pokebattler Raid Party App for your device",
+      "installation": "Cihazın için Pokebattler Raid Party Uygulamasını indir",
       "android": {
         "title": "Android",
-        "subtitle": "Download from the Play Store"
+        "subtitle": "Play Store'dan indir"
       },
       "ios": {
         "title": "iOS",
-        "subtitle": "Download from the Apple App Store"
+        "subtitle": "Apple App Store'dan indir"
       }
     },
     "screenshots": {
-      "title": "Prepare for remote raids with friends",
-      "description": "Here are just a few of the features in the Pokebattler Raid Party App. Additional functionality is being added rapidly, download the app to see the newest features"
+      "title": "Arkadaşlarınla uzaktan akınlara hazırlan",
+      "description": "İşte Pokebattler Raid Party Uygulaması'ndaki özelliklerden yalnızca birkaçı. Yeni işlevler hızla ekleniyor; en yeni özellikleri görmek için uygulamayı indir"
     }
   },
   "raidPartyResult": {
     "title": "Pokebattler Raid Party #{{raidPartyId}}",
     "meta": {
-      "description": "Join the Pokebattler Raid Party #{{raidPartyId}} to see if your group will win. Download the app and raid with confidence with just one click!",
+      "description": "Grubunun kazanıp kazanmayacağını görmek için #{{raidPartyId}} numaralı Pokebattler Raid Party'ye katıl. Uygulamayı indir ve tek tıkla güvenle akın yap!",
       "image": "https://static.pokebattler.com/images/pokebattler_raid_party.png"
     },
-    "info": "Pokebattler Raid Party is currently only available in app form. Website version coming soon! To see this raid party, simply download the app, login and reload this page.",
-    "deepLink": "If you have the app installed, this page should automatically open the app. On IOS, you may need to open this link in Safari and pull down the page for the open in Pokebattler Raid Party to appear.",
-    "deepLink2": "If you are having trouble, you can manually join raid party #{{raidPartyId}}.",
-    "deepLink3": "Discord users: You will need to change your Discord settings for Browser to open in Safari or Chrome",
-    "customLink": "Open in App"
+    "info": "Pokebattler Raid Party şu anda yalnızca uygulama olarak mevcut. Web sitesi sürümü yakında! Bu akın grubunu görmek için uygulamayı indir, giriş yap ve bu sayfayı yenile.",
+    "deepLink": "Uygulama yüklüyse bu sayfa uygulamayı otomatik olarak açmalı. IOS'ta bu bağlantıyı Safari'de açıp Pokebattler Raid Party'de aç seçeneğinin görünmesi için sayfayı aşağı çekmen gerekebilir.",
+    "deepLink2": "Sorun yaşıyorsan #{{raidPartyId}} numaralı akın grubuna elle katılabilirsin.",
+    "deepLink3": "Discord kullanıcıları: Tarayıcının Safari veya Chrome'da açılması için Discord ayarlarını değiştirmen gerekir",
+    "customLink": "Uygulamada Aç"
   },
   "raidNetworkDiscords": {
-    "title": "Raid Network",
-    "info": "Discord servers in the Pokebattler Raid Network are available to join in the Pokebattler Raid Party app if they do not fill up. You can join their servers directly to fill raids sooner!",
-    "join": "Have a raiding discord and interested in joining the Pokebattler Raid Network? Join the Pokebattler Raid App discord and ping an admin",
-    "discordLink": "Go to {{guildName}} Discord server",
+    "title": "Akın Ağı",
+    "info": "Pokebattler Akın Ağı'ndaki Discord sunucuları, dolmazlarsa Pokebattler Raid Party uygulamasında katılıma açıktır. Akınları daha çabuk doldurmak için sunucularına doğrudan katılabilirsin!",
+    "join": "Bir akın Discord'un var ve Pokebattler Akın Ağı'na katılmak mı istiyorsun? Pokebattler Raid App Discord'una katıl ve bir yöneticiyi etiketle",
+    "discordLink": "{{guildName}} Discord sunucusuna git",
     "properties": {
-      "activeRaidersCount": "Avg Raiders",
-      "raidsCreated": "# Raids",
-      "yesterday": "Yesterday",
-      "lastWeek": "Last Week",
-      "lastMonth": "Last Month",
-      "lastYear": "Last Year",
-      "country": "Country",
-      "language": "Language",
+      "activeRaidersCount": "Ort. Akıncı",
+      "raidsCreated": "Akın Sayısı",
+      "yesterday": "Dün",
+      "lastWeek": "Geçen Hafta",
+      "lastMonth": "Geçen Ay",
+      "lastYear": "Geçen Yıl",
+      "country": "Ülke",
+      "language": "Dil",
       "name": "$t(common:name)"
     }
   },
   "infographics": {
-    "title": "Infographics",
-    "subTitle": "Pokemon Go Raid Counter Infographics",
+    "title": "İnfografikler",
+    "subTitle": "Pokémon GO Akın Karşıtı İnfografikleri",
     "meta": {
-      "description": "Get your Pokemon Go Raid Infographics from CaptGoldfish and JaceMakings. These infographics are intended for new players and do not include megas or shadow. These raid counters will help you beat the raid boss with the fewest number of trainers!",
+      "description": "CaptGoldfish ve JaceMakings'ten Pokémon GO Akın İnfografiklerini al. Bu infografikler yeni oyuncular içindir ve mega veya gölge içermez. Bu akın karşıtları, akın patronunu en az eğitmenle yenmene yardımcı olur!",
       "image": "https://static.pokebattler.com/images/og_raid_counters.jpg"
     },
     "articles": {
-      "title": "Pokemon Go Raid Infographics",
-      "subtitle": "High quality counters with hand drawn graphics"
+      "title": "Pokémon GO Akın İnfografikleri",
+      "subtitle": "Elle çizilmiş grafiklerle yüksek kaliteli karşıtlar"
     },
     "authors": {
       "captgoldfish": {
         "name": "CaptGoldfish",
         "link": "https://twitter.com/CaptGoldfish",
-        "title": "CaptGoldfish's Raid Counter Infographics",
+        "title": "CaptGoldfish'in Akın Karşıtı İnfografikleri",
         "button": {
           "title": "CaptGoldfish",
-          "subtitle": "Hand drawn Pokemon Go raid boss infographics designed for portrait mode"
+          "subtitle": "Dikey mod için tasarlanmış, elle çizilmiş Pokémon GO akın patronu infografikleri"
         },
         "meta": {
-          "description": "Pokemon Go Raid Infographics from CaptGoldfish! These infographics are intended for new players and do not include megas or shadow. These raid counters will help you beat the raid boss with the fewest number of trainers!",
+          "description": "CaptGoldfish'ten Pokémon GO Akın İnfografikleri! Bu infografikler yeni oyuncular içindir ve mega veya gölge içermez. Bu akın karşıtları, akın patronunu en az eğitmenle yenmene yardımcı olur!",
           "image": "https://static.pokebattler.com/CaptGoldfish/icon.png"
         }
       },
       "jace": {
         "name": "Jace",
         "link": "https://twitter.com/JaceMakings",
-        "title": "Jace's Raid Counter Infographics",
+        "title": "Jace'in Akın Karşıtı İnfografikleri",
         "button": {
           "title": "Jace",
-          "subtitle": "High quality Pokemon Go raid boss infographics designed for landscape mode"
+          "subtitle": "Yatay mod için tasarlanmış yüksek kaliteli Pokémon GO akın patronu infografikleri"
         },
         "meta": {
-          "description": "Pokemon Go Raid Infographics from Jace! These infographics are intended for new players and do not include megas or shadow. These raid counters will help you beat the raid boss with the fewest number of trainers!",
+          "description": "Jace'ten Pokémon GO Akın İnfografikleri! Bu infografikler yeni oyuncular içindir ve mega veya gölge içermez. Bu akın karşıtları, akın patronunu en az eğitmenle yenmene yardımcı olur!",
           "image": "https://static.pokebattler.com/graphics/Jace.jpg"
         }
       }
     }
   },
   "pokebox": {
-    "login": "Pokebattler Raid counters can be customized to show you the exact Pokemon you actually own using your own personal Pokebox. Log in, add your best Pokemon to your personal Pokebox, and  see which pokemon you own are the best!",
-    "enabled": "Showing custom results for your Pokebox. The 30 best counters that you own are shown below.",
-    "disabled": "Showing results for level {{level}} attackers. The best 30 counters at that level are shown below.",
-    "friend": "Showing results for user {{userId}}. Their best 30 counters are shown below.",
-    "switchLevel": "Switch To $t(common:attackerTypes.level)",
-    "switchPokebox": "Switch To $t(common:attackerTypes.pokebox)"
+    "login": "Pokebattler Akın karşıtları, kişisel Pokebox'ını kullanarak gerçekten sahip olduğun Pokémon'ları gösterecek şekilde özelleştirilebilir. Giriş yap, en iyi Pokémon'larını kişisel Pokebox'ına ekle ve  sahip olduğun hangi Pokémon'ların en iyisi olduğunu gör!",
+    "enabled": "Pokebox'ın için özel sonuçlar gösteriliyor. Sahip olduğun en iyi 30 karşıt aşağıda.",
+    "disabled": "{{level}}. seviye saldırganların sonuçları gösteriliyor. Bu seviyedeki en iyi 30 karşıt aşağıda.",
+    "friend": "{{userId}} numaralı kullanıcının sonuçları gösteriliyor. En iyi 30 karşıtı aşağıda.",
+    "switchLevel": "$t(common:attackerTypes.level) Görünümüne Geç",
+    "switchPokebox": "$t(common:attackerTypes.pokebox) Görünümüne Geç"
   },
   "emptyResults": {
-    "LEVEL": "There were no results returned for this calculation. The server may be having issues.",
-    "POKEBOX": "There were no results returned for this calculation. Perhaps you have not entered any pokemon in your pokebox yet?",
-    "FRIEND": "There were no results returned for this calculation. Perhaps your friend has not entered any Pokemon in their pokebox yet? Try a different trainer."
+    "LEVEL": "Bu hesaplama için sonuç dönmedi. Sunucu sorun yaşıyor olabilir.",
+    "POKEBOX": "Bu hesaplama için sonuç dönmedi. Belki Pokebox'ına henüz Pokémon eklemedin?",
+    "FRIEND": "Bu hesaplama için sonuç dönmedi. Belki arkadaşın Pokebox'ına henüz Pokémon eklemedi? Başka bir eğitmen dene."
   },
   "people": {
     "title": "Pokebattler Estimator",
-    "difficultyRating": "Difficulty rating: {{rating}}",
-    "adviceLink": "See what happens if you power up",
+    "difficultyRating": "Zorluk derecesi: {{rating}}",
+    "adviceLink": "Güçlendirirsen ne olacağını gör",
     "estimate": {
-      "close": "Beating {{pokemon}} should take {{numPeople}} trainers with Pokemon of this strength. It will be a very close fight. Bring one more trainer if you can to be safe.",
-      "almost": "Beating {{pokemon}} should take {{numPeople}} trainers with Pokemon of this strength. If you are very lucky, you might be able to beat it with 1 less trainer.",
-      "trivial": "Beating {{pokemon}} should take {{numPeople}} trainer with Pokemon of this strength. This fight will be over before it's begun. It's so easy you could just use the in game suggestions and win.",
-      "normal": "Beating {{pokemon}} should take {{numPeople}} trainers with Pokemon of this strength. Make sure your group is prepared before the fight.",
-      "difficult": "Beating {{pokemon}} should take {{numPeople}} trainers with Pokemon of this strength. It will be a difficult fight, make sure everyone uses their best Pokemon."
+      "close": "{{pokemon}} yenmek için bu güçte Pokémon'lara sahip {{numPeople}} eğitmen gerekir. Çok başa baş bir savaş olacak. Mümkünse garanti olsun diye bir eğitmen daha getir.",
+      "almost": "{{pokemon}} yenmek için bu güçte Pokémon'lara sahip {{numPeople}} eğitmen gerekir. Çok şanslıysan 1 eğitmen eksikle de yenebilirsin.",
+      "trivial": "{{pokemon}} yenmek için bu güçte Pokémon'lara sahip {{numPeople}} eğitmen gerekir. Bu savaş başlamadan bitecek. O kadar kolay ki oyun içi önerileri kullanıp kazanabilirsin.",
+      "normal": "{{pokemon}} yenmek için bu güçte Pokémon'lara sahip {{numPeople}} eğitmen gerekir. Savaştan önce grubunun hazır olduğundan emin ol.",
+      "difficult": "{{pokemon}} yenmek için bu güçte Pokémon'lara sahip {{numPeople}} eğitmen gerekir. Zor bir savaş olacak; herkesin en iyi Pokémon'larını kullandığından emin ol."
     }
   },
   "battle": {
-    "resultLink": "See this result as a battle party"
+    "resultLink": "Bu sonucu savaş grubu olarak gör",
+    "soloAttemptsLink": "En iyi karşıtla tek kişilik denemeleri simüle et",
+    "soloTechniquesLink": "İleri düzey tek kişilik akın teknikleri"
   },
-  "helpLink": "Watch the Raid tutorial video",
+  "helpLink": "Akın eğitim videosunu izle",
   "silph": {
-    "text": "Current raid boss list provided by",
+    "text": "Güncel akın patronu listesini sağlayan:",
     "link": "The Silph Road"
   },
   "guides": {
     "meta": {
-      "image": "https://static.pokebattler.com/images/professor_geekbeek_generic.jpg"
+      "image": "https://static.pokebattler.com/images/professor_geekbeek_generic.jpg",
+      "description": "Profesör Geekbeak'ten Pokémon GO Akın Rehberlerini al. Bu görsel rehberler, en iyi karşıtlar ve stratejilerle akın patronlarına hazırlanmana yardımcı olur!"
     },
     "author": {
       "meta": {
-        "image": "https://static.pokebattler.com/images/professor_geekbeek_generic.jpg"
-      }
+        "image": "https://static.pokebattler.com/images/professor_geekbeek_generic.jpg",
+        "description": "Profesör Geekbeak'ten Pokémon GO Akın Rehberleri! Bu görsel rehberler, en iyi karşıtlar ve stratejilerle akın patronlarına hazırlanmana yardımcı olur!"
+      },
+      "name": "Profesör Geekbeak",
+      "title": "Profesör Geekbeak'in Akın Rehberleri"
+    },
+    "title": "Rehberler",
+    "subTitle": "Profesör Geekbeak'ten Pokémon GO Akın Rehberleri",
+    "articles": {
+      "title": "Pokémon GO Akın Rehberleri",
+      "subtitle": "Profesör Geekbeak'ten görsel akın rehberleri"
     }
   },
   "max": {
     "meta": {
-      "image": "https://static.pokebattler.com/images/og_raid_counters.jpg"
+      "image": "https://static.pokebattler.com/images/og_raid_counters.jpg",
+      "description": "Pokémon GO Dynamax ve Gigantamax Max Savaşı karşıtlarını bul. Dünyanın 1 numaralı özel Max Savaşı rehberiyle en iyi saldırganları, iyileştiricileri ve kalkancıları gör."
     },
     "boss": {
       "meta": {
-        "image": "https://static.pokebattler.com/images/og_raid_counters.jpg"
-      }
+        "image": "https://static.pokebattler.com/images/og_raid_counters.jpg",
+        "description": "Dünyanın 1 numaralı özel Max Savaşı rehberiyle Pokémon GO'da {{pokemon}} Max Savaşı için en iyi karşıtları, iyileştiricileri ve kalkancıları bul."
+      },
+      "title": "{{pokemon}} Max Savaşı Karşıtları ({{tier}})",
+      "intro": "İşte {{pokemon}} Max Savaşı için en iyi karşıtlar. Takımın için en iyi Pokémon'ları görmek üzere aşağıdan saldırgan, savunan, şarjcı, iyileştirici veya kalkancı rolü seç, sonra tam özel karşıt listesi için dokun.",
+      "rankings": {
+        "attack": {
+          "label": "Saldırganlar",
+          "description": "Max aşamasında büyük hasar"
+        },
+        "charge": {
+          "label": "Savunanlar",
+          "description": "Göstergeyi doldurur, dayanır"
+        },
+        "meterCharge": {
+          "label": "Şarjcılar",
+          "description": "Hızlı dolum, yaygın saldırıya dayanır"
+        },
+        "heal": {
+          "label": "İyileştiriciler",
+          "description": "Takımı iyileştirir"
+        },
+        "shield": {
+          "label": "Kalkancılar",
+          "description": "Kalkan açar, kışkırtır"
+        },
+        "party": {
+          "label": "Lobi",
+          "description": "4 eğitmenlik bir lobi kur ve savaşta simüle et."
+        }
+      },
+      "counters": {
+        "attack": "En İyi {{pokemon}} Saldırganları",
+        "charge": "En İyi {{pokemon}} Savunanları",
+        "meterCharge": "En İyi {{pokemon}} Şarjcıları",
+        "heal": "En İyi {{pokemon}} İyileştiricileri",
+        "shield": "En İyi {{pokemon}} Kalkancıları"
+      },
+      "party": {
+        "title": "{{pokemon}} Max Savaşı Lobisi",
+        "description": "Bir Max Savaşı lobisi, her biri 3 Pokémon getiren en fazla 4 eğitmenden oluşur: Saldırgan 2 Şarjcı ve 1 Saldırgan, Savunmacı eğitmen 2 Savunan ve 1 Saldırgan, İyileştirici 1 İyileştirici ve 2 Savunan, Kalkancı ise 3 Kalkancı getirir. Kendi rolünü ve diğer eğitmenlerin rollerini seç — ya da daha küçük bir lobi için bir yeri Yok yap — sonra tüm lobinin {{pokemon}} karşısında nasıl olduğunu gör.",
+        "roles": {
+          "attack": "Saldırgan",
+          "defensive": "Savunmacı",
+          "heal": "İyileştirici",
+          "shield": "Kalkancı",
+          "none": "Yok"
+        },
+        "slotRoles": {
+          "attack": "Saldırgan",
+          "charge": "Savunan",
+          "meter_charge": "Şarjcı",
+          "shield": "Kalkancı",
+          "heal": "İyileştirici"
+        },
+        "slotHints": {
+          "attack": "Yalnızca Max aşaması",
+          "charge": "Max Göstergesini doldurur",
+          "meter_charge": "Max Göstergesini hızlı doldurur",
+          "shield": "Takımı kalkanlar",
+          "heal": "Takımı iyileştirir"
+        },
+        "you": "Sen",
+        "trainer": "Eğitmen {{number}}",
+        "yourRole": "Rolün",
+        "theirRole": "Rolü",
+        "lobbyNote": "Diğer eğitmenler, onlara verdiğin role göre genel takımlarla simüle edilir.",
+        "swapNote": "Şarjcılar Max Göstergesini hızlı doldurur ve iki yaygın saldırıya dayanır; Savunanlar daha yavaş doldurur ama sahada daha uzun kalır. Saldırgan yalnızca Max aşaması için sahaya girer, sonra geri çıkar.",
+        "teamUnavailable": "Şu anda bu patron için bir {{role}} takımı seçemedik.",
+        "teamFailed": "{{role}} takımı yüklenemedi. Lütfen tekrar dene.",
+        "error": "Bu lobi simüle edilemedi. Lütfen daha sonra tekrar dene.",
+        "openSimulator": "Max Savaşı Simülatöründe özelleştir",
+        "viewLog": "Savaş kaydını gör",
+        "emptySeat": "Bu yerde kimse yok.",
+        "genericFallback": "Genel seçim",
+        "alternatives": "Değiştir",
+        "unavailable": "Şu anda bu patron için takımını oluşturamadık. Lütfen birazdan tekrar dene.",
+        "retry": "Tekrar Dene",
+        "tankUptime": "Kalkancı etkinlik süresi"
+      },
+      "pokeboxToggle": "Pokebox'ımı kullan",
+      "fullCounters": "{{pokemon}} karşıtlarının tam listesini gör"
+    },
+    "title": "Max Savaşı Karşıtları",
+    "linkLabel": "Max Savaşı Karşıtları",
+    "raidsLink": "Güncel akınlar",
+    "breakingNews": {
+      "title": "Max Savaşı Haberleri",
+      "subtitle": "Şu anda devam eden veya bir hafta içinde başlayacak Max Savaşları"
+    },
+    "intro": "Max Savaşları burada! Dünyanın en isabetli özel Pokémon GO Max Savaşı rehberiyle hangi Pokémon'ların Dynamax ve Gigantamax patronlarına en iyi karşı koyacağını öğren. Her saldırı seti için en iyi karşıtları görmek üzere aşağıdan bir Max Savaşı patronu seç!",
+    "current": {
+      "title": "Güncel Max Savaşları",
+      "description": "Şu anda Güç Noktalarında görünen Dynamax ve Gigantamax patronları."
+    },
+    "upcoming": {
+      "title": "Yaklaşan Max Savaşları",
+      "description": "Yakında Güç Noktalarında görünecek Dynamax ve Gigantamax patronları."
+    },
+    "legacy": {
+      "title": "Eski Max Savaşları",
+      "description": "Geçmişte Güç Noktalarında görünmüş Dynamax ve Gigantamax patronları."
     }
   }
 }

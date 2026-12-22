@@ -1,51 +1,51 @@
 {
   "title": "Pokebox",
-  "addPokemon": "Add Pokemon",
+  "addPokemon": "Tambah Pokémon",
   "errors": {
-    "failed": "Couldn't load Pokebox"
+    "failed": "Tidak dapat memuat Pokebox"
   },
   "add": {
-    "title": "New Pokemon",
-    "failed": "Could not add this pokemon",
-    "full": "Your pokebox is full. Subscribe for more server storage",
-    "autocomplete": "Enter Pokemon Name Or Type"
+    "title": "Pokémon Baru",
+    "failed": "Tidak dapat menambahkan Pokémon ini",
+    "full": "Pokebox-mu penuh. Berlangganan untuk penyimpanan server lebih besar",
+    "autocomplete": "Masukkan Nama atau Tipe Pokémon"
   },
   "edit": {
-    "title": "Edit Pokemon",
-    "full": "Your pokebox is overflowing. Resubscribe or delete excess Pokemon",
-    "failed": "Sadly editing this pokemon failed"
+    "title": "Edit Pokémon",
+    "full": "Pokebox-mu melebihi batas. Berlangganan lagi atau hapus Pokémon berlebih",
+    "failed": "Sayangnya gagal mengedit Pokémon ini"
   },
   "delete": {
-    "title": "Delete Pokemon",
-    "failed": "Sadly deleting this pokemon failed"
+    "title": "Hapus Pokémon",
+    "failed": "Sayangnya gagal menghapus Pokémon ini"
   },
   "bulkImport": {
-    "title": "Bulk Import Pokemon",
-    "failed": "Sadly bulk importing pokemon failed",
-    "selectAll": "Select All",
-    "clearSelection": "Clear Selection",
-    "importNPokemon": "Import {{count}}/{{total}}",
-    "beginImport": "Begin Import",
-    "paste": "Paste",
+    "title": "Impor Massal Pokémon",
+    "failed": "Sayangnya impor massal Pokémon gagal",
+    "selectAll": "Pilih Semua",
+    "clearSelection": "Hapus Pilihan",
+    "importNPokemon": "Impor {{count}}/{{total}}",
+    "beginImport": "Mulai Impor",
+    "paste": "Tempel",
     "errors": {
-      "parse": "Pasted data was not a supported format. Please make sure to include a header row.",
-      "pokemonId": "$t(common:pokemon) is not valid.",
-      "quickMove": "$t(pokeform.quickMove.label) is not valid.",
-      "cinematicMove": "$t(pokeform.cinematicMove.label) is not valid.",
-      "cinematicMove2": "$t(pokeform.cinematicMove2.label) is not valid.",
-      "level": "$t(pokeform.level.label) is not  is not a number between 1 and 41",
-      "individualAttack": "$t(pokeform.individualAttack.label) is not a number between 0 and 15.",
-      "individualDefense": "$t(pokeform.individualDefense.label) is not a number between 0 and 15",
-      "individualStamina": "$t(pokeform.individualStamina.label) is not a number between 0 and 15",
-      "cp": "$t(pokeform.cp.label) is not a number"
+      "parse": "Data yang ditempel bukan format yang didukung. Pastikan menyertakan baris header.",
+      "pokemonId": "$t(common:pokemon) tidak valid.",
+      "quickMove": "$t(pokeform.quickMove.label) tidak valid.",
+      "cinematicMove": "$t(pokeform.cinematicMove.label) tidak valid.",
+      "cinematicMove2": "$t(pokeform.cinematicMove2.label) tidak valid.",
+      "level": "$t(pokeform.level.label) bukan angka antara 1 dan 41",
+      "individualAttack": "$t(pokeform.individualAttack.label) bukan angka antara 0 dan 15.",
+      "individualDefense": "$t(pokeform.individualDefense.label) bukan angka antara 0 dan 15",
+      "individualStamina": "$t(pokeform.individualStamina.label) bukan angka antara 0 dan 15",
+      "cp": "$t(pokeform.cp.label) bukan angka"
     }
   },
   "bulkDelete": {
-    "title": "Bulk Delete Pokemon",
-    "failed": "Sadly bulk deleting pokemon failed",
-    "selectAll": "Select All",
-    "clearSelection": "Clear Selection",
-    "deleteNPokemon": "Delete {{count}} pokemon"
+    "title": "Hapus Massal Pokémon",
+    "failed": "Sayangnya hapus massal Pokémon gagal",
+    "selectAll": "Pilih Semua",
+    "clearSelection": "Hapus Pilihan",
+    "deleteNPokemon": "Hapus {{count}} Pokémon"
   },
   "pokeform": {
     "cp": {
@@ -53,27 +53,27 @@
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "nickname": {
-      "label": "Nickname",
+      "label": "Nama Panggilan",
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "quickMove": {
-      "label": "Quick Move",
+      "label": "Serangan Cepat",
       "placeholder": "$t(common:placeholders.dropdown.required)"
     },
     "cinematicMove": {
-      "label": "Charge Move",
+      "label": "Serangan Charged",
       "placeholder": "$t(common:placeholders.dropdown.required)"
     },
     "cinematicMove2": {
-      "label": "Second Charge Move",
+      "label": "Serangan Charged Kedua",
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "individualAttack": {
-      "label": "Attack",
+      "label": "Serangan",
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "individualDefense": {
-      "label": "Defense",
+      "label": "Pertahanan",
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "individualStamina": {
@@ -91,17 +91,36 @@
       "label": "$t(common:save)"
     },
     "megaLevel": {
-      "placeholder": "$t(common:placeholders.dropdown.optional)"
+      "placeholder": "$t(common:placeholders.dropdown.optional)",
+      "label": "Level Mega"
+    },
+    "megaFormLevel": {
+      "label": "Level {{form}}"
     }
   },
   "poketile": {
     "cp": "$t(cp)",
-    "temporary": "Saving to server"
+    "temporary": "Menyimpan ke server"
   },
   "noPokemon": {
-    "title": "No Pokemon Found",
-    "clearFilter": "Clear Search Filter",
-    "description": "Pokebattler Raid Party requires you to add your best Pokemon in order to find the best counters! The more you add, the more accurate the raid party suggestions will be!",
-    "addPokemon": "The fastest way to add Pokemon is by clicking the plus button on the boss counters page. You can also add Pokemon one by one or by using the bulk import functionality."
+    "title": "Pokémon Tidak Ditemukan",
+    "clearFilter": "Hapus Filter Pencarian",
+    "description": "Pokebattler Raid Party mengharuskanmu menambahkan Pokémon terbaikmu agar bisa menemukan counter terbaik! Makin banyak yang kamu tambahkan, makin akurat saran raid party-nya!",
+    "addPokemon": "Cara tercepat menambahkan Pokémon adalah dengan mengeklik tombol tambah di halaman counter bos. Kamu juga bisa menambahkan Pokémon satu per satu atau memakai fitur impor massal."
+  },
+  "verify": {
+    "title": "Verifikasi",
+    "helpBody": "Pilih Pokémon yang akan diverifikasi, salin string pencarian, tempel ke pencarian box Pokémon GO, ambil tangkapan layar hasilnya, lalu unggah di sini. Verifikasi berbiaya {{coins}} koin dan berlaku {{days}} hari — pindai ulang gratis selama masih aktif.",
+    "helpBodyVerified": "Akunmu sudah terverifikasi. Pilih Pokémon, salin string pencarian, ambil tangkapan layar box yang sudah difilter di Pokémon GO, lalu unggah — pindai ulang gratis selama verifikasimu aktif.",
+    "copySearchString": "Salin pencarian",
+    "searchStringCopied": "String pencarian disalin — tempel ke pencarian box Pokémon GO, lalu ambil tangkapan layar.",
+    "numSelected": "{{count}} dipilih",
+    "clearSelection": "Bersihkan",
+    "uploadButton": "Unggah tangkapan layar & verifikasi ({{count}})",
+    "noPermission": "Izin galeri foto diperlukan untuk mengunggah tangkapan layarmu.",
+    "success": "{{count}} Pokémon terverifikasi! ✓",
+    "noneMatched": "Server tidak bisa mencocokkan Pokémon mana pun yang dipilih di tangkapan layar itu. Hapus nama panggilan, pastikan CP terlihat, lalu coba lagi.",
+    "notEnoughCoins": "Koin tidak cukup untuk verifikasi.",
+    "failed": "Verifikasi gagal. Silakan coba lagi."
   }
 }

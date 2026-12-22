@@ -1,32 +1,32 @@
 {
-  "title": "建議",
-  "linkLabel": "團體戰導引",
+  "title": "建议",
+  "linkLabel": "团体战导引",
   "inputs": {
-    "title": "你需要哪方面的建議？",
+    "title": "你需要哪方面的建议？",
     "subtitle": "你需要哪方面的建议？"
   },
-  "buttonLabel": "強化寶可夢",
+  "buttonLabel": "强化宝可梦",
   "results": {
-    "title": "團體戰建議",
-    "calculating": "團體戰建議計算中",
+    "title": "团体战建议",
+    "calculating": "团体战建议计算中",
     "counters": {
-      "title": "剋星",
-      "moveSetOrderingDescription": "頭目配招是從最難打到最容易的順序排列。提醒雖然是同一個頭目，但是遇到不同的配招，適合的打手可能完全不同。",
-      "chooseMovesetLabel": "頭目的配招",
+      "title": "克星",
+      "moveSetOrderingDescription": "头目配招是从最难打到最容易的顺序排列。提醒虽然是同一个头目，但是遇到不同的配招，适合的打手可能完全不同。",
+      "chooseMovesetLabel": "头目的配招",
       "subtitle": "强化后的最佳攻击手，依据",
       "description": "以下分析列出了在对战 {{pokemon}} 时，按 {{sort}} 衡量最有潜力成为最强团体战打手的宝可梦。"
     },
     "hardestMovesets": {
-      "title": "頭目各種配招的挑戰難度",
-      "tableTitle": "頭目配招的挑戰難度(排名越上面越困難)",
-      "description": "防守寶可夢的招式組可決定團體戰難易度！",
-      "subtitle": "{{pokemon}}頭目的難打程度(依{{sort}}排序)"
+      "title": "头目各种配招的挑战难度",
+      "tableTitle": "头目配招的挑战难度(排名越上面越困难)",
+      "description": "防守宝可梦的招式组可决定团体战难易度！",
+      "subtitle": "{{pokemon}}头目的难打程度(依{{sort}}排序)"
     },
     "analysis": {
-      "title": "關於此分析",
+      "title": "关于此分析",
       "attackers": {
-        "byLevel": "等級{{attackerLevel}}攻擊者",
-        "pokebox": "#{{userId}}的寶可夢盒子中的定制化寶可夢"
+        "byLevel": "等级{{attackerLevel}}攻击者",
+        "pokebox": "#{{userId}}的宝可梦盒子中的定制化宝可梦"
       },
       "description": "本团体战建议基于模拟对战：防守方为 CP {{defender.cp}} 的 {{defender.pokemon}}，以及{{attackers}}。模拟采用{{attackStrategy}}攻击策略，模拟类型为{{defenseStrategy}}。针对 {{defender.pokemon}} 的每种招式组合，与每一只宝可梦的每种招式组合进行了 {{numSims}} 次模拟。这里保留并显示按{{sort}}排序、招式组合最佳的前 20 名攻击手。点击任意攻击手即可查看所做的模拟，并尝试不同的招式组合。"
     },
@@ -36,13 +36,13 @@
     },
     "description": "欢迎查看 {{pokemon}} 的 Pokebattler 团体战建议。你可以根据每个头目的招式组合找到最有潜力的打手。本指南可以多种方式自定义：选择你想用的攻击等级和攻击策略，以及各种排序方式。你还可以设置自己拥有的星星沙子和糖果数量。"
   },
-  "pokeboxRequired": "Pokebattler Advice 需要你輸入寶可夢。登入並加入你最強的寶可夢到 Pokebox，我們會協助你找到最合適強化的寶可夢。",
+  "pokeboxRequired": "Pokebattler Advice 需要你输入宝可梦。登入并加入你最强的宝可梦到 Pokebox，我们会协助你找到最合适强化的宝可梦。",
   "result": {
-    "summaryStart": "起始結果",
-    "summaryEnd": "強化後結果",
+    "summaryStart": "起始结果",
+    "summaryEnd": "强化后结果",
     "graphTitle": "{{yAxis}} vs. {{xAxis}}",
-    "detail": "每次強化對應的結果",
-    "back": "回到 Advice 設定",
+    "detail": "每次强化对应的结果",
+    "back": "回到 Advice 设定",
     "title": "{{attacker}} 对战 {{defender}} 的团体战建议详情",
     "meta": {
       "description": "{{attacker}} 对战 {{defender}} 的 Pokémon GO 团体战建议详情：显示临界点和星星沙子效率",
@@ -57,8 +57,8 @@
       "cancel": "No"
     }
   },
-  "raidLink": "看強化前的結果",
-  "helpLink": "看 Raid Advice 教學影片",
+  "raidLink": "看强化前的结果",
+  "helpLink": "看 Raid Advice 教学影片",
   "meta": {
     "description": "Pokémon GO 团体战建议帮你找出该强化哪些宝可梦来击败团体战头目，让糖果和星星沙子花得最划算",
     "image": "https://static.pokebattler.com/images/og_raid_advice.jpg"

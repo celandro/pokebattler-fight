@@ -1,14 +1,14 @@
 {
   "CREATE_PARTY": {
-    "title": "{{attackerName}} Created {{tier}} {{defender}}",
-    "subtitle": "Raid Party #{{raidPartyId}}",
+    "title": "{{attackerName}}, {{tier}} {{defender}} akını oluşturdu",
+    "subtitle": "Akın Grubu #{{raidPartyId}}",
     "line1": "$t(pushNotifications:defaultBody.line1)",
     "line2": "$t(pushNotifications:defaultBody.line2)",
     "line3": "$t(pushNotifications:defaultBody.line3)",
     "line4": "$t(pushNotifications:defaultBody.line4)"
   },
   "ADD_USER": {
-    "title": "{{attackerName}} Joined {{defender}} Raid",
+    "title": "{{attackerName}}, {{defender}} akınına katıldı",
     "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
     "line1": "$t(pushNotifications:defaultBody.line1)",
     "line2": "$t(pushNotifications:defaultBody.line2)",
@@ -16,7 +16,7 @@
     "line4": "$t(pushNotifications:defaultBody.line4)"
   },
   "REMOVE_USER": {
-    "title": "{{attackerName}} Left {{defender}} Raid",
+    "title": "{{attackerName}}, {{defender}} akınından ayrıldı",
     "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
     "line1": "$t(pushNotifications:defaultBody.line1)",
     "line2": "$t(pushNotifications:defaultBody.line2)",
@@ -24,7 +24,7 @@
     "line4": "$t(pushNotifications:defaultBody.line4)"
   },
   "UPDATE_USER": {
-    "title": "{{defender}} Raid Party Update",
+    "title": "{{defender}} Akın Grubu Güncellendi",
     "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
     "line1": "$t(pushNotifications:defaultBody.line1)",
     "line2": "$t(pushNotifications:defaultBody.line2)",
@@ -32,7 +32,7 @@
     "line4": "$t(pushNotifications:defaultBody.line4)"
   },
   "UPDATE_PARTY": {
-    "title": "{{defender}} Raid Party Update",
+    "title": "{{defender}} Akın Grubu Güncellendi",
     "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
     "line1": "$t(pushNotifications:defaultBody.line1)",
     "line2": "$t(pushNotifications:defaultBody.line2)",
@@ -40,7 +40,7 @@
     "line4": "$t(pushNotifications:defaultBody.line4)"
   },
   "UPDATE_PRIVACY": {
-    "title": "{{defender}} Raid Party Global",
+    "title": "{{defender}} Akın Grubu Herkese Açık",
     "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
     "line1": "$t(pushNotifications:defaultBody.line1)",
     "line2": "$t(pushNotifications:defaultBody.line2)",
@@ -48,76 +48,76 @@
     "line4": "$t(pushNotifications:defaultBody.line4)"
   },
   "RAID_STARTING": {
-    "title": "{{defender}} Raid Starting In {{timeUntilRaidSeconds}} Seconds",
-    "subtitle": "Look for the invite in game",
+    "title": "{{defender}} Akını {{timeUntilRaidSeconds}} Saniye İçinde Başlıyor",
+    "subtitle": "Oyunda daveti ara",
     "line1": "$t(pushNotifications:defaultBody.line1)",
     "line2": "$t(pushNotifications:defaultBody.line2)",
     "line3": "$t(pushNotifications:defaultBody.line3)",
     "line4": "$t(pushNotifications:defaultBody.line4)"
   },
   "RAID_STARTING_NOW": {
-    "title": "Raid Starting Now!",
-    "subtitle": "Look for the invite in game",
+    "title": "Akın Şimdi Başlıyor!",
+    "subtitle": "Oyunda daveti ara",
     "line1": "",
     "line2": "",
     "line3": "",
     "line4": ""
   },
   "RAID_INVITING_NOW": {
-    "title": "Send Raid Invites Now!",
+    "title": "Akın Davetlerini Şimdi Gönder!",
     "subtitle": "",
-    "line1": "First copy trainer names with the Copy Trainers Button in the Pokebattler Raid Party App",
-    "line2": "Then in Pokemon Go, join the raid, click invite friends, paste the trainer names",
+    "line1": "Önce Pokebattler Raid Party uygulamasındaki Eğitmenleri Kopyala düğmesiyle eğitmen adlarını kopyala",
+    "line2": "Sonra Pokémon GO'da akına katıl, arkadaş davet et'e tıkla ve eğitmen adlarını yapıştır",
     "line3": "",
     "line4": ""
   },
   "RAID_DONE": {
-    "title": "{{defender}} Raid Complete",
+    "title": "{{defender}} Akını Tamamlandı",
     "subtitle": "",
-    "line1": "Thanks for raiding with Pokebattler Raid Party",
+    "line1": "Pokebattler Raid Party ile akın yaptığın için teşekkürler",
     "line2": "",
     "line3": "",
     "line4": ""
   },
   "KICKED_USER": {
-    "title": "You have been kicked from the {{defender}} raid",
-    "subtitle": "The host has removed you.",
-    "line1": "Hosts can remove you for a variety of reasons. The most common are:",
-    "line2": "1. You have not sent the friend invite to the host",
-    "line3": "2. Trainer name or level does not match your settings",
-    "line4": "3. The boss is too difficult for someone of your level"
+    "title": "{{defender}} akınından atıldın",
+    "subtitle": "Ev sahibi seni çıkardı.",
+    "line1": "Ev sahipleri seni çeşitli nedenlerle çıkarabilir. En yaygın olanlar:",
+    "line2": "1. Ev sahibine arkadaşlık daveti göndermedin",
+    "line3": "2. Eğitmen adı veya seviyesi ayarlarınla eşleşmiyor",
+    "line4": "3. Patron senin seviyendeki biri için fazla zor"
   },
   "defaultBody": {
     "subtitle": "{{tier}} {{defender}} #{{raidPartyId}}",
-    "line1": "{{numReadyAttackers}} of {{numAttackers}} players ready",
-    "line2": "{{winPercent}}% Chance to Win",
-    "line3": "{{powerPercent}}% Group Damage",
-    "line4": "{{estimator}} Players Needed"
+    "line1": "{{numAttackers}} oyuncudan {{numReadyAttackers}} tanesi hazır",
+    "line2": "Kazanma Şansı %{{winPercent}}",
+    "line3": "Grup Hasarı %{{powerPercent}}",
+    "line4": "{{estimator}} Oyuncu Gerekli"
   },
   "discordLine": "#{{discordChannel}} - {{discordServerName}}",
   "globalRaidNetwork": {
     "avatar": "https://static.pokebattler.com/images/pokebattler_raid_party_logo.png",
-    "username": "Pokebattler Raid Network",
+    "username": "Pokebattler Akın Ağı",
     "title": "{{discordFlag}}**{{defender}}** - {{tier}} ({{discordLanguage}})",
     "titleUnknownLanguage": "{{discordFlag}}**{{defender}}** - {{tier}}",
-    "description": "{{remoteSlotsEmoji}} slots open - {{hostName}} ({{hostKarma}}:+1:)\n\n>>> 1-Click Join using the [Pokebattler Raid Party App](https://www.pokebattler.com/raidParty/{{raidPartyId}}/join) or by permanently joining the Discord server.\n",
-    "descriptionNonDiscord": "{{remoteSlotsEmoji}} slots open - {{hostName}} ({{hostKarma}}:+1:)\n",
+    "description": "{{remoteSlotsEmoji}} yer boş - {{hostName}} ({{hostKarma}}:+1:)\n\n>>> [Pokebattler Raid Party uygulaması](https://www.pokebattler.com/raidParty/{{raidPartyId}}/join) ile Tek Tıkla Katıl ya da Discord sunucusuna kalıcı olarak katıl.\n",
+    "descriptionNonDiscord": "{{remoteSlotsEmoji}} yer boş - {{hostName}} ({{hostKarma}}:+1:)\n",
     "url": "https://www.pokebattler.com/raidParty/{{raidPartyId}}",
     "field1": {
-      "name": "Join Discord Server",
+      "name": "Discord Sunucusuna Katıl",
       "value": "[{{discordGuildName}}]({{discordGuildInviteUrl}})"
     },
     "field2": {
-      "name": "Discord Raid Link",
-      "value": "[via {{botName}}](https://discord.com/channels/{{discordGuildId}}/{{discordChannelId}}/{{discordMessageId}})"
+      "name": "Discord Akın Bağlantısı",
+      "value": "[{{botName}} ile](https://discord.com/channels/{{discordGuildId}}/{{discordChannelId}}/{{discordMessageId}})"
     },
     "field3": {
-      "name": "1-Click Join",
-      "value": "[via Pokebattler Raid Network](https://www.pokebattler.com/raidParty/{{raidPartyId}}/join)"
+      "name": "Tek Tıkla Katıl",
+      "value": "[Pokebattler Akın Ağı ile](https://www.pokebattler.com/raidParty/{{raidPartyId}}/join)"
     },
     "field1NonDiscord": {
-      "name": "Only available in app",
-      "value": "[Pokebattler Raid Party App](https://www.pokebattler.com/raidParty/{{raidPartyId}}/join)"
+      "name": "Yalnızca uygulamada",
+      "value": "[Pokebattler Raid Party Uygulaması](https://www.pokebattler.com/raidParty/{{raidPartyId}}/join)"
     },
     "thumbnail": "{{pokemonIcon}}",
     "author": {
@@ -125,9 +125,22 @@
       "icon_url": "{{botIcon}}"
     },
     "appAuthor": {
-      "name": "Pokebattler Raid Party App",
+      "name": "Pokebattler Raid Party Uygulaması",
       "icon_url": "https://static.pokebattler.com/images/pokebattler_raid_party_logo.png"
     },
-    "footer": "{{numAttackers}} Players - $t(pushNotifications:defaultBody.line2) - $t(pushNotifications:defaultBody.line3) - $t(pushNotifications:defaultBody.line4)"
+    "footer": "{{numAttackers}} Oyuncu - $t(pushNotifications:defaultBody.line2) - $t(pushNotifications:defaultBody.line3) - $t(pushNotifications:defaultBody.line4)"
+  },
+  "actions": {
+    "start": "Başlat",
+    "open": "Aç",
+    "ready": "Hazırım",
+    "goodHost": "İyi ev sahibi",
+    "badHost": "Kötü ev sahibi",
+    "upvoteAll": "Herkese olumlu oy",
+    "ratePlayers": "Oyuncuları oyla"
+  },
+  "actionFailed": {
+    "title": "İşlem gerçekleşmedi",
+    "body": "#{{raidPartyId}} Akın Grubunu açıp tekrar denemek için dokun."
   }
 }

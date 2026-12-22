@@ -1,154 +1,307 @@
 {
-  "title": "Gym Battle Simulator",
+  "title": "Simulator Pertarungan Gym",
   "meta": {
-    "description": "Pokebattler Gym Simulator gives the World's #1 most accurate results for gym battles including weather bonuses and second by second analysis.",
+    "description": "Simulator Gym Pokebattler memberikan hasil paling akurat No. 1 di dunia untuk pertarungan Gym, termasuk bonus cuaca dan analisis detik demi detik.",
     "image": "https://static.pokebattler.com/images/og_gym_simulator.jpg"
   },
-  "raidBattlePartyTitle": "Raid Battle Party Simulator",
+  "raidBattlePartyTitle": "Simulator Tim Pertarungan Raid",
   "raid": {
-    "title": "Raid Simulator",
+    "title": "Simulator Raid",
     "meta": {
-      "description": "Pokebattler Raid Simulator is the World's #1 most accurate. Get results for up to 20 battle parties, friends bonuses and weather bonuses.",
+      "description": "Simulator Raid Pokebattler adalah yang paling akurat No. 1 di dunia. Dapatkan hasil untuk hingga 20 tim pertarungan, bonus teman, dan bonus cuaca.",
       "image": "https://static.pokebattler.com/images/og_raid_simulator.jpg"
     }
   },
   "pvp": {
-    "title": "PvP Simulator",
+    "title": "Simulator PvP",
     "meta": {
-      "description": "Pokebattler PvP Simulator lets you battle your friends Pokemon to see how comes out on top with the World's #1 Most accurate simulator.",
+      "description": "Simulator PvP Pokebattler memungkinkanmu mengadu Pokémon temanmu untuk melihat siapa yang unggul, dengan simulator paling akurat No. 1 di dunia.",
       "image": "https://static.pokebattler.com/images/og_pvp_simulator.jpg"
     }
   },
-  "recommended": "Recommended",
-  "startButton": "Battle",
-  "attacker": "Attacker",
-  "attackerPlaceHolder": "Choose $t(attacker)",
-  "defender": "Defender",
-  "defenderPlaceHolder": "Choose $t(defender)",
+  "recommended": "Direkomendasikan",
+  "startButton": "Bertarung",
+  "attacker": "Penyerang",
+  "attackerPlaceHolder": "Pilih $t(attacker)",
+  "defender": "Pembela",
+  "defenderPlaceHolder": "Pilih $t(defender)",
   "pokemonListTypes": {
-    "pokebox": "My Pokebox",
-    "all": "All Pokemon"
+    "pokebox": "Pokebox Saya",
+    "all": "Semua Pokémon"
   },
   "relatedBattles": {
-    "title": "Related Battles",
-    "description": "Choose the parameter you wish to change below and click the link to rerun the current simulation with the new parameter. Results are changed immediately.",
-    "modify": "Modify",
-    "switch": "Switch to modify {{type}}",
-    "parameterTitle": "Change Parameter"
+    "title": "Pertarungan Terkait",
+    "description": "Pilih parameter yang ingin diubah di bawah, lalu klik tautannya untuk menjalankan ulang simulasi saat ini dengan parameter baru. Hasil langsung berubah.",
+    "modify": "Ubah",
+    "switch": "Beralih untuk mengubah {{type}}",
+    "parameterTitle": "Ubah Parameter"
   },
   "results": {
     "title": {
-      "base": "Battle Result: You",
-      "win": "$t(results.title.base) win!",
-      "lose": "$t(results.title.base) lose!"
+      "base": "Hasil Pertarungan: Kamu",
+      "win": "$t(results.title.base) menang!",
+      "lose": "$t(results.title.base) kalah!"
     },
-    "about": "About this Battle",
-    "description": "A level {{attacker.level}} {{attacker.name}} with {{attacker.cp}} CP {{result}} a level {{defender.level}} {{defender.name}} with {{defender.cp}} CP in this battle simulation. The attacking {{attacker.name}} was using {{attacker.quickMove}} as its quick and {{attacker.specialMove}} as its special move. The defending {{defender.name}} was using {{defender.quickMove}} as its quick and {{defender.specialMove}} as its special move. The combat simulation was run with the {{strategies.attack}} attack strategy using {{strategies.dodge}} based on the {{strategies.defense}} simulation type with {{weatherCondition}} weather. $t(common:simulation, {'count': {{numSims}}}) performed to generate this battle result.",
+    "about": "Tentang Pertarungan Ini",
+    "description": "{{attacker.name}} level {{attacker.level}} dengan {{attacker.cp}} CP {{result}} {{defender.name}} level {{defender.level}} dengan {{defender.cp}} CP dalam simulasi pertarungan ini. {{attacker.name}} yang menyerang memakai {{attacker.quickMove}} sebagai serangan cepat dan {{attacker.specialMove}} sebagai serangan charged. {{defender.name}} yang bertahan memakai {{defender.quickMove}} sebagai serangan cepat dan {{defender.specialMove}} sebagai serangan charged. Simulasi pertarungan dijalankan dengan strategi serangan {{strategies.attack}} memakai {{strategies.dodge}} berdasarkan jenis simulasi {{strategies.defense}} dengan cuaca {{weatherCondition}}. $t(common:simulation, {'count': {{numSims}}}) dilakukan untuk menghasilkan hasil pertarungan ini.",
     "gym": {
-      "title": "{{attacker.name}} vs. {{defender.name}} Battle Simulation",
+      "title": "Simulasi Pertarungan {{attacker.name}} vs. {{defender.name}}",
       "meta": {
-        "description": "Gym battle results for {{attacker.name}} with {{attacker.quickMove}} and {{attacker.specialMove}} vs. {{defender.name}} with {{defender.quickMove}} and {{defender.specialMove}}",
+        "description": "Hasil pertarungan Gym untuk {{attacker.name}} dengan {{attacker.quickMove}} dan {{attacker.specialMove}} vs. {{defender.name}} dengan {{defender.quickMove}} dan {{defender.specialMove}}",
         "image": "https://static.pokebattler.com/gym/{{attacker.id}}/{{defender.id}}.png"
       }
     },
     "explore": {
-      "title": "Explore this result",
-      "subtitle": "Click to load your breakdown",
-      "select": "Chart Type",
+      "title": "Jelajahi hasil ini",
+      "subtitle": "Klik untuk memuat rinciannya",
+      "select": "Jenis Grafik",
       "columns": {
         "attackerId": "Id",
-        "attackerGroup": "Group",
-        "attackerOrder": "Order",
-        "battlePartyUserId": "User",
+        "attackerGroup": "Grup",
+        "attackerOrder": "Urutan",
+        "battlePartyUserId": "Pengguna",
         "battlePartyTrainer": "Trainer",
-        "combatTime": "Combat Time",
-        "currentTime": "Current Time",
-        "damageDealt": "Damage Out",
-        "damageReceived": "Damage In",
-        "energy": "Energy",
-        "move": "Move",
-        "moveType": "Move Type",
-        "attacker": "Attacker",
-        "defender": "Defender",
-        "actor": "Actor"
+        "combatTime": "Waktu Tarung",
+        "currentTime": "Waktu Saat Ini",
+        "damageDealt": "Damage Keluar",
+        "damageReceived": "Damage Masuk",
+        "energy": "Energi",
+        "move": "Serangan",
+        "moveType": "Tipe Serangan",
+        "attacker": "Penyerang",
+        "defender": "Pembela",
+        "actor": "Pelaku"
       },
       "pivotTypes": {
         "damageByTrainer": {
-          "title": "Damage by Trainer",
-          "description": "Damage output by each trainer is shown here."
+          "title": "Damage per Trainer",
+          "description": "Damage yang dihasilkan tiap Trainer ditampilkan di sini."
         },
         "damageByPokemon": {
-          "title": "Damage by Pokemon",
-          "description": "Damage output for each of your Pokemon is shown here."
+          "title": "Damage per Pokémon",
+          "description": "Damage yang dihasilkan tiap Pokémon-mu ditampilkan di sini."
         },
         "dpsByPokemon": {
-          "title": "DPS by Pokemon",
-          "description": "DPS for each of your Pokemon is shown here."
+          "title": "DPS per Pokémon",
+          "description": "DPS tiap Pokémon-mu ditampilkan di sini."
         },
         "damageByGroup": {
-          "title": "Damage by Group",
-          "description": "Damage output for each Group by Pokemon is shown."
+          "title": "Damage per Grup",
+          "description": "Damage yang dihasilkan tiap Grup per Pokémon ditampilkan."
         },
         "custom": {
-          "title": "Custom Analysis",
-          "description": "You can perform advanced analysis here! This works best on desktop or in landscape mode."
+          "title": "Analisis Kustom",
+          "description": "Kamu bisa melakukan analisis lanjutan di sini! Paling nyaman dipakai di desktop atau mode lanskap."
         }
       }
     },
     "battleParty": {
-      "title": "{{attacker.name}} vs. {{defender.name}} Raid Simulation",
+      "title": "Simulasi Raid {{attacker.name}} vs. {{defender.name}}",
       "meta": {
-        "description": "Raid simulator results for {{attacker.name}} vs. {{defender.name}} with {{defender.quickMove}} and {{defender.specialMove}}",
+        "description": "Hasil simulator raid untuk {{attacker.name}} vs. {{defender.name}} dengan {{defender.quickMove}} dan {{defender.specialMove}}",
         "image": "https://static.pokebattler.com/images/og_raid_simulator.jpg"
       },
-      "description": "User {{attacker.userId}} with battle party {{attacker.battlePartyId}} {{result}} a {{defender.tier}} {{defender.name}} with {{defender.cp}} CP in this battle simulation.  The combat simulation was run with the {{strategies.attack}} attack strategy using {{strategies.dodge}} based on the {{strategies.defense}} simulation type with {{weatherCondition}} weather. $t(common:simulation, {'count': {{numSims}}}) performed to generate this battle result."
+      "description": "Pengguna {{attacker.userId}} dengan tim pertarungan {{attacker.battlePartyId}} {{result}} {{defender.name}} {{defender.tier}} dengan {{defender.cp}} CP dalam simulasi pertarungan ini. Simulasi pertarungan dijalankan dengan strategi serangan {{strategies.attack}} memakai {{strategies.dodge}} berdasarkan jenis simulasi {{strategies.defense}} dengan cuaca {{weatherCondition}}. $t(common:simulation, {'count': {{numSims}}}) dilakukan untuk menghasilkan hasil pertarungan ini."
     },
     "pvp": {
-      "title": "{{attacker.name}} vs. {{defender.name}} PvP Simulation",
+      "title": "Simulasi PvP {{attacker.name}} vs. {{defender.name}}",
       "meta": {
-        "description": "PvP simulator results for {{attacker.name}} vs. {{defender.name}}",
+        "description": "Hasil simulator PvP untuk {{attacker.name}} vs. {{defender.name}}",
         "image": "https://static.pokebattler.com/images/og_pvp_simulator.jpg"
       },
-      "description": "User {{attacker.userId}} with battle party {{attacker.battlePartyId}} {{result}} user {{defender.userId}} with battle party {{defender.battlePartyId}} in this battle simulation.  The combat simulation was run with the {{strategies.attack}} attack strategy using {{strategies.dodge}} versus the {{strategies.defense}} attack strategy using {{strategies.defenseDodge}} with {{weatherCondition}} weather. $t(common:simulation, {'count': {{numSims}}}) performed to generate this battle result.",
-      "descriptionShields": "User {{attacker.userId}} with battle party {{attacker.battlePartyId}} {{result}} user {{defender.userId}} with battle party {{defender.battlePartyId}} in this battle simulation.  The combat simulation was run with the {{strategies.attack}} attack strategy using {{strategies.shield}} versus the {{strategies.defense}} attack strategy using {{strategies.defenseShield}}. $t(common:simulation, {'count': {{numSims}}}) performed to generate this battle result."
+      "description": "Pengguna {{attacker.userId}} dengan tim pertarungan {{attacker.battlePartyId}} {{result}} pengguna {{defender.userId}} dengan tim pertarungan {{defender.battlePartyId}} dalam simulasi pertarungan ini. Simulasi pertarungan dijalankan dengan strategi serangan {{strategies.attack}} memakai {{strategies.dodge}} melawan strategi serangan {{strategies.defense}} memakai {{strategies.defenseDodge}} dengan cuaca {{weatherCondition}}. $t(common:simulation, {'count': {{numSims}}}) dilakukan untuk menghasilkan hasil pertarungan ini.",
+      "descriptionShields": "Pengguna {{attacker.userId}} dengan tim pertarungan {{attacker.battlePartyId}} {{result}} pengguna {{defender.userId}} dengan tim pertarungan {{defender.battlePartyId}} dalam simulasi pertarungan ini. Simulasi pertarungan dijalankan dengan strategi serangan {{strategies.attack}} memakai {{strategies.shield}} melawan strategi serangan {{strategies.defense}} memakai {{strategies.defenseShield}}. $t(common:simulation, {'count': {{numSims}}}) dilakukan untuk menghasilkan hasil pertarungan ini."
     },
     "help": {
-      "text": "You can find out more about the way that these simulations are calculated by looking at the {{helpLink}}. References to the Pokemon Go combat research can be found in the {{aboutLink}}.",
+      "text": "Kamu bisa mengetahui lebih lanjut cara simulasi ini dihitung dengan melihat {{helpLink}}. Referensi riset pertarungan Pokémon GO dapat ditemukan di {{aboutLink}}.",
       "links": {
-        "repo": "project site"
+        "repo": "situs proyek"
       }
     },
     "result": {
-      "win": "defeats",
-      "lose": "is defeated by"
+      "win": "mengalahkan",
+      "lose": "dikalahkan oleh"
     },
     "assistants": {
-      "title": "Extra Trainers Feature",
-      "both": "The results below include {{numExplicit}} additional trainers and {{numRandom}} random level additional battle parties level 30-40.  This is intended to simulate a realistic raid combat outcome with multiple trainers. The win% above shows the chance to win before your battle party faints if you have these additional people helping you. Often rejoining in this scenario will allow you to win. The power, time to win, potions and overall rating are all based on what your own battle party of 6 can do and does not include the other battle parties. This page will eventually show much more information - only the combat log is complete at this time. There is also be a better interface for selecting how many trainers and additional battle parties helping you on the ",
-      "explicit": "The results below include {{numExplicit}} additional trainers.  This is intended to simulate a realistic actual combat scenario.  The win% above shows the chance to win before your battle party faints if you have these additional people helping you. Often rejoining in this scenario will make you win. The power, time to win, potions and overall rating are all based on what your entire battle party of 6 can do. This page will eventually show much more information only the combat log is complete at this time. There is also be a better UI for selecting how many and which battle parties are helping you on the",
-      "random": "The results below include {{numRandom}} random additional battle parties between levels 30-40. This is intended to simulate a realistic raid combat outcome with multiple trainers. The win% above shows the chance to win before your battle party faints if you have these additional people helping you. Often rejoining in this scenario will allow you to win. The power, time to win, potions and overall rating are all based on what your own battle party of 6 can do and does not include the other battle parties. This page will eventually show much more information - only the combat log is complete at this time. ",
-      "link": "raid simulation page.",
-      "name": "Assistant"
+      "title": "Fitur Trainer Tambahan",
+      "both": "Hasil di bawah mencakup {{numExplicit}} Trainer tambahan dan {{numRandom}} tim pertarungan tambahan dengan level acak 30-40. Ini dimaksudkan untuk menyimulasikan hasil pertarungan raid yang realistis dengan banyak Trainer. Persentase menang di atas menunjukkan peluang menang sebelum tim pertarunganmu pingsan jika orang-orang tambahan ini membantumu. Sering kali, bergabung lagi dalam skenario ini akan membuatmu menang. Power, waktu untuk menang, potion, dan nilai keseluruhan semuanya berdasarkan kemampuan tim pertarunganmu sendiri yang berisi 6 Pokémon dan tidak mencakup tim pertarungan lain. Halaman ini nantinya akan menampilkan jauh lebih banyak informasi - saat ini hanya log pertarungan yang lengkap. Akan ada juga antarmuka yang lebih baik untuk memilih berapa Trainer dan tim pertarungan tambahan yang membantumu di ",
+      "explicit": "Hasil di bawah mencakup {{numExplicit}} Trainer tambahan. Ini dimaksudkan untuk menyimulasikan skenario pertarungan nyata yang realistis. Persentase menang di atas menunjukkan peluang menang sebelum tim pertarunganmu pingsan jika orang-orang tambahan ini membantumu. Sering kali, bergabung lagi dalam skenario ini akan membuatmu menang. Power, waktu untuk menang, potion, dan nilai keseluruhan semuanya berdasarkan kemampuan seluruh tim pertarunganmu yang berisi 6 Pokémon. Halaman ini nantinya akan menampilkan jauh lebih banyak informasi, saat ini hanya log pertarungan yang lengkap. Akan ada juga UI yang lebih baik untuk memilih berapa banyak dan tim pertarungan mana yang membantumu di",
+      "random": "Hasil di bawah mencakup {{numRandom}} tim pertarungan tambahan acak antara level 30-40. Ini dimaksudkan untuk menyimulasikan hasil pertarungan raid yang realistis dengan banyak Trainer. Persentase menang di atas menunjukkan peluang menang sebelum tim pertarunganmu pingsan jika orang-orang tambahan ini membantumu. Sering kali, bergabung lagi dalam skenario ini akan membuatmu menang. Power, waktu untuk menang, potion, dan nilai keseluruhan semuanya berdasarkan kemampuan tim pertarunganmu sendiri yang berisi 6 Pokémon dan tidak mencakup tim pertarungan lain. Halaman ini nantinya akan menampilkan jauh lebih banyak informasi - saat ini hanya log pertarungan yang lengkap. ",
+      "link": "halaman simulasi raid.",
+      "name": "Asisten"
     },
-    "logTitle": "Combat Log"
+    "logTitle": "Log Pertarungan"
   },
-  "runAgain": "Run this random simulation again",
-  "runSolo": "Run as solo attempt",
-  "addBattleParty": "Save this battle party",
+  "runAgain": "Jalankan lagi simulasi acak ini",
+  "runSolo": "Jalankan sebagai percobaan solo",
+  "addBattleParty": "Simpan tim pertarungan ini",
   "maxSim": {
     "meta": {
-      "image": "https://static.pokebattler.com/images/og_raid_counters.jpg"
+      "image": "https://static.pokebattler.com/images/og_raid_counters.jpg",
+      "description": "Simulasikan Max Battle Pokémon GO dengan tim pertarunganmu sendiri, stat bos khusus, healer, dan shielder."
     },
     "slotRole": {
-      "none": "-"
-    }
+      "none": "-",
+      "title": "Peran"
+    },
+    "title": "Simulator Max Battle",
+    "description": "Simulasikan Max Battle secara penuh. Pilih bos Dynamax atau Gigantamax (atau atur stat bos sepenuhnya sendiri), pilih tim pertarunganmu, dan lihat log pertarungan lengkap termasuk pemulihan dan perisai di Max Phase. Bagikan URL halaman hasil untuk membagikan simulasimu persis.",
+    "boss": {
+      "title": "Bos Max",
+      "custom": "Stat Bos Khusus",
+      "customHp": "HP Bos Khusus",
+      "customCpm": "CPM Bos Khusus",
+      "customAtkMult": "Pengali Serangan Khusus",
+      "customEnergyGainMult": "Pengali Perolehan Energi Khusus"
+    },
+    "players": "Pemain",
+    "healers": "Asisten Healer",
+    "shielders": "Asisten Shielder",
+    "maxStrategy": {
+      "title": "Strategi Max Move",
+      "POWER_ONLY": "Hanya Max Power",
+      "HEAL_ONLY": "Hanya Max Heal",
+      "SHIELD_ONLY": "Hanya Max Shield",
+      "MAX_POWER_NONE": "Tanpa Max Move"
+    },
+    "picker": {
+      "role": "Peran untuk slot ini",
+      "sortedBy": "{{role}} terbaik untuk bos ini dulu, lalu menurut CP",
+      "sortedByCp": "Diurutkan menurut CP (peringkat tidak tersedia)",
+      "loadingRanking": "Memuat peringkat... (diurutkan menurut CP sementara ini)",
+      "notDynamax": "Tidak bisa Dynamax - tidak diizinkan di Max Battle",
+      "unavailable": "Tidak tersedia"
+    },
+    "party": {
+      "title": "Tim Pertarunganmu"
+    },
+    "results": {
+      "description": "Simulasi Max Battle melawan {{defender.name}} ini dihitung dengan {{numSims}} simulasi pertarungan penuh oleh simulator Pokebattler, termasuk gerakan power, heal, dan shield di Max Phase."
+    },
+    "edit": "Edit Simulasi",
+    "error": "Simulasi tidak dapat diselesaikan. Periksa inputmu lalu coba lagi."
   },
   "soloAttempts": {
     "attempts": {
-      "unknownSpare": "-"
+      "unknownSpare": "-",
+      "seed": "Seed",
+      "result": "Hasil",
+      "margin": "Selisih",
+      "deaths": "Pingsan",
+      "win": "Menang",
+      "loss": "Kalah",
+      "spare": "sisa {{seconds}} dtk",
+      "hpLeft": "sisa HP {{percent}}",
+      "showing": "Menampilkan {{shown}} pertama dari {{total}} percobaan"
+    },
+    "title": "Percobaan solo",
+    "description": "Pertarungan yang sama dijalankan berkali-kali. Tiap percobaan adalah raid tersendiri: grafik menunjukkan seberapa dekat masing-masing, dan semuanya bisa dibuka sebagai log pertarungan lengkap.",
+    "attemptsLabel": "Percobaan",
+    "loading": "Menjalankan percobaan...",
+    "failed": "Percobaan tidak bisa dijalankan saat ini. Ubah jumlah percobaan atau coba lagi.",
+    "clickHint": "Klik batang atau baris untuk membuka percobaan itu sebagai satu pertarungan dengan log lengkapnya.",
+    "notSolo": "Percobaan solo ditampilkan untuk raid solo: satu Trainer, tanpa pemain lain yang membantu. Pertarungan ini berisi Trainer lain.",
+    "runSolo": "Jalankan pertarungan ini solo",
+    "headline": {
+      "winRatio": "Peluang menang dalam satu percobaan",
+      "withinFive": "Peluang menang dalam 5 kali coba",
+      "winsLosses": "Menang / kalah",
+      "attempts": "Percobaan disimulasikan"
+    },
+    "chart": {
+      "axis": "Kalah: sisa HP bos saat waktu habis. Menang: sisa detik.",
+      "axisNoSpare": "Kalah: sisa HP bos saat waktu habis. Kemenangan ditampilkan sebagai satu batang - hasil ini tidak melaporkan timer raid.",
+      "lossBin": "sisa HP {{from}}-{{to}}%",
+      "winBin": "sisa {{from}}-{{to}} dtk",
+      "winsAll": "Menang",
+      "tooltip": "{{attempts}} percobaan - seed {{seeds}}",
+      "moreSeeds": "{{seeds}} +{{extra}} lagi",
+      "empty": "Tidak ada percobaan"
+    },
+    "slots": {
+      "slot": "Slot",
+      "pokemon": "Pokémon",
+      "damage": "Total damage",
+      "alive": "Detik bertahan",
+      "chargeMoves": "Serangan charged",
+      "deaths": "Pingsan"
     }
   },
   "soloTechniques": {
-    "summaryOn": "{{count}} on"
+    "summaryOn": "{{count}} on",
+    "title": "Teknik raid solo lanjutan",
+    "description": "Teknik manual dari glosarium Solo Raid Archive. Centang yang benar-benar akan kamu lakukan dan pertarungan disimulasikan ulang dengannya; tautannya menyimpan pilihanmu sehingga bisa dibagikan. Semua nonaktif secara default.",
+    "subscribersOnly": "Teknik raid solo adalah fitur pelanggan. Berlangganan untuk mengaktifkannya.",
+    "archiveLink": "Solo Raid Archive",
+    "archiveDescription": "menjelaskan setiap teknik, lengkap dengan klip contoh.",
+    "learnMore": "Pelajari selengkapnya",
+    "clearAll": "Nonaktifkan semua",
+    "summaryOff": "Semua nonaktif: simulasi standar",
+    "notSimulated": {
+      "title": "Ada juga di arsip, belum disimulasikan",
+      "description": "Teknik ini belum dimodelkan oleh simulator, jadi belum bisa diaktifkan."
+    },
+    "types": {
+      "CATCH_TANK": {
+        "label": "Catch Tank",
+        "description": "Masukkan tank untuk menahan serangan charged besar dari bos, lalu balas dengan serangan charged cepat memakai energi yang didapat."
+      },
+      "CLEAN_EXIT": {
+        "label": "Keluar Bersih",
+        "description": "Keluar dan masuk lobi lagi selama animasi serangan charged bos, tanpa membuang energi atau waktu."
+      },
+      "HOT_SWAP": {
+        "label": "Tukar Cepat",
+        "description": "Ganti ke penyerang berikutnya begitu penyerang saat ini tidak bisa mencapai serangan charged lagi."
+      },
+      "HOTSWAP_CHAIN": {
+        "label": "Rantai Tukar Cepat",
+        "description": "Catch tank dari satu penyerang langsung ke penyerang berikutnya saat bos melepaskan serangan charged berturut-turut."
+      },
+      "CHARGE_MOVE_BUFFER": {
+        "label": "Buffer Serangan Charged",
+        "description": "Buffer serangan charged saat menukar agar penyerang yang masuk langsung melepaskannya."
+      },
+      "TRAILING_CATCH_TANK": {
+        "label": "Catch Tank Susulan",
+        "description": "Pokémon ke-6 dengan serangan murah, disimpan untuk menahan serangan charged susulan tepat sebelum gabung lagi."
+      },
+      "DOUBLE_CATCH_TANK": {
+        "label": "Catch Tank Ganda",
+        "description": "Satu catch tank menahan dua serangan charged pada pertukaran terpisah, lalu melepaskan satu serangan charged berat."
+      },
+      "SUBSTITUTE": {
+        "label": "Pengganti",
+        "description": "Mulai siklus ke-2, penyerang utamamu berada di slot 2 sehingga kamu tidak pernah gabung lagi tepat saat serangan charged mematikan."
+      },
+      "TICK_PERFECT_CAST": {
+        "label": "Lepasan Presisi Tick",
+        "description": "Atur ketukan serangan cepat terakhir tepat sebelum melepas agar serangan charged terhindar dari jeda perhitungan energi."
+      },
+      "REJOIN": {
+        "label": "Gabung Lagi",
+        "description": "Gabung lagi dalam 6,5-7 detik yang hanya memakai potion untuk cepat kembali bertarung."
+      },
+      "EXECUTE": {
+        "label": "Eksekusi",
+        "description": "Habisi bos dengan serangan charged beranimasi pendek atau berbiaya rendah."
+      },
+      "COMBO_CHARGE_MOVE": {
+        "label": "Combo Serangan Charged",
+        "description": "Lepaskan serangan charged kecil saat serangan charged bos yang datang akan membuat energimu meluap."
+      },
+      "ADVANCED_REJOIN": {
+        "label": "Gabung Lagi Lanjutan",
+        "description": "Gabung lagi dalam 5,5 detik: geser ke tim dan buffer animasinya dengan ketukan tas pemulihan saat keluar."
+      },
+      "CHARGE_MOVE_DELAY": {
+        "label": "Tunda Serangan Charged",
+        "description": "Melawan bos 1 bar, tahan serangan charged agar bos terpaksa memakai serangan cepat."
+      },
+      "DOUBLE_BATTLE_PARTY": {
+        "label": "Tim Pertarungan Ganda",
+        "description": "Dua tim pertarungan yang identik: setiap gabung lagi yang berselang jadi sekitar 40% lebih singkat."
+      }
+    }
   }
 }

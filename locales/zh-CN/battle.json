@@ -1,36 +1,36 @@
 {
-  "title": "道館對戰模擬器",
-  "startButton": "對戰",
-  "attacker": "攻擊方",
-  "attackerPlaceHolder": "選擇 $t(attacker)",
+  "title": "道馆对战模拟器",
+  "startButton": "对战",
+  "attacker": "攻击方",
+  "attackerPlaceHolder": "选择 $t(attacker)",
   "defender": "防守方",
-  "defenderPlaceHolder": "選擇 $t(defender)",
+  "defenderPlaceHolder": "选择 $t(defender)",
   "relatedBattles": {
-    "title": "相關戰役",
-    "description": "選擇下方你想更改的參數，點擊連結以使用新參數重新開始模擬。模擬結果將立即更改。",
+    "title": "相关战役",
+    "description": "选择下方你想更改的参数，点击连结以使用新参数重新开始模拟。模拟结果将立即更改。",
     "modify": "修改",
-    "switch": "切換以修改{{type}}",
-    "parameterTitle": "改變參數"
+    "switch": "切换以修改{{type}}",
+    "parameterTitle": "改变参数"
   },
   "pokemonListTypes": {
-    "pokebox": "我的寶可夢盒子",
-    "all": "所有寶可夢"
+    "pokebox": "我的宝可梦盒子",
+    "all": "所有宝可梦"
   },
   "results": {
     "title": {
-      "base": "對戰結果：",
-      "win": "勝利！",
-      "lose": "失敗！"
+      "base": "对战结果：",
+      "win": "胜利！",
+      "lose": "失败！"
     },
-    "about": "戰鬥詳情",
+    "about": "战斗详情",
     "result": {
-      "win": "擊敗",
-      "lose": "輸給"
+      "win": "击败",
+      "lose": "输给"
     },
-    "logTitle": "對戰日誌",
-    "description": "戰鬥模擬的結果為{{attacker.level}}級CP{{attacker.cp}}的{{attacker.name}}{{result}} {{defender.level}}級CP{{defender.cp}}的{{defender.name}}.挑戰者 {{attacker.name}}使用的小招{{attacker.quickMove}}及大招{{attacker.specialMove}}.道館防守方{{defender.name}}的小招是{{defender.quickMove}}及大招{{defender.specialMove}}.這場模擬採用的攻擊策略為{{strategies.attack}}，閃躲策略為 {{strategies.dodge}}，防守方防守策略為{{strategies.defense}}，天氣為{{weatherCondition}}. 戰鬥結果是計算$t(common:simulation, {'count': {{numSims}}})次的模擬平均值。",
+    "logTitle": "对战日志",
+    "description": "战斗模拟的结果为{{attacker.level}}级CP{{attacker.cp}}的{{attacker.name}}{{result}} {{defender.level}}级CP{{defender.cp}}的{{defender.name}}.挑战者 {{attacker.name}}使用的小招{{attacker.quickMove}}及大招{{attacker.specialMove}}.道馆防守方{{defender.name}}的小招是{{defender.quickMove}}及大招{{defender.specialMove}}.这场模拟采用的攻击策略为{{strategies.attack}}，闪躲策略为 {{strategies.dodge}}，防守方防守策略为{{strategies.defense}}，天气为{{weatherCondition}}. 战斗结果是计算$t(common:simulation, {'count': {{numSims}}})次的模拟平均值。",
     "battleParty": {
-      "description": "模擬結果為玩家{{attacker.userId}}使用戰鬥小組「{{attacker.battlePartyId}}」 {{result}} CP {{defender.cp}}的 {{defender.tier}}星{{defender.name}}。本次模擬採用攻擊策略 {{strategies.attack}} 閃躲策略{{strategies.dodge}} 以及防守策略{{strategies.defense}}，天氣為{{weatherCondition}}。戰鬥結果是計算$t(common:simulation, {'count': {{numSims}}})次的模擬平均值。",
+      "description": "模拟结果为玩家{{attacker.userId}}使用战斗小组「{{attacker.battlePartyId}}」 {{result}} CP {{defender.cp}}的 {{defender.tier}}星{{defender.name}}。本次模拟采用攻击策略 {{strategies.attack}} 闪躲策略{{strategies.dodge}} 以及防守策略{{strategies.defense}}，天气为{{weatherCondition}}。战斗结果是计算$t(common:simulation, {'count': {{numSims}}})次的模拟平均值。",
       "title": "{{attacker.name}} 对 {{defender.name}} 团体战模拟",
       "meta": {
         "description": "{{attacker.name}} 对 {{defender.name}}（{{defender.quickMove}} 和 {{defender.specialMove}}）的团体战模拟结果",
@@ -39,12 +39,12 @@
     },
     "help": {
       "links": {
-        "repo": "開放原始碼軟體專案網站"
+        "repo": "开放原始码软体专案网站"
       },
-      "text": "{{helpLink}}中對於戰鬥模擬是如何計算有詳細的說明。如果你想多了解本遊戲的戰鬥相關研究資料，請參閱{{aboutLink}}。"
+      "text": "{{helpLink}}中对于战斗模拟是如何计算有详细的说明。如果你想多了解本游戏的战斗相关研究资料，请参阅{{aboutLink}}。"
     },
     "pvp": {
-      "description": "模擬結果為玩家{{attacker.userId}}使用戰鬥小組「{{attacker.battlePartyId}}」 {{result}} 防守方{{defender.userId}}的戰鬥小組「{{defender.battlePartyId}}」。本次模擬進攻方採用的攻擊策略為 {{strategies.attack}} 閃躲策略{{strategies.dodge}} ，而防守方的防守策略{{strategies.defense}}攻擊策略為{{strategies.defenseDodge}} ，天氣為{{weatherCondition}}。戰鬥結果是計算$t(common:simulation, {'count': {{numSims}}})次的模擬平均值。",
+      "description": "模拟结果为玩家{{attacker.userId}}使用战斗小组「{{attacker.battlePartyId}}」 {{result}} 防守方{{defender.userId}}的战斗小组「{{defender.battlePartyId}}」。本次模拟进攻方采用的攻击策略为 {{strategies.attack}} 闪躲策略{{strategies.dodge}} ，而防守方的防守策略{{strategies.defense}}攻击策略为{{strategies.defenseDodge}} ，天气为{{weatherCondition}}。战斗结果是计算$t(common:simulation, {'count': {{numSims}}})次的模拟平均值。",
       "descriptionShields": "在本次对战模拟中，使用对战队伍 {{attacker.battlePartyId}} 的用户 {{attacker.userId}} {{result}}使用对战队伍 {{defender.battlePartyId}} 的用户 {{defender.userId}}。模拟采用 {{strategies.attack}} 攻击策略搭配 {{strategies.shield}}，对阵 {{strategies.defense}} 攻击策略搭配 {{strategies.defenseShield}}。此对战结果由$t(common:simulation, {'count': {{numSims}}})得出。",
       "title": "{{attacker.name}} 对 {{defender.name}} PvP 模拟",
       "meta": {
@@ -53,29 +53,29 @@
       }
     },
     "gym": {
-      "title": "{{attacker.name}} vs. {{defender.name}} 戰鬥模擬",
+      "title": "{{attacker.name}} vs. {{defender.name}} 战斗模拟",
       "meta": {
-        "description": "進攻方  {{attacker.name}} 技能 {{attacker.quickMove}} 和 {{attacker.specialMove}} vs 防守方 {{defender.name}} 技能 {{defender.quickMove}} 和 {{defender.specialMove}} 的道館對戰結果",
+        "description": "进攻方  {{attacker.name}} 技能 {{attacker.quickMove}} 和 {{attacker.specialMove}} vs 防守方 {{defender.name}} 技能 {{defender.quickMove}} 和 {{defender.specialMove}} 的道馆对战结果",
         "image": "https://static.pokebattler.com/gym/{{attacker.id}}/{{defender.id}}.png"
       }
     },
     "explore": {
-      "title": "瀏覽結果",
-      "subtitle": "點擊查看明細",
+      "title": "浏览结果",
+      "subtitle": "点击查看明细",
       "columns": {
         "attackerId": "ID",
-        "attackerGroup": "組",
-        "attackerOrder": "順序",
-        "battlePartyUserId": "用戶",
-        "battlePartyTrainer": "訓練家",
-        "combatTime": "戰鬥時間",
-        "currentTime": "當前時間",
-        "damageDealt": "傷害輸出",
-        "damageReceived": "承受傷害",
+        "attackerGroup": "组",
+        "attackerOrder": "顺序",
+        "battlePartyUserId": "用户",
+        "battlePartyTrainer": "训练家",
+        "combatTime": "战斗时间",
+        "currentTime": "当前时间",
+        "damageDealt": "伤害输出",
+        "damageReceived": "承受伤害",
         "energy": "能量",
         "move": "技能",
-        "moveType": "技能類型",
-        "attacker": "攻擊方",
+        "moveType": "技能类型",
+        "attacker": "攻击方",
         "defender": "防守方",
         "actor": "行动方"
       },
@@ -112,27 +112,27 @@
       "name": "协助者"
     }
   },
-  "runAgain": "重新模擬",
+  "runAgain": "重新模拟",
   "meta": {
-    "description": "Pokebattler 道館戰鬥模擬器通過包含天氣加成的逐秒模擬，爲您提供世界上最精確的道館戰鬥結果。",
+    "description": "Pokebattler 道馆战斗模拟器通过包含天气加成的逐秒模拟，为您提供世界上最精确的道馆战斗结果。",
     "image": "https://static.pokebattler.com/images/og_gym_simulator.jpg"
   },
-  "raidBattlePartyTitle": "團體戰戰鬥小隊模擬器",
+  "raidBattlePartyTitle": "团体战战斗小队模拟器",
   "raid": {
-    "title": "團體戰模擬器",
+    "title": "团体战模拟器",
     "meta": {
-      "description": "Pokebattler 團體戰模擬器通過分析至多20個戰鬥小隊，好友團體戰獎勵和天氣加成，爲您提供世界上最精確的團體戰結果。",
+      "description": "Pokebattler 团体战模拟器通过分析至多20个战斗小队，好友团体战奖励和天气加成，为您提供世界上最精确的团体战结果。",
       "image": "https://static.pokebattler.com/images/og_raid_simulator.jpg"
     }
   },
   "pvp": {
-    "title": "PVP模擬器",
+    "title": "PVP模拟器",
     "meta": {
       "description": "Pokebattler PvP 模拟器让你与好友的宝可梦对战，用全球第一精准的模拟器看看谁能胜出。",
       "image": "https://static.pokebattler.com/images/og_pvp_simulator.jpg"
     }
   },
-  "recommended": "推薦",
+  "recommended": "推荐",
   "runSolo": "以单人挑战运行",
   "addBattleParty": "保存此对战队伍",
   "maxSim": {

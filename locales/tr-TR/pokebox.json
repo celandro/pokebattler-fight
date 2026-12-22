@@ -1,136 +1,136 @@
 {
   "title": "Pokebox",
   "meta": {
-    "description": "Store your Pokemon Go Pokemon for custom raid results and more!"
+    "description": "Özel akın sonuçları ve daha fazlası için Pokémon GO Pokémon'larını sakla!"
   },
-  "blurb": "Add your Pokemon for custom results!  You can add your Pokemon one at a time using the blue circle to the right. You also have the option of using the bulk import functionality to add Pokemon from other apps. There is a sort button in the top right to help you find your Pokemon",
+  "blurb": "Özel sonuçlar için Pokémon'larını ekle!  Sağdaki mavi daireyle Pokémon'larını tek tek ekleyebilirsin. Başka uygulamalardan Pokémon eklemek için toplu içe aktarma özelliğini de kullanabilirsin. Pokémon'larını bulmana yardımcı olmak için sağ üstte bir sıralama düğmesi var",
   "pokemonList": {
-    "title": "Your Custom Pokebox",
+    "title": "Özel Pokebox'ın",
     "meta": {
-      "description": "Store your Pokemon Go Pokemon for custom raid results and more!"
+      "description": "Özel akın sonuçları ve daha fazlası için Pokémon GO Pokémon'larını sakla!"
     },
-    "zero": "Add your Pokemon by clicking the box to the left.",
-    "zeroDescription": "If you already added Pokemon in the past, you may have logged in with a different account. Your accounts will automatically be linked if they use the same email address.",
-    "zeroHelp": "If they do not have the same email address, {{link}} with the userIds of the accounts you need to link",
-    "email": "email Pokebattler",
-    "showMore": "Show More",
+    "zero": "Soldaki kutuya tıklayarak Pokémon'larını ekle.",
+    "zeroDescription": "Daha önce Pokémon eklediysen farklı bir hesapla giriş yapmış olabilirsin. Aynı e-posta adresini kullanıyorlarsa hesapların otomatik olarak bağlanır.",
+    "zeroHelp": "Aynı e-posta adresine sahip değillerse, bağlaman gereken hesapların kullanıcı kimlikleriyle {{link}}",
+    "email": "Pokebattler'a e-posta gönder",
+    "showMore": "Daha Fazla Göster",
     "filter": {
-      "label": "Filter pokemon",
-      "hint": "Enter comma separated Pokemon or Types"
+      "label": "Pokémon filtrele",
+      "hint": "Virgülle ayrılmış Pokémon veya Tür gir"
     }
   },
   "add": {
     "title": "Pokebox",
     "meta": {
-      "description": "Add a Pokemon to your Pokebox"
+      "description": "Pokebox'ına bir Pokémon ekle"
     },
-    "description": "Add Pokemon",
-    "pokemon": "Choose Pokemon",
-    "pokemonSelect": "Choose Pokemon"
+    "description": "Pokémon Ekle",
+    "pokemon": "Pokémon Seç",
+    "pokemonSelect": "Pokémon Seç"
   },
   "deleteAll": {
-    "button": "Delete All",
-    "title": "Delete All",
+    "button": "Tümünü Sil",
+    "title": "Tümünü Sil",
     "meta": {
-      "description": "Remove a Pokemon from your Pokebox."
+      "description": "Pokebox'ından bir Pokémon kaldır."
     },
-    "confirmation": "This will delete all Pokemon in your Pokebox, are you sure?",
-    "irreversible": "This cannot be undone!"
+    "confirmation": "Bu işlem Pokebox'ındaki tüm Pokémon'ları silecek, emin misin?",
+    "irreversible": "Bu geri alınamaz!"
   },
   "export": {
-    "button": "Bulk Export"
+    "button": "Toplu Dışa Aktar"
   },
   "import": {
-    "button": "Bulk Import",
-    "title": "Pokebox Import",
+    "button": "Toplu İçe Aktar",
+    "title": "Pokebox İçe Aktarma",
     "meta": {
-      "description": "Add Pokemon to your Pokebox from 3rd party programs."
+      "description": "3. taraf programlardan Pokebox'ına Pokémon ekle."
     },
-    "description": "Import Pokemon",
-    "parse": "Begin Import",
-    "hintText": "Many formats are supported. Make sure to include a header row.",
-    "floatingLabel": "Copy and paste your Pokemon here",
-    "reverseSort": "Reverse Sort",
+    "description": "Pokémon İçe Aktar",
+    "parse": "İçe Aktarmayı Başlat",
+    "hintText": "Birçok biçim desteklenir. Bir başlık satırı eklediğinden emin ol.",
+    "floatingLabel": "Pokémon'larını buraya kopyalayıp yapıştır",
+    "reverseSort": "Ters Sırala",
     "table": {
-      "header": "Select the Pokemon you wish to import below",
-      "selectAll": "Select All"
+      "header": "İçe aktarmak istediğin Pokémon'ları aşağıdan seç",
+      "selectAll": "Tümünü Seç"
     },
     "urlUpload": {
-      "title": "Upload from URL",
-      "description": "Import Pokemon from a URL such as Dropbox",
+      "title": "URL'den Yükle",
+      "description": "Dropbox gibi bir URL'den Pokémon içe aktar",
       "hintText": "https://www.dropbox.com/s/###############/scan_data.json?dl=0"
     },
     "fileUpload": {
-      "title": "Upload from File",
-      "description": "Import Pokemon from a file download such as csv"
+      "title": "Dosyadan Yükle",
+      "description": "csv gibi indirilmiş bir dosyadan Pokémon içe aktar"
     },
     "advanced": {
-      "title": "Advanced Settings",
-      "description": "Custom support for 3rd party apps"
+      "title": "Gelişmiş Ayarlar",
+      "description": "3. taraf uygulamalar için özel destek"
     },
     "pasteUpload": {
-      "title": "Upload from Copy/Paste",
+      "title": "Kopyala/Yapıştır ile Yükle",
       "hintText": "$t(pokebox:import.hintText)",
       "description": "$t(pokebox:import.floatingLabel)"
     }
   },
   "pokeGenieImport": {
-    "button": "Poke Genie Import",
-    "title": "Poke Genie Dropbox Import",
+    "button": "Poke Genie İçe Aktarma",
+    "title": "Poke Genie Dropbox İçe Aktarma",
     "meta": {
-      "description": "Add Pokemon to your Pokebox from a Poke Genie Dropbox backup."
+      "description": "Poke Genie Dropbox yedeğinden Pokebox'ına Pokémon ekle."
     },
-    "description": "Import Pokemon from Poke Genie Dropbox backup",
+    "description": "Poke Genie Dropbox yedeğinden Pokémon içe aktar",
     "hintText": "https://www.dropbox.com/s/###############/scan_data.json?dl=0",
-    "floatingLabel": "Paste dropbox shared link to scan_data.json",
-    "shinyStartLabel": "Shiny Pokemon Star (Poke Genie)",
+    "floatingLabel": "scan_data.json için dropbox paylaşım bağlantısını yapıştır",
+    "shinyStartLabel": "Parlak Pokémon Yıldızı (Poke Genie)",
     "stars": {
-      "none": "No star for shiny Pokemon",
-      "yellow": "Yellow",
-      "blue": "Blue",
-      "green": "Green",
-      "orange": "Orange",
-      "purple": "Purple"
+      "none": "Parlak Pokémon için yıldız yok",
+      "yellow": "Sarı",
+      "blue": "Mavi",
+      "green": "Yeşil",
+      "orange": "Turuncu",
+      "purple": "Mor"
     }
   },
   "update": {
     "title": "Pokebox",
     "meta": {
-      "description": "Update your Pokemon in your Pokebox"
+      "description": "Pokebox'ındaki Pokémon'unu güncelle"
     },
-    "description": "Modify {{name}}"
+    "description": "{{name}} adlı Pokémon'u düzenle"
   },
-  "loading": "Loading your Pokemon",
-  "backPokebox": "Back to Pokebox",
-  "powerUp": "Power Up",
-  "powerDown": "Power Down",
+  "loading": "Pokémon'ların yükleniyor",
+  "backPokebox": "Pokebox'a Dön",
+  "powerUp": "Güçlendir",
+  "powerDown": "Güç Düşür",
   "full": {
-    "title": "Pokebox Full",
-    "subtitle": "Out of Space",
-    "explanation": "You have reached the maximum number of Pokemon for your Pokebox at your current membership level. This puts you in the top 5% of Pokebattler accounts and top 0.1% of Pokebattler users! Pokebattler depends on the support of heavy users like yourself to serve high quality simulations to everyone. You can increase your Pokemon storage by subscribing to a higher level plan."
+    "title": "Pokebox Dolu",
+    "subtitle": "Yer Kalmadı",
+    "explanation": "Mevcut üyelik seviyendeki Pokebox için en fazla Pokémon sayısına ulaştın. Bu seni Pokebattler hesaplarının en üst %5'ine ve Pokebattler kullanıcılarının en üst %0,1'ine koyar! Pokebattler, herkese yüksek kaliteli simülasyonlar sunmak için senin gibi yoğun kullanıcıların desteğine güvenir. Daha üst bir plana abone olarak Pokémon depolama alanını artırabilirsin."
   },
   "upgrade": {
     "title": "$t(common:upgrade)",
-    "subtitle": "This feature requires a higher subscription level",
-    "explanation": "Pokebattler is kept alive by just 0.1% of site visitors like yourself. Upgrade your account to keep Pokebattler going and to get more out of Pokebattler! Exclusive features, enhanced analysis, a larger Pokebox and more await!"
+    "subtitle": "Bu özellik daha yüksek bir abonelik seviyesi gerektirir",
+    "explanation": "Pokebattler, senin gibi site ziyaretçilerinin yalnızca %0,1'i sayesinde ayakta kalıyor. Pokebattler'ın devam etmesi ve Pokebattler'dan daha fazlasını almak için hesabını yükselt! Özel özellikler, gelişmiş analiz, daha büyük bir Pokebox ve daha fazlası seni bekliyor!"
   },
-  "explanation": "Pokebattler Pokebox is an exciting new feature that lets you customize your Pokebattler experience based on the Pokemon you actually own! The Pokemon you add to your Pokebox can be used throughout the site. Be on the lookout for the box icon. A green icon means you are using the Pokebox, a black icon means you are not.",
+  "explanation": "Pokebattler Pokebox, Pokebattler deneyimini gerçekten sahip olduğun Pokémon'lara göre özelleştirmeni sağlayan heyecan verici yeni bir özellik! Pokebox'ına eklediğin Pokémon'lar sitenin her yerinde kullanılabilir. Kutu simgesine dikkat et. Yeşil simge Pokebox'ı kullandığını, siyah simge kullanmadığını gösterir.",
   "delete": {
-    "title": "Delete",
+    "title": "Sil",
     "meta": {
-      "description": "Delete a Pokemon from your Pokebox"
+      "description": "Pokebox'ından bir Pokémon sil"
     },
-    "blurb": "You can quickly delete multiple pokemon at a time here. You can quickly clear out more space in your pokebox. Just select each pokemon you want to delete. When you are done, scroll to the bottom to find the Delete button.",
-    "button": "Bulk Delete",
+    "blurb": "Burada aynı anda birden fazla Pokémon'u hızlıca silebilirsin. Pokebox'ında hızlıca yer açabilirsin. Silmek istediğin her Pokémon'u seç. İşin bitince Sil düğmesini bulmak için en alta kaydır.",
+    "button": "Toplu Sil",
     "bulk": {
-      "title": "Delete",
+      "title": "Sil",
       "meta": {
-        "description": "Bulk Delete Pokemon from your Pokebox."
+        "description": "Pokebox'ından Pokémon'ları toplu olarak sil."
       },
-      "toolbarTitle": "Bulk Delete",
-      "confirmation": "This will delete {{num}} Pokemon from your Pokebox, are you sure?"
+      "toolbarTitle": "Toplu Sil",
+      "confirmation": "Bu işlem Pokebox'ından {{num}} Pokémon silecek, emin misin?"
     },
-    "confirmation": "Are you sure you want to delete?",
-    "irreversible": "This cannot be undone!"
+    "confirmation": "Silmek istediğinden emin misin?",
+    "irreversible": "Bu geri alınamaz!"
   }
 }

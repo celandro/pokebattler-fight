@@ -1,76 +1,76 @@
 {
   "index": {
-    "title": "Gym Rankings",
+    "title": "Salon Sıralamaları",
     "meta": {
-      "description": "Pokebattler's Pokemon Go Gym Rankings are the world's #1 most accurate, showing the top attackers and defenders for gyms based on your preferences.",
+      "description": "Pokebattler'ın Pokémon GO Salon Sıralamaları dünyanın 1 numaralı en isabetli sıralamalarıdır; tercihlerine göre salonlar için en iyi saldırganları ve savunanları gösterir.",
       "image": "https://static.pokebattler.com/images/og_gym_rankings.jpg"
     },
     "welcome": {
-      "title": "Welcome to Pokebattler Rankings 2.0!",
-      "paragraph1": "Welcome to the new, state of the art personalized rankings section of Pokebattler. Unlike other sites, you get to choose exactly what combination of settings you wish to build your own customized rankings! This site is extremely customizable, allowing you to choose your attacker level, defender level, attack strategy, dodge strategy, sort and grouping options.",
-      "paragraph2": "This page works by running over 30,000,000 combat simulations for each ranking setting. This covers every single possible combination of attacker, attacker move, defender and defender moves for your chosen setting. There are hundreds of thousands of different combinations of settings to choose from for both attacker and defender rankings! Feel free to try different ones until you get what you like."
+      "title": "Pokebattler Sıralamaları 2.0'a hoş geldin!",
+      "paragraph1": "Pokebattler'ın yeni, son teknoloji kişiselleştirilmiş sıralamalar bölümüne hoş geldin. Diğer sitelerden farklı olarak, kendi özel sıralamalarını oluşturmak için tam olarak hangi ayar kombinasyonunu istediğini sen seçersin! Bu site son derece özelleştirilebilir; saldırgan seviyeni, savunan seviyeni, saldırı stratejini, kaçınma stratejini, sıralama ve gruplama seçeneklerini seçebilirsin.",
+      "paragraph2": "Bu sayfa her sıralama ayarı için 30.000.000'dan fazla dövüş simülasyonu çalıştırarak çalışır. Bu, seçtiğin ayar için mümkün olan her saldırgan, saldırgan saldırısı, savunan ve savunan saldırısı kombinasyonunu kapsar. Hem saldırgan hem savunan sıralamaları için seçebileceğin yüz binlerce farklı ayar kombinasyonu var! İstediğini bulana kadar farklı olanları denemekten çekinme."
     },
     "recommendations": {
-      "title": "Setting Recommendations",
+      "title": "Ayar Önerileri",
       "paragraph1": {
-        "text": "A good starting point for most players is the {{link1}}. It assumes a level 25 attacker and simulates attacking a hard level 30 gym. I like to use my attacks as soon as I can and try and dodge the specials. The results may surprise you. You can also try some fun things like {{link2}} or {{link3}}.",
-        "link1": "default attacker rankings",
-        "link2": "low level dodging attacker",
-        "link3": "level 40 battles"
+        "text": "Çoğu oyuncu için iyi bir başlangıç noktası {{link1}}. 25. seviye bir saldırgan varsayar ve zorlu bir 30. seviye salona saldırmayı simüle eder. Ben saldırılarımı olabildiğince erken kullanmayı ve güçlü saldırılardan kaçınmayı denerim. Sonuçlar seni şaşırtabilir. {{link2}} veya {{link3}} gibi eğlenceli şeyleri de deneyebilirsin.",
+        "link1": "varsayılan saldırgan sıralamaları",
+        "link2": "düşük seviyeli kaçınan saldırgan",
+        "link3": "40. seviye savaşlar"
       },
       "paragraph2": {
-        "text": "For those looking on what defenders are difficult to beat with an underleveled defender try the {{link1}}. It assumes a level 25 attacker and simulates defending with a level 30 pokemon. You can also try and make things a bit more fair with {{link2}} or {{link3}}.",
-        "link1": "default defender rankings",
-        "link2": "level 30 dodge all defender rankings",
-        "link3": "high level combat"
+        "text": "Düşük seviyeli bir savunanla hangi savunanları yenmenin zor olduğunu merak edenler {{link1}} seçeneğini deneyebilir. 25. seviye bir saldırgan varsayar ve 30. seviye bir Pokémon'la savunmayı simüle eder. {{link2}} veya {{link3}} ile işleri biraz daha adil hale getirmeyi de deneyebilirsin.",
+        "link1": "varsayılan savunan sıralamaları",
+        "link2": "30. seviye tümünden kaçınan savunan sıralamaları",
+        "link3": "yüksek seviyeli dövüş"
       }
     },
     "buttons": {
-      "attacker": "Attacker",
-      "defender": "Defender",
-      "gotoRankings": "Go to Ranking"
+      "attacker": "Saldırgan",
+      "defender": "Savunan",
+      "gotoRankings": "Sıralamaya Git"
     }
   },
   "list": {
-    "title": "Gym {{typeSelection}}",
+    "title": "Salon {{typeSelection}}",
     "meta": {
-      "description": "Pokebattler's Pokemon Go {{typeSelection}} are customizable based on level of attacker, level of defender, dodging ability and more!",
+      "description": "Pokebattler'ın Pokémon GO {{typeSelection}}, saldırgan seviyesine, savunan seviyesine, kaçınma becerisine ve daha fazlasına göre özelleştirilebilir!",
       "image": "https://static.pokebattler.com/images/og_pvp_rankings.jpg"
     },
     "descriptions": {
-      "title": "About these Rankings",
-      "text": "This {{type}} ranking is based off simulating combat with level {{levels.attacker}} attackers battling level {{levels.defender}} defenders. The ranking simulation was run with the {{strategies.attack}} attack strategy using {{strategies.dodge}} based on the $t(constants:strategies.defense.DEFENSE_RANDOM_MC.label) simulation type. $t(common:simulation, {'count': {{numSims}}}) performed with {{details}}.",
-      "textPokeboxAttackers": "This {{type}} ranking is based off simulating combat with trainer {{userId}}'s attackers battling level {{levels.defender}} defenders. The ranking simulation was run with the {{strategies.attack}} attack strategy using {{strategies.dodge}} based on the $t(constants:strategies.defense.DEFENSE_RANDOM_MC.label) simulation type. $t(common:simulation, {'count': {{numSims}}}) performed with {{details}}.",
-      "textPokeboxDefenders": "This {{type}} ranking is based off simulating combat with level {{levels.attacker}} attackers battling trainer {{userId}}'s defenders. The ranking simulation was run with the {{strategies.attack}} attack strategy using {{strategies.dodge}} based on the $t(constants:strategies.defense.DEFENSE_RANDOM_MC.label) simulation type. $t(common:simulation, {'count': {{numSims}}}) performed with {{details}}.",
-      "help1": "You can click on any of the {{type}} to see the results for different movesets or click the grouping icon second from the right in the top right to see them ungrouped. Sort order can be changed by clicking the top right sort icon and selecting the type of sort you prefer.",
-      "help2": "Additional information regarding these advanced ranking simulations can be found in the {{link}}.",
-      "attackers": "attackers",
-      "defenders": "defenders",
+      "title": "Bu Sıralamalar Hakkında",
+      "text": "Bu {{type}} sıralaması, {{levels.attacker}}. seviye saldırganların {{levels.defender}}. seviye savunanlarla savaşının simülasyonuna dayanır. Sıralama simülasyonu, $t(constants:strategies.defense.DEFENSE_RANDOM_MC.label) simülasyon türüne göre {{strategies.dodge}} kullanan {{strategies.attack}} saldırı stratejisiyle çalıştırıldı. {{details}} ile $t(common:simulation, {'count': {{numSims}}}) yapıldı.",
+      "textPokeboxAttackers": "Bu {{type}} sıralaması, {{userId}} numaralı eğitmenin saldırganlarının {{levels.defender}}. seviye savunanlarla savaşının simülasyonuna dayanır. Sıralama simülasyonu, $t(constants:strategies.defense.DEFENSE_RANDOM_MC.label) simülasyon türüne göre {{strategies.dodge}} kullanan {{strategies.attack}} saldırı stratejisiyle çalıştırıldı. {{details}} ile $t(common:simulation, {'count': {{numSims}}}) yapıldı.",
+      "textPokeboxDefenders": "Bu {{type}} sıralaması, {{levels.attacker}}. seviye saldırganların {{userId}} numaralı eğitmenin savunanlarıyla savaşının simülasyonuna dayanır. Sıralama simülasyonu, $t(constants:strategies.defense.DEFENSE_RANDOM_MC.label) simülasyon türüne göre {{strategies.dodge}} kullanan {{strategies.attack}} saldırı stratejisiyle çalıştırıldı. {{details}} ile $t(common:simulation, {'count': {{numSims}}}) yapıldı.",
+      "help1": "Farklı saldırı setlerinin sonuçlarını görmek için {{type}} arasından herhangi birine tıklayabilir veya gruplanmamış hallerini görmek için sağ üstte sağdan ikinci gruplama simgesine tıklayabilirsin. Sıralama düzeni, sağ üstteki sıralama simgesine tıklayıp tercih ettiğin sıralama türünü seçerek değiştirilebilir.",
+      "help2": "Bu gelişmiş sıralama simülasyonlarıyla ilgili ek bilgiler {{link}} sayfasında bulunabilir.",
+      "attackers": "saldırganlar",
+      "defenders": "savunanlar",
       "details": {
-        "attackers": "each fully evolved pokemon attacker with every possible moveset simulated against the best 30 defenders with every possible moveset with the Expected strategy. The best 30 attackers with their best moveset based on {{sort}} were kept and are displayed here.",
-        "defenders": "each possible moveset simulated against attackers with every possible moveset with the expected strategy. The worst 6 counters for each pokemon were found and used to determine the best 30 defenders with their best moveset based on {{sort}} were kept and are displayed here."
+        "attackers": "tam evrimleşmiş her saldırgan Pokémon, mümkün olan her saldırı setiyle, mümkün olan her saldırı setine sahip en iyi 30 savunana karşı Beklenen stratejisiyle simüle edildi. {{sort}} ölçütüne göre en iyi saldırı setiyle en iyi 30 saldırgan tutuldu ve burada gösteriliyor.",
+        "defenders": "mümkün olan her saldırı seti, beklenen stratejisiyle, mümkün olan her saldırı setine sahip saldırganlara karşı simüle edildi. Her Pokémon için en kötü 6 karşıt bulundu ve {{sort}} ölçütüne göre en iyi saldırı setiyle en iyi 30 savunanı belirlemek için kullanıldı; bunlar burada gösteriliyor."
       }
     },
-    "loading": "Generating {{type}} ranking results. Many millions of simulations were required to perform this analysis but the results will be soon",
+    "loading": "{{type}} sıralama sonuçları oluşturuluyor. Bu analizi yapmak için milyonlarca simülasyon gerekti ama sonuçlar birazdan hazır olacak",
     "typeSelection": {
-      "attacker": "Attacker Rankings",
-      "defender": "Defender Rankings",
+      "attacker": "Saldırgan Sıralamaları",
+      "defender": "Savunan Sıralamaları",
       "attackers": "$t(rankings:list.typeSelection.attacker)",
       "defenders": "$t(rankings:list.typeSelection.defender)"
     },
     "settings": {
-      "level": "Pokemon Levels"
+      "level": "Pokémon Seviyeleri"
     },
     "featured": {
-      "title": "Rank {{rank}}"
+      "title": "Sıra {{rank}}"
     }
   },
   "featured": {
     "title": {
-      "attacker": "Avg Combat Stats Vs. Best 30 Defenders",
-      "defender": "Avg Combat Stats Vs. Worst 6 Matchups",
-      "raid": "Avg Combat Stats Vs. {{pokemon}}"
+      "attacker": "En İyi 30 Savunana Karşı Ort. Dövüş İstatistikleri",
+      "defender": "En Kötü 6 Eşleşmeye Karşı Ort. Dövüş İstatistikleri",
+      "raid": "{{pokemon}} Karşısında Ort. Dövüş İstatistikleri"
     },
-    "deepLink": "See more details for {{pokemon}}"
+    "deepLink": "{{pokemon}} için daha fazla ayrıntı gör"
   }
 }

@@ -3163,185 +3163,209 @@
     "CHILLING_WATER_PLUS_4": "$t(constants:moves.CHILLING_WATER_PLUS) 4"
   },
   "types": {
-    "POKEMON_TYPE_ALL": "All",
-    "POKEMON_TYPE_NONE": "Unknown",
+    "POKEMON_TYPE_ALL": "Tümü",
+    "POKEMON_TYPE_NONE": "Bilinmiyor",
     "POKEMON_TYPE_NORMAL": "Normal",
-    "POKEMON_TYPE_FIGHTING": "Fighting",
-    "POKEMON_TYPE_FLYING": "Flying",
-    "POKEMON_TYPE_POISON": "Poison",
-    "POKEMON_TYPE_GROUND": "Ground",
-    "POKEMON_TYPE_ROCK": "Rock",
-    "POKEMON_TYPE_BUG": "Bug",
-    "POKEMON_TYPE_GHOST": "Ghost",
-    "POKEMON_TYPE_STEEL": "Steel",
-    "POKEMON_TYPE_FIRE": "Fire",
-    "POKEMON_TYPE_WATER": "Water",
-    "POKEMON_TYPE_GRASS": "Grass",
-    "POKEMON_TYPE_ELECTRIC": "Electric",
-    "POKEMON_TYPE_PSYCHIC": "Psychic",
-    "POKEMON_TYPE_ICE": "Ice",
-    "POKEMON_TYPE_DRAGON": "Dragon",
-    "POKEMON_TYPE_DARK": "Dark",
-    "POKEMON_TYPE_FAIRY": "Fairy"
+    "POKEMON_TYPE_FIGHTING": "Dövüş",
+    "POKEMON_TYPE_FLYING": "Uçan",
+    "POKEMON_TYPE_POISON": "Zehir",
+    "POKEMON_TYPE_GROUND": "Yer",
+    "POKEMON_TYPE_ROCK": "Kaya",
+    "POKEMON_TYPE_BUG": "Böcek",
+    "POKEMON_TYPE_GHOST": "Hayalet",
+    "POKEMON_TYPE_STEEL": "Çelik",
+    "POKEMON_TYPE_FIRE": "Ateş",
+    "POKEMON_TYPE_WATER": "Su",
+    "POKEMON_TYPE_GRASS": "Çimen",
+    "POKEMON_TYPE_ELECTRIC": "Elektrik",
+    "POKEMON_TYPE_PSYCHIC": "Psişik",
+    "POKEMON_TYPE_ICE": "Buz",
+    "POKEMON_TYPE_DRAGON": "Ejderha",
+    "POKEMON_TYPE_DARK": "Karanlık",
+    "POKEMON_TYPE_FAIRY": "Peri"
   },
   "strategies": {
     "attack": {
       "CINEMATIC_ATTACK_WHEN_POSSIBLE": {
-        "label": "No Dodging",
-        "description": "Use your fast attacks as quick as possible until you can unleash your charge attack"
+        "label": "Kaçınma Yok",
+        "description": "Güçlü saldırını kullanabilene kadar hızlı saldırılarını olabildiğince çabuk kullan"
       },
       "QUICK_ATTACK_ONLY": {
-        "label": "Only Fast Moves",
-        "description": "Use your fast moves as quick as possible!"
+        "label": "Yalnızca Hızlı Saldırılar",
+        "description": "Hızlı saldırılarını olabildiğince çabuk kullan!"
       },
       "DODGE_SPECIALS2": {
-        "label": "Dodge Specials",
-        "description": "Use fast attacks until you can dodge their special, then use your charge attack."
+        "label": "Güçlülerden Kaçın",
+        "description": "Onların güçlü saldırısından kaçınana kadar hızlı saldırı yap, sonra güçlü saldırını kullan."
       },
       "DODGE_SPECIALS": {
-        "label": "Dodge Specials PRO",
-        "description": "Use fast and charge moves as soon as you can, but dodge their charge attack!"
+        "label": "Güçlülerden Kaçın PRO",
+        "description": "Hızlı ve güçlü saldırılarını olabildiğince çabuk kullan, ama onların güçlü saldırısından kaçın!"
       },
       "DODGE_ALL2": {
-        "label": "Dodge All",
-        "description": "Use fast attacks and dodge their moves until you can dodge their charge attack, then use your charge attack!"
+        "label": "Hepsinden Kaçın",
+        "description": "Güçlü saldırılarından kaçınana kadar hızlı saldırı yapıp saldırılarından kaçın, sonra güçlü saldırını kullan!"
       },
       "DODGE_ALL": {
-        "label": "Dodge All PRO",
-        "description": "Use fast attacks and charge attacks in between dodging all their moves!"
+        "label": "Hepsinden Kaçın PRO",
+        "description": "Tüm saldırılarından kaçınırken aralarda hızlı ve güçlü saldırılar kullan!"
       },
       "DODGE_WEAVE_CAUTIOUS": {
-        "label": "Dodge All Weave",
-        "description": "This uses an attack pattern strategy that assumes that the worst case 1.5s delay between attacks could happen every time. This strategy should be reproducible by a human."
+        "label": "Hepsinden Kaçın (Arada Saldır)",
+        "description": "Saldırılar arasında en kötü durum olan 1,5 saniyelik gecikmenin her seferinde yaşanabileceğini varsayan bir saldırı düzeni stratejisi kullanır. Bu strateji bir insan tarafından uygulanabilir olmalıdır."
       },
       "PVP": {
         "label": "PvP",
         "description": "This strategy uses pvp mechanices."
       },
       "undefined": {
-        "label": "Unknown",
-        "description": "This should not occur. Please let us know this happened!"
+        "label": "Bilinmiyor",
+        "description": "Bunun olmaması gerekiyor. Lütfen bunun yaşandığını bize bildir!"
+      },
+      "PVP_POKE": {
+        "label": "PvPoke Yapay Zekâsı",
+        "description": "PvPoke savaş yapay zekâsı: Pokebattler Monte Carlo simülasyonlarıyla desteklenen kalkan yemi ve saldırı optimizasyonu."
+      },
+      "BAIT_NONE": {
+        "label": "PvPoke YZ - Asla Yem Atma",
+        "description": "Kalkan yemi hiç atmayan PvPoke savaş yapay zekâsı: her zaman en güçlü güçlü saldırısını kullanır."
+      },
+      "BAIT_17": {
+        "label": "PvPoke YZ - %17 Yem",
+        "description": "Simülasyonların %17'sinde kalkan yemi atan PvPoke savaş yapay zekâsı."
+      },
+      "BAIT_33": {
+        "label": "PvPoke YZ - %33 Yem",
+        "description": "Simülasyonların %33'ünde kalkan yemi atan PvPoke savaş yapay zekâsı."
+      },
+      "BAIT_50": {
+        "label": "PvPoke YZ - %50 Yem",
+        "description": "Simülasyonların %50'sinde kalkan yemi atan PvPoke savaş yapay zekâsı."
+      },
+      "LEGACY_RAID_STRATEGY": {
+        "label": "En Uygun",
+        "description": "Bu strateji bir hatadan kaçınır. Bkz. https://www.reddit.com/r/TheSilphRoad/comments/1rrf4ef/_/"
       }
     },
     "dodge": {
-      "label": "Dodge Strategy",
+      "label": "Kaçınma Stratejisi",
       "DODGE_100": {
-        "label": "Perfect Dodging",
-        "description": "Tries to dodge 100% of the time. This dodge strategy will almost never miss a dodge. You may still get hit in certain unavoidable situations such as when using a special move"
+        "label": "Kusursuz Kaçınma",
+        "description": "Her seferinde kaçınmaya çalışır. Bu kaçınma stratejisi neredeyse hiç kaçırmaz. Özel bir saldırı kullanırken olduğu gibi kaçınılamaz bazı durumlarda yine de darbe alabilirsin"
       },
       "DODGE_REACTION_TIME": {
-        "label": "Realistic Dodging",
-        "description": "Attempts to simulate a realistic human dodger. Dodges vary from 50% success rate for a fast 1 second move to 90% success rate for a slow 3.5s move. In addition, if the attacker is using either super effective or not effective attacks, there is an additional 25% penalty to dodging, dropping the success rate to 37.5% to 67.5%. Finally a small bonus for faster attacker moves is added based on how much faster the move is than the dodge flash."
+        "label": "Gerçekçi Kaçınma",
+        "description": "Gerçekçi bir insan kaçınmasını simüle etmeye çalışır. Kaçınma başarısı, 1 saniyelik hızlı bir saldırı için %50, 3,5 saniyelik yavaş bir saldırı için %90 arasında değişir. Ayrıca saldırgan süper etkili veya etkisiz saldırılar kullanıyorsa kaçınmaya ek %25 ceza uygulanır ve başarı oranı %37,5 ile %67,5'e düşer. Son olarak, saldırı kaçınma uyarısından ne kadar hızlıysa daha hızlı saldıran saldırıları için küçük bir bonus eklenir."
       },
       "DODGE_REACTION_TIME2": {
-        "label": "Realistic Dodging Pro",
-        "description": "Attempts to simulate a realistic experienced human dodger. Dodges vary from 70% success rate for a fast 1 second move to 90% success rate for a slow 3.5s move. In addition, if the attacker is using either super effective or not effective attacks, there is an additional 10% penalty to dodging, dropping the success rate to 63.0% to 81.0%. Finally a small bonus for faster attack moves is added based on how much faster the move is than the dodge flash."
+        "label": "Gerçekçi Kaçınma Pro",
+        "description": "Gerçekçi ve deneyimli bir insan kaçınmasını simüle etmeye çalışır. Kaçınma başarısı, 1 saniyelik hızlı bir saldırı için %70, 3,5 saniyelik yavaş bir saldırı için %90 arasında değişir. Ayrıca saldırgan süper etkili veya etkisiz saldırılar kullanıyorsa kaçınmaya ek %10 ceza uygulanır ve başarı oranı %63,0 ile %81,0'a düşer. Son olarak, saldırı kaçınma uyarısından ne kadar hızlıysa daha hızlı saldırılar için küçük bir bonus eklenir."
       },
       "DODGE_25": {
-        "label": "25% Dodging",
-        "description": "Chooses to dodge 25% of the time"
+        "label": "%25 Kaçınma",
+        "description": "Vakaların %25'inde kaçınmayı seçer"
       },
       "DODGE_50": {
-        "label": "50% Dodging",
-        "description": "Chooses to dodge 50% of the time"
+        "label": "%50 Kaçınma",
+        "description": "Vakaların %50'sinde kaçınmayı seçer"
       },
       "DODGE_75": {
-        "label": "75% Dodging",
-        "description": "Chooses to dodge 75% of the time"
+        "label": "%75 Kaçınma",
+        "description": "Vakaların %75'inde kaçınmayı seçer"
       },
       "DODGE_90": {
-        "label": "90% Dodging",
-        "description": "Chooses to dodge 90% of the time"
+        "label": "%90 Kaçınma",
+        "description": "Vakaların %90'ında kaçınmayı seçer"
       }
     },
     "meta": {
-      "label": "Move Meta",
+      "label": "Saldırı Metası",
       "DUAL_MOVE": {
-        "label": "All Dual Charge Moves",
-        "description": "All Pokemon use the best charge move combinations. Up to 30 movesets are returned."
+        "label": "Tüm Çift Güçlü Saldırılar",
+        "description": "Tüm Pokémon'lar en iyi güçlü saldırı kombinasyonlarını kullanır. En fazla 30 saldırı seti döndürülür."
       },
       "SINGLE_MOVE": {
-        "label": "All Single Charge Moves",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 12 movesets are returned."
+        "label": "Tüm Tek Güçlü Saldırılar",
+        "description": "Tüm Pokémon'lar ikinci bir saldırı öğrenmeden en iyi güçlü saldırıları kullanır. En fazla 12 saldırı seti döndürülür."
       },
       "DUAL_MOVE_6": {
-        "label": "Dual Charge Moves - Top 6",
-        "description": "All Pokemon use the best charge move combinations. Up to 6 movesets are considered"
+        "label": "Çift Güçlü Saldırı - İlk 6",
+        "description": "Tüm Pokémon'lar en iyi güçlü saldırı kombinasyonlarını kullanır. En fazla 6 saldırı seti dikkate alınır"
       },
       "SINGLE_MOVE_6": {
-        "label": "Single Charge Move - Top 6 ",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 6 movesets are considered"
+        "label": "Tek Güçlü Saldırı - İlk 6 ",
+        "description": "Tüm Pokémon'lar ikinci bir saldırı öğrenmeden en iyi güçlü saldırıları kullanır. En fazla 6 saldırı seti dikkate alınır"
       },
       "DUAL_MOVE_3": {
-        "label": "Dual Charge Moves - Top 3",
-        "description": "All Pokemon use the best charge move combinations. Up to 3 movesets are considered"
+        "label": "Çift Güçlü Saldırı - İlk 3",
+        "description": "Tüm Pokémon'lar en iyi güçlü saldırı kombinasyonlarını kullanır. En fazla 3 saldırı seti dikkate alınır"
       },
       "SINGLE_MOVE_3": {
-        "label": "Single Charge Move - Top 3 ",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 3 movesets are considered"
+        "label": "Tek Güçlü Saldırı - İlk 3 ",
+        "description": "Tüm Pokémon'lar ikinci bir saldırı öğrenmeden en iyi güçlü saldırıları kullanır. En fazla 3 saldırı seti dikkate alınır"
       },
       "DUAL_MOVE_1": {
-        "label": "Top Dual Charge Moves",
-        "description": "All Pokemon use the best charge move combinations. Only the best moveset is considered"
+        "label": "En İyi Çift Güçlü Saldırı",
+        "description": "Tüm Pokémon'lar en iyi güçlü saldırı kombinasyonlarını kullanır. Yalnızca en iyi saldırı seti dikkate alınır"
       },
       "SINGLE_MOVE_1": {
-        "label": "Best Single Charge Move",
-        "description": "All Pokemon use the best charge moves without learning a second move. Only the best moveset is considered"
+        "label": "En İyi Tek Güçlü Saldırı",
+        "description": "Tüm Pokémon'lar ikinci bir saldırı öğrenmeden en iyi güçlü saldırıları kullanır. Yalnızca en iyi saldırı seti dikkate alınır"
       },
       "CURRENT_DUAL_MOVE": {
-        "label": "Current Dual Charge Moves",
-        "description": "All Pokemon use the best charge move combinations. Up to 30 currently available movesets are returned."
+        "label": "Güncel Çift Güçlü Saldırılar",
+        "description": "Tüm Pokémon'lar en iyi güçlü saldırı kombinasyonlarını kullanır. Şu anda mevcut en fazla 30 saldırı seti döndürülür."
       },
       "CURRENT_SINGLE_MOVE": {
-        "label": "Current Single Charge Moves",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 12 currently available movesets are returned."
+        "label": "Güncel Tek Güçlü Saldırılar",
+        "description": "Tüm Pokémon'lar ikinci bir saldırı öğrenmeden en iyi güçlü saldırıları kullanır. Şu anda mevcut en fazla 12 saldırı seti döndürülür."
       },
       "CURRENT_DUAL_MOVE_6": {
-        "label": "Dual Charge Moves - Current 6",
-        "description": "All Pokemon use the best charge move combinations. Up to 6currently available  movesets are considered"
+        "label": "Çift Güçlü Saldırı - Güncel 6",
+        "description": "Tüm Pokémon'lar en iyi güçlü saldırı kombinasyonlarını kullanır. Şu anda mevcut en fazla 6 saldırı seti dikkate alınır"
       },
       "CURRENT_SINGLE_MOVE_6": {
-        "label": "Single Charge Move - Current 6 ",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 6 currently available movesets are considered"
+        "label": "Tek Güçlü Saldırı - Güncel 6 ",
+        "description": "Tüm Pokémon'lar ikinci bir saldırı öğrenmeden en iyi güçlü saldırıları kullanır. Şu anda mevcut en fazla 6 saldırı seti dikkate alınır"
       },
       "CURRENT_DUAL_MOVE_3": {
-        "label": "Dual Charge Moves - Current 3",
-        "description": "All Pokemon use the best charge move combinations. Up to 3 currently available movesets are considered"
+        "label": "Çift Güçlü Saldırı - Güncel 3",
+        "description": "Tüm Pokémon'lar en iyi güçlü saldırı kombinasyonlarını kullanır. Şu anda mevcut en fazla 3 saldırı seti dikkate alınır"
       },
       "CURRENT_SINGLE_MOVE_3": {
-        "label": "Single Charge Move - Current 3 ",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 3 currently available movesets are considered"
+        "label": "Tek Güçlü Saldırı - Güncel 3 ",
+        "description": "Tüm Pokémon'lar ikinci bir saldırı öğrenmeden en iyi güçlü saldırıları kullanır. Şu anda mevcut en fazla 3 saldırı seti dikkate alınır"
       },
       "CURRENT_DUAL_MOVE_1": {
-        "label": "Top Current Dual Charge Moves",
-        "description": "All Pokemon use the best charge move combinations. Only the best moveset currently available is considered"
+        "label": "En İyi Güncel Çift Güçlü Saldırı",
+        "description": "Tüm Pokémon'lar en iyi güçlü saldırı kombinasyonlarını kullanır. Yalnızca şu anda mevcut en iyi saldırı seti dikkate alınır"
       },
       "CURRENT_SINGLE_MOVE_1": {
-        "label": "Top Current Single Charge Move",
-        "description": "All Pokemon use the best charge moves without learning a second move. Only the best moveset currently available is considered"
+        "label": "En İyi Güncel Tek Güçlü Saldırı",
+        "description": "Tüm Pokémon'lar ikinci bir saldırı öğrenmeden en iyi güçlü saldırıları kullanır. Yalnızca şu anda mevcut en iyi saldırı seti dikkate alınır"
       }
     },
     "shield": {
-      "label": "Shield Strategy",
+      "label": "Kalkan Stratejisi",
       "SHIELD_RANDOM": {
-        "label": "Randomly Shield",
-        "description": "Shields once 33% of the time and twice 17% of the time"
+        "label": "Rastgele Kalkan",
+        "description": "%33 ihtimalle bir kez, %17 ihtimalle iki kez kalkan kullanır"
       },
       "SHIELD_0": {
-        "label": "Never Shield",
-        "description": "Never tries to shield"
+        "label": "Kalkan Kullanma",
+        "description": "Kalkan kullanmayı hiç denemez"
       },
       "SHIELD_1": {
-        "label": "Shield Once",
-        "description": "Shields the first special move it can"
+        "label": "Bir Kez Kalkan",
+        "description": "Kullanabildiği ilk özel saldırıda kalkan kullanır"
       },
       "SHIELD_2": {
-        "label": "Shield Twice",
-        "description": "Shields the first two special moves it can"
+        "label": "İki Kez Kalkan",
+        "description": "Kullanabildiği ilk iki özel saldırıda kalkan kullanır"
       }
     },
     "defenderShield": {
-      "label": "Defender Shield Strategy",
+      "label": "Savunanın Kalkan Stratejisi",
       "SHIELD_RANDOM": {
         "label": "$t(strategies.shield.SHIELD_RANDOM.label)",
         "description": "$t(strategies.shield.SHIELD_RANDOM.description)"
@@ -3361,80 +3385,80 @@
     },
     "defense": {
       "DEFENSE": {
-        "label": "Expected Defender",
-        "description": "Statistically valid expected result. Attacks come every 2 seconds and special attacks are always 1 attack late."
+        "label": "Beklenen Savunan",
+        "description": "İstatistiksel olarak geçerli beklenen sonuç. Saldırılar her 2 saniyede bir gelir ve özel saldırılar her zaman 1 saldırı geç olur."
       },
       "DEFENSE_LUCKY": {
-        "label": "Lucky Defender",
-        "description": "About as bad as it can get. Attacks come every 1.95s and special attacks are as early as possible"
+        "label": "Şanslı Savunan",
+        "description": "Olabilecek en kötü durum. Saldırılar her 1,95 saniyede bir gelir ve özel saldırılar olabildiğince erken olur"
       },
       "DEFENSE_RANDOM": {
-        "label": "Random",
-        "description": "Full random simulation! Attacks come between 1.5 and 2.5s apart. Special attacks are used 50% of the time if the defender has enough energy"
+        "label": "Rastgele",
+        "description": "Tamamen rastgele simülasyon! Saldırılar 1,5 ile 2,5 sn arayla gelir. Savunanın yeterli enerjisi varsa özel saldırılar %50 ihtimalle kullanılır"
       },
       "DEFENSE_RANDOM_MC_FAST": {
-        "label": "Monte Carlo - Bronze",
-        "description": "A more accurate result. 10 random simulations are run and averaged together to make one overall result. The median result based on overall rating is used for combat logs as an example. Most useful in combination with non-perfect dodge strategies."
+        "label": "Monte Carlo - Bronz",
+        "description": "Daha isabetli bir sonuç. Tek bir genel sonuç oluşturmak için 10 rastgele simülasyon çalıştırılıp ortalaması alınır. Dövüş kayıtlarında örnek olarak genel puana göre ortanca sonuç kullanılır. En çok kusursuz olmayan kaçınma stratejileriyle birlikte işe yarar."
       },
       "DEFENSE_RANDOM_MC_MID": {
-        "label": "Monte Carlo - Silver",
-        "description": "A highly accurate result. 50 random simulations are run and averaged together to make one overall result. The median result based on overall rating is used for combat logs as an example. Most useful in combination with non-perfect dodge strategies."
+        "label": "Monte Carlo - Gümüş",
+        "description": "Çok isabetli bir sonuç. Tek bir genel sonuç oluşturmak için 50 rastgele simülasyon çalıştırılıp ortalaması alınır. Dövüş kayıtlarında örnek olarak genel puana göre ortanca sonuç kullanılır. En çok kusursuz olmayan kaçınma stratejileriyle birlikte işe yarar."
       },
       "DEFENSE_RANDOM_MC": {
-        "label": "Monte Carlo - Gold",
-        "description": "The most accurate result. 200 random simulations are run and averaged together to make one overall result. The median result based on overall rating is used for combat logs as an example. Most useful in combination with non-perfect dodge strategies."
+        "label": "Monte Carlo - Altın",
+        "description": "En isabetli sonuç. Tek bir genel sonuç oluşturmak için 200 rastgele simülasyon çalıştırılıp ortalaması alınır. Dövüş kayıtlarında örnek olarak genel puana göre ortanca sonuç kullanılır. En çok kusursuz olmayan kaçınma stratejileriyle birlikte işe yarar."
       },
       "DEFENSE_RANDOM_MC_EX": {
-        "label": "Monte Carlo - Platinum",
-        "description": "A special benefit for Fanatics and Champions. An excessively accurate result. 500 random simulations are run and combined together to make one overall result based on your aggregation choice. Most useful when looking at percentiles"
+        "label": "Monte Carlo - Platin",
+        "description": "Fanatikler ve Şampiyonlar için özel bir avantaj. Aşırı derecede isabetli bir sonuç. Seçtiğin birleştirme yöntemine göre tek bir genel sonuç oluşturmak için 500 rastgele simülasyon çalıştırılıp birleştirilir. En çok yüzdelik dilimlere bakarken işe yarar"
       },
       "DEFENSE_PATTERN": {
-        "label": "Defense Pattern - RNG",
-        "description": "An extremely predictable random number generator is used for this single simulation. This is used internally by Pokebattler for optimizing Monte Carlo simulations with random dodging"
+        "label": "Savunma Düzeni - RNG",
+        "description": "Bu tek simülasyon için son derece öngörülebilir bir rastgele sayı üreteci kullanılır. Pokebattler bunu rastgele kaçınmalı Monte Carlo simülasyonlarını iyileştirmek için kendi içinde kullanır"
       },
       "DEFENSE_PATTERN2": {
-        "label": "Defense Pattern",
-        "description": "A pattern of delays and attacks is used for this single simulation. This is used internally by Pokebattler for optimizing Monte-Carlo simulations without dodging"
+        "label": "Savunma Düzeni",
+        "description": "Bu tek simülasyon için bir gecikme ve saldırı düzeni kullanılır. Pokebattler bunu kaçınmasız Monte Carlo simülasyonlarını iyileştirmek için kendi içinde kullanır"
       }
     },
     "max": {
       "shield": {
-        "label": "Max Shield Level",
+        "label": "Max Kalkan Seviyesi",
         "MAX_SHIELD0": {
-          "label": "No Shield"
+          "label": "Kalkan Yok"
         },
         "MAX_SHIELD1": {
-          "label": "Level 1"
+          "label": "Seviye 1"
         },
         "MAX_SHIELD2": {
-          "label": "Level 2"
+          "label": "Seviye 2"
         },
         "MAX_SHIELD3": {
           "label": "Max!"
         }
       },
       "heal": {
-        "label": "Max Heal Level",
+        "label": "Max İyileştirme Seviyesi",
         "MAX_HEAL0": {
-          "label": "No Heal"
+          "label": "İyileştirme Yok"
         },
         "MAX_HEAL1": {
-          "label": "Level 1"
+          "label": "Seviye 1"
         },
         "MAX_HEAL2": {
-          "label": "Level 2"
+          "label": "Seviye 2"
         },
         "MAX_HEAL3": {
           "label": "Max!"
         }
       },
       "power": {
-        "label": "Max Power Level",
+        "label": "Max Güç Seviyesi",
         "MAX_POWER1": {
-          "label": "Level 1"
+          "label": "Seviye 1"
         },
         "MAX_POWER2": {
-          "label": "Level 2"
+          "label": "Seviye 2"
         },
         "MAX_POWER3": {
           "label": "Max!"
@@ -3443,320 +3467,330 @@
     }
   },
   "generations": {
-    "label": "Generations",
+    "label": "Nesiller",
     "GEN_1": {
-      "label": "Gen 1"
+      "label": "1. Nesil"
     },
     "GEN_2": {
-      "label": "Gen 2"
+      "label": "2. Nesil"
     },
     "GEN_3": {
-      "label": "Gen 3"
+      "label": "3. Nesil"
     },
     "GEN_4": {
-      "label": "Gen 4"
+      "label": "4. Nesil"
     },
     "GEN_5": {
-      "label": "Gen 5"
+      "label": "5. Nesil"
     },
     "GEN_6": {
-      "label": "Gen 6"
+      "label": "6. Nesil"
     },
     "GEN_7": {
-      "label": "Gen 7"
+      "label": "7. Nesil"
     },
     "GEN_8": {
-      "label": "Gen 8"
+      "label": "8. Nesil"
     }
   },
   "sorts": {
-    "label": "Sort Order",
+    "label": "Sıralama Düzeni",
     "OVERALL": {
       "label": "$t(common:properties.overall)",
-      "description": "A weighted strength score"
+      "description": "Ağırlıklı güç puanı"
     },
     "POWER": {
       "label": "$t(common:properties.power)",
-      "description": "The percent of opponents health removed within the time limit"
+      "description": "Süre sınırı içinde rakibin canından eksiltilen yüzde"
     },
     "WIN": {
       "label": "$t(common:properties.win)",
-      "description": "Chance of victory"
+      "description": "Zafer şansı"
     },
     "TIME": {
       "label": "$t(common:properties.time)",
-      "description": "Time to win assuming infinite number of Pokemon"
+      "description": "Sınırsız Pokémon sayısı varsayılarak kazanma süresi"
     },
     "POTIONS": {
       "label": "$t(common:properties.potions)",
-      "description": "1 point for each potion and 5 points for each revive"
+      "description": "Her iksir için 1 puan, her diriltme için 5 puan"
     },
     "TDO": {
       "label": "$t(common:properties.tdo)",
-      "description": "Damage done per Pokemon"
+      "description": "Pokémon başına verilen hasar"
     },
     "ESTIMATOR": {
       "label": "$t(common:properties.estimator)",
-      "description": "Approximate number of players required to win"
+      "description": "Kazanmak için gereken yaklaşık oyuncu sayısı"
     },
     "WEATHER": {
-      "label": "Weather",
-      "description": "Best in weather"
+      "label": "Hava Durumu",
+      "description": "Hava durumunda en iyisi"
     },
     "DODGE_SPECIALS": {
-      "label": "Dodge Specials",
-      "description": "Best when dodging"
+      "label": "Güçlülerden Kaçın",
+      "description": "Kaçınırken en iyisi"
     },
     "40+W+F": {
-      "label": "40 + Boosts",
-      "description": "Level 40, Weather, Best Friends"
+      "label": "40 + Destekler",
+      "description": "Seviye 40, Hava Durumu, En İyi Arkadaşlar"
     }
   },
   "levels": {
-    "20": "Level 20",
-    "25": "Level 25",
-    "30": "Level 30",
-    "35": "Level 35",
-    "40": "Level 40",
-    "40+W+F": "40 + Boosts"
+    "20": "Seviye 20",
+    "25": "Seviye 25",
+    "30": "Seviye 30",
+    "35": "Seviye 35",
+    "40": "Seviye 40",
+    "40+W+F": "40 + Destekler"
   },
   "weatherConditions": {
     "NO_WEATHER": {
-      "label": "Extreme",
-      "description": "No bonus to any Pokemon"
+      "label": "Aşırı",
+      "description": "Hiçbir Pokémon'a bonus yok"
     },
     "CLEAR": {
-      "label": "Sunny/Clear",
-      "description": "20% bonus to Grass, Ground and Fire attacks"
+      "label": "Güneşli/Açık",
+      "description": "Çimen, Yer ve Ateş saldırılarına %20 bonus"
     },
     "RAINY": {
-      "label": "Rainy",
-      "description": "20% bonus to Water, Electric and Bug attacks"
+      "label": "Yağmurlu",
+      "description": "Su, Elektrik ve Böcek saldırılarına %20 bonus"
     },
     "PARTLY_CLOUDY": {
-      "label": "Partly Cloudy",
-      "description": "20% bonus to Normal and Rock attacks"
+      "label": "Parçalı Bulutlu",
+      "description": "Normal ve Kaya saldırılarına %20 bonus"
     },
     "OVERCAST": {
-      "label": "Cloudy",
-      "description": "20% bonus to Fairy, Fighting and Poison attacks"
+      "label": "Bulutlu",
+      "description": "Peri, Dövüş ve Zehir saldırılarına %20 bonus"
     },
     "WINDY": {
-      "label": "Windy",
-      "description": "20% bonus to Dragon, Flying and Psychic attacks"
+      "label": "Rüzgârlı",
+      "description": "Ejderha, Uçan ve Psişik saldırılarına %20 bonus"
     },
     "SNOW": {
-      "label": "Snow",
-      "description": "20% bonus to Ice and Steel attacks"
+      "label": "Karlı",
+      "description": "Buz ve Çelik saldırılarına %20 bonus"
     },
     "FOG": {
-      "label": "Fog",
-      "description": "20% bonus to Dark and Ghost attacks"
+      "label": "Sisli",
+      "description": "Karanlık ve Hayalet saldırılarına %20 bonus"
     }
   },
   "aggregations": {
     "AVERAGE": {
-      "label": "Average",
-      "description": "Average the results of the Monte Carlo simulations together. Note: The combat log and detailed damage reports are based on the median"
+      "label": "Ortalama",
+      "description": "Monte Carlo simülasyonlarının sonuçlarının ortalamasını alır. Not: Dövüş kaydı ve ayrıntılı hasar raporları ortanca değere dayanır"
     },
     "MEDIAN": {
-      "label": "Expected - 50%",
-      "description": "Order the results of the Monte Carlo simulations together by Overall Rating and return the 50th percentile."
+      "label": "Beklenen - %50",
+      "description": "Monte Carlo simülasyonlarının sonuçlarını Genel Puana göre sıralar ve 50. yüzdelik dilimi döndürür."
     },
     "PERCENTILE_99": {
-      "label": "Extremely lucky - 99%",
-      "description": "Order the results of the Monte Carlo simulations together by Overall Rating and return the 99th percentile."
+      "label": "Aşırı şanslı - %99",
+      "description": "Monte Carlo simülasyonlarının sonuçlarını Genel Puana göre sıralar ve 99. yüzdelik dilimi döndürür."
     },
     "PERCENTILE_95": {
-      "label": "Very lucky - 95%",
-      "description": "Order the results of the Monte Carlo simulations together by Overall Rating and return the 95th percentile."
+      "label": "Çok şanslı - %95",
+      "description": "Monte Carlo simülasyonlarının sonuçlarını Genel Puana göre sıralar ve 95. yüzdelik dilimi döndürür."
     },
     "PERCENTILE_75": {
-      "label": "Lucky - 75%",
-      "description": "Order the results of the Monte Carlo simulations together by Overall Rating and return the 75th percentile."
+      "label": "Şanslı - %75",
+      "description": "Monte Carlo simülasyonlarının sonuçlarını Genel Puana göre sıralar ve 75. yüzdelik dilimi döndürür."
     },
     "PERCENTILE_25": {
-      "label": "Unlucky - 25%",
-      "description": "Order the results of the Monte Carlo simulations together by Overall Rating and return the 25th percentile."
+      "label": "Şanssız - %25",
+      "description": "Monte Carlo simülasyonlarının sonuçlarını Genel Puana göre sıralar ve 25. yüzdelik dilimi döndürür."
     },
     "PERCENTILE_5": {
-      "label": "Very Unlucky - 5%",
-      "description": "Order the results of the Monte Carlo simulations together by Overall Rating and return the 5th percentile."
+      "label": "Çok şanssız - %5",
+      "description": "Monte Carlo simülasyonlarının sonuçlarını Genel Puana göre sıralar ve 5. yüzdelik dilimi döndürür."
     },
     "PERCENTILE_1": {
-      "label": "Extremely unlucky - 1%",
-      "description": "Order the results of the Monte Carlo simulations together by Overall Rating and return the 1st percentile."
+      "label": "Aşırı şanssız - %1",
+      "description": "Monte Carlo simülasyonlarının sonuçlarını Genel Puana göre sıralar ve 1. yüzdelik dilimi döndürür."
     }
   },
   "friendLevels": {
     "FRIENDSHIP_LEVEL_UNSET": {
-      "label": "Not Friends",
-      "description": "If you are not friends with anyone else in the raid, you get no bonus to attack."
+      "label": "Arkadaş Değil",
+      "description": "Akındaki başka hiç kimseyle arkadaş değilsen saldırıya bonus almazsın."
     },
     "FRIENDSHIP_LEVEL_0": {
-      "label": "New Friends",
-      "description": "If you are new friends with anyone else in the raid, you get no bonus to attack. You can only trade regular Pokemon both players already own."
+      "label": "Yeni Arkadaş",
+      "description": "Akındaki başka biriyle yeni arkadaşsan saldırıya bonus almazsın. Yalnızca iki oyuncunun da zaten sahip olduğu sıradan Pokémon'ları takas edebilirsin."
     },
     "FRIENDSHIP_LEVEL_1": {
-      "label": "Good Friends",
-      "description": "The maximum friend level you have with anyone at the raid. Good Friends get a 3% bonus to attack and can trade non-mythical Pokemon."
+      "label": "İyi Arkadaş",
+      "description": "Akındaki herhangi biriyle olan en yüksek arkadaşlık seviyen. İyi Arkadaşlar saldırıya %3 bonus alır ve efsanevi olmayan (mythical) Pokémon'ları takas edebilir."
     },
     "FRIENDSHIP_LEVEL_2": {
-      "label": "Great Friends",
-      "description": "The maximum friend level you have with anyone at the raid. Great Friends get a 5% bonus to attack, 1 extra bonus ball in raids. They can trade non-mythical Pokemon with a 20% stardust discount."
+      "label": "Harika Arkadaş",
+      "description": "Akındaki herhangi biriyle olan en yüksek arkadaşlık seviyen. Harika Arkadaşlar saldırıya %5 bonus, akınlarda 1 ekstra bonus top alır. Efsanevi olmayan (mythical) Pokémon'ları %20 Yıldız Tozu indirimiyle takas edebilirler."
     },
     "FRIENDSHIP_LEVEL_3": {
-      "label": "Ultra Friends",
-      "description": "The maximum friend level you have with anyone at the raid. Ultra Friends get a 7% bonus to attack, 2 extra bonus balls in raids. They can trade non-mythical Pokemon with a 92% stardust discount."
+      "label": "Ultra Arkadaş",
+      "description": "Akındaki herhangi biriyle olan en yüksek arkadaşlık seviyen. Ultra Arkadaşlar saldırıya %7 bonus, akınlarda 2 ekstra bonus top alır. Efsanevi olmayan (mythical) Pokémon'ları %92 Yıldız Tozu indirimiyle takas edebilirler."
     },
     "FRIENDSHIP_LEVEL_4": {
-      "label": "Best Friends",
-      "description": "The maximum friend level you have with anyone at the raid. Best Friends get a 10% bonus to attack and 4 extra bonus balls in raids. They can trade non-mythical Pokemon with a 96% stardust discount."
+      "label": "En İyi Arkadaş",
+      "description": "Akındaki herhangi biriyle olan en yüksek arkadaşlık seviyen. En İyi Arkadaşlar saldırıya %10 bonus ve akınlarda 4 ekstra bonus top alır. Efsanevi olmayan (mythical) Pokémon'ları %96 Yıldız Tozu indirimiyle takas edebilirler."
     },
     "FRIENDSHIP_LEVEL_5": {
-      "label": "Forever Friends",
-      "description": "The maximum friend level you have with anyone at the raid. Forever Friends get a 12% bonus to attack and can trade remotely."
+      "label": "Ebedi Arkadaş",
+      "description": "Akındaki herhangi biriyle olan en yüksek arkadaşlık seviyen. Ebedi Arkadaşlar saldırıya %12 bonus alır ve uzaktan takas edebilir."
     }
   },
   "autoBattlePartyTypes": {
-    "label": "Auto Raid Party",
+    "label": "Otomatik Akın Takımı",
     "BATTLE_PARTY_POKEBOX": {
       "label": "Pokebox",
-      "description": "Use the best Pokemon from your Pokebox"
+      "description": "Pokebox'ındaki en iyi Pokémon'ları kullan"
     },
     "BATTLE_PARTY_LEVEL_20": {
-      "label": "Level 20",
-      "description": "Use the best level 20 Pokemon"
+      "label": "Seviye 20",
+      "description": "En iyi 20. seviye Pokémon'ları kullan"
     },
     "BATTLE_PARTY_LEVEL_25": {
-      "label": "Level 25",
-      "description": "Use the best level 25 Pokemon"
+      "label": "Seviye 25",
+      "description": "En iyi 25. seviye Pokémon'ları kullan"
     },
     "BATTLE_PARTY_LEVEL_30": {
-      "label": "Level 30",
-      "description": "Use the best level 30 Pokemon"
+      "label": "Seviye 30",
+      "description": "En iyi 30. seviye Pokémon'ları kullan"
     },
     "BATTLE_PARTY_LEVEL_35": {
-      "label": "Level 35",
-      "description": "Use the best level 35 Pokemon"
+      "label": "Seviye 35",
+      "description": "En iyi 35. seviye Pokémon'ları kullan"
     },
     "BATTLE_PARTY_LEVEL_40": {
-      "label": "Level 40",
-      "description": "Use the best level 40 Pokemon"
+      "label": "Seviye 40",
+      "description": "En iyi 40. seviye Pokémon'ları kullan"
     },
     "BATTLE_PARTY_LEVEL_45": {
-      "label": "Level 45",
-      "description": "Use the best level 45 Pokemon"
+      "label": "Seviye 45",
+      "description": "En iyi 45. seviye Pokémon'ları kullan"
     },
     "BATTLE_PARTY_LEVEL_50": {
-      "label": "Level 50",
-      "description": "Use the best level 50 Pokemon"
+      "label": "Seviye 50",
+      "description": "En iyi 50. seviye Pokémon'ları kullan"
     }
   },
   "battlePartyTypes": {
-    "label": "League",
+    "label": "Lig",
     "COMBAT_LEAGUE_RAIDS_GYMS": {
-      "label": "Raids & Gyms",
-      "description": "6 pokemon with no limits."
+      "label": "Akınlar ve Salonlar",
+      "description": "Sınır olmadan 6 Pokémon."
     },
     "COMBAT_LEAGUE_DEFAULT_GREAT": {
-      "label": "Great League",
-      "description": "3 Pokemon with a maximum CP of 1500."
+      "label": "Harika Lig",
+      "description": "En fazla 1500 CP'lik 3 Pokémon."
     },
     "COMBAT_LEAGUE_DEFAULT_ULTRA": {
-      "label": "Ultra League",
-      "description": "3 Pokemon with a maximum CP of 2500."
+      "label": "Ultra Lig",
+      "description": "En fazla 2500 CP'lik 3 Pokémon."
     },
     "COMBAT_LEAGUE_DEFAULT_MASTER": {
-      "label": "Master League",
-      "description": "3 Pokemon with no limits."
+      "label": "Usta Lig",
+      "description": "Sınır olmadan 3 Pokémon."
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_FLYING": {
-      "label": "Flying Cup",
-      "description": "3 Flying Pokemon with a maximum CP of 1500."
+      "label": "Uçan Kupası",
+      "description": "En fazla 1500 CP'lik 3 Uçan türü Pokémon."
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_HALLOWEEN": {
-      "label": "Halloween Cup",
-      "description": "3 Pokemon of Poison, Bug, Ghost, Dark or Fairy types with a maximum CP of 1500."
+      "label": "Cadılar Bayramı Kupası",
+      "description": "En fazla 1500 CP'lik Zehir, Böcek, Hayalet, Karanlık veya Peri türünde 3 Pokémon."
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_KANTO": {
-      "label": "Kanto Cup",
-      "description": "3 Pokemon from Gen 1 with a maximum CP of 1500."
+      "label": "Kanto Kupası",
+      "description": "1. Nesilden en fazla 1500 CP'lik 3 Pokémon."
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_HOLIDAY": {
-      "label": "Holiday Cup",
-      "description": "3 Pokemon of Normal, Grass, Electric, Ice, Flying, or Ghost types with a maximum CP of 1500."
+      "label": "Bayram Kupası",
+      "description": "En fazla 1500 CP'lik Normal, Çimen, Elektrik, Buz, Uçan veya Hayalet türünde 3 Pokémon."
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_REMIX": {
-      "label": "Great League - Remix",
-      "description": "10 most popular Great League Pokemon are banned with a maximum CP of 1500."
+      "label": "Harika Lig - Remix",
+      "description": "Harika Lig'in en popüler 10 Pokémon'u yasak, en fazla 1500 CP."
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_ELEMENT": {
-      "label": "Great League - Element",
-      "description": "A restricted cup with a maximum CP of 500."
+      "label": "Harika Lig - Element",
+      "description": "En fazla 500 CP'lik kısıtlı bir kupa."
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_BIDOOF": {
-      "label": "Great League - Bidoof",
-      "description": "Bidoof? Bidoof!"
+      "label": "Harika Lig - Bidoof",
+      "description": "Bidoof mu? Bidoof!"
     },
     "COMBAT_LEAGUE_PREMIER_CUP": {
-      "label": "Premier Cup",
-      "description": "3 non-legendary, non-mythical Pokemon."
+      "label": "Premier Kupası",
+      "description": "Efsanevi ve mitik olmayan 3 Pokémon."
     },
     "COMBAT_LEAGUE_ULTRA_PREMIER_CUP": {
-      "label": "Ultra Premier Cup",
-      "description": "3 non-legendary, non-mythical Pokemon with a maximum CP of 2500."
+      "label": "Ultra Premier Kupası",
+      "description": "En fazla 2500 CP'lik, efsanevi ve mitik olmayan 3 Pokémon."
     },
     "COMBAT_LEAGUE_VS_SEEKER_MASTER_PREMIER_CLASSIC": {
-      "label": "Premier Cup Classic",
-      "description": "3 non-legendary, non-mythical Pokemon."
+      "label": "Premier Kupası Klasik",
+      "description": "Efsanevi ve mitik olmayan 3 Pokémon."
     },
     "COMBAT_LEAGUE_VS_SEEKER_ULTRA_PREMIER_CLASSIC": {
-      "label": "Ultra Premier Cup Classic",
-      "description": "3 non-legendary, non-mythical Pokemon with a maximum CP of 2500."
+      "label": "Ultra Premier Kupası Klasik",
+      "description": "En fazla 2500 CP'lik, efsanevi ve mitik olmayan 3 Pokémon."
     },
     "COMBAT_LEAGUE_SILPH_SUNRISE_CUP": {
-      "label": "Silph Arena Sunrise Cup",
-      "description": "The October Silph Arena Season 3 Cup tournament."
+      "label": "Silph Arena Sunrise Kupası",
+      "description": "Ekim ayındaki Silph Arena 3. Sezon Kupası turnuvası."
     },
     "COMBAT_LEAGUE_SILPH_MARSH_CUP": {
-      "label": "Silph Arena Marsh Cup",
-      "description": "The November Silph Arena Season 3 Cup tournament."
+      "label": "Silph Arena Marsh Kupası",
+      "description": "Kasım ayındaki Silph Arena 3. Sezon Kupası turnuvası."
     },
     "COMBAT_LEAGUE_SILPH_NIGHTFALL_CUP": {
-      "label": "Silph Arena Nightfall Cup",
-      "description": "The December Silph Arena Season 3 Cup tournament."
+      "label": "Silph Arena Nightfall Kupası",
+      "description": "Aralık ayındaki Silph Arena 3. Sezon Kupası turnuvası."
     },
     "COMBAT_LEAGUE_SILPH_LABYRINTH_CUP": {
-      "label": "Silph Arena Labyrinth Cup",
-      "description": "The February Silph Arena Season 3 Cup tournament."
+      "label": "Silph Arena Labyrinth Kupası",
+      "description": "Şubat ayındaki Silph Arena 3. Sezon Kupası turnuvası."
     }
   },
   "privacy": {
     "PRIVATE": {
-      "label": "Private",
-      "description": "A raid that can only be joined by people who know the raid party id"
+      "label": "Özel",
+      "description": "Yalnızca akın grubu kimliğini bilen kişilerin katılabileceği bir akın"
     },
     "FRIEND": {
-      "label": "Friend",
-      "description": "A raid for your friends to join. A push notification will be sent to your friends"
+      "label": "Arkadaş",
+      "description": "Arkadaşlarının katılacağı bir akın. Arkadaşlarına anlık bildirim gönderilir"
     },
     "GLOBAL": {
-      "label": "Global",
-      "description": "A raid for anyone to join"
+      "label": "Herkese Açık",
+      "description": "Herkesin katılabileceği bir akın"
     }
   },
-  "levelVs": "Level {{attackerLevel}} Attacker Vs. Level {{defenderLevel}} Defender",
-  "levelVsPokebox": "Level {{attackerLevel}} Attacker Vs. Pokebox {{userId}} Defenders",
-  "pokeboxVsLevel": "Pokebox {{userId}} Attackers Vs. Level {{defenderLevel}} Defender",
+  "levelVs": "{{attackerLevel}}. Seviye Saldırgan ve {{defenderLevel}}. Seviye Savunan Karşı Karşıya",
+  "levelVsPokebox": "{{attackerLevel}}. Seviye Saldırgan ve Pokebox {{userId}} Savunanları Karşı Karşıya",
+  "pokeboxVsLevel": "Pokebox {{userId}} Saldırganları ve {{defenderLevel}}. Seviye Savunan Karşı Karşıya",
   "resists": {
-    "title": "{{name}} Weaknesses in Pokemon Go",
-    "subtitle": "{{name}} is weak to {{types}} attacks",
-    "resistAlt": "{{name}} is {{resistType}} weak to {{resist}} attacks",
+    "title": "Pokémon GO'da {{name}} Zayıflıkları",
+    "subtitle": "{{name}}, {{types}} saldırılarına karşı zayıf",
+    "resistAlt": "{{name}}, {{resist}} saldırılarına karşı {{resistType}} zayıf`}",
     "types": {
       "1_600000": "1.6 ×",
       "2_560000": "2.56 ×",
       "4_096000": "4.096 ×"
+    }
+  },
+  "adventureEffects": {
+    "BEHEMOTH_BLADE": {
+      "label": "Behemoth Blade (Zacian)",
+      "description": "Akınlarda +%10, Max Savaşlarında +%5 verilen hasar."
+    },
+    "BEHEMOTH_BASH": {
+      "label": "Behemoth Bash (Zamazenta)",
+      "description": "Akınlarda +%10, Max Savaşlarında +%5 savunma."
     }
   }
 }

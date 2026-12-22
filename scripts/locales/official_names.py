@@ -15,6 +15,26 @@ GAME = {'de-DE': 'German', 'es-ES': 'Spanish', 'fr-FR': 'French', 'id-ID': 'Indo
         'ja-JP': 'Japanese', 'ko-KR': 'Korean', 'pt-BR': 'BrazilianPortuguese', 'ru-RU': 'Russian', 'th-TH': 'Thai',
         'tr-TR': 'Turkish', 'zh-TW': 'ChineseTraditional'}
 
+# Languages the game does not have: its players see the English names
+ENGLISH_NAMES = ('bg-BG', 'bn-IN', 'hu-HU', 'pl')
+
+# The game's Thai font keeps shifted copies of the vowel and tone marks in the private area; only that font draws them
+THAI = {0xF700: 0x0E10, 0xF70F: 0x0E0D, 0xF710: 0x0E31, 0xF711: 0x0E4D, 0xF712: 0x0E47}
+THAI.update({0xF701 + i: 0x0E34 + i for i in range(4)})
+for start in (0xF705, 0xF70A, 0xF713):
+    THAI.update({start + i: 0x0E48 + i for i in range(5)})
+THAI.update({0xF718 + i: 0x0E38 + i for i in range(3)})
+
+
+def in_language(top, lang):
+    """pogo_assets had its Spanish and Russian files the wrong way round (December 2026): go by the alphabet."""
+    language = GAME[lang]
+    if language in ('Spanish', 'Russian'):
+        cyrillic = re.search('[\u0400-\u04ff]', game_texts(top, 'Spanish').get('pokemon_name_0001', '')) is not None
+        if cyrillic:
+            language = {'Spanish': 'Russian', 'Russian': 'Spanish'}[language]
+    return {k: t.translate(THAI) if lang == 'th-TH' else t for k, t in game_texts(top, language).items()}
+
 
 def game_texts(top, language):
     out = {}
@@ -36,8 +56,8 @@ def main(top):
             if pattern.match(key) and ('_name_' in key or ' ' in text):
                 by_text[section][text.lower()].append(key)
     print('English game names:', {s: len(v) for s, v in by_text.items()})
-    for lang, language in GAME.items():
-        game, texts, left = game_texts(top, language), {}, []
+    for lang in GAME:
+        game, texts, left = in_language(top, lang), {}, []
         for name, key, text, _ in L.problems(root, lang, {}):
             if not L.is_name(name, key) or not L.has_words(text):
                 continue
@@ -49,6 +69,10 @@ def main(top):
                 left.append(text)
         L.put(root, lang, [('game', texts)])
         print('   left', len(left), left[:6])
+    for lang in ENGLISH_NAMES:
+        texts = {name + '|' + key: text for name, key, text, _ in L.problems(root, lang, {})
+                 if L.is_name(name, key) and by_text[json.loads(key)[0]].get(text.lower())}
+        L.put(root, lang, [('game', texts)])
 
 
 if __name__ == '__main__':

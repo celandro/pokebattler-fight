@@ -1,363 +1,367 @@
 {
-  "title": "Log in to Pokebattler",
+  "title": "Pokebattler'a giriş yap",
   "meta": {
-    "description": "Pokebattler stores your Pokemon Go Pokemon in its Pokedex for fast raid counters and more!"
+    "description": "Pokebattler, hızlı akın karşıtları ve daha fazlası için Pokémon GO Pokémon'larını Pokédex'inde saklar!"
   },
-  "description": "Create a free account to access your Pokebox and get free personalized counters!",
-  "explanation": "Pokebattler does not and can not log in to your Pokemon Go account. We do not connect to Niantic servers in any way. Pokebattler only uses this login to know who you are across all your devices. You can login on your phone or tablet or computer and see all the Pokemon that you have entered into our site. We do not share your information or use it for marketing purposes or any other way.",
-  "privacy": "For more information, see our privacy policy",
-  "loading": "Fetching Pokebattler Data",
-  "user": "User",
+  "description": "Pokebox'ına erişmek ve ücretsiz kişiselleştirilmiş karşıtlar almak için ücretsiz hesap oluştur!",
+  "explanation": "Pokebattler, Pokémon GO hesabına giriş yapmaz ve yapamaz. Niantic sunucularına hiçbir şekilde bağlanmayız. Pokebattler bu girişi yalnızca tüm cihazlarında kim olduğunu bilmek için kullanır. Telefonundan, tabletinden veya bilgisayarından giriş yapıp sitemize girdiğin tüm Pokémon'ları görebilirsin. Bilgilerini paylaşmayız, pazarlama amacıyla veya başka bir şekilde kullanmayız.",
+  "privacy": "Daha fazla bilgi için gizlilik politikamıza bak",
+  "loading": "Pokebattler Verileri Alınıyor",
+  "user": "Kullanıcı",
   "defaultName": "$t(user:user) #{{userId}}",
   "login": {
-    "connect": "Connect Your Account",
-    "autoCreate": "Authenticating will automatically create your Pokebattler account and log you in",
-    "google": "Sign in with Google",
-    "facebook": "Continue with Facebook",
-    "discord": "Log in with Discord",
-    "patreon": "Log in with Patreon",
-    "patreonDescription": "Pokebattler now supports direct Stripe subscriptions! We highly encourage current Patreon subscribers to migrate to the new subscription plans. Users from countries that Stripe does not support such as Brazil and Mexico as well as users who want to pay through Paypal should continue to use Patreon.",
-    "device": "Skip",
-    "loginReason": "Log in to enable cross device and platform functionality for your account on the Pokebattler.com website and with third party apps such as discord bots",
-    "emailReason": "Pokebattler uses your email address for account linking and customer support purposes only.",
+    "connect": "Hesabını Bağla",
+    "autoCreate": "Kimlik doğrulaması, Pokebattler hesabını otomatik olarak oluşturur ve giriş yapmanı sağlar",
+    "google": "Google ile oturum aç",
+    "facebook": "Facebook ile devam et",
+    "discord": "Discord ile giriş yap",
+    "patreon": "Patreon ile giriş yap",
+    "patreonDescription": "Pokebattler artık doğrudan Stripe aboneliklerini destekliyor! Mevcut Patreon abonelerinin yeni abonelik planlarına geçmesini önemle öneriyoruz. Stripe'ın desteklemediği Brezilya ve Meksika gibi ülkelerdeki kullanıcılar ile Paypal üzerinden ödeme yapmak isteyenler Patreon'u kullanmaya devam etmeli.",
+    "device": "Atla",
+    "loginReason": "Pokebattler.com web sitesinde ve discord botları gibi üçüncü taraf uygulamalarda hesabının cihazlar ve platformlar arası işlevlerini etkinleştirmek için giriş yap",
+    "emailReason": "Pokebattler e-posta adresini yalnızca hesap bağlama ve müşteri desteği amacıyla kullanır.",
     "success": {
-      "title": "Logged in Successfully",
-      "fromApi": "$t(login.success.title)! Please wait a moment to continue."
-    }
+      "title": "Giriş Başarılı",
+      "fromApi": "$t(login.success.title)! Devam etmek için lütfen biraz bekle."
+    },
+    "appleUnknownError": "Apple ile oturum açma tamamlanamadı. Ayarlar'da Apple Kimliğinle iCloud'a giriş yaptığından emin ol, sonra tekrar dene.",
+    "incomplete": "Giriş tamamlanmadı. Lütfen giriş düğmesine dokun ve tekrar dene."
   },
   "link": {
-    "shortTitle": "Connect Accounts",
-    "title": "Connect Your Social Logins",
-    "description": "You can link your Pokebattler account with multiple login methods. When you perform this action, the account you attempt to link to will be merged into the current account. Make sure you are logged in with the account you wish to keep!",
-    "google": "Connect Google Account",
-    "facebook": "Connect Facebook Account",
-    "discord": "Connect Discord Account",
-    "patreon": "Connect Patreon Account",
-    "allLinked": "Wow! You have linked all your accounts. Congratulations on becoming a Pokebattler Account Master!",
+    "shortTitle": "Hesapları Bağla",
+    "title": "Sosyal Girişlerini Bağla",
+    "description": "Pokebattler hesabını birden fazla giriş yöntemine bağlayabilirsin. Bu işlemi yaptığında, bağlamaya çalıştığın hesap mevcut hesapla birleştirilir. Korumak istediğin hesapla giriş yaptığından emin ol!",
+    "google": "Google Hesabını Bağla",
+    "facebook": "Facebook Hesabını Bağla",
+    "discord": "Discord Hesabını Bağla",
+    "patreon": "Patreon Hesabını Bağla",
+    "allLinked": "Vay! Tüm hesaplarını bağladın. Pokebattler Hesap Ustası olduğun için tebrikler!",
     "success": {
-      "title": "Account Linked Successfully"
+      "title": "Hesap Başarıyla Bağlandı"
     }
   },
   "settings": {
-    "showListImages": "Show Images"
+    "showListImages": "Görselleri Göster"
   },
   "details": {
-    "welcome": "Welcome",
-    "description": "Your trainer information below will be used to customize the site and will be displayed to other users."
+    "welcome": "Hoş geldin",
+    "description": "Aşağıdaki eğitmen bilgilerin siteyi özelleştirmek için kullanılır ve diğer kullanıcılara gösterilir."
   },
   "raidParty": {
-    "title": "Raid Party Settings",
-    "description": "Settings for the Pokebattler Raid Party App."
+    "title": "Raid Party Ayarları",
+    "description": "Pokebattler Raid Party Uygulaması ayarları."
   },
   "loggedIn": {
-    "title": "Public Profile",
-    "description": "You have successfully logged in. Fill out your trainer information below, then click on the Pokebox to add your Pokemon for custom results. Then create Battle Parties for use for custom raid results.",
+    "title": "Herkese Açık Profil",
+    "description": "Başarıyla giriş yaptın. Aşağıya eğitmen bilgilerini gir, ardından özel sonuçlar için Pokémon'larını eklemek üzere Pokebox'a tıkla. Sonra özel akın sonuçlarında kullanmak için Savaş Takımları oluştur.",
     "meta": {
-      "description": "Store your Pokemon Go User Info and Pokemon."
+      "description": "Pokémon GO Kullanıcı Bilgilerini ve Pokémon'larını sakla."
     },
-    "profileButton": "Your Profile",
+    "profileButton": "Profilin",
     "discordLink": {
-      "instructions": "To link your discord account, log out and log back in using the discord login option and the email address tied to this account.",
-      "linkAccounts": "Link your Discord account to this Pokebattler account to enable the Pokebattler Raid Network",
-      "error": "Having issues linking? Email admin@pokebattler.com both of your Pokebattler user ids."
+      "instructions": "Discord hesabını bağlamak için çıkış yapıp discord ile giriş seçeneğini ve bu hesaba bağlı e-posta adresini kullanarak tekrar giriş yap.",
+      "linkAccounts": "Pokebattler Akın Ağı'nı etkinleştirmek için Discord hesabını bu Pokebattler hesabına bağla",
+      "error": "Bağlamada sorun mu yaşıyorsun? İki Pokebattler kullanıcı kimliğini de admin@pokebattler.com adresine e-postayla gönder."
     }
   },
   "logout": {
-    "title": "Logged out",
+    "title": "Çıkış yapıldı",
     "meta": {
-      "description": "You have successfully logged out of Pokebattler."
+      "description": "Pokebattler'dan başarıyla çıkış yaptın."
     },
-    "description": "You have been successfully logged out. Come back later on any device and your Pokebox will be there waiting for you!",
-    "back": "Back to login",
-    "connectAccount": "Connect Account",
-    "button": "Logout"
+    "description": "Başarıyla çıkış yaptın. Daha sonra herhangi bir cihazdan geri gel, Pokebox'ın seni bekliyor olacak!",
+    "back": "Girişe dön",
+    "connectAccount": "Hesap Bağla",
+    "button": "Çıkış Yap"
   },
   "delete": {
-    "title": "Remove your Pokebattler account",
-    "privacy": "Pokebattler protects your privacy. The only personal data collected for your account is your email address. We only use the email address for account support and linking accounts, never for spam emails. ",
-    "description": "Not using your account and never coming back? You can delete your account from the Pokebattler servers. This will NOT affect your actual Pokemon Go account because we aren't Niantic",
-    "confirmation": "Account removal is permanent and can not be undone! Are you sure?",
-    "success": "Your account has been successfully deleted. You can recreate an empty account by logging back in again.",
-    "back": "Back to Pokebattler",
-    "button": "Delete Account"
+    "title": "Pokebattler hesabını kaldır",
+    "privacy": "Pokebattler gizliliğini korur. Hesabın için toplanan tek kişisel veri e-posta adresindir. E-posta adresini yalnızca hesap desteği ve hesap bağlama için kullanırız, asla istenmeyen e-posta göndermek için değil. ",
+    "description": "Hesabını kullanmıyor ve bir daha geri dönmeyecek misin? Hesabını Pokebattler sunucularından silebilirsin. Biz Niantic olmadığımız için bu, gerçek Pokémon GO hesabını ETKİLEMEZ",
+    "confirmation": "Hesap silme kalıcıdır ve geri alınamaz! Emin misin?",
+    "success": "Hesabın başarıyla silindi. Tekrar giriş yaparak boş bir hesap yeniden oluşturabilirsin.",
+    "back": "Pokebattler'a dön",
+    "button": "Hesabı Sil"
   },
   "subscribed": {
-    "title": "Thank You For Your Support",
+    "title": "Desteğin İçin Teşekkürler",
     "meta": {
-      "description": "Pokebattler is made free to use for all through the generous subscriptions of people just like you! Your subscription disables advertisements and unlocks powerful features to help you beat that raid boss or your friends in pvp!"
+      "description": "Pokebattler, tıpkı senin gibi insanların cömert abonelikleri sayesinde herkese ücretsiz sunuluyor! Aboneliğin reklamları kapatır ve o akın patronunu ya da pvp'de arkadaşlarını yenmene yardımcı olacak güçlü özelliklerin kilidini açar!"
     },
-    "patreon": "Patreon subscribers are encouraged to switch to the Stripe based options below for lower prices and better support.  You may email admin@pokebattler.com to receive a coupon applied to your subscription when you switch. Coupon amount will be based on your remaining Patreon subscription. Users in countries Stripe does not support such as Brazil and Mexico as well as users who wish to pay using Paypal should continue using Patreon.",
-    "chooseProduct": "Change Your Subscription",
-    "currentSubscription": "Current Subscription Information",
-    "choosePlan": "Choose Your Plan",
-    "purchase": "Update Your Duration",
-    "currentPlan": "Current Plan",
-    "chargeAmount": "You will be immediately charged a prorated amount of ${{chargeAmount}} immediately. The full amount will be charged at the beginning of each billing cycle.",
+    "patreon": "Patreon abonelerinin daha düşük fiyatlar ve daha iyi destek için aşağıdaki Stripe tabanlı seçeneklere geçmesi önerilir.  Geçiş yaptığında aboneliğine uygulanacak bir kupon almak için admin@pokebattler.com adresine e-posta gönderebilirsin. Kupon tutarı kalan Patreon aboneliğine göre belirlenir. Stripe'ın desteklemediği Brezilya ve Meksika gibi ülkelerdeki kullanıcılar ile Paypal ile ödemek isteyenler Patreon'u kullanmaya devam etmeli.",
+    "chooseProduct": "Aboneliğini Değiştir",
+    "currentSubscription": "Mevcut Abonelik Bilgileri",
+    "choosePlan": "Planını Seç",
+    "purchase": "Süreni Güncelle",
+    "currentPlan": "Mevcut Plan",
+    "chargeAmount": "Orantılı ${{chargeAmount}} tutarı hemen senden tahsil edilecek. Tam tutar her faturalandırma döneminin başında tahsil edilir.",
     "duringTrial": {
-      "button": "Change Subscription",
-      "description": "During your trial, you may change your subscription freely"
+      "button": "Aboneliği Değiştir",
+      "description": "Deneme süresince aboneliğini serbestçe değiştirebilirsin"
     },
     "upgradeSubscription": {
-      "button": "Upgrade Subscription",
-      "description": "Upgrade your subscription immediately."
+      "button": "Aboneliği Yükselt",
+      "description": "Aboneliğini hemen yükselt."
     },
     "downgradeSubscription": {
-      "button": "Downgrade Subscription",
-      "description": "Downgrade your subscription at the end of your current subscription."
+      "button": "Aboneliği Düşür",
+      "description": "Mevcut aboneliğinin sonunda aboneliğini düşür."
     },
     "changeCreditCard": {
-      "title": "Change Your Payment Information",
-      "button": "Update Information"
+      "title": "Ödeme Bilgilerini Değiştir",
+      "button": "Bilgileri Güncelle"
     }
   },
   "subscription": {
-    "title": "Subscribe to Pokebattler",
+    "title": "Pokebattler'a Abone Ol",
     "meta": {
-      "description": "Pokebattler is made free to use for all through the generous subscriptions of people just like you! Subscribing disables advertisements and unlocks powerful features to help you beat that raid boss or your friends in pvp!",
+      "description": "Pokebattler, tıpkı senin gibi insanların cömert abonelikleri sayesinde herkese ücretsiz sunuluyor! Abone olmak reklamları kapatır ve o akın patronunu ya da pvp'de arkadaşlarını yenmene yardımcı olacak güçlü özelliklerin kilidini açar!",
       "image": "https://static.pokebattler.com/images/og_user_subscription.png"
     },
     "app": {
-      "description": "Pokebattler subscriptions are connected to your account and provide enhanced functionality and more detailed analytics across all your devices, app, mobile web and desktop.",
-      "allDevices": "Features",
-      "desktopOnly": "Desktop Only Features",
+      "description": "Pokebattler abonelikleri hesabına bağlıdır ve tüm cihazlarında, uygulamada, mobil webde ve masaüstünde gelişmiş işlevler ile daha ayrıntılı analizler sunar.",
+      "allDevices": "Özellikler",
+      "desktopOnly": "Yalnızca Masaüstü Özellikleri",
       "support": {
-        "description": "Having problems with your subscription?  Pokebattler subscriptions are connected to the account you were logged in with at purchase time. Contact support with your old and new Pokebattler ids to merge your accounts",
-        "restorePurchases": "Restore Purchases",
-        "contactSupport": "Contact Support"
+        "description": "Aboneliğinle sorun mu yaşıyorsun?  Pokebattler abonelikleri, satın alma sırasında giriş yaptığın hesaba bağlıdır. Hesaplarını birleştirmek için eski ve yeni Pokebattler kimliklerinle destek ekibine ulaş",
+        "restorePurchases": "Satın Alımları Geri Yükle",
+        "contactSupport": "Desteğe Ulaş"
       },
       "restore": {
-        "begin": "Reprocessing transactions",
-        "complete": "Reprocessing complete",
-        "noneFound": "No prior purchases on this Apple Id"
+        "begin": "İşlemler yeniden işleniyor",
+        "complete": "Yeniden işleme tamamlandı",
+        "noneFound": "Bu Apple Kimliğinde önceki satın alım yok"
       },
-      "freeTrial": "Your account will be charged after the free trial period ends. You may cancel your subscription before the free trial ends to avoid any charges."
+      "freeTrial": "Ücretsiz deneme süresi bittikten sonra hesabından ücret alınır. Ücret ödememek için aboneliğini ücretsiz deneme bitmeden iptal edebilirsin."
     },
-    "paymentRequest": "One Click Subscribe",
-    "paymentRequestDescription": "One Click Subscribe is supported on most mobile devices. You can also choose to enter in your information below instead",
-    "currentProduct": "Current Benefits",
-    "chooseProduct": "Choose Your Plan",
-    "choosePlan": "Choose Your Duration",
-    "purchase": "Start Your Free Trial!",
-    "creditCard": "Enter your credit card information",
-    "paymentType": "Payment Type",
-    "name": "First and Last Name",
-    "email": "Email",
-    "line1": "Address Line 1",
-    "line2": "Address Line 2",
-    "city": "City",
-    "state": "State",
-    "country": "Country",
-    "idealBank": "iDEAL Bank",
-    "description": "Your credit card information is securely handled by Stripe and never sent to Pokebattler. Stripe processes your subscriptions and informs Pokebattler of your subscription status.",
-    "multiMonth": "Save with a multi month plan!",
-    "requiresLogin": "You Must Log In To Subscribe",
-    "ibanDescription": "By providing your IBAN and confirming this payment, you are authorizing Pokebattler.com and Stripe, our payment service provider, to send instructions to your bank to debit your account and your bank to debit your account in accordance with those instructions. You are entitled to a refund from your bank under the terms and conditions of your agreement with your bank. A refund must be claimed within 8 weeks starting from the date on which your account was debited.",
-    "notNeccessary": "The following fields are usually not required. You only need to fill these out if your payment is declined.",
-    "freeTrial": "{{trialPeriodDays}} Day Free Trial",
+    "paymentRequest": "Tek Tıkla Abone Ol",
+    "paymentRequestDescription": "Tek Tıkla Abone Ol çoğu mobil cihazda desteklenir. İstersen bunun yerine bilgilerini aşağıya da girebilirsin",
+    "currentProduct": "Mevcut Avantajlar",
+    "chooseProduct": "Planını Seç",
+    "choosePlan": "Süreni Seç",
+    "purchase": "Ücretsiz Denemeni Başlat!",
+    "creditCard": "Kredi kartı bilgilerini gir",
+    "paymentType": "Ödeme Türü",
+    "name": "Ad ve Soyad",
+    "email": "E-posta",
+    "line1": "Adres Satırı 1",
+    "line2": "Adres Satırı 2",
+    "city": "Şehir",
+    "state": "Eyalet",
+    "country": "Ülke",
+    "idealBank": "iDEAL Bankası",
+    "description": "Kredi kartı bilgilerin Stripe tarafından güvenli şekilde işlenir ve Pokebattler'a asla gönderilmez. Stripe aboneliklerini işler ve abonelik durumunu Pokebattler'a bildirir.",
+    "multiMonth": "Çok aylı planla tasarruf et!",
+    "requiresLogin": "Abone Olmak İçin Giriş Yapmalısın",
+    "ibanDescription": "IBAN'ını vererek ve bu ödemeyi onaylayarak, Pokebattler.com'a ve ödeme hizmeti sağlayıcımız Stripe'a hesabından borçlandırma yapılması için bankana talimat gönderme, bankana da bu talimatlara uygun olarak hesabından borçlandırma yapma yetkisi vermiş olursun. Bankanla yaptığın sözleşmenin hüküm ve koşulları uyarınca bankandan para iadesi alma hakkın vardır. İade, hesabının borçlandırıldığı tarihten itibaren 8 hafta içinde talep edilmelidir.",
+    "notNeccessary": "Aşağıdaki alanlar genellikle zorunlu değildir. Bunları yalnızca ödemen reddedilirse doldurman gerekir.",
+    "freeTrial": "{{trialPeriodDays}} Günlük Ücretsiz Deneme",
     "paymentTypes": {
-      "creditCard": "Credit Card",
+      "creditCard": "Kredi Kartı",
       "iban": "IBAN",
       "ideal": "IDEAL"
     },
     "confirmation": {
-      "button": "Subscribe",
+      "button": "Abone Ol",
       "description": "$t(user:subscription.choosePlan)"
     },
     "plans": {
       "1month": {
-        "title": "1 month - ${{intervalCost}}/mo",
-        "subtitle": "You will be charged ${{cost}} each month after your {{trialPeriodDays}} day free trial.",
-        "discount": "Save by selecting a multi month plan",
-        "shortTitle": "1 Month",
-        "monthlyPrice": "Buy a single month. Save by selecting a multi month plan!"
+        "title": "1 ay - ${{intervalCost}}/ay",
+        "subtitle": "{{trialPeriodDays}} günlük ücretsiz denemenden sonra her ay ${{cost}} tahsil edilir.",
+        "discount": "Çok aylı plan seçerek tasarruf et",
+        "shortTitle": "1 Ay",
+        "monthlyPrice": "Tek ay satın al. Çok aylı plan seçerek tasarruf et!"
       },
       "3month": {
-        "title": "3 months - ${{intervalCost}}/mo",
-        "subtitle": "You will be charged ${{cost}} every 3 months after your {{trialPeriodDays}} day free trial.",
-        "discount": "Save {{discount}}% - {{trialPeriodDays}} Day Free Trial",
-        "shortTitle": "3 Month",
+        "title": "3 ay - ${{intervalCost}}/ay",
+        "subtitle": "{{trialPeriodDays}} günlük ücretsiz denemenden sonra her 3 ayda bir ${{cost}} tahsil edilir.",
+        "discount": "%{{discount}} tasarruf et - {{trialPeriodDays}} Günlük Ücretsiz Deneme",
+        "shortTitle": "3 Ay",
         "shortDiscount": "-{{discount}}%",
-        "monthlyPrice": "Buy 3 months upfront for {{currency}}{{intervalCost}} per month."
+        "monthlyPrice": "3 ayı peşin satın al, aylık {{currency}}{{intervalCost}}."
       },
       "6month": {
-        "title": "6 months - ${{intervalCost}}/mo",
-        "subtitle": "You will be charged ${{cost}} every 6 months after your {{trialPeriodDays}} day free trial.",
-        "discount": "Save {{discount}}% - {{trialPeriodDays}} Day Free Trial",
-        "shortTitle": "6 Month",
+        "title": "6 ay - ${{intervalCost}}/ay",
+        "subtitle": "{{trialPeriodDays}} günlük ücretsiz denemenden sonra her 6 ayda bir ${{cost}} tahsil edilir.",
+        "discount": "%{{discount}} tasarruf et - {{trialPeriodDays}} Günlük Ücretsiz Deneme",
+        "shortTitle": "6 Ay",
         "shortDiscount": "-{{discount}}%",
-        "monthlyPrice": "Buy 6 months upfront for {{currency}}{{intervalCost}} per month."
+        "monthlyPrice": "6 ayı peşin satın al, aylık {{currency}}{{intervalCost}}."
       }
     },
     "products": {
       "ROLE_BASIC": {
-        "title": "Basic Plan",
-        "subtitle": "An affordable subscription that provides great value"
+        "title": "Temel Plan",
+        "subtitle": "Büyük değer sunan uygun fiyatlı bir abonelik"
       },
       "ROLE_STANDARD": {
-        "title": "Standard Plan",
-        "subtitle": "Recommended subscription level for most players"
+        "title": "Standart Plan",
+        "subtitle": "Çoğu oyuncu için önerilen abonelik seviyesi"
       },
       "ROLE_BATTLER": {
-        "title": "Battler Plan",
-        "subtitle": "A higher tier for more analytical players"
+        "title": "Battler Planı",
+        "subtitle": "Daha analitik oyuncular için üst bir kademe"
       },
       "ROLE_CHAMPION": {
-        "title": "Champion Plan",
-        "subtitle": "The best subscription level for the hard core player"
+        "title": "Şampiyon Planı",
+        "subtitle": "Sıkı oyuncular için en iyi abonelik seviyesi"
       },
       "ROLE_USER": {
-        "title": "Non-Subscriber",
-        "subtitle": "Free benefits for all users"
+        "title": "Abone Değil",
+        "subtitle": "Tüm kullanıcılar için ücretsiz avantajlar"
       },
       "ROLE_ADMIN": {
-        "title": "Pokebattler Admin",
-        "subtitle": "You could subscribe but it would be a downgrade"
+        "title": "Pokebattler Yöneticisi",
+        "subtitle": "Abone olabilirsin ama bu bir düşüş olur"
       },
       "ROLE_FAN": {
         "title": "Patreon Fan",
-        "subtitle": "If you subscribe below, please remember to cancel your Patreon donations"
+        "subtitle": "Aşağıdan abone olursan lütfen Patreon bağışlarını iptal etmeyi unutma"
       },
       "ROLE_SUPPORTER": {
         "title": "Patreon Supporter",
-        "subtitle": "If you subscribe below, please remember to cancel your Patreon donations"
+        "subtitle": "Aşağıdan abone olursan lütfen Patreon bağışlarını iptal etmeyi unutma"
       },
       "ROLE_PATREON": {
         "title": "Patreon Patreon",
-        "subtitle": "If you subscribe below, please remember to cancel your Patreon donations"
+        "subtitle": "Aşağıdan abone olursan lütfen Patreon bağışlarını iptal etmeyi unutma"
       },
       "ROLE_FANATIC": {
         "title": "Patreon Fanatic",
-        "subtitle": "If you subscribe below, please remember to cancel your Patreon donations"
+        "subtitle": "Aşağıdan abone olursan lütfen Patreon bağışlarını iptal etmeyi unutma"
       },
       "ROLE_CONTEST": {
-        "title": "Contest Winner",
-        "subtitle": "Equivalent to a Champion plan below"
+        "title": "Yarışma Kazananı",
+        "subtitle": "Aşağıdaki Şampiyon planına denktir"
       },
       "ROLE_PATREON_USER": {
-        "title": "Patreon User",
-        "subtitle": "Notice: Your level will revert to a non-subscriber soon"
+        "title": "Patreon Kullanıcısı",
+        "subtitle": "Uyarı: Seviyen yakında abone olmayan seviyesine dönecek"
       },
       "ROLE_SUPPORTER2": {
         "title": "Patreon Supporter",
-        "subtitle": "If you subscribe below, please remember to cancel your Patreon donations"
+        "subtitle": "Aşağıdan abone olursan lütfen Patreon bağışlarını iptal etmeyi unutma"
       }
     },
     "upsell": {
-      "rankingByType": "Subscribers have access to ranking features that are too expensive to give to everyone including party power, ranking by type and primal boosts!",
-      "premium": "Premium ranking features"
+      "rankingByType": "Aboneler, grup gücü, türe göre sıralama ve primal takviyeleri gibi herkese sunulamayacak kadar maliyetli sıralama özelliklerine erişir!",
+      "premium": "Premium sıralama özellikleri"
     },
     "transaction": {
-      "start": "Processing subscription",
-      "verify": "Upgrading your account",
-      "confirm": "Account successfully upgraded",
-      "complete": "Thank you for your support",
-      "restore": "Restoring your subscriptions. This may take some time"
+      "start": "Abonelik işleniyor",
+      "verify": "Hesabın yükseltiliyor",
+      "confirm": "Hesap başarıyla yükseltildi",
+      "complete": "Desteğin için teşekkürler",
+      "restore": "Aboneliklerin geri yükleniyor. Bu biraz zaman alabilir"
     },
     "error": {
-      "playLogin": "Could not complete transaction. Please log in to Google Play and try again",
-      "unknown": "Could not complete transaction! Please contact admin@pokebattler.com",
-      "cancelled": "Subscription cancelled",
-      "verification": "Could not verify transaction! Please contact admin@pokebattler.com",
-      "store": "Error connecting to store",
-      "restore": "Could not restore transactions! Please contact admin@pokebattler.com",
-      "transactionRestore": "Can not apply transaction. Please log in on original account or contact admin@pokebattler.com"
-    }
+      "playLogin": "İşlem tamamlanamadı. Lütfen Google Play'de oturum aç ve tekrar dene",
+      "unknown": "İşlem tamamlanamadı! Lütfen admin@pokebattler.com adresine ulaş",
+      "cancelled": "Abonelik iptal edildi",
+      "verification": "İşlem doğrulanamadı! Lütfen admin@pokebattler.com adresine ulaş",
+      "store": "Mağazaya bağlanırken hata oluştu",
+      "restore": "İşlemler geri yüklenemedi! Lütfen admin@pokebattler.com adresine ulaş",
+      "transactionRestore": "İşlem uygulanamıyor. Lütfen orijinal hesapla giriş yap veya admin@pokebattler.com adresine ulaş",
+      "differentAccount": "Bu satın alım farklı bir Pokebattler hesabına ait olduğu için geri yüklenmedi."
+    },
+    "pending": "Ödemen beklemede. Tamamlandığında satın alımın otomatik olarak uygulanacak."
   },
   "roles": {
-    "title": "Account Information",
-    "heading": "Current Benefits",
-    "description": "Contribute to Pokebattler for premium benefits including a larger Pokebox and an ad free experience. Pokebattler is only possible by the generous support of people just like you, contributing to the increasing server costs of hosting this site.",
-    "maxPokemon": "Max Pokemon",
-    "maxBattleParties": "Max Battle Parties",
-    "maxNumParty": "Max Party Power Size",
-    "globalRaidHeadStartMs": "Global Raid Head Start",
-    "quality": "Simulation Quality",
-    "thanks": "Thank you for supporting Pokebattler! Your contributions are greatly appreciated.",
-    "support": "Support Pokebattler",
-    "matrixMaxPokemon": "Matrix - Max Pokemon",
-    "matrixMaxType": "Matrix - Max Types",
-    "matrixMetaTypes": "Matrix - Meta Types",
-    "hideAds": "Ad Free Experience",
-    "enabled": "Enabled",
-    "disabled": "Disabled",
-    "rankingByType": "Ranking Filter By Types",
+    "title": "Hesap Bilgileri",
+    "heading": "Mevcut Avantajlar",
+    "description": "Daha büyük bir Pokebox ve reklamsız deneyim dahil premium avantajlar için Pokebattler'a katkıda bulun. Pokebattler yalnızca, bu siteyi barındırmanın artan sunucu maliyetlerine katkıda bulunan tıpkı senin gibi insanların cömert desteği sayesinde mümkün.",
+    "maxPokemon": "En Fazla Pokémon",
+    "maxBattleParties": "En Fazla Savaş Takımı",
+    "maxNumParty": "En Fazla Grup Gücü Boyutu",
+    "globalRaidHeadStartMs": "Genel Akında Erken Başlama",
+    "quality": "Simülasyon Kalitesi",
+    "thanks": "Pokebattler'ı desteklediğin için teşekkürler! Katkıların çok değerli.",
+    "support": "Pokebattler'ı Destekle",
+    "matrixMaxPokemon": "Matris - En Fazla Pokémon",
+    "matrixMaxType": "Matris - En Fazla Tür",
+    "matrixMetaTypes": "Matris - Meta Türleri",
+    "hideAds": "Reklamsız Deneyim",
+    "enabled": "Açık",
+    "disabled": "Kapalı",
+    "rankingByType": "Türe Göre Sıralama Filtresi",
     "role": {
-      "ROLE_USER": "Pokebattler User",
-      "ROLE_ADMIN": "Pokebattler Admin",
+      "ROLE_USER": "Pokebattler Kullanıcısı",
+      "ROLE_ADMIN": "Pokebattler Yöneticisi",
       "ROLE_FAN": "Pokebattler Fan",
-      "ROLE_SUPPORTER": "Pokebattler Supporter (Legacy)",
+      "ROLE_SUPPORTER": "Pokebattler Supporter (Eski)",
       "ROLE_PATREON": "Pokebattler Patreon",
       "ROLE_FANATIC": "Pokebattler Fanatic",
-      "ROLE_CONTEST": "Pokebattler Contest Winner",
-      "ROLE_PATREON_USER": "Pokebattler Patreon User",
+      "ROLE_CONTEST": "Pokebattler Yarışma Kazananı",
+      "ROLE_PATREON_USER": "Pokebattler Patreon Kullanıcısı",
       "ROLE_SUPPORTER2": "Pokebattler Supporter",
-      "ROLE_BASIC": "Basic",
-      "ROLE_STANDARD": "Standard",
+      "ROLE_BASIC": "Temel",
+      "ROLE_STANDARD": "Standart",
       "ROLE_BATTLER": "Battler",
-      "ROLE_CHAMPION": "Champion"
+      "ROLE_CHAMPION": "Şampiyon"
     }
   },
   "userSubscription": {
     "createdAt": {
-      "label": "Created At",
+      "label": "Oluşturulma Tarihi",
       "value": "{{createdAt,shortdate}}"
     },
     "endedAt": {
-      "label": "Ended At",
+      "label": "Bitiş Tarihi",
       "value": "{{endedAt,shortdate}}"
     },
     "currentPeriodStart": {
-      "label": "Current Period Start",
+      "label": "Mevcut Dönem Başlangıcı",
       "value": "{{currentPeriodStart,shortdate}}"
     },
     "currentPeriodEnd": {
-      "label": "Current Period End",
+      "label": "Mevcut Dönem Sonu",
       "value": "{{currentPeriodEnd,shortdate}}"
     },
     "trialStart": {
-      "label": "Trial Start",
+      "label": "Deneme Başlangıcı",
       "value": "{{trialStart,shortdate}}"
     },
     "trialEnd": {
-      "label": "Trial End",
+      "label": "Deneme Sonu",
       "value": "{{trialEnd,shortdate}}"
     },
     "lastUpdate": {
-      "label": "Last Update",
+      "label": "Son Güncelleme",
       "value": "{{lastUpdate,shortdate}}"
     },
     "subscriptionPlatform": {
       "label": "",
       "value": "{{subscriptionPlatform}} - {{role}}"
     },
-    "planId": "Plan Id",
-    "cancel": "Cancel Your Subscription",
-    "renew": "Renew Your Subscription",
+    "planId": "Plan Kimliği",
+    "cancel": "Aboneliğini İptal Et",
+    "renew": "Aboneliğini Yenile",
     "platform": {
       "ios": {
-        "title": "App Store Subscription",
-        "manageSubscription": "Manage this App Store subscription ",
+        "title": "App Store Aboneliği",
+        "manageSubscription": "Bu App Store aboneliğini yönet ",
         "platformLink": "itms-apps://apps.apple.com/account/subscriptions",
         "link": "https://apps.apple.com/account/subscriptions",
         "icon": "https://static.pokebattler.com/images/pokebattler_raid_party.png"
       },
       "android": {
-        "title": "Play Store Subscription",
-        "manageSubscription": "Manage this Play Store subscription",
+        "title": "Play Store Aboneliği",
+        "manageSubscription": "Bu Play Store aboneliğini yönet",
         "platformLink": "https://play.google.com/store/account/subscriptions",
         "link": "https://play.google.com/store/account/subscriptions",
         "icon": "https://static.pokebattler.com/images/pokebattler_raid_party.png"
       },
       "stripe": {
-        "title": "Website Subscription",
-        "manageSubscription": "Manage this Stripe subscription on the website.",
+        "title": "Web Sitesi Aboneliği",
+        "manageSubscription": "Bu Stripe aboneliğini web sitesinden yönet.",
         "platformLink": "https://www.pokebattler.com/user/subscription",
         "link": "https://www.pokebattler.com/user/subscription",
         "icon": "https://static.pokebattler.com/images/pokebattler_raid_party.png"
       },
       "patreon": {
-        "title": "Patreon Subscription",
-        "manageSubscription": "Manage this Patreon subscription",
+        "title": "Patreon Aboneliği",
+        "manageSubscription": "Bu Patreon aboneliğini yönet",
         "platformLink": "https://www.patreon.com/pokebattler",
         "link": "https://www.patreon.com/pokebattler",
         "icon": "https://static.pokebattler.com/images/pokebattler_square.png"
@@ -365,30 +369,30 @@
     },
     "statuses": {
       "trialing": {
-        "title": "Free Trial Period",
-        "description": "Your Pokebattler subscription comes with a trial period to allow you the option to cancel with no charge if you are not happy with the service.",
-        "cancelled": "Your Pokebattler subscription was cancelled. Why not try us again?"
+        "title": "Ücretsiz Deneme Süresi",
+        "description": "Pokebattler aboneliğin, hizmetten memnun kalmazsan ücret ödemeden iptal edebilmen için bir deneme süresiyle gelir.",
+        "cancelled": "Pokebattler aboneliğin iptal edildi. Bizi tekrar denemeye ne dersin?"
       },
       "active": {
-        "title": "Active Membership",
-        "description": "Your Pokebattler membership is started.  Your membership is set to renew at {{currentPeriodEnd}}",
-        "cancelled": "Your Pokebattler membership will cancel as of {{currentPeriodEnd}}. Please continue to enjoy your subscription until then!"
+        "title": "Aktif Üyelik",
+        "description": "Pokebattler üyeliğin başladı.  Üyeliğin {{currentPeriodEnd}} tarihinde yenilenecek",
+        "cancelled": "Pokebattler üyeliğin {{currentPeriodEnd}} itibarıyla iptal edilecek. O zamana kadar aboneliğinin keyfini çıkarmaya devam et!"
       },
       "incomplete": {
-        "title": "Incomplete Membership",
-        "description": "Your Pokebattler membership requires action by you to complete.  You need to confirm your subscription with your payment provider."
+        "title": "Tamamlanmamış Üyelik",
+        "description": "Pokebattler üyeliğinin tamamlanması için işlem yapman gerekiyor.  Aboneliğini ödeme sağlayıcınla onaylamalısın."
       },
       "incomplete_expired": {
-        "title": "Incomplete Membership",
-        "description": "Your Pokebattler membership required action by you to complete but that time has passed. You will need to subscribe again."
+        "title": "Tamamlanmamış Üyelik",
+        "description": "Pokebattler üyeliğinin tamamlanması için işlem yapman gerekiyordu ama süre doldu. Tekrar abone olman gerekecek."
       },
       "past_due": {
-        "title": "Past Due Membership",
-        "description": "Your Pokebattler membership did not go through.  You will need to update your payment information and subscribe again"
+        "title": "Ödemesi Gecikmiş Üyelik",
+        "description": "Pokebattler üyeliğinin ödemesi gerçekleşmedi.  Ödeme bilgilerini güncelleyip tekrar abone olman gerekecek"
       },
       "canceled": {
-        "title": "Canceled Membership",
-        "description": "Your Pokebattler membership was canceled.  Your last membership date was {{currentPeriodEnd}}.",
+        "title": "İptal Edilen Üyelik",
+        "description": "Pokebattler üyeliğin iptal edildi.  Son üyelik tarihin {{currentPeriodEnd}} idi.",
         "cancelled": "$t(userSubscription.statuses.canceled.description)"
       },
       "cancelled": {
@@ -399,97 +403,177 @@
     }
   },
   "sponsor": {
-    "title": "Support {{app}}",
+    "title": "{{app}} Uygulamasını Destekle",
     "meta": {
-      "description": "Assign a percentage of your Pokebattler membership to {{app}}"
+      "description": "Pokebattler üyeliğinin bir yüzdesini {{app}} için ayır"
     },
-    "description": "Pokebattler now offers a way to sponsor selected Pokebattler partners who provide valuable services for the community. Pokebattler hopes you consider supporting these creators to help keep the community alive and thriving",
-    "cancel": "Cancel Sponsorship",
+    "description": "Pokebattler artık topluluk için değerli hizmetler sunan seçili Pokebattler ortaklarına sponsor olma imkânı sunuyor. Pokebattler, topluluğun canlı ve gelişen kalması için bu içerik üreticilerini desteklemeyi düşünmeni umuyor",
+    "cancel": "Sponsorluğu İptal Et",
     "how": {
-      "title": "How it works",
-      "description": "If you choose to sponsor a creator, they will receive a percentage of your subscription before any taxes, fees or discounts.  The higher your subscription level, the higher the percentage.  At the beginning of each month, Pokebattler cuts a check to each creator based on the active subscriptions for the month.  The creators are provided a list of sponsors along with a portion of their public profile information and subscription level.",
-      "description2": "This sponsorship does not cost anything extra and  does not change the terms of your Pokebattler subscription in any way."
+      "title": "Nasıl çalışır",
+      "description": "Bir içerik üreticisine sponsor olmayı seçersen, vergiler, ücretler veya indirimler düşülmeden önce aboneliğinin bir yüzdesini alır.  Abonelik seviyen ne kadar yüksekse yüzde de o kadar yüksek olur.  Pokebattler her ayın başında, o ayki aktif aboneliklere göre her içerik üreticisine ödeme yapar.  İçerik üreticilerine sponsorların listesi, herkese açık profil bilgilerinin bir kısmı ve abonelik seviyesi verilir.",
+      "description2": "Bu sponsorluk ek bir ücrete neden olmaz ve  Pokebattler aboneliğinin koşullarını hiçbir şekilde değiştirmez."
     },
     "legal": {
-      "title": "Legal",
-      "description": "Sponsoring a 3rd party authorizes Pokebattler to share public profile data with that third party including user id, trainer name and discord name as well as non-public data regarding subscription dates and levels. Email address and account ids are not shared with sponsored creators. Sponsorship applies to Stripe, Apple and Google subscriptions only, Patreon subscriptions are not included."
+      "title": "Yasal",
+      "description": "Üçüncü bir tarafa sponsor olmak, Pokebattler'a kullanıcı kimliği, eğitmen adı ve discord adı dahil herkese açık profil verilerini ve ayrıca abonelik tarihleri ile seviyelerine ilişkin herkese açık olmayan verileri o üçüncü tarafla paylaşma yetkisi verir. E-posta adresi ve hesap kimlikleri sponsor olunan içerik üreticileriyle paylaşılmaz. Sponsorluk yalnızca Stripe, Apple ve Google abonelikleri için geçerlidir; Patreon abonelikleri dahil değildir."
     },
     "button": {
-      "title": "Sponsor {{name}}"
+      "title": "{{name}} Sponsoru Ol"
     },
-    "currentSponsored": "Currently Sponsoring {{name}} ({{app}})",
-    "notSubscribed": "You are not currently subscribed to Pokebattler. You will need to subscribe in order to support {{app}}",
+    "currentSponsored": "Şu Anda Sponsor Olunan: {{name}} ({{app}})",
+    "notSubscribed": "Şu anda Pokebattler'a abone değilsin. {{app}} uygulamasını desteklemek için abone olman gerekecek",
     "sponsored": {
       "pokenav": {
-        "description": "PokeNav is a Pokemon Go Discord Bot for raiding, trading and more. It provides Pokebattler counters and raid parties to Discord servers",
-        "quote": "Sponsoring PokeNav helps support its development and cover it's ongoing costs",
-        "thanks": "Thank you for sponsoring PokeNav! Your contribution helps cover its ongoing costs and development.",
+        "description": "PokeNav; akın, takas ve daha fazlası için bir Pokémon GO Discord Botudur. Discord sunucularına Pokebattler karşıtları ve akın grupları sunar",
+        "quote": "PokeNav'a sponsor olmak, geliştirilmesini desteklemeye ve devam eden maliyetlerini karşılamaya yardımcı olur",
+        "thanks": "PokeNav'a sponsor olduğun için teşekkürler! Katkın, devam eden maliyetlerini ve geliştirilmesini karşılamaya yardımcı olur.",
         "name": "IVpips",
         "app": "Pokenav",
         "iconUrl": "https://pokenavbot.com/assets/images/logo.png"
       },
       "clembotdark": {
-        "description": "Clembot Dark is a Pokemon Go Discord Bot for raiding",
-        "quote": "Pokebattler is an amazing resource to all your answers related to raiding (customizable per user). Pokebattler integration with Clembot is aimed to bring all that information on discord servers as well, so excited!",
-        "thanks": "Thank you so much for supporting Clembot.",
+        "description": "Clembot Dark, akınlar için bir Pokémon GO Discord Botudur",
+        "quote": "Pokebattler, akınlarla ilgili tüm cevapların için muhteşem bir kaynak (kullanıcıya göre özelleştirilebilir). Pokebattler'ın Clembot ile entegrasyonu tüm bu bilgileri discord sunucularına da getirmeyi amaçlıyor, çok heyecanlıyız!",
+        "thanks": "Clembot'u desteklediğin için çok teşekkürler.",
         "name": "B!",
         "app": "Clembot Dark",
         "iconUrl": "https://cdn.discordapp.com/app-icons/363917328880107522/2f4e04668ff5ef15d309faaec40f9418.png?size=256"
       },
       "pvpoke": {
-        "description": "Pvpoke is open-source tool for simulating, ranking, and building teams for Pokemon GO PvP (player versus player) battles",
-        "quote": "I'm very excited to partner with Pokebattler to help bring the best of battle simulation! With a Pokebattler subscription, you'll be able to store hundreds of your PvP Pokemon to analyze on Pokebattler and PvPoke.com.",
-        "thanks": "Thanks so much for subscribing and for your support for PvPoke! I'll see you in the arena!",
+        "description": "Pvpoke, Pokémon GO PvP (oyuncuya karşı oyuncu) savaşlarını simüle etmek, sıralamak ve takım kurmak için açık kaynaklı bir araçtır",
+        "quote": "Savaş simülasyonunun en iyisini sunmaya yardımcı olmak için Pokebattler ile ortak olmaktan çok heyecanlıyım! Pokebattler aboneliğiyle yüzlerce PvP Pokémon'unu Pokebattler ve PvPoke.com'da analiz etmek üzere saklayabileceksin.",
+        "thanks": "Abone olduğun ve PvPoke'a verdiğin destek için çok teşekkürler! Arenada görüşürüz!",
         "name": "Matt",
         "app": "PvPoke.com",
         "iconUrl": "https://pvpoke.com/img/app_192.png"
       },
       "nexus": {
-        "description": "Nexus is a discord bot for coordinating raids, trades and getting useful information for Pokémon Go",
-        "quote": "By sponsoring Nexus you are helping to cover costs as the application grows",
-        "thanks": "Thank you for sponsoring Nexus! You make it possible to keep the bot up and running",
+        "description": "Nexus, akınları ve takasları koordine etmek ve Pokémon GO için faydalı bilgiler almak üzere bir discord botudur",
+        "quote": "Nexus'a sponsor olarak uygulama büyüdükçe maliyetlerin karşılanmasına yardımcı olursun",
+        "thanks": "Nexus'a sponsor olduğun için teşekkürler! Botun çalışır durumda kalmasını sen mümkün kılıyorsun",
         "name": "10Criz",
         "app": "Nexus",
         "iconUrl": "https://static.pokebattler.com/images/nexus_logo.png"
       },
       "minpoke": {
-        "description": "Minpoke is a Pokémon Go website that provides is a discord bot for coordinating raids, trades and getting useful information for Pokémon Go",
-        "quote": "By sponsoring Minpoke you are helping to cover costs as the application grows",
-        "thanks": "Thank you for sponsoring Minpoke! You make it possible to keep the website up and running",
+        "description": "Minpoke, akınları ve takasları koordine etmek ve Pokémon GO için faydalı bilgiler almak üzere bir discord botu sunan bir Pokémon GO web sitesidir",
+        "quote": "Minpoke'a sponsor olarak uygulama büyüdükçe maliyetlerin karşılanmasına yardımcı olursun",
+        "thanks": "Minpoke'a sponsor olduğun için teşekkürler! Web sitesinin çalışır durumda kalmasını sen mümkün kılıyorsun",
         "name": "Minpoke",
         "app": "Minpoke",
         "iconUrl": "https://static.pokebattler.com/images/minpokelogo.png"
       },
       "leekduck": {
-        "iconUrl": "https://leekduck.com/assets/img/favicon/apple-touch-icon.png"
+        "iconUrl": "https://leekduck.com/assets/img/favicon/apple-touch-icon.png",
+        "description": "LeekDuck.com; Pokémon GO etkinlik takvimleri, akın patronu listeleri, araştırma görevleri ve yumurta havuzları için başvurulacak kaynaktır",
+        "quote": "Pokebattler ile güçlerimizi birleştirmekten heyecanlıyız! Aboneliğin, LeekDuck'un etkinlik rehberlerinin ve araçlarının her eğitmen için ücretsiz kalmasına yardımcı olur.",
+        "thanks": "LeekDuck'a sponsor olduğun için teşekkürler! Desteğin etkinlik rehberlerinin gelmeye devam etmesini sağlıyor.",
+        "name": "LeekDuck",
+        "app": "LeekDuck.com"
       }
     }
   },
   "countryCodes": {
-    "AR": "Argentina",
-    "AU": "Australia",
-    "AT": "Austria",
-    "BE": "Belgium",
-    "BG": "Bulgaria",
-    "CA": "Canada",
-    "DK": "Denmark",
-    "FI": "Finland",
-    "FR": "France",
-    "DE": "Germany",
+    "AR": "Arjantin",
+    "AU": "Avustralya",
+    "AT": "Avusturya",
+    "BE": "Belçika",
+    "BG": "Bulgaristan",
+    "CA": "Kanada",
+    "DK": "Danimarka",
+    "FI": "Finlandiya",
+    "FR": "Fransa",
+    "DE": "Almanya",
     "HK": "Hong Kong",
-    "HU": "Hungary",
-    "IE": "Ireland",
-    "IT": "Italy",
-    "JP": "Japan",
-    "LU": "Luxembourg",
-    "NL": "Netherlands",
-    "NZ": "New Zealand",
-    "NO": "Norway",
-    "PT": "Portugal",
-    "ES": "Spain",
-    "SE": "Sweden",
-    "CH": "Switzerland",
-    "GB": "United Kingdom",
-    "US": "United States"
+    "HU": "Macaristan",
+    "IE": "İrlanda",
+    "IT": "İtalya",
+    "JP": "Japonya",
+    "LU": "Lüksemburg",
+    "NL": "Hollanda",
+    "NZ": "Yeni Zelanda",
+    "NO": "Norveç",
+    "PT": "Portekiz",
+    "ES": "İspanya",
+    "SE": "İsveç",
+    "CH": "İsviçre",
+    "GB": "Birleşik Krallık",
+    "US": "Amerika Birleşik Devletleri"
+  },
+  "ads": {
+    "watchToEarn": "{{coins}} jeton kazanmak için reklam izle",
+    "rewardPending": "Jetonların ekleniyor…",
+    "rewardGranted": "{{coins}} jeton kazandın!",
+    "notReady": "Henüz hazır reklam yok. Lütfen birazdan tekrar dene.",
+    "failed": "Reklam gösterilemedi. Lütfen daha sonra tekrar dene.",
+    "primer": {
+      "title": "Pokebattler'da artık reklam var",
+      "body1": "Topluluk büyüdükçe Pokebattler'ın sunucu maliyetleri önemli ölçüde arttı. Bunları karşılamaya ve Pokebattler'ı ayakta tutmaya yardımcı olması için reklam ekledik.",
+      "body2": "Sonraki ekranda iOS, izlemeye izin verip vermediğini soracak. İzin verirsen daha ilgili reklamlar gösterebiliriz — bu daha fazla kazandırır ve Pokebattler'ın herkes için ayakta ve ücretsiz kalmasına yardımcı olur. Bunu istediğin zaman Ayarlar > Gizlilik ve Güvenlik > İzleme bölümünden değiştirebilirsin.",
+      "continue": "Devam Et"
+    }
+  },
+  "coinHistory": {
+    "title": "Jeton Geçmişi",
+    "recent": "Son işlemler",
+    "empty": "Henüz işlem yok.",
+    "loading": "Yükleniyor…",
+    "types": {
+      "earnedAds": "Reklam izledin",
+      "payment": "Jeton satın aldın",
+      "refund": "İade",
+      "incomingVote": "Oy aldın",
+      "outgoingVote": "Oy verdin",
+      "joinEarly": "Bir akına erken katıldın",
+      "hostBoost": "Bir akını öne çıkardın"
+    }
+  },
+  "store": {
+    "coins": {
+      "title": "Jeton Al",
+      "description": "Jetonlar akın ev sahibi güçlendirmelerinin ve daha fazlasının kilidini açar. Beğeni alarak veya reklam izleyerek ücretsiz kazan. Paket alarak uygulamayı destekle.  Büyük paketlerde büyük indirim var!",
+      "bonus": "+%{{percent}} bonus",
+      "save": "%{{percent}} tasarruf",
+      "unavailable": "Jeton paketleri şu anda kullanılamıyor. Lütfen daha sonra tekrar dene.",
+      "purchaseComplete": "{{coins}} jeton eklendi!",
+      "disclosure": "Jetonlar, yalnızca Pokebattler Raid Party içinde kullanılan tüketilebilir bir sanal para birimidir. Parasal değeri yoktur, iade edilmez ve nakde çevrilemez."
+    }
+  },
+  "account": {
+    "title": "Hesabın",
+    "email": "E-posta",
+    "noEmail": "Kayıtlı e-posta yok",
+    "linkedAccounts": "Bağlı hesaplar",
+    "linked": "Bağlı",
+    "notLinked": "Bağlı değil",
+    "noneLinked": "Bu hesaba henüz hiçbir giriş yöntemi bağlanmadı. Cihaz değiştirirsen Pokebox'ını kaybetmemek için aşağıdan birini bağla.",
+    "providers": {
+      "google": "Google",
+      "apple": "Apple",
+      "facebook": "Facebook",
+      "discord": "Discord",
+      "patreon": "Patreon",
+      "device": "Yalnızca bu cihaz"
+    }
+  },
+  "mcp": {
+    "title": "Claude MCP Erişimi",
+    "subtitle": "Pokebattler simülasyonlarını kendi Claude'unda kullan",
+    "description": "Aboneler Claude'u (Claude Code veya Claude Desktop) doğrudan Pokebattler'ın savaş simülatörüne bağlayabilir. Claude'dan akın karşıtları, dövüş simülasyonları, saldırı setleri ve tür eşleşmeleri iste — bu siteyle aynı motorla çalışır.",
+    "generateButton": "MCP Jetonu Oluştur",
+    "tokenLabel": "MCP jetonun",
+    "commandLabel": "Claude Code kurulum komutu",
+    "geminiCommandLabel": "Gemini CLI kurulum komutu",
+    "codexConfigLabel": "OpenAI Codex kurulumu — ~/.codex/config.toml dosyasına ekle",
+    "expires": "Bu jetonun geçerlilik süresi:",
+    "keepSecret": "Ona bir parola gibi davran — bu jetona sahip olan herkes aboneliğini kullanabilir. Değiştirmek için yeni bir jeton oluştur.",
+    "subscribePrompt": "MCP erişimi Standart ve üzeri aboneliklere dahildir.",
+    "error": "Jeton oluşturulamadı. Lütfen tekrar dene veya desteğe ulaş."
+  },
+  "lostAccess": {
+    "title": "Hesabına erişemiyor musun ya da ödeme yaptığın halde abonelik görünmüyor mu?",
+    "description": "Geçmişte abone olduysan ama burada hiçbir şey görünmüyorsa ya da abone olduğun e-posta veya hesaba artık giriş yapamıyorsan, onu bulabiliriz — bankaya itiraz başvurusu yapmadan önce lütfen bize e-posta gönder. Makbuzundaki bilgilerden herhangi birini (makbuz numarası, fatura numarası veya kartının son 4 hanesi) ekle; aboneliğini bulup mevcut hesabına taşıyalım, iptal edelim veya ücretini iade edelim. Genellikle 24 saat içinde yanıt veririz.",
+    "emailSubject": "Pokebattler hesabımı veya aboneliğimi bulmama yardım edin"
   }
 }

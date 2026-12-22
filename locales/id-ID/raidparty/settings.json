@@ -1,46 +1,58 @@
 {
-  "title": "Settings",
+  "title": "Pengaturan",
   "form": {
-    "title": "Global Raid Setup",
-    "subtitle": "Required player information",
-    "basics": "Basics",
-    "playerName": "Trainer Name",
+    "title": "Pengaturan Raid Global",
+    "subtitle": "Informasi pemain yang wajib diisi",
+    "basics": "Dasar",
+    "playerName": "Nama Trainer",
     "playerLevel": "Level",
-    "playerFaction": "Faction",
-    "autoRaidParty": "Counters",
+    "playerFaction": "Faksi",
+    "autoRaidParty": "Counter",
     "includeShadow": "Shadow",
-    "includeLegendary": "Legendary",
-    "includeMegas": "Megas",
-    "weather": "Weather",
-    "sort": "Sort",
+    "includeLegendary": "Legendaris",
+    "includeMegas": "Mega",
+    "weather": "Cuaca",
+    "sort": "Urutkan",
     "karma": "Karma",
-    "coins": "Coins",
-    "numRemoteInvites": "Remote Invites",
-    "randomAssistants": "Additional Players",
-    "friendLevel": "Friendship",
-    "discordUsername": "Discord Username",
-    "language": "Language",
-    "theme": "Theme",
+    "coins": "Koin",
+    "numRemoteInvites": "Undangan Jarak Jauh",
+    "randomAssistants": "Pemain Tambahan",
+    "friendLevel": "Pertemanan",
+    "discordUsername": "Nama Pengguna Discord",
+    "language": "Bahasa",
+    "theme": "Tema",
     "themeOptions": {
-      "system": "System Default",
-      "light": "Light",
-      "dark": "Dark"
+      "system": "Default Sistem",
+      "light": "Terang",
+      "dark": "Gelap"
     },
     "themeWarnings": {
       "light": "",
       "dark": "",
-      "system": "Requires app restart"
+      "system": "Perlu mulai ulang aplikasi"
     },
     "artStyleWarnings": {
-      "default": ""
+      "default": "",
+      "goldfish": "Gambar bergaya tersedia untuk Pokémon tertentu"
     },
-    "disclaimerText": "Having issues linking? Email admin@pokebattler.com both of your Pokebattler user ids",
-    "raidCounterSettings": "Raid Counter Settings",
-    "pushNotificationSettings": "Push Notification Settings",
-    "friendCode": "Friend Code",
-    "discordConnect": "Pokebattler Raid Party Network includes raids that are coordinated using Discord. To join a Discord raid connect your Pokebattler account with a new or existing Discord account.",
-    "correctness": "Correct Trainer Name and Friend Code are required for smooth Raid Party coordination",
-    "friendCodeHint": "Paste your friend code here. It should be 12 digits, no spaces"
+    "disclaimerText": "Ada masalah menautkan? Email admin@pokebattler.com beserta kedua ID pengguna Pokebattler-mu",
+    "raidCounterSettings": "Pengaturan Counter Raid",
+    "pushNotificationSettings": "Pengaturan Notifikasi Push",
+    "friendCode": "Kode Teman",
+    "discordConnect": "Pokebattler Raid Party Network mencakup raid yang dikoordinasikan lewat Discord. Untuk ikut raid Discord, hubungkan akun Pokebattler-mu dengan akun Discord baru atau yang sudah ada.",
+    "correctness": "Nama Trainer dan Kode Teman yang benar diperlukan agar koordinasi Raid Party lancar",
+    "friendCodeHint": "Tempel Kode Temanmu di sini. Harus 12 digit, tanpa spasi",
+    "maxBattleRole": "Peran Max Battle",
+    "megaPokemon": "Mega Kamu",
+    "megaAuto": "Otomatis (peringkat terbaik)",
+    "megaLevel": "Level Mega",
+    "artStyle": "Gambar Pokémon",
+    "artStyleOptions": {
+      "default": "Klasik",
+      "goldfish": "CaptGoldfish"
+    },
+    "hostNeedsFriendCode": "Jadi tuan rumah memerlukan nama Trainer dan Kode Temanmu: semua yang bergabung akan mengirimimu permintaan pertemanan.",
+    "backToHosting": "Kembali mengadakan raid"
   },
   "autoRaidPartyOptions": {
     "BATTLE_PARTY_POKEBOX": "Pokebox",
@@ -53,63 +65,68 @@
     "BATTLE_PARTY_LEVEL_50": "Level 50"
   },
   "updateSetting": {
-    "success": "User settings updated correctly",
-    "autoBattleParty": "Switching counters to your Pokebox",
+    "success": "Pengaturan pengguna berhasil diperbarui",
+    "autoBattleParty": "Mengganti counter ke Pokebox-mu",
     "errors": {
-      "updateSettingGeneral": "There was an error updating your settings",
-      "friendCodeLength": "Friend code must be exactly 12 numbers long",
-      "themeSaveFailed": "Failed to save theme preference"
+      "updateSettingGeneral": "Terjadi kesalahan saat memperbarui pengaturanmu",
+      "friendCodeLength": "Kode Teman harus tepat 12 angka",
+      "themeSaveFailed": "Gagal menyimpan preferensi tema"
     }
   },
   "notifications": {
     "groups": {
       "raidParty": {
         "name": "Raid party",
-        "description": "Informs you of raids you are interested in"
+        "description": "Memberi tahu kamu tentang raid yang kamu minati"
       }
     },
     "channels": {
       "createParty": {
-        "name": "Create raid party",
-        "description": "Raid party creation by your friends."
+        "name": "Buat raid party",
+        "description": "Pembuatan raid party oleh temanmu."
       },
       "updateParty": {
-        "name": "Update raid party",
-        "description": "Setting changes for your Raid Parties."
+        "name": "Perbarui raid party",
+        "description": "Perubahan pengaturan untuk Raid Party-mu."
       },
       "deleteParty": {
-        "name": "Cancel raid party",
-        "description": "Raid party cancelled."
+        "name": "Batalkan raid party",
+        "description": "Raid party dibatalkan."
       },
       "addUser": {
-        "name": "User joined party",
-        "description": "User joined  your raid party."
+        "name": "Pengguna bergabung ke party",
+        "description": "Pengguna bergabung ke raid party-mu."
       },
       "removeUser": {
-        "name": "User left party",
-        "description": "User left your raid party."
+        "name": "Pengguna keluar dari party",
+        "description": "Pengguna keluar dari raid party-mu."
       },
       "updateUser": {
-        "name": "User updated party",
-        "description": "User in your party updated their settings."
+        "name": "Pengguna memperbarui party",
+        "description": "Pengguna di party-mu memperbarui pengaturannya."
       },
       "kickedUser": {
-        "name": "Kicked User",
-        "description": "User was kicked from party."
+        "name": "Pengguna Dikeluarkan",
+        "description": "Pengguna dikeluarkan dari party."
       },
       "raidInvitingNow": {
-        "name": "Raid Inviting",
-        "description": "Raid invites going out now"
+        "name": "Undangan Raid",
+        "description": "Undangan raid sedang dikirim"
       },
       "raidStartingNow": {
-        "name": "Raid Starting",
-        "description": "Raid starting now"
+        "name": "Raid Dimulai",
+        "description": "Raid mulai sekarang"
+      },
+      "raidMarket": {
+        "name": "Pasokan & permintaan raid",
+        "description": "Bos yang butuh tuan rumah, raid yang kamu minta untuk diberi tahu, dan kabar pasar raid lainnya."
       }
     },
     "liveStatus": {
       "name": "Status Raid langsung",
       "description": "Menampilkan progres party Raid-mu di Layar Kunci dan di Dynamic Island."
-    }
+    },
+    "pausedOffline": "Dijeda selama kamu Offline di halaman Raid — geser tombol di sana untuk melanjutkan notifikasi raid."
   },
   "simulationSettings": {
     "title": "Pengaturan simulasi",
@@ -213,10 +230,50 @@
       "names": {
         "shadow": "Shadow",
         "mega": "Mega",
-        "legendary": "Legendary"
+        "legendary": "Legendaris"
       },
       "partySize": "party {{count}} orang",
       "soloTechniques": "{{count}} teknik solo"
     }
+  },
+  "megaLevelOptions": {
+    "1": "Level 1",
+    "2": "Level 2",
+    "3": "Level 3",
+    "4": "Level 4"
+  },
+  "maxBattleRoleOptions": {
+    "ANY": "Apa saja",
+    "DPS": "Penyerang (DPS)",
+    "TANK": "Shielder",
+    "HEALER": "Healer"
+  },
+  "adventureEffects": {
+    "title": "Efek Petualangan",
+    "BEHEMOTH_BLADE": {
+      "label": "Behemoth Blade (Zacian Crowned)",
+      "description": "+10% damage yang diberikan di Raid, +5% di Max Battle"
+    },
+    "BEHEMOTH_BASH": {
+      "label": "Behemoth Bash (Zamazenta Crowned)",
+      "description": "+10% pertahanan di Raid, +5% di Max Battle"
+    }
+  },
+  "betaProgram": {
+    "title": "Program beta",
+    "useBetaServers": "Pakai server beta",
+    "hosts": "Sekarang memakai {{api}} dan {{auth}}",
+    "warning": "Server beta mendapat fitur baru lebih dulu dan mungkin lebih lambat, keliru, atau offline. Kembali ke produksi jika ada yang tampak rusak.",
+    "restartRequired": "Mulai ulang aplikasi untuk menerapkan perubahan ini.",
+    "join": {
+      "title": "Gabung beta aplikasi",
+      "description": "Build beta aplikasi tiba beberapa hari atau minggu sebelum rilis di toko. Ini terpisah dari pengalih server di atas.",
+      "ios": "iPhone / iPad — TestFlight",
+      "iosInstructions": "Pasang aplikasi TestFlight gratis dari Apple lewat App Store, lalu buka undangan di bawah, ketuk Accept, lalu Install. TestFlight akan memberi tahu kamu setiap kali build beta baru siap.",
+      "android": "Android — Google Play",
+      "androidInstructions": "Buka undangan di bawah saat masuk ke Google Play dengan akun yang kamu pakai untuk Pokebattler, ketuk Become a tester, lalu perbarui Pokebattler dari Play Store. Play kemudian otomatis mempertahankanmu di build beta.",
+      "link": "Buka undangan"
+    },
+    "unreachable": "Server beta tidak dapat dijangkau, jadi sesi ini memakai produksi. Matikan pengalih agar tetap di produksi."
   }
 }

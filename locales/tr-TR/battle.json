@@ -1,154 +1,307 @@
 {
-  "title": "Gym Battle Simulator",
+  "title": "Salon Savaşı Simülatörü",
   "meta": {
-    "description": "Pokebattler Gym Simulator gives the World's #1 most accurate results for gym battles including weather bonuses and second by second analysis.",
+    "description": "Pokebattler Salon Simülatörü, hava durumu desteği ve saniye saniye analiz dahil salon savaşları için dünyanın 1 numaralı en doğru sonuçlarını verir.",
     "image": "https://static.pokebattler.com/images/og_gym_simulator.jpg"
   },
-  "raidBattlePartyTitle": "Raid Battle Party Simulator",
+  "raidBattlePartyTitle": "Akın Savaş Takımı Simülatörü",
   "raid": {
-    "title": "Raid Simulator",
+    "title": "Akın Simülatörü",
     "meta": {
-      "description": "Pokebattler Raid Simulator is the World's #1 most accurate. Get results for up to 20 battle parties, friends bonuses and weather bonuses.",
+      "description": "Pokebattler Akın Simülatörü dünyanın 1 numaralı en doğru simülatörüdür. 20 savaş takımına kadar, arkadaşlık ve hava durumu destekleriyle sonuç al.",
       "image": "https://static.pokebattler.com/images/og_raid_simulator.jpg"
     }
   },
   "pvp": {
-    "title": "PvP Simulator",
+    "title": "PvP Simülatörü",
     "meta": {
-      "description": "Pokebattler PvP Simulator lets you battle your friends Pokemon to see how comes out on top with the World's #1 Most accurate simulator.",
+      "description": "Pokebattler PvP Simülatörü, dünyanın 1 numaralı en doğru simülatörüyle kimin üstün geleceğini görmek için arkadaşlarının Pokémon'larıyla savaşmanı sağlar.",
       "image": "https://static.pokebattler.com/images/og_pvp_simulator.jpg"
     }
   },
-  "recommended": "Recommended",
-  "startButton": "Battle",
-  "attacker": "Attacker",
-  "attackerPlaceHolder": "Choose $t(attacker)",
-  "defender": "Defender",
-  "defenderPlaceHolder": "Choose $t(defender)",
+  "recommended": "Önerilen",
+  "startButton": "Savaş",
+  "attacker": "Saldırgan",
+  "attackerPlaceHolder": "$t(attacker) seç",
+  "defender": "Savunan",
+  "defenderPlaceHolder": "$t(defender) seç",
   "pokemonListTypes": {
-    "pokebox": "My Pokebox",
-    "all": "All Pokemon"
+    "pokebox": "Pokebox'ım",
+    "all": "Tüm Pokémon'lar"
   },
   "relatedBattles": {
-    "title": "Related Battles",
-    "description": "Choose the parameter you wish to change below and click the link to rerun the current simulation with the new parameter. Results are changed immediately.",
-    "modify": "Modify",
-    "switch": "Switch to modify {{type}}",
-    "parameterTitle": "Change Parameter"
+    "title": "İlgili Savaşlar",
+    "description": "Aşağıdan değiştirmek istediğin parametreyi seç ve mevcut simülasyonu yeni parametreyle yeniden çalıştırmak için bağlantıya tıkla. Sonuçlar hemen değişir.",
+    "modify": "Değiştir",
+    "switch": "{{type}} değiştirmeye geç",
+    "parameterTitle": "Parametreyi Değiştir"
   },
   "results": {
     "title": {
-      "base": "Battle Result: You",
-      "win": "$t(results.title.base) win!",
-      "lose": "$t(results.title.base) lose!"
+      "base": "Savaş Sonucu: Sen",
+      "win": "$t(results.title.base) kazandın!",
+      "lose": "$t(results.title.base) kaybettin!"
     },
-    "about": "About this Battle",
-    "description": "A level {{attacker.level}} {{attacker.name}} with {{attacker.cp}} CP {{result}} a level {{defender.level}} {{defender.name}} with {{defender.cp}} CP in this battle simulation. The attacking {{attacker.name}} was using {{attacker.quickMove}} as its quick and {{attacker.specialMove}} as its special move. The defending {{defender.name}} was using {{defender.quickMove}} as its quick and {{defender.specialMove}} as its special move. The combat simulation was run with the {{strategies.attack}} attack strategy using {{strategies.dodge}} based on the {{strategies.defense}} simulation type with {{weatherCondition}} weather. $t(common:simulation, {'count': {{numSims}}}) performed to generate this battle result.",
+    "about": "Bu Savaş Hakkında",
+    "description": "Bu savaş simülasyonunda {{attacker.cp}} CP'lik {{attacker.level}}. seviye bir {{attacker.name}}, {{defender.cp}} CP'lik {{defender.level}}. seviye bir {{defender.name}} karşısında şu sonucu aldı: {{result}}. Saldıran {{attacker.name}} hızlı saldırı olarak {{attacker.quickMove}}, güçlü saldırı olarak {{attacker.specialMove}} kullandı. Savunan {{defender.name}} hızlı saldırı olarak {{defender.quickMove}}, güçlü saldırı olarak {{defender.specialMove}} kullandı. Dövüş simülasyonu, {{strategies.defense}} simülasyon türüne göre {{strategies.attack}} saldırı stratejisi ve {{strategies.dodge}} ile {{weatherCondition}} havada çalıştırıldı. Bu savaş sonucunu üretmek için $t(common:simulation, {'count': {{numSims}}}) yapıldı.",
     "gym": {
-      "title": "{{attacker.name}} vs. {{defender.name}} Battle Simulation",
+      "title": "{{attacker.name}} ve {{defender.name}} Savaş Simülasyonu",
       "meta": {
-        "description": "Gym battle results for {{attacker.name}} with {{attacker.quickMove}} and {{attacker.specialMove}} vs. {{defender.name}} with {{defender.quickMove}} and {{defender.specialMove}}",
+        "description": "{{attacker.quickMove}} ve {{attacker.specialMove}} kullanan {{attacker.name}} ile {{defender.quickMove}} ve {{defender.specialMove}} kullanan {{defender.name}} arasındaki salon savaşı sonuçları",
         "image": "https://static.pokebattler.com/gym/{{attacker.id}}/{{defender.id}}.png"
       }
     },
     "explore": {
-      "title": "Explore this result",
-      "subtitle": "Click to load your breakdown",
-      "select": "Chart Type",
+      "title": "Bu sonucu incele",
+      "subtitle": "Dökümü yüklemek için tıkla",
+      "select": "Grafik Türü",
       "columns": {
         "attackerId": "Id",
-        "attackerGroup": "Group",
-        "attackerOrder": "Order",
-        "battlePartyUserId": "User",
-        "battlePartyTrainer": "Trainer",
-        "combatTime": "Combat Time",
-        "currentTime": "Current Time",
-        "damageDealt": "Damage Out",
-        "damageReceived": "Damage In",
-        "energy": "Energy",
-        "move": "Move",
-        "moveType": "Move Type",
-        "attacker": "Attacker",
-        "defender": "Defender",
-        "actor": "Actor"
+        "attackerGroup": "Grup",
+        "attackerOrder": "Sıra",
+        "battlePartyUserId": "Kullanıcı",
+        "battlePartyTrainer": "Eğitmen",
+        "combatTime": "Dövüş Süresi",
+        "currentTime": "Anlık Zaman",
+        "damageDealt": "Verilen Hasar",
+        "damageReceived": "Alınan Hasar",
+        "energy": "Enerji",
+        "move": "Saldırı",
+        "moveType": "Saldırı Türü",
+        "attacker": "Saldırgan",
+        "defender": "Savunan",
+        "actor": "Aktör"
       },
       "pivotTypes": {
         "damageByTrainer": {
-          "title": "Damage by Trainer",
-          "description": "Damage output by each trainer is shown here."
+          "title": "Eğitmene Göre Hasar",
+          "description": "Her eğitmenin verdiği hasar burada gösterilir."
         },
         "damageByPokemon": {
-          "title": "Damage by Pokemon",
-          "description": "Damage output for each of your Pokemon is shown here."
+          "title": "Pokémon'a Göre Hasar",
+          "description": "Pokémon'larının her birinin verdiği hasar burada gösterilir."
         },
         "dpsByPokemon": {
-          "title": "DPS by Pokemon",
-          "description": "DPS for each of your Pokemon is shown here."
+          "title": "Pokémon'a Göre DPS",
+          "description": "Pokémon'larının her birinin DPS değeri burada gösterilir."
         },
         "damageByGroup": {
-          "title": "Damage by Group",
-          "description": "Damage output for each Group by Pokemon is shown."
+          "title": "Gruba Göre Hasar",
+          "description": "Her Grubun Pokémon'a göre verdiği hasar gösterilir."
         },
         "custom": {
-          "title": "Custom Analysis",
-          "description": "You can perform advanced analysis here! This works best on desktop or in landscape mode."
+          "title": "Özel Analiz",
+          "description": "Burada gelişmiş analiz yapabilirsin! En iyi masaüstünde veya yatay modda çalışır."
         }
       }
     },
     "battleParty": {
-      "title": "{{attacker.name}} vs. {{defender.name}} Raid Simulation",
+      "title": "{{attacker.name}} ve {{defender.name}} Akın Simülasyonu",
       "meta": {
-        "description": "Raid simulator results for {{attacker.name}} vs. {{defender.name}} with {{defender.quickMove}} and {{defender.specialMove}}",
+        "description": "{{defender.quickMove}} ve {{defender.specialMove}} kullanan {{defender.name}} karşısında {{attacker.name}} için akın simülatörü sonuçları",
         "image": "https://static.pokebattler.com/images/og_raid_simulator.jpg"
       },
-      "description": "User {{attacker.userId}} with battle party {{attacker.battlePartyId}} {{result}} a {{defender.tier}} {{defender.name}} with {{defender.cp}} CP in this battle simulation.  The combat simulation was run with the {{strategies.attack}} attack strategy using {{strategies.dodge}} based on the {{strategies.defense}} simulation type with {{weatherCondition}} weather. $t(common:simulation, {'count': {{numSims}}}) performed to generate this battle result."
+      "description": "Bu savaş simülasyonunda {{attacker.battlePartyId}} savaş takımıyla {{attacker.userId}} kullanıcısı, {{defender.cp}} CP'lik {{defender.tier}} {{defender.name}} karşısında şu sonucu aldı: {{result}}. Dövüş simülasyonu, {{strategies.defense}} simülasyon türüne göre {{strategies.attack}} saldırı stratejisi ve {{strategies.dodge}} ile {{weatherCondition}} havada çalıştırıldı. Bu savaş sonucunu üretmek için $t(common:simulation, {'count': {{numSims}}}) yapıldı."
     },
     "pvp": {
-      "title": "{{attacker.name}} vs. {{defender.name}} PvP Simulation",
+      "title": "{{attacker.name}} ve {{defender.name}} PvP Simülasyonu",
       "meta": {
-        "description": "PvP simulator results for {{attacker.name}} vs. {{defender.name}}",
+        "description": "{{attacker.name}} ve {{defender.name}} için PvP simülatörü sonuçları",
         "image": "https://static.pokebattler.com/images/og_pvp_simulator.jpg"
       },
-      "description": "User {{attacker.userId}} with battle party {{attacker.battlePartyId}} {{result}} user {{defender.userId}} with battle party {{defender.battlePartyId}} in this battle simulation.  The combat simulation was run with the {{strategies.attack}} attack strategy using {{strategies.dodge}} versus the {{strategies.defense}} attack strategy using {{strategies.defenseDodge}} with {{weatherCondition}} weather. $t(common:simulation, {'count': {{numSims}}}) performed to generate this battle result.",
-      "descriptionShields": "User {{attacker.userId}} with battle party {{attacker.battlePartyId}} {{result}} user {{defender.userId}} with battle party {{defender.battlePartyId}} in this battle simulation.  The combat simulation was run with the {{strategies.attack}} attack strategy using {{strategies.shield}} versus the {{strategies.defense}} attack strategy using {{strategies.defenseShield}}. $t(common:simulation, {'count': {{numSims}}}) performed to generate this battle result."
+      "description": "Bu savaş simülasyonunda {{attacker.battlePartyId}} savaş takımıyla {{attacker.userId}} kullanıcısı, {{defender.battlePartyId}} savaş takımıyla {{defender.userId}} kullanıcısı karşısında şu sonucu aldı: {{result}}. Dövüş simülasyonu, {{strategies.attack}} saldırı stratejisi ve {{strategies.dodge}} ile {{strategies.defense}} saldırı stratejisi ve {{strategies.defenseDodge}} karşı karşıya gelecek şekilde {{weatherCondition}} havada çalıştırıldı. Bu savaş sonucunu üretmek için $t(common:simulation, {'count': {{numSims}}}) yapıldı.",
+      "descriptionShields": "Bu savaş simülasyonunda {{attacker.battlePartyId}} savaş takımıyla {{attacker.userId}} kullanıcısı, {{defender.battlePartyId}} savaş takımıyla {{defender.userId}} kullanıcısı karşısında şu sonucu aldı: {{result}}. Dövüş simülasyonu, {{strategies.attack}} saldırı stratejisi ve {{strategies.shield}} ile {{strategies.defense}} saldırı stratejisi ve {{strategies.defenseShield}} karşı karşıya gelecek şekilde çalıştırıldı. Bu savaş sonucunu üretmek için $t(common:simulation, {'count': {{numSims}}}) yapıldı."
     },
     "help": {
-      "text": "You can find out more about the way that these simulations are calculated by looking at the {{helpLink}}. References to the Pokemon Go combat research can be found in the {{aboutLink}}.",
+      "text": "Bu simülasyonların nasıl hesaplandığı hakkında daha fazla bilgiyi {{helpLink}} sayfasında bulabilirsin. Pokémon GO dövüş araştırmalarına ilişkin kaynaklar {{aboutLink}} sayfasında yer alır.",
       "links": {
-        "repo": "project site"
+        "repo": "proje sitesi"
       }
     },
     "result": {
-      "win": "defeats",
-      "lose": "is defeated by"
+      "win": "yendi:",
+      "lose": "yenildi:"
     },
     "assistants": {
-      "title": "Extra Trainers Feature",
-      "both": "The results below include {{numExplicit}} additional trainers and {{numRandom}} random level additional battle parties level 30-40.  This is intended to simulate a realistic raid combat outcome with multiple trainers. The win% above shows the chance to win before your battle party faints if you have these additional people helping you. Often rejoining in this scenario will allow you to win. The power, time to win, potions and overall rating are all based on what your own battle party of 6 can do and does not include the other battle parties. This page will eventually show much more information - only the combat log is complete at this time. There is also be a better interface for selecting how many trainers and additional battle parties helping you on the ",
-      "explicit": "The results below include {{numExplicit}} additional trainers.  This is intended to simulate a realistic actual combat scenario.  The win% above shows the chance to win before your battle party faints if you have these additional people helping you. Often rejoining in this scenario will make you win. The power, time to win, potions and overall rating are all based on what your entire battle party of 6 can do. This page will eventually show much more information only the combat log is complete at this time. There is also be a better UI for selecting how many and which battle parties are helping you on the",
-      "random": "The results below include {{numRandom}} random additional battle parties between levels 30-40. This is intended to simulate a realistic raid combat outcome with multiple trainers. The win% above shows the chance to win before your battle party faints if you have these additional people helping you. Often rejoining in this scenario will allow you to win. The power, time to win, potions and overall rating are all based on what your own battle party of 6 can do and does not include the other battle parties. This page will eventually show much more information - only the combat log is complete at this time. ",
-      "link": "raid simulation page.",
-      "name": "Assistant"
+      "title": "Ek Eğitmenler Özelliği",
+      "both": "Aşağıdaki sonuçlar {{numExplicit}} ek eğitmen ve 30-40. seviyede {{numRandom}} rastgele seviyeli ek savaş takımı içerir. Bu, birden fazla eğitmenli gerçekçi bir akın dövüşünün sonucunu simüle etmeyi amaçlar. Yukarıdaki kazanma yüzdesi, bu ek kişiler sana yardım ediyorsa savaş takımın bayılmadan önce kazanma şansını gösterir. Bu senaryoda yeniden katılmak çoğu zaman kazanmanı sağlar. Güç, kazanma süresi, iksir ve genel puan, yalnızca kendi 6 Pokémon'luk savaş takımının yapabildiklerine dayanır ve diğer savaş takımlarını içermez. Bu sayfa ileride çok daha fazla bilgi gösterecek - şu anda yalnızca dövüş kaydı tamdır. Ayrıca sana kaç eğitmen ve ek savaş takımının yardım edeceğini seçmek için daha iyi bir arayüz olacak: ",
+      "explicit": "Aşağıdaki sonuçlar {{numExplicit}} ek eğitmen içerir. Bu, gerçekçi bir dövüş senaryosunu simüle etmeyi amaçlar. Yukarıdaki kazanma yüzdesi, bu ek kişiler sana yardım ediyorsa savaş takımın bayılmadan önce kazanma şansını gösterir. Bu senaryoda yeniden katılmak çoğu zaman kazanmanı sağlar. Güç, kazanma süresi, iksir ve genel puan, 6 Pokémon'luk tüm savaş takımının yapabildiklerine dayanır. Bu sayfa ileride çok daha fazla bilgi gösterecek; şu anda yalnızca dövüş kaydı tamdır. Ayrıca sana kaç ve hangi savaş takımlarının yardım edeceğini seçmek için daha iyi bir arayüz olacak:",
+      "random": "Aşağıdaki sonuçlar 30-40. seviyeler arasında {{numRandom}} rastgele ek savaş takımı içerir. Bu, birden fazla eğitmenli gerçekçi bir akın dövüşünün sonucunu simüle etmeyi amaçlar. Yukarıdaki kazanma yüzdesi, bu ek kişiler sana yardım ediyorsa savaş takımın bayılmadan önce kazanma şansını gösterir. Bu senaryoda yeniden katılmak çoğu zaman kazanmanı sağlar. Güç, kazanma süresi, iksir ve genel puan, yalnızca kendi 6 Pokémon'luk savaş takımının yapabildiklerine dayanır ve diğer savaş takımlarını içermez. Bu sayfa ileride çok daha fazla bilgi gösterecek - şu anda yalnızca dövüş kaydı tamdır. ",
+      "link": "akın simülasyonu sayfası.",
+      "name": "Yardımcı"
     },
-    "logTitle": "Combat Log"
+    "logTitle": "Dövüş Kaydı"
   },
-  "runAgain": "Run this random simulation again",
-  "runSolo": "Run as solo attempt",
-  "addBattleParty": "Save this battle party",
+  "runAgain": "Bu rastgele simülasyonu tekrar çalıştır",
+  "runSolo": "Tek başına deneme olarak çalıştır",
+  "addBattleParty": "Bu savaş takımını kaydet",
   "maxSim": {
     "meta": {
-      "image": "https://static.pokebattler.com/images/og_raid_counters.jpg"
+      "image": "https://static.pokebattler.com/images/og_raid_counters.jpg",
+      "description": "Kendi savaş takımın, özel patron değerleri, iyileştiriciler ve kalkancılarla Pokémon GO Max Savaşlarını simüle et."
     },
     "slotRole": {
-      "none": "-"
-    }
+      "none": "-",
+      "title": "Rol"
+    },
+    "title": "Max Savaşı Simülatörü",
+    "description": "Tam bir Max Savaşı simüle et. Dynamax veya Gigantamax bir patron seç (ya da tamamen özel patron değerleri belirle), savaş takımını seç ve Max Aşaması iyileştirmeleri ile kalkanları dahil tüm savaş kaydını gör. Simülasyonunun aynısını paylaşmak için sonuç sayfasının URL'sini paylaş.",
+    "boss": {
+      "title": "Max Patronu",
+      "custom": "Özel Patron Değerleri",
+      "customHp": "Özel Patron HP",
+      "customCpm": "Özel Patron CPM",
+      "customAtkMult": "Özel Saldırı Çarpanı",
+      "customEnergyGainMult": "Özel Enerji Kazanım Çarpanı"
+    },
+    "players": "Oyuncular",
+    "healers": "İyileştirici Yardımcılar",
+    "shielders": "Kalkancı Yardımcılar",
+    "maxStrategy": {
+      "title": "Max Saldırı Stratejisi",
+      "POWER_ONLY": "Yalnızca Max Güç",
+      "HEAL_ONLY": "Yalnızca Max İyileştirme",
+      "SHIELD_ONLY": "Yalnızca Max Kalkan",
+      "MAX_POWER_NONE": "Max Saldırısı Yok"
+    },
+    "picker": {
+      "role": "Bu yuvanın rolü",
+      "sortedBy": "Önce bu patrona karşı en iyi {{role}}, sonra CP sırası",
+      "sortedByCp": "CP'ye göre sıralı (sıralama listesi yok)",
+      "loadingRanking": "Sıralama listesi yükleniyor... (o zamana kadar CP'ye göre sıralı)",
+      "notDynamax": "Dynamax yapamaz - Max Savaşlarına katılamaz",
+      "unavailable": "Mevcut değil"
+    },
+    "party": {
+      "title": "Savaş Takımın"
+    },
+    "results": {
+      "description": "{{defender.name}} karşısındaki bu Max Savaşı simülasyonu, Max Aşaması güç, iyileştirme ve kalkan saldırıları dahil, Pokebattler simülatörüyle {{numSims}} tam savaş simülasyonu yapılarak hesaplandı."
+    },
+    "edit": "Simülasyonu Düzenle",
+    "error": "Simülasyon tamamlanamadı. Lütfen girdiğin değerleri kontrol edip tekrar dene."
   },
   "soloAttempts": {
     "attempts": {
-      "unknownSpare": "-"
+      "unknownSpare": "-",
+      "seed": "Tohum",
+      "result": "Sonuç",
+      "margin": "Fark",
+      "deaths": "Bayılma",
+      "win": "Galibiyet",
+      "loss": "Yenilgi",
+      "spare": "{{seconds}} sn artı",
+      "hpLeft": "{{percent}} HP kaldı",
+      "showing": "{{total}} denemenin ilk {{shown}} tanesi gösteriliyor"
+    },
+    "title": "Tek başına denemeler",
+    "description": "Aynı dövüşün birçok kez çalıştırılması. Her deneme ayrı bir akındır: grafik her birinin ne kadar yaklaştığını gösterir ve herhangi biri tam savaş kaydı olarak açılabilir.",
+    "attemptsLabel": "Deneme sayısı",
+    "loading": "Denemeler çalıştırılıyor...",
+    "failed": "Denemeler şu anda çalıştırılamadı. Deneme sayısını değiştir veya tekrar dene.",
+    "clickHint": "Bir denemeyi tam dövüş kaydıyla tek bir savaş olarak açmak için bir çubuğa veya satıra tıkla.",
+    "notSolo": "Tek başına denemeler yalnızca tek kişilik akında gösterilir: bir eğitmen, yardım eden başka oyuncu yok. Bu dövüşte başka eğitmenler var.",
+    "runSolo": "Bu dövüşü tek başına çalıştır",
+    "headline": {
+      "winRatio": "Tek denemede kazanma şansı",
+      "withinFive": "5 denemede kazanma şansı",
+      "winsLosses": "Galibiyet / yenilgi",
+      "attempts": "Simüle edilen deneme"
+    },
+    "chart": {
+      "axis": "Yenilgiler: süre bittiğinde patronun kalan HP'si. Galibiyetler: artan saniye.",
+      "axisNoSpare": "Yenilgiler: süre bittiğinde patronun kalan HP'si. Galibiyetler tek çubukta gösterilir - bu sonuç akın sayacını bildirmedi.",
+      "lossBin": "%{{from}}-{{to}} HP kaldı",
+      "winBin": "{{from}}-{{to}} sn artı",
+      "winsAll": "Galibiyet",
+      "tooltip": "{{attempts}} deneme - seed'ler {{seeds}}",
+      "moreSeeds": "{{seeds}} +{{extra}} tane daha",
+      "empty": "Deneme yok"
+    },
+    "slots": {
+      "slot": "Yuva",
+      "pokemon": "Pokémon",
+      "damage": "Toplam hasar",
+      "alive": "Ayakta kalınan saniye",
+      "chargeMoves": "Güçlü saldırılar",
+      "deaths": "Bayılma"
     }
   },
   "soloTechniques": {
-    "summaryOn": "{{count}} on"
+    "summaryOn": "{{count}} on",
+    "title": "Gelişmiş tek kişilik akın teknikleri",
+    "description": "Solo Raid Archive sözlüğünden elle yapılan teknikler. Gerçekten uygulayacaklarını işaretle, dövüş bunlarla yeniden simüle edilsin; bağlantı seçimlerini saklar, böylece paylaşabilirsin. Hepsi varsayılan olarak kapalıdır.",
+    "subscribersOnly": "Tek kişilik akın teknikleri abonelere özel bir özelliktir. Açmak için abone ol.",
+    "archiveLink": "Tek Kişilik Akın Arşivi",
+    "archiveDescription": "her tekniği örnek kliplerle açıklar.",
+    "learnMore": "Daha fazla bilgi",
+    "clearAll": "Hepsini kapat",
+    "summaryOff": "Hepsi kapalı: standart simülasyon",
+    "notSimulated": {
+      "title": "Arşivde olup henüz simüle edilmeyenler",
+      "description": "Bu teknikler henüz simülatörde modellenmediği için açılamaz."
+    },
+    "types": {
+      "CATCH_TANK": {
+        "label": "Yakalama Tankı",
+        "description": "Patronun büyük güçlü saldırısını emmesi için bir tank sok, ardından kazandığın enerjiyle hemen hızlı bir güçlü saldırı yap."
+      },
+      "CLEAN_EXIT": {
+        "label": "Temiz Çıkış",
+        "description": "Patronun güçlü saldırı animasyonu sırasında çıkıp yeniden lobiye gir; böylece enerji ve zaman kaybetmezsin."
+      },
+      "HOT_SWAP": {
+        "label": "Hızlı Değişim",
+        "description": "Mevcut saldırgan bir güçlü saldırıya daha ulaşamayacaksa hemen sıradakine geç."
+      },
+      "HOTSWAP_CHAIN": {
+        "label": "Değişim Zinciri",
+        "description": "Patron art arda güçlü saldırı yaptığında bir saldırgandan doğrudan diğerine yakalama tankı yap."
+      },
+      "CHARGE_MOVE_BUFFER": {
+        "label": "Güçlü Saldırı Tamponu",
+        "description": "Değiştirirken güçlü saldırıyı tamponla; böylece gelen saldırgan onu hemen kullanır."
+      },
+      "TRAILING_CATCH_TANK": {
+        "label": "Arkadaki Yakalama Tankı",
+        "description": "Ucuz saldırılara sahip 6. bir Pokémon; yeniden katılmadan hemen önce peşten gelen güçlü saldırıları karşılamak için tutulur."
+      },
+      "DOUBLE_CATCH_TANK": {
+        "label": "Çift Yakalama Tankı",
+        "description": "Tek bir yakalama tankı ayrı değişimlerde iki güçlü saldırıyı emer, sonra ağır bir güçlü saldırı yapar."
+      },
+      "SUBSTITUTE": {
+        "label": "Yedek Oyuncu",
+        "description": "2. döngüden itibaren ana saldırganın 2. yuvada durur; böylece asla ölümcül bir güçlü saldırının içine yeniden katılmazsın."
+      },
+      "TICK_PERFECT_CAST": {
+        "label": "Tam Zamanlı Kullanım",
+        "description": "Güçlü saldırı enerji hesaplama gecikmesine takılmasın diye son hızlı saldırı dokunuşunu kullanımdan hemen önceye denk getir."
+      },
+      "REJOIN": {
+        "label": "Yeniden Katılma",
+        "description": "Yalnızca iksir kullanarak dövüşe hızla dönmeyi sağlayan 6,5-7 saniyelik yeniden katılma."
+      },
+      "EXECUTE": {
+        "label": "Bitirici",
+        "description": "Patronu kısa animasyonlu veya düşük maliyetli bir güçlü saldırıyla bitir."
+      },
+      "COMBO_CHARGE_MOVE": {
+        "label": "Güçlü Saldırı Kombosu",
+        "description": "Patronun gelen güçlü saldırısı enerjini taşıracaksa küçük bir güçlü saldırı kullan."
+      },
+      "ADVANCED_REJOIN": {
+        "label": "Gelişmiş Katılma",
+        "description": "5,5 saniyelik yeniden katılma: takıma kaydır ve çıkarken çantadaki iyileştirmeye dokunarak animasyonu tamponla."
+      },
+      "CHARGE_MOVE_DELAY": {
+        "label": "Saldırıyı Geciktirme",
+        "description": "1 barlık patronlara karşı güçlü saldırını beklet; böylece patron hızlı saldırılara mecbur kalır."
+      },
+      "DOUBLE_BATTLE_PARTY": {
+        "label": "Çift Savaş Takımı",
+        "description": "İki aynı savaş takımı: her iki yeniden katılmadan biri yaklaşık %40 daha kısa sürer."
+      }
+    }
   }
 }

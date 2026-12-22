@@ -3163,185 +3163,209 @@
     "CHILLING_WATER_PLUS_4": "$t(constants:moves.CHILLING_WATER_PLUS) 4"
   },
   "types": {
-    "POKEMON_TYPE_ALL": "All",
-    "POKEMON_TYPE_NONE": "Unknown",
+    "POKEMON_TYPE_ALL": "Semua",
+    "POKEMON_TYPE_NONE": "Tidak Diketahui",
     "POKEMON_TYPE_NORMAL": "Normal",
-    "POKEMON_TYPE_FIGHTING": "Fighting",
-    "POKEMON_TYPE_FLYING": "Flying",
-    "POKEMON_TYPE_POISON": "Poison",
-    "POKEMON_TYPE_GROUND": "Ground",
-    "POKEMON_TYPE_ROCK": "Rock",
-    "POKEMON_TYPE_BUG": "Bug",
-    "POKEMON_TYPE_GHOST": "Ghost",
-    "POKEMON_TYPE_STEEL": "Steel",
-    "POKEMON_TYPE_FIRE": "Fire",
-    "POKEMON_TYPE_WATER": "Water",
-    "POKEMON_TYPE_GRASS": "Grass",
-    "POKEMON_TYPE_ELECTRIC": "Electric",
-    "POKEMON_TYPE_PSYCHIC": "Psychic",
-    "POKEMON_TYPE_ICE": "Ice",
-    "POKEMON_TYPE_DRAGON": "Dragon",
-    "POKEMON_TYPE_DARK": "Dark",
-    "POKEMON_TYPE_FAIRY": "Fairy"
+    "POKEMON_TYPE_FIGHTING": "Petarung",
+    "POKEMON_TYPE_FLYING": "Terbang",
+    "POKEMON_TYPE_POISON": "Racun",
+    "POKEMON_TYPE_GROUND": "Tanah",
+    "POKEMON_TYPE_ROCK": "Batu",
+    "POKEMON_TYPE_BUG": "Serangga",
+    "POKEMON_TYPE_GHOST": "Hantu",
+    "POKEMON_TYPE_STEEL": "Baja",
+    "POKEMON_TYPE_FIRE": "Api",
+    "POKEMON_TYPE_WATER": "Air",
+    "POKEMON_TYPE_GRASS": "Rumput",
+    "POKEMON_TYPE_ELECTRIC": "Listrik",
+    "POKEMON_TYPE_PSYCHIC": "Psikis",
+    "POKEMON_TYPE_ICE": "Es",
+    "POKEMON_TYPE_DRAGON": "Naga",
+    "POKEMON_TYPE_DARK": "Kegelapan",
+    "POKEMON_TYPE_FAIRY": "Peri"
   },
   "strategies": {
     "attack": {
       "CINEMATIC_ATTACK_WHEN_POSSIBLE": {
-        "label": "No Dodging",
-        "description": "Use your fast attacks as quick as possible until you can unleash your charge attack"
+        "label": "Tanpa Menghindar",
+        "description": "Gunakan serangan cepat secepat mungkin sampai kamu bisa melepaskan serangan charged"
       },
       "QUICK_ATTACK_ONLY": {
-        "label": "Only Fast Moves",
-        "description": "Use your fast moves as quick as possible!"
+        "label": "Hanya Serangan Cepat",
+        "description": "Gunakan serangan cepat secepat mungkin!"
       },
       "DODGE_SPECIALS2": {
-        "label": "Dodge Specials",
-        "description": "Use fast attacks until you can dodge their special, then use your charge attack."
+        "label": "Hindari Charged",
+        "description": "Gunakan serangan cepat sampai kamu bisa menghindari serangan charged lawan, lalu gunakan serangan charged-mu."
       },
       "DODGE_SPECIALS": {
-        "label": "Dodge Specials PRO",
-        "description": "Use fast and charge moves as soon as you can, but dodge their charge attack!"
+        "label": "Hindari Charged PRO",
+        "description": "Gunakan serangan cepat dan charged sesegera mungkin, tetapi hindari serangan charged lawan!"
       },
       "DODGE_ALL2": {
-        "label": "Dodge All",
-        "description": "Use fast attacks and dodge their moves until you can dodge their charge attack, then use your charge attack!"
+        "label": "Hindari Semua",
+        "description": "Gunakan serangan cepat dan hindari serangan lawan sampai kamu bisa menghindari serangan charged-nya, lalu gunakan serangan charged-mu!"
       },
       "DODGE_ALL": {
-        "label": "Dodge All PRO",
-        "description": "Use fast attacks and charge attacks in between dodging all their moves!"
+        "label": "Hindari Semua PRO",
+        "description": "Gunakan serangan cepat dan charged di sela-sela menghindari semua serangan lawan!"
       },
       "DODGE_WEAVE_CAUTIOUS": {
-        "label": "Dodge All Weave",
-        "description": "This uses an attack pattern strategy that assumes that the worst case 1.5s delay between attacks could happen every time. This strategy should be reproducible by a human."
+        "label": "Hindari Semua Weave",
+        "description": "Strategi ini memakai pola serangan yang mengasumsikan jeda terburuk 1,5 dtk antarserangan bisa terjadi setiap saat. Strategi ini semestinya bisa ditiru manusia."
       },
       "PVP": {
         "label": "PvP",
         "description": "This strategy uses pvp mechanices."
       },
       "undefined": {
-        "label": "Unknown",
-        "description": "This should not occur. Please let us know this happened!"
+        "label": "Tidak Diketahui",
+        "description": "Ini seharusnya tidak terjadi. Beri tahu kami kalau ini terjadi!"
+      },
+      "PVP_POKE": {
+        "label": "AI PvPoke",
+        "description": "AI pertarungan PvPoke: pancingan perisai dan optimasi serangan, didukung simulasi Monte Carlo Pokebattler."
+      },
+      "BAIT_NONE": {
+        "label": "AI PvPoke - Tanpa Pancing",
+        "description": "AI pertarungan PvPoke yang tidak pernah memancing perisai: selalu melepaskan serangan charged terkuatnya."
+      },
+      "BAIT_17": {
+        "label": "AI PvPoke - Pancing 17%",
+        "description": "AI pertarungan PvPoke yang memancing perisai di 17% simulasi."
+      },
+      "BAIT_33": {
+        "label": "AI PvPoke - Pancing 33%",
+        "description": "AI pertarungan PvPoke yang memancing perisai di 33% simulasi."
+      },
+      "BAIT_50": {
+        "label": "AI PvPoke - Pancing 50%",
+        "description": "AI pertarungan PvPoke yang memancing perisai di 50% simulasi."
+      },
+      "LEGACY_RAID_STRATEGY": {
+        "label": "Optimal",
+        "description": "Strategi ini menghindari sebuah bug. Lihat https://www.reddit.com/r/TheSilphRoad/comments/1rrf4ef/_/"
       }
     },
     "dodge": {
-      "label": "Dodge Strategy",
+      "label": "Strategi Menghindar",
       "DODGE_100": {
-        "label": "Perfect Dodging",
-        "description": "Tries to dodge 100% of the time. This dodge strategy will almost never miss a dodge. You may still get hit in certain unavoidable situations such as when using a special move"
+        "label": "Menghindar Sempurna",
+        "description": "Berusaha menghindar 100% sepanjang waktu. Strategi menghindar ini hampir tidak pernah gagal menghindar. Kamu masih bisa terkena serangan dalam situasi tertentu yang tak terhindarkan, misalnya saat memakai serangan charged"
       },
       "DODGE_REACTION_TIME": {
-        "label": "Realistic Dodging",
-        "description": "Attempts to simulate a realistic human dodger. Dodges vary from 50% success rate for a fast 1 second move to 90% success rate for a slow 3.5s move. In addition, if the attacker is using either super effective or not effective attacks, there is an additional 25% penalty to dodging, dropping the success rate to 37.5% to 67.5%. Finally a small bonus for faster attacker moves is added based on how much faster the move is than the dodge flash."
+        "label": "Menghindar Realistis",
+        "description": "Mencoba menyimulasikan penghindar manusia yang realistis. Tingkat keberhasilan menghindar berkisar dari 50% untuk serangan cepat 1 detik hingga 90% untuk serangan lambat 3,5 dtk. Selain itu, jika penyerang memakai serangan super efektif atau tidak efektif, ada penalti menghindar tambahan 25%, sehingga tingkat keberhasilan turun menjadi 37,5% hingga 67,5%. Terakhir, bonus kecil untuk serangan penyerang yang lebih cepat ditambahkan berdasarkan seberapa jauh lebih cepat serangan itu dibanding kilatan menghindar."
       },
       "DODGE_REACTION_TIME2": {
-        "label": "Realistic Dodging Pro",
-        "description": "Attempts to simulate a realistic experienced human dodger. Dodges vary from 70% success rate for a fast 1 second move to 90% success rate for a slow 3.5s move. In addition, if the attacker is using either super effective or not effective attacks, there is an additional 10% penalty to dodging, dropping the success rate to 63.0% to 81.0%. Finally a small bonus for faster attack moves is added based on how much faster the move is than the dodge flash."
+        "label": "Menghindar Realistis Pro",
+        "description": "Mencoba menyimulasikan penghindar manusia berpengalaman yang realistis. Tingkat keberhasilan menghindar berkisar dari 70% untuk serangan cepat 1 detik hingga 90% untuk serangan lambat 3,5 dtk. Selain itu, jika penyerang memakai serangan super efektif atau tidak efektif, ada penalti menghindar tambahan 10%, sehingga tingkat keberhasilan turun menjadi 63,0% hingga 81,0%. Terakhir, bonus kecil untuk serangan yang lebih cepat ditambahkan berdasarkan seberapa jauh lebih cepat serangan itu dibanding kilatan menghindar."
       },
       "DODGE_25": {
-        "label": "25% Dodging",
-        "description": "Chooses to dodge 25% of the time"
+        "label": "Menghindar 25%",
+        "description": "Memilih menghindar 25% dari waktu"
       },
       "DODGE_50": {
-        "label": "50% Dodging",
-        "description": "Chooses to dodge 50% of the time"
+        "label": "Menghindar 50%",
+        "description": "Memilih menghindar 50% dari waktu"
       },
       "DODGE_75": {
-        "label": "75% Dodging",
-        "description": "Chooses to dodge 75% of the time"
+        "label": "Menghindar 75%",
+        "description": "Memilih menghindar 75% dari waktu"
       },
       "DODGE_90": {
-        "label": "90% Dodging",
-        "description": "Chooses to dodge 90% of the time"
+        "label": "Menghindar 90%",
+        "description": "Memilih menghindar 90% dari waktu"
       }
     },
     "meta": {
-      "label": "Move Meta",
+      "label": "Meta Serangan",
       "DUAL_MOVE": {
-        "label": "All Dual Charge Moves",
-        "description": "All Pokemon use the best charge move combinations. Up to 30 movesets are returned."
+        "label": "Semua Dua Serangan Charged",
+        "description": "Semua Pokémon memakai kombinasi serangan charged terbaik. Hingga 30 set serangan ditampilkan."
       },
       "SINGLE_MOVE": {
-        "label": "All Single Charge Moves",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 12 movesets are returned."
+        "label": "Semua Satu Serangan Charged",
+        "description": "Semua Pokémon memakai serangan charged terbaik tanpa mempelajari serangan kedua. Hingga 12 set serangan ditampilkan."
       },
       "DUAL_MOVE_6": {
-        "label": "Dual Charge Moves - Top 6",
-        "description": "All Pokemon use the best charge move combinations. Up to 6 movesets are considered"
+        "label": "Dua Serangan Charged - 6 Teratas",
+        "description": "Semua Pokémon memakai kombinasi serangan charged terbaik. Hingga 6 set serangan dipertimbangkan"
       },
       "SINGLE_MOVE_6": {
-        "label": "Single Charge Move - Top 6 ",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 6 movesets are considered"
+        "label": "Satu Serangan Charged - 6 Teratas ",
+        "description": "Semua Pokémon memakai serangan charged terbaik tanpa mempelajari serangan kedua. Hingga 6 set serangan dipertimbangkan"
       },
       "DUAL_MOVE_3": {
-        "label": "Dual Charge Moves - Top 3",
-        "description": "All Pokemon use the best charge move combinations. Up to 3 movesets are considered"
+        "label": "Dua Serangan Charged - 3 Teratas",
+        "description": "Semua Pokémon memakai kombinasi serangan charged terbaik. Hingga 3 set serangan dipertimbangkan"
       },
       "SINGLE_MOVE_3": {
-        "label": "Single Charge Move - Top 3 ",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 3 movesets are considered"
+        "label": "Satu Serangan Charged - 3 Teratas ",
+        "description": "Semua Pokémon memakai serangan charged terbaik tanpa mempelajari serangan kedua. Hingga 3 set serangan dipertimbangkan"
       },
       "DUAL_MOVE_1": {
-        "label": "Top Dual Charge Moves",
-        "description": "All Pokemon use the best charge move combinations. Only the best moveset is considered"
+        "label": "Dua Serangan Charged Teratas",
+        "description": "Semua Pokémon memakai kombinasi serangan charged terbaik. Hanya set serangan terbaik yang dipertimbangkan"
       },
       "SINGLE_MOVE_1": {
-        "label": "Best Single Charge Move",
-        "description": "All Pokemon use the best charge moves without learning a second move. Only the best moveset is considered"
+        "label": "Satu Serangan Charged Terbaik",
+        "description": "Semua Pokémon memakai serangan charged terbaik tanpa mempelajari serangan kedua. Hanya set serangan terbaik yang dipertimbangkan"
       },
       "CURRENT_DUAL_MOVE": {
-        "label": "Current Dual Charge Moves",
-        "description": "All Pokemon use the best charge move combinations. Up to 30 currently available movesets are returned."
+        "label": "Dua Serangan Charged Terkini",
+        "description": "Semua Pokémon memakai kombinasi serangan charged terbaik. Hingga 30 set serangan yang saat ini tersedia ditampilkan."
       },
       "CURRENT_SINGLE_MOVE": {
-        "label": "Current Single Charge Moves",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 12 currently available movesets are returned."
+        "label": "Satu Serangan Charged Terkini",
+        "description": "Semua Pokémon memakai serangan charged terbaik tanpa mempelajari serangan kedua. Hingga 12 set serangan yang saat ini tersedia ditampilkan."
       },
       "CURRENT_DUAL_MOVE_6": {
-        "label": "Dual Charge Moves - Current 6",
-        "description": "All Pokemon use the best charge move combinations. Up to 6currently available  movesets are considered"
+        "label": "Dua Serangan Charged - 6 Terkini",
+        "description": "Semua Pokémon memakai kombinasi serangan charged terbaik. Hingga 6 set serangan yang saat ini tersedia dipertimbangkan"
       },
       "CURRENT_SINGLE_MOVE_6": {
-        "label": "Single Charge Move - Current 6 ",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 6 currently available movesets are considered"
+        "label": "Satu Serangan Charged - 6 Terkini ",
+        "description": "Semua Pokémon memakai serangan charged terbaik tanpa mempelajari serangan kedua. Hingga 6 set serangan yang saat ini tersedia dipertimbangkan"
       },
       "CURRENT_DUAL_MOVE_3": {
-        "label": "Dual Charge Moves - Current 3",
-        "description": "All Pokemon use the best charge move combinations. Up to 3 currently available movesets are considered"
+        "label": "Dua Serangan Charged - 3 Terkini",
+        "description": "Semua Pokémon memakai kombinasi serangan charged terbaik. Hingga 3 set serangan yang saat ini tersedia dipertimbangkan"
       },
       "CURRENT_SINGLE_MOVE_3": {
-        "label": "Single Charge Move - Current 3 ",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 3 currently available movesets are considered"
+        "label": "Satu Serangan Charged - 3 Terkini ",
+        "description": "Semua Pokémon memakai serangan charged terbaik tanpa mempelajari serangan kedua. Hingga 3 set serangan yang saat ini tersedia dipertimbangkan"
       },
       "CURRENT_DUAL_MOVE_1": {
-        "label": "Top Current Dual Charge Moves",
-        "description": "All Pokemon use the best charge move combinations. Only the best moveset currently available is considered"
+        "label": "Dua Serangan Charged Terkini Teratas",
+        "description": "Semua Pokémon memakai kombinasi serangan charged terbaik. Hanya set serangan terbaik yang saat ini tersedia yang dipertimbangkan"
       },
       "CURRENT_SINGLE_MOVE_1": {
-        "label": "Top Current Single Charge Move",
-        "description": "All Pokemon use the best charge moves without learning a second move. Only the best moveset currently available is considered"
+        "label": "Satu Charged Terkini Teratas",
+        "description": "Semua Pokémon memakai serangan charged terbaik tanpa mempelajari serangan kedua. Hanya set serangan terbaik yang saat ini tersedia yang dipertimbangkan"
       }
     },
     "shield": {
-      "label": "Shield Strategy",
+      "label": "Strategi Perisai",
       "SHIELD_RANDOM": {
-        "label": "Randomly Shield",
-        "description": "Shields once 33% of the time and twice 17% of the time"
+        "label": "Perisai Acak",
+        "description": "Memakai perisai sekali 33% dari waktu dan dua kali 17% dari waktu"
       },
       "SHIELD_0": {
-        "label": "Never Shield",
-        "description": "Never tries to shield"
+        "label": "Tanpa Perisai",
+        "description": "Tidak pernah mencoba memakai perisai"
       },
       "SHIELD_1": {
-        "label": "Shield Once",
-        "description": "Shields the first special move it can"
+        "label": "Perisai Sekali",
+        "description": "Menahan serangan charged pertama yang bisa ditahan dengan perisai"
       },
       "SHIELD_2": {
-        "label": "Shield Twice",
-        "description": "Shields the first two special moves it can"
+        "label": "Perisai Dua Kali",
+        "description": "Menahan dua serangan charged pertama yang bisa ditahan dengan perisai"
       }
     },
     "defenderShield": {
-      "label": "Defender Shield Strategy",
+      "label": "Strategi Perisai Pembela",
       "SHIELD_RANDOM": {
         "label": "$t(strategies.shield.SHIELD_RANDOM.label)",
         "description": "$t(strategies.shield.SHIELD_RANDOM.description)"
@@ -3361,47 +3385,47 @@
     },
     "defense": {
       "DEFENSE": {
-        "label": "Expected Defender",
-        "description": "Statistically valid expected result. Attacks come every 2 seconds and special attacks are always 1 attack late."
+        "label": "Pembela Normal",
+        "description": "Hasil yang diharapkan secara statistik. Serangan datang setiap 2 detik dan serangan charged selalu terlambat 1 serangan."
       },
       "DEFENSE_LUCKY": {
-        "label": "Lucky Defender",
-        "description": "About as bad as it can get. Attacks come every 1.95s and special attacks are as early as possible"
+        "label": "Pembela Beruntung",
+        "description": "Kurang lebih skenario terburuk. Serangan datang setiap 1,95 dtk dan serangan charged dilepaskan sedini mungkin"
       },
       "DEFENSE_RANDOM": {
-        "label": "Random",
-        "description": "Full random simulation! Attacks come between 1.5 and 2.5s apart. Special attacks are used 50% of the time if the defender has enough energy"
+        "label": "Acak",
+        "description": "Simulasi acak penuh! Serangan datang dengan jeda antara 1,5 dan 2,5 dtk. Serangan charged dipakai 50% dari waktu jika pembela punya cukup energi"
       },
       "DEFENSE_RANDOM_MC_FAST": {
-        "label": "Monte Carlo - Bronze",
-        "description": "A more accurate result. 10 random simulations are run and averaged together to make one overall result. The median result based on overall rating is used for combat logs as an example. Most useful in combination with non-perfect dodge strategies."
+        "label": "Monte Carlo - Perunggu",
+        "description": "Hasil yang lebih akurat. 10 simulasi acak dijalankan dan dirata-ratakan menjadi satu hasil keseluruhan. Hasil median berdasarkan nilai keseluruhan dipakai sebagai contoh di log pertarungan. Paling berguna jika digabung dengan strategi menghindar yang tidak sempurna."
       },
       "DEFENSE_RANDOM_MC_MID": {
-        "label": "Monte Carlo - Silver",
-        "description": "A highly accurate result. 50 random simulations are run and averaged together to make one overall result. The median result based on overall rating is used for combat logs as an example. Most useful in combination with non-perfect dodge strategies."
+        "label": "Monte Carlo - Perak",
+        "description": "Hasil yang sangat akurat. 50 simulasi acak dijalankan dan dirata-ratakan menjadi satu hasil keseluruhan. Hasil median berdasarkan nilai keseluruhan dipakai sebagai contoh di log pertarungan. Paling berguna jika digabung dengan strategi menghindar yang tidak sempurna."
       },
       "DEFENSE_RANDOM_MC": {
-        "label": "Monte Carlo - Gold",
-        "description": "The most accurate result. 200 random simulations are run and averaged together to make one overall result. The median result based on overall rating is used for combat logs as an example. Most useful in combination with non-perfect dodge strategies."
+        "label": "Monte Carlo - Emas",
+        "description": "Hasil paling akurat. 200 simulasi acak dijalankan dan dirata-ratakan menjadi satu hasil keseluruhan. Hasil median berdasarkan nilai keseluruhan dipakai sebagai contoh di log pertarungan. Paling berguna jika digabung dengan strategi menghindar yang tidak sempurna."
       },
       "DEFENSE_RANDOM_MC_EX": {
         "label": "Monte Carlo - Platinum",
-        "description": "A special benefit for Fanatics and Champions. An excessively accurate result. 500 random simulations are run and combined together to make one overall result based on your aggregation choice. Most useful when looking at percentiles"
+        "description": "Keuntungan khusus untuk Fanatics dan Champions. Hasil yang luar biasa akurat. 500 simulasi acak dijalankan dan digabungkan menjadi satu hasil keseluruhan berdasarkan pilihan agregasimu. Paling berguna saat melihat persentil"
       },
       "DEFENSE_PATTERN": {
-        "label": "Defense Pattern - RNG",
-        "description": "An extremely predictable random number generator is used for this single simulation. This is used internally by Pokebattler for optimizing Monte Carlo simulations with random dodging"
+        "label": "Pola Pertahanan - RNG",
+        "description": "Generator angka acak yang sangat mudah diprediksi dipakai untuk simulasi tunggal ini. Ini dipakai secara internal oleh Pokebattler untuk mengoptimalkan simulasi Monte Carlo dengan menghindar acak"
       },
       "DEFENSE_PATTERN2": {
-        "label": "Defense Pattern",
-        "description": "A pattern of delays and attacks is used for this single simulation. This is used internally by Pokebattler for optimizing Monte-Carlo simulations without dodging"
+        "label": "Pola Pertahanan",
+        "description": "Pola jeda dan serangan dipakai untuk simulasi tunggal ini. Ini dipakai secara internal oleh Pokebattler untuk mengoptimalkan simulasi Monte Carlo tanpa menghindar"
       }
     },
     "max": {
       "shield": {
-        "label": "Max Shield Level",
+        "label": "Level Max Shield",
         "MAX_SHIELD0": {
-          "label": "No Shield"
+          "label": "Tanpa Shield"
         },
         "MAX_SHIELD1": {
           "label": "Level 1"
@@ -3410,13 +3434,13 @@
           "label": "Level 2"
         },
         "MAX_SHIELD3": {
-          "label": "Max!"
+          "label": "Maks!"
         }
       },
       "heal": {
-        "label": "Max Heal Level",
+        "label": "Level Max Heal",
         "MAX_HEAL0": {
-          "label": "No Heal"
+          "label": "Tanpa Heal"
         },
         "MAX_HEAL1": {
           "label": "Level 1"
@@ -3425,11 +3449,11 @@
           "label": "Level 2"
         },
         "MAX_HEAL3": {
-          "label": "Max!"
+          "label": "Maks!"
         }
       },
       "power": {
-        "label": "Max Power Level",
+        "label": "Level Max Power",
         "MAX_POWER1": {
           "label": "Level 1"
         },
@@ -3437,13 +3461,13 @@
           "label": "Level 2"
         },
         "MAX_POWER3": {
-          "label": "Max!"
+          "label": "Maks!"
         }
       }
     }
   },
   "generations": {
-    "label": "Generations",
+    "label": "Generasi",
     "GEN_1": {
       "label": "Gen 1"
     },
@@ -3470,46 +3494,46 @@
     }
   },
   "sorts": {
-    "label": "Sort Order",
+    "label": "Urutan",
     "OVERALL": {
       "label": "$t(common:properties.overall)",
-      "description": "A weighted strength score"
+      "description": "Skor kekuatan berbobot"
     },
     "POWER": {
       "label": "$t(common:properties.power)",
-      "description": "The percent of opponents health removed within the time limit"
+      "description": "Persentase HP lawan yang terkuras dalam batas waktu"
     },
     "WIN": {
       "label": "$t(common:properties.win)",
-      "description": "Chance of victory"
+      "description": "Peluang menang"
     },
     "TIME": {
       "label": "$t(common:properties.time)",
-      "description": "Time to win assuming infinite number of Pokemon"
+      "description": "Waktu untuk menang dengan asumsi jumlah Pokémon tak terbatas"
     },
     "POTIONS": {
       "label": "$t(common:properties.potions)",
-      "description": "1 point for each potion and 5 points for each revive"
+      "description": "1 poin untuk tiap potion dan 5 poin untuk tiap revive"
     },
     "TDO": {
       "label": "$t(common:properties.tdo)",
-      "description": "Damage done per Pokemon"
+      "description": "Damage yang diberikan per Pokémon"
     },
     "ESTIMATOR": {
       "label": "$t(common:properties.estimator)",
-      "description": "Approximate number of players required to win"
+      "description": "Perkiraan jumlah pemain yang dibutuhkan untuk menang"
     },
     "WEATHER": {
-      "label": "Weather",
-      "description": "Best in weather"
+      "label": "Cuaca",
+      "description": "Terbaik dalam cuaca"
     },
     "DODGE_SPECIALS": {
-      "label": "Dodge Specials",
-      "description": "Best when dodging"
+      "label": "Hindari Charged",
+      "description": "Terbaik saat menghindar"
     },
     "40+W+F": {
-      "label": "40 + Boosts",
-      "description": "Level 40, Weather, Best Friends"
+      "label": "40 + Boost",
+      "description": "Level 40, Cuaca, Teman Terbaik"
     }
   },
   "levels": {
@@ -3518,182 +3542,182 @@
     "30": "Level 30",
     "35": "Level 35",
     "40": "Level 40",
-    "40+W+F": "40 + Boosts"
+    "40+W+F": "40 + Boost"
   },
   "weatherConditions": {
     "NO_WEATHER": {
-      "label": "Extreme",
-      "description": "No bonus to any Pokemon"
+      "label": "Ekstrem",
+      "description": "Tidak ada bonus untuk Pokémon mana pun"
     },
     "CLEAR": {
-      "label": "Sunny/Clear",
-      "description": "20% bonus to Grass, Ground and Fire attacks"
+      "label": "Cerah",
+      "description": "Bonus 20% untuk serangan Rumput, Tanah, dan Api"
     },
     "RAINY": {
-      "label": "Rainy",
-      "description": "20% bonus to Water, Electric and Bug attacks"
+      "label": "Hujan",
+      "description": "Bonus 20% untuk serangan Air, Listrik, dan Serangga"
     },
     "PARTLY_CLOUDY": {
-      "label": "Partly Cloudy",
-      "description": "20% bonus to Normal and Rock attacks"
+      "label": "Cerah Berawan",
+      "description": "Bonus 20% untuk serangan Normal dan Batu"
     },
     "OVERCAST": {
-      "label": "Cloudy",
-      "description": "20% bonus to Fairy, Fighting and Poison attacks"
+      "label": "Berawan",
+      "description": "Bonus 20% untuk serangan Peri, Petarung, dan Racun"
     },
     "WINDY": {
-      "label": "Windy",
-      "description": "20% bonus to Dragon, Flying and Psychic attacks"
+      "label": "Berangin",
+      "description": "Bonus 20% untuk serangan Naga, Terbang, dan Psikis"
     },
     "SNOW": {
-      "label": "Snow",
-      "description": "20% bonus to Ice and Steel attacks"
+      "label": "Salju",
+      "description": "Bonus 20% untuk serangan Es dan Baja"
     },
     "FOG": {
-      "label": "Fog",
-      "description": "20% bonus to Dark and Ghost attacks"
+      "label": "Berkabut",
+      "description": "Bonus 20% untuk serangan Kegelapan dan Hantu"
     }
   },
   "aggregations": {
     "AVERAGE": {
-      "label": "Average",
-      "description": "Average the results of the Monte Carlo simulations together. Note: The combat log and detailed damage reports are based on the median"
+      "label": "Rata-rata",
+      "description": "Merata-ratakan hasil simulasi Monte Carlo. Catatan: log pertarungan dan laporan damage rinci didasarkan pada median"
     },
     "MEDIAN": {
-      "label": "Expected - 50%",
-      "description": "Order the results of the Monte Carlo simulations together by Overall Rating and return the 50th percentile."
+      "label": "Normal - 50%",
+      "description": "Mengurutkan hasil simulasi Monte Carlo menurut Nilai Keseluruhan dan menampilkan persentil ke-50."
     },
     "PERCENTILE_99": {
-      "label": "Extremely lucky - 99%",
-      "description": "Order the results of the Monte Carlo simulations together by Overall Rating and return the 99th percentile."
+      "label": "Luar biasa beruntung - 99%",
+      "description": "Mengurutkan hasil simulasi Monte Carlo menurut Nilai Keseluruhan dan menampilkan persentil ke-99."
     },
     "PERCENTILE_95": {
-      "label": "Very lucky - 95%",
-      "description": "Order the results of the Monte Carlo simulations together by Overall Rating and return the 95th percentile."
+      "label": "Sangat beruntung - 95%",
+      "description": "Mengurutkan hasil simulasi Monte Carlo menurut Nilai Keseluruhan dan menampilkan persentil ke-95."
     },
     "PERCENTILE_75": {
-      "label": "Lucky - 75%",
-      "description": "Order the results of the Monte Carlo simulations together by Overall Rating and return the 75th percentile."
+      "label": "Beruntung - 75%",
+      "description": "Mengurutkan hasil simulasi Monte Carlo menurut Nilai Keseluruhan dan menampilkan persentil ke-75."
     },
     "PERCENTILE_25": {
-      "label": "Unlucky - 25%",
-      "description": "Order the results of the Monte Carlo simulations together by Overall Rating and return the 25th percentile."
+      "label": "Sial - 25%",
+      "description": "Mengurutkan hasil simulasi Monte Carlo menurut Nilai Keseluruhan dan menampilkan persentil ke-25."
     },
     "PERCENTILE_5": {
-      "label": "Very Unlucky - 5%",
-      "description": "Order the results of the Monte Carlo simulations together by Overall Rating and return the 5th percentile."
+      "label": "Sangat Sial - 5%",
+      "description": "Mengurutkan hasil simulasi Monte Carlo menurut Nilai Keseluruhan dan menampilkan persentil ke-5."
     },
     "PERCENTILE_1": {
-      "label": "Extremely unlucky - 1%",
-      "description": "Order the results of the Monte Carlo simulations together by Overall Rating and return the 1st percentile."
+      "label": "Luar biasa sial - 1%",
+      "description": "Mengurutkan hasil simulasi Monte Carlo menurut Nilai Keseluruhan dan menampilkan persentil ke-1."
     }
   },
   "friendLevels": {
     "FRIENDSHIP_LEVEL_UNSET": {
-      "label": "Not Friends",
-      "description": "If you are not friends with anyone else in the raid, you get no bonus to attack."
+      "label": "Bukan Teman",
+      "description": "Jika kamu tidak berteman dengan siapa pun di raid, kamu tidak mendapat bonus serangan."
     },
     "FRIENDSHIP_LEVEL_0": {
-      "label": "New Friends",
-      "description": "If you are new friends with anyone else in the raid, you get no bonus to attack. You can only trade regular Pokemon both players already own."
+      "label": "Teman Baru",
+      "description": "Jika kamu baru berteman dengan siapa pun di raid, kamu tidak mendapat bonus serangan. Kamu hanya bisa menukar Pokémon biasa yang sudah dimiliki kedua pemain."
     },
     "FRIENDSHIP_LEVEL_1": {
-      "label": "Good Friends",
-      "description": "The maximum friend level you have with anyone at the raid. Good Friends get a 3% bonus to attack and can trade non-mythical Pokemon."
+      "label": "Teman Baik",
+      "description": "Level pertemanan tertinggi yang kamu miliki dengan siapa pun di raid. Teman Baik mendapat bonus serangan 3% dan bisa menukar Pokémon non-Mythical."
     },
     "FRIENDSHIP_LEVEL_2": {
-      "label": "Great Friends",
-      "description": "The maximum friend level you have with anyone at the raid. Great Friends get a 5% bonus to attack, 1 extra bonus ball in raids. They can trade non-mythical Pokemon with a 20% stardust discount."
+      "label": "Teman Hebat",
+      "description": "Level pertemanan tertinggi yang kamu miliki dengan siapa pun di raid. Teman Hebat mendapat bonus serangan 5% dan 1 bola bonus tambahan di raid. Mereka bisa menukar Pokémon non-Mythical dengan diskon stardust 20%."
     },
     "FRIENDSHIP_LEVEL_3": {
-      "label": "Ultra Friends",
-      "description": "The maximum friend level you have with anyone at the raid. Ultra Friends get a 7% bonus to attack, 2 extra bonus balls in raids. They can trade non-mythical Pokemon with a 92% stardust discount."
+      "label": "Teman Ultra",
+      "description": "Level pertemanan tertinggi yang kamu miliki dengan siapa pun di raid. Teman Ultra mendapat bonus serangan 7% dan 2 bola bonus tambahan di raid. Mereka bisa menukar Pokémon non-Mythical dengan diskon stardust 92%."
     },
     "FRIENDSHIP_LEVEL_4": {
-      "label": "Best Friends",
-      "description": "The maximum friend level you have with anyone at the raid. Best Friends get a 10% bonus to attack and 4 extra bonus balls in raids. They can trade non-mythical Pokemon with a 96% stardust discount."
+      "label": "Teman Terbaik",
+      "description": "Level pertemanan tertinggi yang kamu miliki dengan siapa pun di raid. Teman Terbaik mendapat bonus serangan 10% dan 4 bola bonus tambahan di raid. Mereka bisa menukar Pokémon non-Mythical dengan diskon stardust 96%."
     },
     "FRIENDSHIP_LEVEL_5": {
-      "label": "Forever Friends",
-      "description": "The maximum friend level you have with anyone at the raid. Forever Friends get a 12% bonus to attack and can trade remotely."
+      "label": "Teman Selamanya",
+      "description": "Level pertemanan tertinggi yang kamu miliki dengan siapa pun di raid. Teman Selamanya mendapat bonus serangan 12% dan bisa bertukar dari jarak jauh."
     }
   },
   "autoBattlePartyTypes": {
-    "label": "Auto Raid Party",
+    "label": "Tim Raid Otomatis",
     "BATTLE_PARTY_POKEBOX": {
       "label": "Pokebox",
-      "description": "Use the best Pokemon from your Pokebox"
+      "description": "Gunakan Pokémon terbaik dari Pokebox-mu"
     },
     "BATTLE_PARTY_LEVEL_20": {
       "label": "Level 20",
-      "description": "Use the best level 20 Pokemon"
+      "description": "Gunakan Pokémon level 20 terbaik"
     },
     "BATTLE_PARTY_LEVEL_25": {
       "label": "Level 25",
-      "description": "Use the best level 25 Pokemon"
+      "description": "Gunakan Pokémon level 25 terbaik"
     },
     "BATTLE_PARTY_LEVEL_30": {
       "label": "Level 30",
-      "description": "Use the best level 30 Pokemon"
+      "description": "Gunakan Pokémon level 30 terbaik"
     },
     "BATTLE_PARTY_LEVEL_35": {
       "label": "Level 35",
-      "description": "Use the best level 35 Pokemon"
+      "description": "Gunakan Pokémon level 35 terbaik"
     },
     "BATTLE_PARTY_LEVEL_40": {
       "label": "Level 40",
-      "description": "Use the best level 40 Pokemon"
+      "description": "Gunakan Pokémon level 40 terbaik"
     },
     "BATTLE_PARTY_LEVEL_45": {
       "label": "Level 45",
-      "description": "Use the best level 45 Pokemon"
+      "description": "Gunakan Pokémon level 45 terbaik"
     },
     "BATTLE_PARTY_LEVEL_50": {
       "label": "Level 50",
-      "description": "Use the best level 50 Pokemon"
+      "description": "Gunakan Pokémon level 50 terbaik"
     }
   },
   "battlePartyTypes": {
-    "label": "League",
+    "label": "Liga",
     "COMBAT_LEAGUE_RAIDS_GYMS": {
-      "label": "Raids & Gyms",
-      "description": "6 pokemon with no limits."
+      "label": "Raid & Gym",
+      "description": "6 Pokémon tanpa batasan."
     },
     "COMBAT_LEAGUE_DEFAULT_GREAT": {
       "label": "Great League",
-      "description": "3 Pokemon with a maximum CP of 1500."
+      "description": "3 Pokémon dengan CP maksimum 1500."
     },
     "COMBAT_LEAGUE_DEFAULT_ULTRA": {
       "label": "Ultra League",
-      "description": "3 Pokemon with a maximum CP of 2500."
+      "description": "3 Pokémon dengan CP maksimum 2500."
     },
     "COMBAT_LEAGUE_DEFAULT_MASTER": {
       "label": "Master League",
-      "description": "3 Pokemon with no limits."
+      "description": "3 Pokémon tanpa batasan."
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_FLYING": {
       "label": "Flying Cup",
-      "description": "3 Flying Pokemon with a maximum CP of 1500."
+      "description": "3 Pokémon tipe Terbang dengan CP maksimum 1500."
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_HALLOWEEN": {
       "label": "Halloween Cup",
-      "description": "3 Pokemon of Poison, Bug, Ghost, Dark or Fairy types with a maximum CP of 1500."
+      "description": "3 Pokémon tipe Racun, Serangga, Hantu, Kegelapan, atau Peri dengan CP maksimum 1500."
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_KANTO": {
       "label": "Kanto Cup",
-      "description": "3 Pokemon from Gen 1 with a maximum CP of 1500."
+      "description": "3 Pokémon dari Gen 1 dengan CP maksimum 1500."
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_HOLIDAY": {
       "label": "Holiday Cup",
-      "description": "3 Pokemon of Normal, Grass, Electric, Ice, Flying, or Ghost types with a maximum CP of 1500."
+      "description": "3 Pokémon tipe Normal, Rumput, Listrik, Es, Terbang, atau Hantu dengan CP maksimum 1500."
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_REMIX": {
       "label": "Great League - Remix",
-      "description": "10 most popular Great League Pokemon are banned with a maximum CP of 1500."
+      "description": "10 Pokémon paling populer di Great League dilarang, dengan CP maksimum 1500."
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_ELEMENT": {
       "label": "Great League - Element",
-      "description": "A restricted cup with a maximum CP of 500."
+      "description": "Cup terbatas dengan CP maksimum 500."
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_BIDOOF": {
       "label": "Great League - Bidoof",
@@ -3701,62 +3725,72 @@
     },
     "COMBAT_LEAGUE_PREMIER_CUP": {
       "label": "Premier Cup",
-      "description": "3 non-legendary, non-mythical Pokemon."
+      "description": "3 Pokémon non-Legendaris, non-Mythical."
     },
     "COMBAT_LEAGUE_ULTRA_PREMIER_CUP": {
       "label": "Ultra Premier Cup",
-      "description": "3 non-legendary, non-mythical Pokemon with a maximum CP of 2500."
+      "description": "3 Pokémon non-Legendaris, non-Mythical dengan CP maksimum 2500."
     },
     "COMBAT_LEAGUE_VS_SEEKER_MASTER_PREMIER_CLASSIC": {
       "label": "Premier Cup Classic",
-      "description": "3 non-legendary, non-mythical Pokemon."
+      "description": "3 Pokémon non-Legendaris, non-Mythical."
     },
     "COMBAT_LEAGUE_VS_SEEKER_ULTRA_PREMIER_CLASSIC": {
       "label": "Ultra Premier Cup Classic",
-      "description": "3 non-legendary, non-mythical Pokemon with a maximum CP of 2500."
+      "description": "3 Pokémon non-Legendaris, non-Mythical dengan CP maksimum 2500."
     },
     "COMBAT_LEAGUE_SILPH_SUNRISE_CUP": {
       "label": "Silph Arena Sunrise Cup",
-      "description": "The October Silph Arena Season 3 Cup tournament."
+      "description": "Turnamen Silph Arena Season 3 Cup bulan Oktober."
     },
     "COMBAT_LEAGUE_SILPH_MARSH_CUP": {
       "label": "Silph Arena Marsh Cup",
-      "description": "The November Silph Arena Season 3 Cup tournament."
+      "description": "Turnamen Silph Arena Season 3 Cup bulan November."
     },
     "COMBAT_LEAGUE_SILPH_NIGHTFALL_CUP": {
       "label": "Silph Arena Nightfall Cup",
-      "description": "The December Silph Arena Season 3 Cup tournament."
+      "description": "Turnamen Silph Arena Season 3 Cup bulan Desember."
     },
     "COMBAT_LEAGUE_SILPH_LABYRINTH_CUP": {
       "label": "Silph Arena Labyrinth Cup",
-      "description": "The February Silph Arena Season 3 Cup tournament."
+      "description": "Turnamen Silph Arena Season 3 Cup bulan Februari."
     }
   },
   "privacy": {
     "PRIVATE": {
-      "label": "Private",
-      "description": "A raid that can only be joined by people who know the raid party id"
+      "label": "Privat",
+      "description": "Raid yang hanya bisa diikuti orang yang tahu ID raid party"
     },
     "FRIEND": {
-      "label": "Friend",
-      "description": "A raid for your friends to join. A push notification will be sent to your friends"
+      "label": "Teman",
+      "description": "Raid untuk diikuti temanmu. Notifikasi push akan dikirim ke temanmu"
     },
     "GLOBAL": {
       "label": "Global",
-      "description": "A raid for anyone to join"
+      "description": "Raid yang bisa diikuti siapa saja"
     }
   },
-  "levelVs": "Level {{attackerLevel}} Attacker Vs. Level {{defenderLevel}} Defender",
-  "levelVsPokebox": "Level {{attackerLevel}} Attacker Vs. Pokebox {{userId}} Defenders",
-  "pokeboxVsLevel": "Pokebox {{userId}} Attackers Vs. Level {{defenderLevel}} Defender",
+  "levelVs": "Penyerang Level {{attackerLevel}} Vs. Pembela Level {{defenderLevel}}",
+  "levelVsPokebox": "Penyerang Level {{attackerLevel}} Vs. Pembela Pokebox {{userId}}",
+  "pokeboxVsLevel": "Penyerang Pokebox {{userId}} Vs. Pembela Level {{defenderLevel}}",
   "resists": {
-    "title": "{{name}} Weaknesses in Pokemon Go",
-    "subtitle": "{{name}} is weak to {{types}} attacks",
-    "resistAlt": "{{name}} is {{resistType}} weak to {{resist}} attacks",
+    "title": "Kelemahan {{name}} di Pokémon GO",
+    "subtitle": "{{name}} lemah terhadap serangan {{types}}",
+    "resistAlt": "{{name}} {{resistType}} lemah terhadap serangan {{resist}}`}",
     "types": {
       "1_600000": "1.6 ×",
       "2_560000": "2.56 ×",
       "4_096000": "4.096 ×"
+    }
+  },
+  "adventureEffects": {
+    "BEHEMOTH_BLADE": {
+      "label": "Behemoth Blade (Zacian)",
+      "description": "+10% damage yang diberikan di Raid, +5% di Max Battle."
+    },
+    "BEHEMOTH_BASH": {
+      "label": "Behemoth Bash (Zamazenta)",
+      "description": "+10% pertahanan di Raid, +5% di Max Battle."
     }
   }
 }

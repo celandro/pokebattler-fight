@@ -1,67 +1,68 @@
 {
-  "title": "Raid Bosses",
-  "selectWeather": "Pick weather",
-  "countersTitle": "Your Counters",
-  "createParty": "Host Party",
-  "loadParty": "View Raid Party #{{id}}",
+  "title": "Akın Patronları",
+  "selectWeather": "Hava durumu seç",
+  "countersTitle": "Karşıtların",
+  "createParty": "Grup Kur",
+  "loadParty": "Akın Grubunu Gör #{{id}}",
   "raidParties": "$t(raidParties:title)",
-  "joinParty": "Join Party",
-  "joinPrivate": "Join Private Party",
-  "leaveParty": "Leave Party",
-  "finishParty": "Finish Raid",
-  "copyTrainers": "Copy Trainers",
-  "confirmFriend": "Confirm Friend",
-  "viewParty": "View Party",
-  "remote": "Remote",
-  "ready": "Local",
-  "remoteReady": "Remote ✅",
-  "needsFriend": "Friend Invite Sent",
-  "customBoss": "Customize",
-  "actionButtonsDescription": "Simulate your raid party group",
+  "joinParty": "Gruba Katıl",
+  "joinPrivate": "Özel Gruba Katıl",
+  "leaveParty": "Gruptan Ayrıl",
+  "finishParty": "Akını Bitir",
+  "copyTrainers": "Eğitmenleri Kopyala",
+  "confirmFriend": "Arkadaşı Onayla",
+  "viewParty": "Grubu Gör",
+  "remote": "Uzaktan",
+  "ready": "Yerel",
+  "remoteReady": "Uzaktan ✅",
+  "needsFriend": "Arkadaşlık Daveti Gönderildi",
+  "customBoss": "Özelleştir",
+  "actionButtonsDescription": "Akın grubunu simüle et",
   "quickSettings": {
-    "title": "Quick Settings"
+    "title": "Hızlı Ayarlar"
   },
   "summary": {
-    "title": "{{defender}} Raid Simulation",
-    "tab": "Summary",
+    "title": "{{defender}} Akın Simülasyonu",
+    "tab": "Özet",
     "tabIcon": "poll",
-    "description": "These are your top 6 counters to defeat a {{tier}} {{defender}} raid boss. Click Create RaidParty or Join Raid Party to get help vs. this boss!",
-    "rejoin": "Rejoined in {{rejoinSeconds}}s",
+    "description": "Bunlar bir {{tier}} {{defender}} akın patronunu yenmek için en iyi 6 karşıtın. Bu patrona karşı yardım almak için Akın Grubu Oluştur veya Akın Grubuna Katıl'a tıkla!",
+    "rejoin": "{{rejoinSeconds}} sn'de yeniden katıldı",
     "settings": {
-      "suggestPokebox": "Once you get a hang of things, you should tweak your settings to use your Pokebox which you can quickly fill on the alternative tab",
-      "BATTLE_PARTY_LEVEL_20": "Using best level 20 counters. This is a great default setting to get started.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_25": "Using best level 25 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_30": "Using best level 30 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_35": "Using best level 35 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_40": "Using best level 40 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_45": "Using best level 45 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_50": "Using best level 50 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_POKEBOX": "Using your best counters. Don't see what you have here? Add Pokemon in your Pokebox which you can quickly fill on the counters tab"
+      "suggestPokebox": "İşi kavradıktan sonra ayarlarını Pokebox'ını kullanacak şekilde değiştirmelisin; onu diğer sekmeden hızlıca doldurabilirsin",
+      "BATTLE_PARTY_LEVEL_20": "20. seviyedeki en iyi karşıtlar kullanılıyor. Başlamak için harika bir varsayılan ayar.  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_25": "25. seviyedeki en iyi karşıtlar kullanılıyor.  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_30": "30. seviyedeki en iyi karşıtlar kullanılıyor.  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_35": "35. seviyedeki en iyi karşıtlar kullanılıyor.  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_40": "40. seviyedeki en iyi karşıtlar kullanılıyor.  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_45": "45. seviyedeki en iyi karşıtlar kullanılıyor.  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_50": "50. seviyedeki en iyi karşıtlar kullanılıyor.  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_POKEBOX": "En iyi karşıtların kullanılıyor. Elindekileri burada göremiyor musun? Pokémon'larını Pokebox'ına ekle; onu karşıtlar sekmesinden hızlıca doldurabilirsin"
     },
-    "emptyPokebox": "Custom results will be here after you add Pokemon to your Pokebox. Try adding pokemon that you have on the 3rd tab."
+    "emptyPokebox": "Pokebox'ına Pokémon ekledikten sonra özel sonuçlar burada olacak. 3. sekmeden sahip olduğun Pokémon'ları eklemeyi dene."
   },
   "counters": {
     "settings": {
       "suggestPokebox": "Pokebox özel baskın önerileri sunar"
     },
-    "title": "{{defender}} Counters",
-    "tab": "Counters",
-    "description": "These are your top 6 counters to defeat a {{tier}} {{defender}} raid boss. Add alternative Pokemon to your party below!"
+    "title": "{{defender}} Karşıtları",
+    "tab": "Karşıtlar",
+    "description": "Bunlar bir {{tier}} {{defender}} akın patronunu yenmek için en iyi 6 karşıtın. Aşağıdan takımına alternatif Pokémon ekle!"
   },
   "combatants": {
-    "title": "{{defender}} Raid Party",
-    "tab": "Party",
-    "description": "Pokebattler performed 200 simulations of the raid battle for each possible counter to choose which Pokemon to use. The top 6 were then run in 200 simulations as a party. The following is the combatant details from a typical result."
+    "title": "{{defender}} Akın Grubu",
+    "tab": "Grup",
+    "description": "Pokebattler, hangi Pokémon'un kullanılacağını seçmek için olası her karşıtla 200 akın savaşı simülasyonu yaptı. En iyi 6'sı ardından takım olarak 200 simülasyonda çalıştırıldı. Aşağıda tipik bir sonuçtan savaşçı ayrıntıları var."
   },
   "joinPartyDialog": {
-    "title": "Join Party",
-    "description": "Enter your friend's party id to see your raid party results",
-    "partyIdPlaceholder": "Pokebattler Raid Party #",
-    "join": "Join",
-    "cancel": "Cancel",
-    "fetch": "Fetch",
+    "title": "Gruba Katıl",
+    "description": "Akın grubu sonuçlarını görmek için arkadaşının grup kimliğini gir",
+    "partyIdPlaceholder": "Pokebattler Akın Grubu #",
+    "join": "Katıl",
+    "cancel": "İptal",
+    "fetch": "Getir",
     "errors": {
-      "pokemonMismatch": "Raid Party {{id}} is for {{raidPartyPokemon}} not {{pokemon}}."
+      "pokemonMismatch": "{{id}} numaralı Akın Grubu {{pokemon}} için değil, {{raidPartyPokemon}} için.",
+      "notFound": "#{{id}} numaralı akın grubu bulunamadı. Grup kodunu kontrol edip tekrar dene."
     }
   },
   "multiParty": {
@@ -70,39 +71,89 @@
   "raidPartyCard": {
     "title": "{{defender}}",
     "id": "$t(raidBosses:joinParty) #{{id}}",
-    "summary": "{{numReadyPlayers}} out of {{players}} players are ready. {{ownerName}}'s party was created at {{createdAt}}",
-    "emptyPokebox": "Empty Pokebox, Using Defaults",
-    "egg": "Egg"
+    "summary": "{{players}} oyuncudan {{numReadyPlayers}} tanesi hazır. {{ownerName}} grubunu {{createdAt}} tarihinde oluşturdu",
+    "emptyPokebox": "Boş Pokebox, Varsayılanlar Kullanılıyor",
+    "egg": "Yumurta",
+    "maxComposition": {
+      "DPS": "{{num}} SAL",
+      "TANK": "{{num}} KLK",
+      "HEALER": "{{num}} İYİ"
+    }
   },
   "raidPartyPlayer": {
     "title": "{{name}}",
     "id": "#{{id}}",
-    "addFriendCode": "Add Friend Code",
-    "userLevel": "Level {{level}}"
+    "addFriendCode": "Arkadaş Kodu Ekle",
+    "userLevel": "Seviye {{level}}"
   },
   "errors": {
-    "failed": "Failed to get raid bosses!",
-    "party": "Failed to find optimal party",
-    "rankings": "Failed to retrieve attacker rankings"
+    "failed": "Akın patronları alınamadı!",
+    "party": "En uygun takım bulunamadı",
+    "rankings": "Saldırgan sıralamaları alınamadı"
   },
   "chips": {
     "estimator": "Players Needed",
-    "power": "Group Damage",
-    "deaths": "Pokemon Faints",
-    "tdo": "Damage Dealt",
-    "win": "Chance To Win",
-    "time": "Combat Time"
+    "power": "Grup Hasarı",
+    "deaths": "Bayılan Pokémon",
+    "tdo": "Verilen Hasar",
+    "win": "Kazanma Şansı",
+    "time": "Dövüş Süresi"
   },
   "breakingNews": {
-    "from": "From",
-    "until": "Until",
-    "localTime": "Local Time"
+    "from": "Başlangıç",
+    "until": "Bitiş",
+    "localTime": "Yerel Saat"
   },
-  "autocomplete": "Choose Custom Raid Boss",
+  "autocomplete": "Özel Akın Patronu Seç",
   "advice": {
     "colImprove": "Δ",
     "colLevel": "Lv",
     "colXl": "XL",
-    "vs": "vs."
+    "vs": "vs.",
+    "analyzeCta": "Güncel akınları analiz et",
+    "analyzeHint": "Pokebox'ını güncel {{count}} akının tümüne karşı kontrol et.",
+    "analyzing": "Pokebox'ın analiz ediliyor…",
+    "apply": "Uygula",
+    "biggestTop6": "İlk 6 Pokémon'daki en büyük gelişme: %{{pct}} Estimator",
+    "budgetHint": "Tavsiyeler bu bütçeyle yeniden hesaplanır.",
+    "budgetTitle": "Güçlendirme için mevcut kaynaklar",
+    "candy": "Şeker",
+    "colCandy": "Şeker",
+    "colDust": "Toz",
+    "colEstimator": "Est",
+    "colNow": "şimdi",
+    "current": "Mevcut",
+    "detailError": "Bu Pokémon için güçlendirme tavsiyesi yüklenemedi.",
+    "detailFootnote2": "Hedef seviyeyi seçmek için bir satıra dokun, sonra Uygula. Δ = mevcuda göre estimator değişimi; maliyetler birikimlidir.",
+    "detailNone": "Güçlendirme adımı yok.",
+    "detailTitle": "Güçlendirme tavsiyesi",
+    "excludeFuture": "Gelecek akınları hariç tut",
+    "filterHint": "Güncel Akınlar ve Pokémon'larım sekmelerine uygulanır.",
+    "filterTitle": "Akınları filtrele",
+    "ifMaxed": "güçlendirilirse",
+    "ifPoweredUp": "Güçlendirilirse",
+    "noBox": "Kişisel tavsiye almak için Pokebox'ına Pokémon ekle.",
+    "noRaids": "Şu anda tavsiye verilecek güncel akın yok.",
+    "none": "Pokebox'ında bu patron için kullanılabilir karşıt yok.",
+    "perMonHint": "Pokémon'ların, kaç güncel akında en iyi karşıt olduklarına göre sıralandı. Sıralamaları ve güçlendirmeleri görmek için dokun.",
+    "processing": "Güçlendirme iyileştirmeleri işleniyor {{done}}/{{total}}…",
+    "progress": "{{total}} akından {{done}} tanesi analiz ediliyor…",
+    "progressImprove": "Güçlendirme iyileştirmeleri hesaplanıyor {{done}}/{{total}}…",
+    "rankN": "sıra #{{n}}",
+    "stardust": "Yıldız Tozu",
+    "tabPerBoss": "Güncel Akınlar",
+    "tabPerMon": "Pokémon'larım",
+    "tabPickBoss": "Analiz Et",
+    "title": "Akın tavsiyesi",
+    "topFor": "{{total}} akından {{n}} tanesinde en iyi karşıt",
+    "xlCandy": "XL Şeker"
+  },
+  "roleBadge": {
+    "ATTACK": "Saldırgan",
+    "DPS": "Saldırgan",
+    "TANK": "Kalkancı",
+    "SHIELD": "Kalkancı",
+    "HEAL": "İyileştirici",
+    "HEALER": "İyileştirici"
   }
 }

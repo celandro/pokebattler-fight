@@ -2,27 +2,27 @@
   "index": {
     "title": "排行",
     "welcome": {
-      "title": "歡迎來到Pokebattler 排行 2.0版",
+      "title": "欢迎来到Pokebattler 排行 2.0版",
       "paragraph1": "欢迎来到 Pokebattler 全新的、最先进的个性化排行板块。与其他网站不同，你可以自由选择任意设置组合，打造专属的自定义排行！本站可定制性极强，你可以选择攻击方等级、防守方等级、攻击策略、闪避策略、排序和分组选项。",
       "paragraph2": "本页为每种排行设置运行超过 30,000,000 次战斗模拟。这涵盖了你所选设置下攻击方、攻击方招式、防守方和防守方招式的每一种可能组合。攻击方和防守方排行都有数十万种不同的设置组合可选！尽管多试几种，直到找到你喜欢的。"
     },
     "recommendations": {
-      "title": "設定建議",
+      "title": "设定建议",
       "paragraph1": {
-        "link1": "預設攻擊排行",
-        "link2": "低等級閃招攻擊者",
-        "link3": "40級戰鬥",
+        "link1": "预设攻击排行",
+        "link2": "低等级闪招攻击者",
+        "link3": "40级战斗",
         "text": "对大多数玩家来说，{{link1}} 是个不错的起点。它假设攻击方为 25 级，模拟进攻难打的 30 级道馆。我喜欢能放招就放招，并尽量闪避大招。结果可能会让你意外。你也可以试试 {{link2}} 或 {{link3}} 这类有趣的设置。"
       },
       "paragraph2": {
-        "link1": "預設防守排行",
-        "link2": "30級全閃躲防守排行",
-        "link3": "高等級對戰",
+        "link1": "预设防守排行",
+        "link2": "30级全闪躲防守排行",
+        "link3": "高等级对战",
         "text": "想知道用等级偏低的攻击方很难打败哪些防守方的玩家，可以试试 {{link1}}。它假设攻击方为 25 级，模拟对手用 30 级宝可梦防守。你也可以用 {{link2}} 或 {{link3}} 让对局公平一点。"
       }
     },
     "buttons": {
-      "attacker": "攻擊者",
+      "attacker": "攻击者",
       "defender": "防守者",
       "gotoRankings": "前往排行"
     },
@@ -32,10 +32,10 @@
     }
   },
   "list": {
-    "title": "寶可夢對戰排行",
+    "title": "宝可梦对战排行",
     "descriptions": {
-      "title": "關於這些排行",
-      "attackers": "攻擊方",
+      "title": "关于这些排行",
+      "attackers": "攻击方",
       "defenders": "防守方",
       "text": "本{{type}}排行基于 {{levels.attacker}} 级攻击方对战 {{levels.defender}} 级防守方的战斗模拟。排行模拟采用{{strategies.attack}}攻击策略，使用{{strategies.dodge}}，基于 $t(constants:strategies.defense.DEFENSE_RANDOM_MC.label) 模拟类型。$t(common:simulation, {'count': {{numSims}}}) 针对{{details}}进行。",
       "textPokeboxAttackers": "本{{type}}排行基于训练家 {{userId}} 的攻击方对战 {{levels.defender}} 级防守方的战斗模拟。排行模拟采用{{strategies.attack}}攻击策略，使用{{strategies.dodge}}，基于 $t(constants:strategies.defense.DEFENSE_RANDOM_MC.label) 模拟类型。$t(common:simulation, {'count': {{numSims}}}) 针对{{details}}进行。",
@@ -48,13 +48,13 @@
       }
     },
     "typeSelection": {
-      "attacker": "攻擊排行",
+      "attacker": "攻击排行",
       "defender": "防守排行",
       "attackers": "$t(rankings:list.typeSelection.attacker)",
       "defenders": "$t(rankings:list.typeSelection.defender)"
     },
     "settings": {
-      "level": "寶可夢等級"
+      "level": "宝可梦等级"
     },
     "meta": {
       "description": "Pokebattler 的 Pokémon GO {{typeSelection}}可按攻击方等级、防守方等级、闪避能力等进行定制！",
@@ -67,10 +67,10 @@
   },
   "featured": {
     "title": {
-      "attacker": "與最佳30位防守者的對戰數據",
-      "defender": "與6位最強對手的平均對戰數據",
+      "attacker": "与最佳30位防守者的对战数据",
+      "defender": "与6位最强对手的平均对战数据",
       "raid": "对阵 {{pokemon}} 的平均战斗数据"
     },
-    "deepLink": "詳情請見"
+    "deepLink": "详情请见"
   }
 }

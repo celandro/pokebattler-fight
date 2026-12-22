@@ -1,68 +1,68 @@
 {
-  "title": "Raid Advice",
+  "title": "Akın Tavsiyesi",
   "meta": {
-    "description": "Pokemon Go Raid Advice helps you find out which Pokemon to Power up to beat Raid Bosses and spend candy and stardust most efficiently",
+    "description": "Pokémon GO Akın Tavsiyesi, Akın Patronlarını yenmek için hangi Pokémon'u güçlendirmen gerektiğini ve şeker ile Yıldız Tozunu en verimli şekilde nasıl harcayacağını bulmana yardımcı olur",
     "image": "https://static.pokebattler.com/images/og_raid_advice.jpg"
   },
-  "linkLabel": "Raid Guide",
-  "pokeboxRequired": "Pokebattler Advice requires you to enter your Pokemon into your Pokebox to work properly. Simply log in and add your strongest Pokemon to your Pokebox to help find the best pokemon to power up.",
-  "intro": "Pokebattler Advice is a custom feature designed to help you optimize your Pokebox for specific raids. Simply select the raid boss you wish to find the best potential Pokemon to fight against it with, and enter the stardust and candy you have available to see how your Pokemon will look after they are powered up. This tool will help you decide which Pokemon will gain the most from that stardust and candy so you know how to spend it with maximum efficiency.",
-  "intro2": "After you have run a simulation, click on any Pokemon to see how much improvement you get after each Power Up. There are often breakpoints where you can stop powering your Pokemon up after you hit them to save yourself some stardust and candy! This is different than other breakpoint tools you have seen as it empirically finds breakpoints, even ones that are not obvious.",
+  "linkLabel": "Akın Rehberi",
+  "pokeboxRequired": "Pokebattler Tavsiyesi'nin düzgün çalışması için Pokémon'larını Pokebox'ına girmen gerekir. Giriş yap ve en güçlü Pokémon'larını Pokebox'ına ekle; güçlendirilecek en iyi Pokémon'u bulmana yardımcı olsun.",
+  "intro": "Pokebattler Tavsiyesi, Pokebox'ını belirli akınlar için en iyi hale getirmene yardımcı olan özel bir özelliktir. Karşısında savaşacağın en iyi potansiyel Pokémon'ları bulmak istediğin Akın Patronunu seç ve elindeki Yıldız Tozu ile şeker miktarını gir; Pokémon'unun güçlendirildikten sonra nasıl görüneceğini gör. Bu araç, hangi Pokémon'un o Yıldız Tozu ve şekerden en çok kazanacağına karar vermene yardımcı olur; böylece onları en yüksek verimle harcarsın.",
+  "intro2": "Bir simülasyon çalıştırdıktan sonra, her Güçlendirmeden sonra ne kadar ilerleme kaydettiğini görmek için herhangi bir Pokémon'a tıkla. Çoğu zaman öyle kırılma noktaları vardır ki onlara ulaştıktan sonra Pokémon'unu güçlendirmeyi bırakıp biraz Yıldız Tozu ve şeker tasarrufu yapabilirsin! Bu, gördüğün diğer kırılma noktası araçlarından farklıdır; çünkü kırılma noktalarını, bariz olmayanları bile, deneysel olarak bulur.",
   "inputs": {
-    "title": "Advice Settings",
-    "subtitle": "What Do You Need Advice For?"
+    "title": "Tavsiye Ayarları",
+    "subtitle": "Ne İçin Tavsiye İstiyorsun?"
   },
-  "buttonLabel": "Power Up Pokemon",
+  "buttonLabel": "Pokémon Güçlendir",
   "results": {
-    "title": "Raid Advice for {{attacker}} vs {{defender}}",
+    "title": "{{attacker}} ve {{defender}} karşılaşması için Akın Tavsiyesi",
     "meta": {
-      "description": "Pokemon Go Raid Advice Results for {{attacker}} vs. {{defender}} finds the best pokemon to powerup to defeat every raid boss.",
+      "description": "{{attacker}} ve {{defender}} karşılaşması için Pokémon GO Akın Tavsiyesi sonuçları, her akın patronunu yenmek için güçlendirilecek en iyi Pokémon'u bulur.",
       "image": "https://static.pokebattler.com/images/og_raid_advice.jpg"
     },
-    "calculating": "Calculating Raid Advice",
+    "calculating": "Akın Tavsiyesi hesaplanıyor",
     "counters": {
-      "title": "counters",
-      "subtitle": "Best Powered Up Attackers by",
-      "description": "The following analysis shows the Pokemon that have the potential to be the strongest raiders in terms of {{sort}} against {{pokemon}}.",
-      "moveSetOrderingDescription": "The move sets are ordered from hardest to raid against to the easiest, make sure to check multiple, the results can vary greatly!",
-      "chooseMovesetLabel": "Choose Moveset"
+      "title": "karşıtlar",
+      "subtitle": "Güçlendirilmiş En İyi Saldırganlar, sıralama:",
+      "description": "Aşağıdaki analiz, {{pokemon}} karşısında {{sort}} açısından en güçlü akıncı olma potansiyeli taşıyan Pokémon'ları gösterir.",
+      "moveSetOrderingDescription": "Saldırı setleri, akında en zorundan en kolayına doğru sıralanmıştır; sonuçlar çok değişebileceği için birkaçına bakmayı unutma!",
+      "chooseMovesetLabel": "Saldırı Seti Seç"
     },
     "hardestMovesets": {
-      "title": "Most Difficult Raids",
-      "subtitle": "For {{pokemon}} by {{sort}}",
-      "tableTitle": "Hardest movesets to raid against",
-      "description": "Raid difficulty can vary greatly based on the moveset of the defending pokemon!"
+      "title": "En Zor Akınlar",
+      "subtitle": "{{pokemon}} için, sıralama: {{sort}}",
+      "tableTitle": "Akında en zor saldırı setleri",
+      "description": "Akın zorluğu, savunan Pokémon'un saldırı setine göre çok değişebilir!"
     },
     "analysis": {
-      "title": "About This Analysis",
-      "description": "This raid advice was based off simulating combat with a defending {{defender.pokemon}} with {{defender.cp}} CP and {{attackers}}. The simulation was run with the {{attackStrategy}} attack strategy based on the {{defenseStrategy}} simulation type. {{numSims}} simulations were performed with each possible moveset of {{defender.pokemon}} simulated against every single Pokemon with every possible moveset. The best 20 attackers with their best moveset based on {{sort}} were kept and are displayed here. You can click on any of the attackers to see the simulation that was performed and to try different movesets.",
+      "title": "Bu Analiz Hakkında",
+      "description": "Bu akın tavsiyesi, {{defender.cp}} CP'lik savunan bir {{defender.pokemon}} ve {{attackers}} ile yapılan dövüş simülasyonuna dayanır. Simülasyon, {{defenseStrategy}} simülasyon türüne göre {{attackStrategy}} saldırı stratejisiyle çalıştırıldı. {{defender.pokemon}} için mümkün olan her saldırı setiyle, mümkün olan her saldırı setine sahip her Pokémon'a karşı {{numSims}} simülasyon yapıldı. {{sort}} ölçütüne göre en iyi saldırı setiyle en iyi 20 saldırgan tutuldu ve burada gösteriliyor. Yapılan simülasyonu görmek ve farklı saldırı setlerini denemek için saldırganlardan herhangi birine tıklayabilirsin.",
       "attackers": {
-        "byLevel": "level {{attackerLevel}} attackers",
-        "pokebox": "the custom Pokemon from user #{{userId}}'s pokebox"
+        "byLevel": "{{attackerLevel}}. seviye saldırganlar",
+        "pokebox": "#{{userId}} numaralı kullanıcının Pokebox'ındaki özel Pokémon'lar"
       }
     },
-    "description": "Welcome to the Pokebattler raid advice for {{pokemon}}. You can find the best potential counters based on the moveset of each boss. This guide is customizable in several different ways. You can choose the attack level and attack strategy that you like to use as well as various sort options. You can also choose the amount of stardust and candies you have available."
+    "description": "{{pokemon}} için Pokebattler akın tavsiyesine hoş geldin. Her patronun saldırı setine göre en iyi potansiyel karşı Pokémon'ları burada bulabilirsin. Bu rehber birçok farklı şekilde özelleştirilebilir. Kullanmak istediğin saldırgan seviyesini, saldırı stratejisini ve çeşitli sıralama seçeneklerini seçebilirsin. Elindeki Yıldız Tozu ve şeker miktarını da seçebilirsin."
   },
   "result": {
-    "title": "Raid Advice Details for {{attacker}} vs {{defender}}",
+    "title": "{{attacker}} ve {{defender}} için Akın Tavsiyesi Ayrıntıları",
     "meta": {
-      "description": "Pokemon Go Raid Advice Details for {{attacker}} vs. {{defender}} shows breakpoints and stardust efficiency",
+      "description": "{{attacker}} ve {{defender}} için Pokémon GO Akın Tavsiyesi Ayrıntıları, kırılma noktalarını ve Yıldız Tozu verimliliğini gösterir",
       "image": "https://static.pokebattler.com/images/og_raid_advice_details.jpg"
     },
     "subTitle": "{{attacker}} vs. {{defender}}",
-    "description": "The result of each Power Up of a {{attacker}} vs. a {{defender}} raid boss is shown below. The results will vary based on the moves of {{defender}}.",
-    "summaryStart": "Starting Results",
-    "summaryEnd": "Powered Up Results",
-    "graphTitle": "{{yAxis}} Versus {{xAxis}}",
-    "detail": "Detailed Results For Each Power Up",
-    "back": "Back to Advice Settings",
+    "description": "Bir {{attacker}} ile {{defender}} akın patronuna karşı yapılan her Güçlendirmenin sonucu aşağıda gösteriliyor. Sonuçlar {{defender}} saldırılarına göre değişir.",
+    "summaryStart": "Başlangıç Sonuçları",
+    "summaryEnd": "Güçlendirilmiş Sonuçlar",
+    "graphTitle": "{{yAxis}} ve {{xAxis}} Karşılaştırması",
+    "detail": "Her Güçlendirme İçin Ayrıntılı Sonuçlar",
+    "back": "Tavsiye Ayarlarına Dön",
     "powerUpDialog": {
-      "title": "Power Up",
-      "description": "Do you want to power up {{pokemon}} {{powerUps}} times to {{cp}}?",
-      "submit": "Yes",
+      "title": "Güçlendir",
+      "description": "{{pokemon}} adlı Pokémon'u {{powerUps}} kez güçlendirip {{cp}} CP'ye çıkarmak istiyor musun?",
+      "submit": "Evet",
       "cancel": "No"
     }
   },
-  "raidLink": "See this result without the Power Ups",
-  "helpLink": "Watch the Raid Advice tutorial video"
+  "raidLink": "Bu sonucu Güçlendirmeler olmadan gör",
+  "helpLink": "Akın Tavsiyesi eğitim videosunu izle"
 }

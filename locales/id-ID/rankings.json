@@ -1,76 +1,76 @@
 {
   "index": {
-    "title": "Gym Rankings",
+    "title": "Peringkat Gym",
     "meta": {
-      "description": "Pokebattler's Pokemon Go Gym Rankings are the world's #1 most accurate, showing the top attackers and defenders for gyms based on your preferences.",
+      "description": "Peringkat Gym Pokémon GO Pokebattler adalah yang paling akurat No. 1 di dunia, menampilkan penyerang dan pembela teratas untuk Gym sesuai preferensimu.",
       "image": "https://static.pokebattler.com/images/og_gym_rankings.jpg"
     },
     "welcome": {
-      "title": "Welcome to Pokebattler Rankings 2.0!",
-      "paragraph1": "Welcome to the new, state of the art personalized rankings section of Pokebattler. Unlike other sites, you get to choose exactly what combination of settings you wish to build your own customized rankings! This site is extremely customizable, allowing you to choose your attacker level, defender level, attack strategy, dodge strategy, sort and grouping options.",
-      "paragraph2": "This page works by running over 30,000,000 combat simulations for each ranking setting. This covers every single possible combination of attacker, attacker move, defender and defender moves for your chosen setting. There are hundreds of thousands of different combinations of settings to choose from for both attacker and defender rankings! Feel free to try different ones until you get what you like."
+      "title": "Selamat datang di Peringkat Pokebattler 2.0!",
+      "paragraph1": "Selamat datang di bagian peringkat personal Pokebattler yang baru dan mutakhir. Berbeda dari situs lain, kamu bisa memilih persis kombinasi pengaturan yang kamu mau untuk menyusun peringkat kustommu sendiri! Situs ini sangat bisa disesuaikan, memungkinkanmu memilih level penyerang, level pembela, strategi serangan, strategi menghindar, serta opsi urutan dan pengelompokan.",
+      "paragraph2": "Halaman ini bekerja dengan menjalankan lebih dari 30.000.000 simulasi pertarungan untuk tiap pengaturan peringkat. Ini mencakup setiap kombinasi penyerang, serangan penyerang, pembela, dan serangan pembela yang mungkin untuk pengaturan pilihanmu. Ada ratusan ribu kombinasi pengaturan yang bisa dipilih untuk peringkat penyerang maupun pembela! Silakan coba berbagai pengaturan sampai dapat yang kamu suka."
     },
     "recommendations": {
-      "title": "Setting Recommendations",
+      "title": "Rekomendasi Pengaturan",
       "paragraph1": {
-        "text": "A good starting point for most players is the {{link1}}. It assumes a level 25 attacker and simulates attacking a hard level 30 gym. I like to use my attacks as soon as I can and try and dodge the specials. The results may surprise you. You can also try some fun things like {{link2}} or {{link3}}.",
-        "link1": "default attacker rankings",
-        "link2": "low level dodging attacker",
-        "link3": "level 40 battles"
+        "text": "Titik awal yang bagus untuk kebanyakan pemain adalah {{link1}}. Ini mengasumsikan penyerang level 25 dan menyimulasikan serangan ke Gym level 30 yang tangguh. Saya suka memakai serangan sesegera mungkin dan mencoba menghindari serangan spesial. Hasilnya mungkin mengejutkanmu. Kamu juga bisa mencoba hal seru seperti {{link2}} atau {{link3}}.",
+        "link1": "peringkat penyerang bawaan",
+        "link2": "penyerang level rendah yang menghindar",
+        "link3": "pertarungan level 40"
       },
       "paragraph2": {
-        "text": "For those looking on what defenders are difficult to beat with an underleveled defender try the {{link1}}. It assumes a level 25 attacker and simulates defending with a level 30 pokemon. You can also try and make things a bit more fair with {{link2}} or {{link3}}.",
-        "link1": "default defender rankings",
-        "link2": "level 30 dodge all defender rankings",
-        "link3": "high level combat"
+        "text": "Bagi yang mencari pembela mana yang sulit dikalahkan dengan pembela berlevel rendah, coba {{link1}}. Ini mengasumsikan penyerang level 25 dan menyimulasikan pertahanan dengan Pokémon level 30. Kamu juga bisa mencoba membuatnya sedikit lebih adil dengan {{link2}} atau {{link3}}.",
+        "link1": "peringkat pembela bawaan",
+        "link2": "peringkat pembela level 30 hindari semua",
+        "link3": "pertarungan level tinggi"
       }
     },
     "buttons": {
-      "attacker": "Attacker",
-      "defender": "Defender",
-      "gotoRankings": "Go to Ranking"
+      "attacker": "Penyerang",
+      "defender": "Pembela",
+      "gotoRankings": "Ke Peringkat"
     }
   },
   "list": {
-    "title": "Gym {{typeSelection}}",
+    "title": "{{typeSelection}} Gym",
     "meta": {
-      "description": "Pokebattler's Pokemon Go {{typeSelection}} are customizable based on level of attacker, level of defender, dodging ability and more!",
+      "description": "{{typeSelection}} Pokémon GO Pokebattler bisa disesuaikan berdasarkan level penyerang, level pembela, kemampuan menghindar, dan lainnya!",
       "image": "https://static.pokebattler.com/images/og_pvp_rankings.jpg"
     },
     "descriptions": {
-      "title": "About these Rankings",
-      "text": "This {{type}} ranking is based off simulating combat with level {{levels.attacker}} attackers battling level {{levels.defender}} defenders. The ranking simulation was run with the {{strategies.attack}} attack strategy using {{strategies.dodge}} based on the $t(constants:strategies.defense.DEFENSE_RANDOM_MC.label) simulation type. $t(common:simulation, {'count': {{numSims}}}) performed with {{details}}.",
-      "textPokeboxAttackers": "This {{type}} ranking is based off simulating combat with trainer {{userId}}'s attackers battling level {{levels.defender}} defenders. The ranking simulation was run with the {{strategies.attack}} attack strategy using {{strategies.dodge}} based on the $t(constants:strategies.defense.DEFENSE_RANDOM_MC.label) simulation type. $t(common:simulation, {'count': {{numSims}}}) performed with {{details}}.",
-      "textPokeboxDefenders": "This {{type}} ranking is based off simulating combat with level {{levels.attacker}} attackers battling trainer {{userId}}'s defenders. The ranking simulation was run with the {{strategies.attack}} attack strategy using {{strategies.dodge}} based on the $t(constants:strategies.defense.DEFENSE_RANDOM_MC.label) simulation type. $t(common:simulation, {'count': {{numSims}}}) performed with {{details}}.",
-      "help1": "You can click on any of the {{type}} to see the results for different movesets or click the grouping icon second from the right in the top right to see them ungrouped. Sort order can be changed by clicking the top right sort icon and selecting the type of sort you prefer.",
-      "help2": "Additional information regarding these advanced ranking simulations can be found in the {{link}}.",
-      "attackers": "attackers",
-      "defenders": "defenders",
+      "title": "Tentang Peringkat Ini",
+      "text": "Peringkat {{type}} ini didasarkan pada simulasi pertarungan penyerang level {{levels.attacker}} melawan pembela level {{levels.defender}}. Simulasi peringkat dijalankan dengan strategi serangan {{strategies.attack}} memakai {{strategies.dodge}} berdasarkan jenis simulasi $t(constants:strategies.defense.DEFENSE_RANDOM_MC.label). $t(common:simulation, {'count': {{numSims}}}) dilakukan dengan {{details}}.",
+      "textPokeboxAttackers": "Peringkat {{type}} ini didasarkan pada simulasi pertarungan penyerang milik Trainer {{userId}} melawan pembela level {{levels.defender}}. Simulasi peringkat dijalankan dengan strategi serangan {{strategies.attack}} memakai {{strategies.dodge}} berdasarkan jenis simulasi $t(constants:strategies.defense.DEFENSE_RANDOM_MC.label). $t(common:simulation, {'count': {{numSims}}}) dilakukan dengan {{details}}.",
+      "textPokeboxDefenders": "Peringkat {{type}} ini didasarkan pada simulasi pertarungan penyerang level {{levels.attacker}} melawan pembela milik Trainer {{userId}}. Simulasi peringkat dijalankan dengan strategi serangan {{strategies.attack}} memakai {{strategies.dodge}} berdasarkan jenis simulasi $t(constants:strategies.defense.DEFENSE_RANDOM_MC.label). $t(common:simulation, {'count': {{numSims}}}) dilakukan dengan {{details}}.",
+      "help1": "Kamu bisa mengeklik salah satu {{type}} untuk melihat hasil untuk set serangan yang berbeda, atau klik ikon pengelompokan kedua dari kanan di kanan atas untuk melihatnya tanpa pengelompokan. Urutan bisa diubah dengan mengeklik ikon urutkan di kanan atas dan memilih jenis urutan yang kamu suka.",
+      "help2": "Informasi tambahan tentang simulasi peringkat lanjutan ini bisa ditemukan di {{link}}.",
+      "attackers": "penyerang",
+      "defenders": "pembela",
       "details": {
-        "attackers": "each fully evolved pokemon attacker with every possible moveset simulated against the best 30 defenders with every possible moveset with the Expected strategy. The best 30 attackers with their best moveset based on {{sort}} were kept and are displayed here.",
-        "defenders": "each possible moveset simulated against attackers with every possible moveset with the expected strategy. The worst 6 counters for each pokemon were found and used to determine the best 30 defenders with their best moveset based on {{sort}} were kept and are displayed here."
+        "attackers": "setiap penyerang Pokémon yang sudah berevolusi penuh dengan setiap set serangan yang mungkin, disimulasikan melawan 30 pembela terbaik dengan setiap set serangan yang mungkin dengan strategi Expected. 30 penyerang terbaik dengan set serangan terbaiknya berdasarkan {{sort}} disimpan dan ditampilkan di sini.",
+        "defenders": "setiap set serangan yang mungkin disimulasikan melawan penyerang dengan setiap set serangan yang mungkin dengan strategi Expected. 6 counter terburuk untuk tiap Pokémon dicari dan dipakai untuk menentukan 30 pembela terbaik dengan set serangan terbaiknya berdasarkan {{sort}}, lalu disimpan dan ditampilkan di sini."
       }
     },
-    "loading": "Generating {{type}} ranking results. Many millions of simulations were required to perform this analysis but the results will be soon",
+    "loading": "Membuat hasil peringkat {{type}}. Butuh jutaan simulasi untuk melakukan analisis ini, tetapi hasilnya akan segera muncul",
     "typeSelection": {
-      "attacker": "Attacker Rankings",
-      "defender": "Defender Rankings",
+      "attacker": "Peringkat Penyerang",
+      "defender": "Peringkat Pembela",
       "attackers": "$t(rankings:list.typeSelection.attacker)",
       "defenders": "$t(rankings:list.typeSelection.defender)"
     },
     "settings": {
-      "level": "Pokemon Levels"
+      "level": "Level Pokémon"
     },
     "featured": {
-      "title": "Rank {{rank}}"
+      "title": "Peringkat {{rank}}"
     }
   },
   "featured": {
     "title": {
-      "attacker": "Avg Combat Stats Vs. Best 30 Defenders",
-      "defender": "Avg Combat Stats Vs. Worst 6 Matchups",
-      "raid": "Avg Combat Stats Vs. {{pokemon}}"
+      "attacker": "Rata-rata Stat Tempur vs 30 Pembela Terbaik",
+      "defender": "Rata-rata Stat Tempur vs 6 Matchup Terburuk",
+      "raid": "Rata-rata Stat Tempur vs {{pokemon}}"
     },
-    "deepLink": "See more details for {{pokemon}}"
+    "deepLink": "Lihat detail lebih lanjut untuk {{pokemon}}"
   }
 }

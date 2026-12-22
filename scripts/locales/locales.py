@@ -60,6 +60,20 @@ def is_code(key, english):
     return json.loads(key)[-1] in ('linkTo', 'iconName', 'tabIcon') or re.match(r'(/|itms-apps:)\S*$', english) is not None
 
 
+ALPHABETS = {'Cyrillic': '\u0400-\u04ff', 'Devanagari': '\u0900-\u0963\u0966-\u097f', 'Bengali': '\u0980-\u09ff',
+             'Thai': '\u0e00-\u0e7f', 'Korean': '\uac00-\ud7af', 'Japanese': '\u3041-\u3096\u30a1-\u30fa', 'Chinese': '\u4e00-\u9fff'}
+OWN = {'bg-BG': ['Cyrillic'], 'ru-RU': ['Cyrillic'], 'bn-IN': ['Bengali'], 'th-TH': ['Thai'], 'ko-KR': ['Korean', 'Chinese'],
+       'ja-JP': ['Japanese', 'Chinese'], 'zh-CN': ['Chinese'], 'zh-TW': ['Chinese']}
+
+
+def is_broken(lang, text, english):
+    """Characters no font can draw, or another language's alphabet that the English text does not have either."""
+    if re.search('[\ue000-\uf8ff\ufffd]', text):
+        return True
+    return any(re.search('[%s]' % letters, text) and not re.search('[%s]' % letters, english)
+               for name, letters in ALPHABETS.items() if name not in OWN.get(lang, []))
+
+
 def problems(root, lang, allowed):
     """(file, key, English text, why) for each text that LANG lacks, breaks or left in English."""
     for name in files(root):
@@ -73,6 +87,8 @@ def problems(root, lang, allowed):
                     yield name, key, english, 'code changed'
             elif tokens(text) != tokens(english) and set(tokens(text)) - set(tokens(english)):
                 yield name, key, english, 'placeholders'
+            elif is_broken(lang, text, english):
+                yield name, key, english, 'broken characters'
             elif text == english and has_words(english) and key not in allowed.get(lang, {}).get(name, []):
                 yield name, key, english, 'untranslated'
 

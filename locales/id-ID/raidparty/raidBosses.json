@@ -1,67 +1,68 @@
 {
-  "title": "Raid Bosses",
-  "selectWeather": "Pick weather",
-  "countersTitle": "Your Counters",
-  "createParty": "Host Party",
-  "loadParty": "View Raid Party #{{id}}",
+  "title": "Bos Raid",
+  "selectWeather": "Pilih cuaca",
+  "countersTitle": "Counter-mu",
+  "createParty": "Buat Party",
+  "loadParty": "Lihat Raid Party #{{id}}",
   "raidParties": "$t(raidParties:title)",
-  "joinParty": "Join Party",
-  "joinPrivate": "Join Private Party",
-  "leaveParty": "Leave Party",
-  "finishParty": "Finish Raid",
-  "copyTrainers": "Copy Trainers",
-  "confirmFriend": "Confirm Friend",
-  "viewParty": "View Party",
-  "remote": "Remote",
-  "ready": "Local",
-  "remoteReady": "Remote ✅",
-  "needsFriend": "Friend Invite Sent",
-  "customBoss": "Customize",
-  "actionButtonsDescription": "Simulate your raid party group",
+  "joinParty": "Gabung Party",
+  "joinPrivate": "Gabung Party Privat",
+  "leaveParty": "Keluar Party",
+  "finishParty": "Selesaikan Raid",
+  "copyTrainers": "Salin Trainer",
+  "confirmFriend": "Konfirmasi Teman",
+  "viewParty": "Lihat Party",
+  "remote": "Jarak Jauh",
+  "ready": "Lokal",
+  "remoteReady": "Jarak Jauh ✅",
+  "needsFriend": "Permintaan Teman Terkirim",
+  "customBoss": "Sesuaikan",
+  "actionButtonsDescription": "Simulasikan grup raid party-mu",
   "quickSettings": {
-    "title": "Quick Settings"
+    "title": "Pengaturan Cepat"
   },
   "summary": {
-    "title": "{{defender}} Raid Simulation",
-    "tab": "Summary",
+    "title": "Simulasi Raid {{defender}}",
+    "tab": "Ringkasan",
     "tabIcon": "poll",
-    "description": "These are your top 6 counters to defeat a {{tier}} {{defender}} raid boss. Click Create RaidParty or Join Raid Party to get help vs. this boss!",
-    "rejoin": "Rejoined in {{rejoinSeconds}}s",
+    "description": "Ini 6 counter teratasmu untuk mengalahkan Bos Raid {{defender}} {{tier}}. Klik Buat RaidParty atau Gabung Raid Party untuk mendapat bantuan melawan bos ini!",
+    "rejoin": "Gabung lagi dalam {{rejoinSeconds}} dtk",
     "settings": {
-      "suggestPokebox": "Once you get a hang of things, you should tweak your settings to use your Pokebox which you can quickly fill on the alternative tab",
-      "BATTLE_PARTY_LEVEL_20": "Using best level 20 counters. This is a great default setting to get started.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_25": "Using best level 25 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_30": "Using best level 30 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_35": "Using best level 35 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_40": "Using best level 40 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_45": "Using best level 45 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_50": "Using best level 50 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_POKEBOX": "Using your best counters. Don't see what you have here? Add Pokemon in your Pokebox which you can quickly fill on the counters tab"
+      "suggestPokebox": "Kalau sudah terbiasa, sebaiknya ubah pengaturanmu agar memakai Pokebox, yang bisa cepat kamu isi di tab alternatif",
+      "BATTLE_PARTY_LEVEL_20": "Memakai counter level 20 terbaik. Ini pengaturan default yang bagus untuk memulai.  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_25": "Memakai counter level 25 terbaik.  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_30": "Memakai counter level 30 terbaik.  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_35": "Memakai counter level 35 terbaik.  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_40": "Memakai counter level 40 terbaik.  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_45": "Memakai counter level 45 terbaik.  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_50": "Memakai counter level 50 terbaik.  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_POKEBOX": "Memakai counter terbaikmu. Tidak melihat yang kamu punya di sini? Tambahkan Pokémon di Pokebox-mu, yang bisa cepat kamu isi di tab counter"
     },
-    "emptyPokebox": "Custom results will be here after you add Pokemon to your Pokebox. Try adding pokemon that you have on the 3rd tab."
+    "emptyPokebox": "Hasil kustom akan muncul di sini setelah kamu menambahkan Pokémon ke Pokebox. Coba tambahkan Pokémon yang kamu punya di tab ke-3."
   },
   "counters": {
     "settings": {
       "suggestPokebox": "Pokebox memberikan rekomendasi raid yang disesuaikan"
     },
-    "title": "{{defender}} Counters",
-    "tab": "Counters",
-    "description": "These are your top 6 counters to defeat a {{tier}} {{defender}} raid boss. Add alternative Pokemon to your party below!"
+    "title": "Counter {{defender}}",
+    "tab": "Counter",
+    "description": "Ini 6 counter teratasmu untuk mengalahkan Bos Raid {{defender}} {{tier}}. Tambahkan Pokémon alternatif ke tim-mu di bawah!"
   },
   "combatants": {
-    "title": "{{defender}} Raid Party",
+    "title": "Raid Party {{defender}}",
     "tab": "Party",
-    "description": "Pokebattler performed 200 simulations of the raid battle for each possible counter to choose which Pokemon to use. The top 6 were then run in 200 simulations as a party. The following is the combatant details from a typical result."
+    "description": "Pokebattler menjalankan 200 simulasi pertarungan raid untuk setiap counter yang mungkin guna memilih Pokémon mana yang dipakai. 6 teratas lalu dijalankan dalam 200 simulasi sebagai satu tim. Berikut detail petarung dari hasil yang umum."
   },
   "joinPartyDialog": {
-    "title": "Join Party",
-    "description": "Enter your friend's party id to see your raid party results",
-    "partyIdPlaceholder": "Pokebattler Raid Party #",
-    "join": "Join",
-    "cancel": "Cancel",
-    "fetch": "Fetch",
+    "title": "Gabung Party",
+    "description": "Masukkan ID party temanmu untuk melihat hasil raid party-mu",
+    "partyIdPlaceholder": "# Pokebattler Raid Party",
+    "join": "Gabung",
+    "cancel": "Batal",
+    "fetch": "Ambil",
     "errors": {
-      "pokemonMismatch": "Raid Party {{id}} is for {{raidPartyPokemon}} not {{pokemon}}."
+      "pokemonMismatch": "Raid Party {{id}} untuk {{raidPartyPokemon}}, bukan {{pokemon}}.",
+      "notFound": "Raid party #{{id}} tidak ditemukan. Periksa kode party lalu coba lagi."
     }
   },
   "multiParty": {
@@ -70,39 +71,89 @@
   "raidPartyCard": {
     "title": "{{defender}}",
     "id": "$t(raidBosses:joinParty) #{{id}}",
-    "summary": "{{numReadyPlayers}} out of {{players}} players are ready. {{ownerName}}'s party was created at {{createdAt}}",
-    "emptyPokebox": "Empty Pokebox, Using Defaults",
-    "egg": "Egg"
+    "summary": "{{numReadyPlayers}} dari {{players}} pemain siap. Party {{ownerName}} dibuat pada {{createdAt}}",
+    "emptyPokebox": "Pokebox Kosong, Memakai Default",
+    "egg": "Telur",
+    "maxComposition": {
+      "DPS": "{{num}} ATK",
+      "TANK": "{{num}} SHD",
+      "HEALER": "{{num}} HEAL"
+    }
   },
   "raidPartyPlayer": {
     "title": "{{name}}",
     "id": "#{{id}}",
-    "addFriendCode": "Add Friend Code",
+    "addFriendCode": "Tambah Kode Teman",
     "userLevel": "Level {{level}}"
   },
   "errors": {
-    "failed": "Failed to get raid bosses!",
-    "party": "Failed to find optimal party",
-    "rankings": "Failed to retrieve attacker rankings"
+    "failed": "Gagal mengambil bos raid!",
+    "party": "Gagal menemukan tim optimal",
+    "rankings": "Gagal mengambil peringkat penyerang"
   },
   "chips": {
     "estimator": "Players Needed",
-    "power": "Group Damage",
-    "deaths": "Pokemon Faints",
-    "tdo": "Damage Dealt",
-    "win": "Chance To Win",
-    "time": "Combat Time"
+    "power": "Damage Grup",
+    "deaths": "Pokémon Pingsan",
+    "tdo": "Damage Diberikan",
+    "win": "Peluang Menang",
+    "time": "Waktu Tarung"
   },
   "breakingNews": {
-    "from": "From",
-    "until": "Until",
-    "localTime": "Local Time"
+    "from": "Dari",
+    "until": "Sampai",
+    "localTime": "Waktu Lokal"
   },
-  "autocomplete": "Choose Custom Raid Boss",
+  "autocomplete": "Pilih Bos Raid Kustom",
   "advice": {
     "colImprove": "Δ",
     "colLevel": "Lv",
     "colXl": "XL",
-    "vs": "vs."
+    "vs": "vs.",
+    "analyzeCta": "Analisis raid saat ini",
+    "analyzeHint": "Cek Pokebox-mu terhadap semua {{count}} raid saat ini.",
+    "analyzing": "Menganalisis Pokebox-mu…",
+    "apply": "Terapkan",
+    "biggestTop6": "Peningkatan terbesar di 6 Pokémon teratas: {{pct}}% Estimator",
+    "budgetHint": "Saran dihitung ulang dengan anggaran ini.",
+    "budgetTitle": "Sumber daya untuk Tingkatkan",
+    "candy": "Permen",
+    "colCandy": "Permen",
+    "colDust": "Dust",
+    "colEstimator": "Est",
+    "colNow": "kini",
+    "current": "Saat ini",
+    "detailError": "Tidak dapat memuat saran Tingkatkan untuk Pokémon ini.",
+    "detailFootnote2": "Ketuk baris untuk memilih level target, lalu Terapkan. Δ = perubahan estimator vs saat ini; biaya bersifat kumulatif.",
+    "detailNone": "Tidak ada langkah Tingkatkan yang tersedia.",
+    "detailTitle": "Saran Tingkatkan",
+    "excludeFuture": "Kecualikan raid mendatang",
+    "filterHint": "Berlaku untuk tab Raid Saat Ini dan Pokémon Saya.",
+    "filterTitle": "Filter raid",
+    "ifMaxed": "jika ditingkatkan",
+    "ifPoweredUp": "Jika ditingkatkan",
+    "noBox": "Tambahkan Pokémon ke Pokebox-mu untuk mendapat saran pribadi.",
+    "noRaids": "Saat ini tidak ada raid untuk diberi saran.",
+    "none": "Tidak ada counter yang bisa dipakai di Pokebox-mu untuk bos ini.",
+    "perMonHint": "Pokémon-mu diurutkan menurut berapa banyak raid saat ini yang mereka counter teratas. Ketuk untuk melihat posisi + Tingkatkan.",
+    "processing": "Memproses peningkatan Tingkatkan {{done}}/{{total}}…",
+    "progress": "Menganalisis {{done}} dari {{total}} raid…",
+    "progressImprove": "Menghitung peningkatan Tingkatkan {{done}}/{{total}}…",
+    "rankN": "peringkat #{{n}}",
+    "stardust": "Stardust",
+    "tabPerBoss": "Raid Saat Ini",
+    "tabPerMon": "Pokémon Saya",
+    "tabPickBoss": "Analisis",
+    "title": "Saran raid",
+    "topFor": "Counter teratas untuk {{n}} dari {{total}} raid",
+    "xlCandy": "Permen XL"
+  },
+  "roleBadge": {
+    "ATTACK": "Penyerang",
+    "DPS": "Penyerang",
+    "TANK": "Shielder",
+    "SHIELD": "Shielder",
+    "HEAL": "Healer",
+    "HEALER": "Healer"
   }
 }

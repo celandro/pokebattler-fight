@@ -1,68 +1,68 @@
 {
-  "title": "Raid Advice",
+  "title": "Saran Raid",
   "meta": {
-    "description": "Pokemon Go Raid Advice helps you find out which Pokemon to Power up to beat Raid Bosses and spend candy and stardust most efficiently",
+    "description": "Saran Raid Pokémon GO membantumu mengetahui Pokémon mana yang perlu ditingkatkan untuk mengalahkan Bos Raid dan menggunakan permen serta stardust paling efisien",
     "image": "https://static.pokebattler.com/images/og_raid_advice.jpg"
   },
-  "linkLabel": "Raid Guide",
-  "pokeboxRequired": "Pokebattler Advice requires you to enter your Pokemon into your Pokebox to work properly. Simply log in and add your strongest Pokemon to your Pokebox to help find the best pokemon to power up.",
-  "intro": "Pokebattler Advice is a custom feature designed to help you optimize your Pokebox for specific raids. Simply select the raid boss you wish to find the best potential Pokemon to fight against it with, and enter the stardust and candy you have available to see how your Pokemon will look after they are powered up. This tool will help you decide which Pokemon will gain the most from that stardust and candy so you know how to spend it with maximum efficiency.",
-  "intro2": "After you have run a simulation, click on any Pokemon to see how much improvement you get after each Power Up. There are often breakpoints where you can stop powering your Pokemon up after you hit them to save yourself some stardust and candy! This is different than other breakpoint tools you have seen as it empirically finds breakpoints, even ones that are not obvious.",
+  "linkLabel": "Panduan Raid",
+  "pokeboxRequired": "Saran Pokebattler memerlukan Pokémon milikmu dimasukkan ke Pokebox agar berfungsi dengan baik. Cukup masuk dan tambahkan Pokémon terkuatmu ke Pokebox untuk menemukan Pokémon terbaik yang perlu ditingkatkan.",
+  "intro": "Saran Pokebattler adalah fitur khusus yang dirancang untuk membantumu mengoptimalkan Pokebox untuk raid tertentu. Cukup pilih Bos Raid yang ingin kamu cari Pokémon potensial terbaik untuk melawannya, lalu masukkan stardust dan permen yang kamu punya untuk melihat seperti apa Pokémon-mu setelah ditingkatkan. Alat ini membantumu memutuskan Pokémon mana yang paling diuntungkan dari stardust dan permen itu, sehingga kamu tahu cara menggunakannya dengan efisiensi maksimal.",
+  "intro2": "Setelah menjalankan simulasi, klik Pokémon mana pun untuk melihat seberapa besar peningkatan yang didapat setelah tiap Tingkatkan. Sering ada breakpoint tempat kamu bisa berhenti meningkatkan Pokémon setelah mencapainya, sehingga hemat stardust dan permen! Ini berbeda dari alat breakpoint lain yang pernah kamu lihat karena ia menemukan breakpoint secara empiris, bahkan yang tidak terlihat jelas.",
   "inputs": {
-    "title": "Advice Settings",
-    "subtitle": "What Do You Need Advice For?"
+    "title": "Pengaturan Saran",
+    "subtitle": "Kamu Perlu Saran untuk Apa?"
   },
-  "buttonLabel": "Power Up Pokemon",
+  "buttonLabel": "Tingkatkan Pokémon",
   "results": {
-    "title": "Raid Advice for {{attacker}} vs {{defender}}",
+    "title": "Saran Raid untuk {{attacker}} vs {{defender}}",
     "meta": {
-      "description": "Pokemon Go Raid Advice Results for {{attacker}} vs. {{defender}} finds the best pokemon to powerup to defeat every raid boss.",
+      "description": "Hasil Saran Raid Pokémon GO untuk {{attacker}} vs. {{defender}} menemukan Pokémon terbaik untuk ditingkatkan guna mengalahkan setiap Bos Raid.",
       "image": "https://static.pokebattler.com/images/og_raid_advice.jpg"
     },
-    "calculating": "Calculating Raid Advice",
+    "calculating": "Menghitung Saran Raid",
     "counters": {
-      "title": "counters",
-      "subtitle": "Best Powered Up Attackers by",
-      "description": "The following analysis shows the Pokemon that have the potential to be the strongest raiders in terms of {{sort}} against {{pokemon}}.",
-      "moveSetOrderingDescription": "The move sets are ordered from hardest to raid against to the easiest, make sure to check multiple, the results can vary greatly!",
-      "chooseMovesetLabel": "Choose Moveset"
+      "title": "counter",
+      "subtitle": "Penyerang Terbaik yang Ditingkatkan menurut",
+      "description": "Analisis berikut menampilkan Pokémon yang berpotensi menjadi penyerang raid terkuat dari segi {{sort}} melawan {{pokemon}}.",
+      "moveSetOrderingDescription": "Set serangan diurutkan dari yang paling sulit dilawan dalam raid hingga yang termudah. Pastikan untuk memeriksa beberapa, hasilnya bisa sangat berbeda!",
+      "chooseMovesetLabel": "Pilih Set Serangan"
     },
     "hardestMovesets": {
-      "title": "Most Difficult Raids",
-      "subtitle": "For {{pokemon}} by {{sort}}",
-      "tableTitle": "Hardest movesets to raid against",
-      "description": "Raid difficulty can vary greatly based on the moveset of the defending pokemon!"
+      "title": "Raid Tersulit",
+      "subtitle": "Untuk {{pokemon}} menurut {{sort}}",
+      "tableTitle": "Set serangan tersulit untuk dilawan dalam raid",
+      "description": "Tingkat kesulitan raid bisa sangat berbeda tergantung set serangan Pokémon yang bertahan!"
     },
     "analysis": {
-      "title": "About This Analysis",
-      "description": "This raid advice was based off simulating combat with a defending {{defender.pokemon}} with {{defender.cp}} CP and {{attackers}}. The simulation was run with the {{attackStrategy}} attack strategy based on the {{defenseStrategy}} simulation type. {{numSims}} simulations were performed with each possible moveset of {{defender.pokemon}} simulated against every single Pokemon with every possible moveset. The best 20 attackers with their best moveset based on {{sort}} were kept and are displayed here. You can click on any of the attackers to see the simulation that was performed and to try different movesets.",
+      "title": "Tentang Analisis Ini",
+      "description": "Saran raid ini didasarkan pada simulasi pertarungan melawan {{defender.pokemon}} yang bertahan dengan {{defender.cp}} CP dan {{attackers}}. Simulasi dijalankan dengan strategi serangan {{attackStrategy}} berdasarkan jenis simulasi {{defenseStrategy}}. {{numSims}} simulasi dilakukan dengan setiap set serangan yang mungkin dari {{defender.pokemon}}, disimulasikan melawan setiap Pokémon dengan setiap set serangan yang mungkin. 20 penyerang terbaik dengan set serangan terbaiknya berdasarkan {{sort}} disimpan dan ditampilkan di sini. Kamu bisa mengeklik penyerang mana pun untuk melihat simulasi yang dilakukan dan mencoba set serangan lain.",
       "attackers": {
-        "byLevel": "level {{attackerLevel}} attackers",
-        "pokebox": "the custom Pokemon from user #{{userId}}'s pokebox"
+        "byLevel": "penyerang level {{attackerLevel}}",
+        "pokebox": "Pokémon khusus dari Pokebox pengguna #{{userId}}"
       }
     },
-    "description": "Welcome to the Pokebattler raid advice for {{pokemon}}. You can find the best potential counters based on the moveset of each boss. This guide is customizable in several different ways. You can choose the attack level and attack strategy that you like to use as well as various sort options. You can also choose the amount of stardust and candies you have available."
+    "description": "Selamat datang di saran raid Pokebattler untuk {{pokemon}}. Kamu bisa menemukan counter potensial terbaik berdasarkan set serangan tiap bos. Panduan ini bisa disesuaikan dengan beberapa cara. Kamu bisa memilih level penyerang dan strategi serangan yang ingin dipakai, serta berbagai opsi pengurutan. Kamu juga bisa memilih jumlah stardust dan permen yang kamu punya."
   },
   "result": {
-    "title": "Raid Advice Details for {{attacker}} vs {{defender}}",
+    "title": "Detail Saran Raid untuk {{attacker}} vs {{defender}}",
     "meta": {
-      "description": "Pokemon Go Raid Advice Details for {{attacker}} vs. {{defender}} shows breakpoints and stardust efficiency",
+      "description": "Detail Saran Raid Pokémon GO untuk {{attacker}} vs. {{defender}} menampilkan breakpoint dan efisiensi stardust",
       "image": "https://static.pokebattler.com/images/og_raid_advice_details.jpg"
     },
     "subTitle": "{{attacker}} vs. {{defender}}",
-    "description": "The result of each Power Up of a {{attacker}} vs. a {{defender}} raid boss is shown below. The results will vary based on the moves of {{defender}}.",
-    "summaryStart": "Starting Results",
-    "summaryEnd": "Powered Up Results",
+    "description": "Hasil tiap Tingkatkan untuk {{attacker}} vs. Bos Raid {{defender}} ditampilkan di bawah. Hasilnya akan berbeda tergantung serangan {{defender}}.",
+    "summaryStart": "Hasil Awal",
+    "summaryEnd": "Hasil Setelah Ditingkatkan",
     "graphTitle": "{{yAxis}} Versus {{xAxis}}",
-    "detail": "Detailed Results For Each Power Up",
-    "back": "Back to Advice Settings",
+    "detail": "Hasil Rinci untuk Tiap Tingkatkan",
+    "back": "Kembali ke Pengaturan Saran",
     "powerUpDialog": {
-      "title": "Power Up",
-      "description": "Do you want to power up {{pokemon}} {{powerUps}} times to {{cp}}?",
-      "submit": "Yes",
+      "title": "Tingkatkan",
+      "description": "Mau tingkatkan {{pokemon}} {{powerUps}} kali hingga {{cp}}?",
+      "submit": "Ya",
       "cancel": "No"
     }
   },
-  "raidLink": "See this result without the Power Ups",
-  "helpLink": "Watch the Raid Advice tutorial video"
+  "raidLink": "Lihat hasil ini tanpa Tingkatkan",
+  "helpLink": "Tonton video tutorial Saran Raid"
 }

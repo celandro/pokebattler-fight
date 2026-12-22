@@ -1,51 +1,51 @@
 {
   "title": "Pokebox",
-  "addPokemon": "Add Pokemon",
+  "addPokemon": "Pokémon Ekle",
   "errors": {
-    "failed": "Couldn't load Pokebox"
+    "failed": "Pokebox yüklenemedi"
   },
   "add": {
-    "title": "New Pokemon",
-    "failed": "Could not add this pokemon",
-    "full": "Your pokebox is full. Subscribe for more server storage",
-    "autocomplete": "Enter Pokemon Name Or Type"
+    "title": "Yeni Pokémon",
+    "failed": "Bu Pokémon eklenemedi",
+    "full": "Pokebox'ın dolu. Daha fazla sunucu depolaması için abone ol",
+    "autocomplete": "Pokémon Adı veya Türü Gir"
   },
   "edit": {
-    "title": "Edit Pokemon",
-    "full": "Your pokebox is overflowing. Resubscribe or delete excess Pokemon",
-    "failed": "Sadly editing this pokemon failed"
+    "title": "Pokémon'u Düzenle",
+    "full": "Pokebox'ın taşıyor. Aboneliğini yenile veya fazla Pokémon'ları sil",
+    "failed": "Ne yazık ki bu Pokémon düzenlenemedi"
   },
   "delete": {
-    "title": "Delete Pokemon",
-    "failed": "Sadly deleting this pokemon failed"
+    "title": "Pokémon Sil",
+    "failed": "Ne yazık ki bu Pokémon silinemedi"
   },
   "bulkImport": {
-    "title": "Bulk Import Pokemon",
-    "failed": "Sadly bulk importing pokemon failed",
-    "selectAll": "Select All",
-    "clearSelection": "Clear Selection",
-    "importNPokemon": "Import {{count}}/{{total}}",
-    "beginImport": "Begin Import",
-    "paste": "Paste",
+    "title": "Toplu Pokémon İçe Aktar",
+    "failed": "Ne yazık ki toplu Pokémon içe aktarma başarısız oldu",
+    "selectAll": "Tümünü Seç",
+    "clearSelection": "Seçimi Temizle",
+    "importNPokemon": "{{count}}/{{total}} İçe Aktar",
+    "beginImport": "İçe Aktarmayı Başlat",
+    "paste": "Yapıştır",
     "errors": {
-      "parse": "Pasted data was not a supported format. Please make sure to include a header row.",
-      "pokemonId": "$t(common:pokemon) is not valid.",
-      "quickMove": "$t(pokeform.quickMove.label) is not valid.",
-      "cinematicMove": "$t(pokeform.cinematicMove.label) is not valid.",
-      "cinematicMove2": "$t(pokeform.cinematicMove2.label) is not valid.",
-      "level": "$t(pokeform.level.label) is not  is not a number between 1 and 41",
-      "individualAttack": "$t(pokeform.individualAttack.label) is not a number between 0 and 15.",
-      "individualDefense": "$t(pokeform.individualDefense.label) is not a number between 0 and 15",
-      "individualStamina": "$t(pokeform.individualStamina.label) is not a number between 0 and 15",
-      "cp": "$t(pokeform.cp.label) is not a number"
+      "parse": "Yapıştırılan veri desteklenen bir biçimde değil. Lütfen bir başlık satırı eklediğinden emin ol.",
+      "pokemonId": "$t(common:pokemon) geçerli değil.",
+      "quickMove": "$t(pokeform.quickMove.label) geçerli değil.",
+      "cinematicMove": "$t(pokeform.cinematicMove.label) geçerli değil.",
+      "cinematicMove2": "$t(pokeform.cinematicMove2.label) geçerli değil.",
+      "level": "$t(pokeform.level.label) 1 ile 41 arasında bir sayı değil",
+      "individualAttack": "$t(pokeform.individualAttack.label) 0 ile 15 arasında bir sayı değil.",
+      "individualDefense": "$t(pokeform.individualDefense.label) 0 ile 15 arasında bir sayı değil",
+      "individualStamina": "$t(pokeform.individualStamina.label) 0 ile 15 arasında bir sayı değil",
+      "cp": "$t(pokeform.cp.label) bir sayı değil"
     }
   },
   "bulkDelete": {
-    "title": "Bulk Delete Pokemon",
-    "failed": "Sadly bulk deleting pokemon failed",
-    "selectAll": "Select All",
-    "clearSelection": "Clear Selection",
-    "deleteNPokemon": "Delete {{count}} pokemon"
+    "title": "Toplu Pokémon Sil",
+    "failed": "Ne yazık ki toplu Pokémon silme başarısız oldu",
+    "selectAll": "Tümünü Seç",
+    "clearSelection": "Seçimi Temizle",
+    "deleteNPokemon": "{{count}} Pokémon sil"
   },
   "pokeform": {
     "cp": {
@@ -53,35 +53,35 @@
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "nickname": {
-      "label": "Nickname",
+      "label": "Takma Ad",
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "quickMove": {
-      "label": "Quick Move",
+      "label": "Hızlı Saldırı",
       "placeholder": "$t(common:placeholders.dropdown.required)"
     },
     "cinematicMove": {
-      "label": "Charge Move",
+      "label": "Güçlü Saldırı",
       "placeholder": "$t(common:placeholders.dropdown.required)"
     },
     "cinematicMove2": {
-      "label": "Second Charge Move",
+      "label": "İkinci Güçlü Saldırı",
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "individualAttack": {
-      "label": "Attack",
+      "label": "Saldırı",
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "individualDefense": {
-      "label": "Defense",
+      "label": "Savunma",
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "individualStamina": {
-      "label": "Stamina",
+      "label": "Dayanıklılık",
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "level": {
-      "label": "Level",
+      "label": "Seviye",
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "submit": {
@@ -91,17 +91,36 @@
       "label": "$t(common:save)"
     },
     "megaLevel": {
-      "placeholder": "$t(common:placeholders.dropdown.optional)"
+      "placeholder": "$t(common:placeholders.dropdown.optional)",
+      "label": "Mega Seviyesi"
+    },
+    "megaFormLevel": {
+      "label": "{{form}} Seviyesi"
     }
   },
   "poketile": {
     "cp": "$t(cp)",
-    "temporary": "Saving to server"
+    "temporary": "Sunucuya kaydediliyor"
   },
   "noPokemon": {
-    "title": "No Pokemon Found",
-    "clearFilter": "Clear Search Filter",
-    "description": "Pokebattler Raid Party requires you to add your best Pokemon in order to find the best counters! The more you add, the more accurate the raid party suggestions will be!",
-    "addPokemon": "The fastest way to add Pokemon is by clicking the plus button on the boss counters page. You can also add Pokemon one by one or by using the bulk import functionality."
+    "title": "Pokémon Bulunamadı",
+    "clearFilter": "Arama Filtresini Temizle",
+    "description": "En iyi karşıtları bulabilmesi için Pokebattler Raid Party'ye en iyi Pokémon'larını eklemen gerekir! Ne kadar çok eklersen akın grubu önerileri o kadar isabetli olur!",
+    "addPokemon": "Pokémon eklemenin en hızlı yolu patron karşıtları sayfasındaki artı düğmesine tıklamaktır. Pokémon'ları tek tek veya toplu içe aktarma özelliğiyle de ekleyebilirsin."
+  },
+  "verify": {
+    "title": "Doğrula",
+    "helpBody": "Doğrulanacak Pokémon'ları seç, arama metnini kopyala, Pokémon GO'nun kutu aramasına yapıştır, sonucun ekran görüntüsünü al ve buraya yükle. Doğrulama {{coins}} jeton tutar ve {{days}} gün geçerlidir; aktif olduğu sürece yeniden taramalar ücretsizdir.",
+    "helpBodyVerified": "Hesabın doğrulandı. Pokémon seç, arama metnini kopyala, Pokémon GO'da filtrelenen kutunun ekran görüntüsünü al ve yükle; doğrulaman aktif olduğu sürece yeniden taramalar ücretsizdir.",
+    "copySearchString": "Aramayı kopyala",
+    "searchStringCopied": "Arama metni kopyalandı; Pokémon GO'nun kutu aramasına yapıştır, sonra ekran görüntüsü al.",
+    "numSelected": "{{count}} seçili",
+    "clearSelection": "Temizle",
+    "uploadButton": "Ekran görüntüsü yükle ve doğrula ({{count}})",
+    "noPermission": "Ekran görüntünü yüklemek için fotoğraf arşivi izni gerekiyor.",
+    "success": "{{count}} Pokémon doğrulandı! ✓",
+    "noneMatched": "Sunucu seçili Pokémon'ların hiçbirini o ekran görüntüsüyle eşleştiremedi. Takma adları temizle, CP'nin göründüğünden emin ol ve tekrar dene.",
+    "notEnoughCoins": "Doğrulama için yeterli jeton yok.",
+    "failed": "Doğrulama başarısız oldu. Lütfen tekrar dene."
   }
 }

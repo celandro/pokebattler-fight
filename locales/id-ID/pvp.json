@@ -1,262 +1,262 @@
 {
   "news": {
-    "title": "Pokemon GO Battle League PvP News",
-    "description": "What's happening in Pokemon Go PvP right now. GO Battle League and Silph Cups are the most popular way to pvp. Pokebattler has analysis from top Pokemon Go PvP Trainers for competitive PvP. Learn from the best on how to beat your friends in head to head combat!",
+    "title": "Berita PvP Pokémon GO Battle League",
+    "description": "Apa yang sedang terjadi di PvP Pokémon GO saat ini. GO Battle League dan Silph Cup adalah cara PvP paling populer. Pokebattler punya analisis dari Trainer PvP Pokémon GO teratas untuk PvP kompetitif. Belajarlah dari yang terbaik cara mengalahkan temanmu dalam duel langsung!",
     "meta": {
       "description": "$t(pvp:news.description)",
       "image": "https://static.pokebattler.com/images/og_news_rankings.PNG"
     },
-    "join": "Calling all Pokemon GO Battle League PvP influencers and aspiring influencers: Get your voice heard by featuring your videos, articles, and infographics on Pokebattler.com.",
-    "joinCTA": "Contact us for details"
+    "join": "Panggilan untuk semua influencer dan calon influencer PvP Pokémon GO Battle League: suarakan pendapatmu dengan menampilkan video, artikel, dan infografismu di Pokebattler.com.",
+    "joinCTA": "Hubungi kami untuk detailnya"
   },
   "matrix": {
-    "title": "PvP Matrix Simulator",
-    "description": "See the results of your team of Pokemon battling an opposing team of Pokemon",
-    "loggedOut": "This feature is for logged in users only for performance reasons. It allows you to investigate every possible combination of results of two sets of pokemon. Create a free account in seconds to try this exciting new feature!",
-    "benefits": "Subscribers are able to run matrix simulations on a larger number of Pokemon and combinations of moves among other benefits.",
-    "zeroTypes": "Your subscription level does not allow for Matrix simulations by type. Upgrade today!",
+    "title": "Simulator Matriks PvP",
+    "description": "Lihat hasil tim Pokémon-mu bertarung melawan tim Pokémon lawan",
+    "loggedOut": "Fitur ini hanya untuk pengguna yang sudah masuk demi alasan performa. Fitur ini memungkinkanmu menyelidiki setiap kombinasi hasil yang mungkin dari dua kumpulan Pokémon. Buat akun gratis dalam hitungan detik untuk mencoba fitur baru yang seru ini!",
+    "benefits": "Pelanggan bisa menjalankan simulasi matriks dengan lebih banyak Pokémon dan kombinasi serangan, di antara keuntungan lainnya.",
+    "zeroTypes": "Level langgananmu tidak mengizinkan simulasi Matriks menurut tipe. Upgrade sekarang!",
     "meta": {
       "description": "$t(pvp:matrix.description)",
       "image": "https://static.pokebattler.com/images/og_pvp_matrix.PNG"
     },
-    "submit": "Calculate",
-    "swap": "Swap",
-    "copy": "Copy",
+    "submit": "Hitung",
+    "swap": "Tukar",
+    "copy": "Salin",
     "results": {
-      "description": "The attackers that were chosen are shown on the left in order of {{sort}}. The matchups for each of the attackers then follow, with the best matchups first and the worst matchups last.  The numbers in the ovals are the {{sort}} for the matchup, with blue being favorable, red being unfavorable and white being an even matchup",
+      "description": "Penyerang yang dipilih ditampilkan di kiri berurutan menurut {{sort}}. Matchup tiap penyerang kemudian menyusul, dengan matchup terbaik di awal dan terburuk di akhir. Angka di dalam oval adalah {{sort}} untuk matchup itu: biru berarti menguntungkan, merah berarti merugikan, dan putih berarti seimbang",
       "error": {
-        "title": "No Results Returned",
-        "description": "No pokemon matched your result. Only relavant Pokemon are covered by this tool. You likely need to change your League type or pick Pokemon closer to the maximum CP for this league."
+        "title": "Tidak Ada Hasil",
+        "description": "Tidak ada Pokémon yang cocok dengan hasilmu. Alat ini hanya mencakup Pokémon yang relevan. Kemungkinan kamu perlu mengganti jenis Liga atau memilih Pokémon yang lebih dekat dengan CP maksimum liga ini."
       },
       "shared": {
-        "title": "Custom Matrix Result",
-        "subtitle": "Created on {{date}}",
-        "description": "This result was created by user #{{userId}}. You can check out different matchups by running your own free matrix simulations!",
-        "params": "Below were the parameters used to create this result. You can create your own result by logging in and running a matrix simulation"
+        "title": "Hasil Matriks Kustom",
+        "subtitle": "Dibuat pada {{date}}",
+        "description": "Hasil ini dibuat oleh pengguna #{{userId}}. Kamu bisa melihat matchup lain dengan menjalankan simulasi matriks gratismu sendiri!",
+        "params": "Di bawah ini parameter yang dipakai untuk membuat hasil ini. Kamu bisa membuat hasilmu sendiri dengan masuk dan menjalankan simulasi matriks"
       },
       "share": {
-        "title": "Your Custom Matrix Result",
-        "subtitle": "Created on {{date}}",
-        "description": "This result was created by you. You can share this result with your friends who don't have Pokebattler accounts!",
-        "params": "Modify your simulation settings below to see other matchups"
+        "title": "Hasil Matriks Kustommu",
+        "subtitle": "Dibuat pada {{date}}",
+        "description": "Hasil ini kamu yang buat. Kamu bisa membagikannya kepada teman yang tidak punya akun Pokebattler!",
+        "params": "Ubah pengaturan simulasi di bawah untuk melihat matchup lain"
       }
     },
     "params": {
-      "addPokemon": "Add Pokemon",
-      "showMoveTypes": "Show Move Types",
-      "showPokemonTypes": "Show Pokemon Types",
-      "chooseParty": "Choose Battle Party",
+      "addPokemon": "Tambah Pokémon",
+      "showMoveTypes": "Tampilkan Tipe Serangan",
+      "showPokemonTypes": "Tampilkan Tipe Pokémon",
+      "chooseParty": "Pilih Tim Pertarungan",
       "requiresSubscription": {
-        "title": "Maximum Matrix Size Reached",
-        "description": "Support Pokebattler for higher limits"
+        "title": "Ukuran Matriks Maksimum Tercapai",
+        "description": "Dukung Pokebattler untuk batas lebih tinggi"
       },
       "attackerLeague": {
-        "title": "Choose Attackers",
-        "subtitle": "Matrix limits are based on your subscription",
+        "title": "Pilih Penyerang",
+        "subtitle": "Batas matriks tergantung pada langgananmu",
         "pokemonCategory": {
-          "title": "Choose Your Pokemon",
-          "subtitle": "{{numPokemon}}/{{maxPokemon}} Pokemon",
-          "description": "Touch a Pokemon to customize the moves or stats."
+          "title": "Pilih Pokémon-mu",
+          "subtitle": "{{numPokemon}}/{{maxPokemon}} Pokémon",
+          "description": "Sentuh Pokémon untuk menyesuaikan serangan atau statnya."
         },
         "pokemonType": {
-          "title": "Choose Your Types",
-          "subtitle": "{{numTypes}}/{{maxTypes}} Types",
-          "description": "Add all Pokemon of these types to your attackers."
+          "title": "Pilih Tipemu",
+          "subtitle": "{{numTypes}}/{{maxTypes}} Tipe",
+          "description": "Tambahkan semua Pokémon tipe ini ke penyerangmu."
         }
       },
       "defenderLeague": {
-        "title": "Choose Defenders",
-        "subtitle": "Upgrade for larger matrix sims",
+        "title": "Pilih Pembela",
+        "subtitle": "Upgrade untuk simulasi matriks lebih besar",
         "pokemonCategory": {
-          "title": "Choose Their Pokemon",
-          "subtitle": "{{numPokemon}}/{{maxPokemon}} Pokemon",
-          "description": "Touch a Pokemon to customize the moves or stats."
+          "title": "Pilih Pokémon Mereka",
+          "subtitle": "{{numPokemon}}/{{maxPokemon}} Pokémon",
+          "description": "Sentuh Pokémon untuk menyesuaikan serangan atau statnya."
         },
         "pokemonType": {
-          "title": "Choose Their Types",
-          "subtitle": "{{numTypes}}/{{maxTypes}} Types",
-          "description": "Add all Pokemon of these types to your defenders."
+          "title": "Pilih Tipe Mereka",
+          "subtitle": "{{numTypes}}/{{maxTypes}} Tipe",
+          "description": "Tambahkan semua Pokémon tipe ini ke pembelamu."
         }
       }
     }
   },
   "rankings": {
-    "title": "PvP Rankings",
-    "description": "Pokemon GO Battle League PvP Rankings of which Pokemon are the strongest.",
+    "title": "Peringkat PvP",
+    "description": "Peringkat PvP Pokémon GO Battle League tentang Pokémon mana yang paling kuat.",
     "meta": {
-      "description": "Pokebattler's Pokemon GO Battle League PvP rankings finds the best PvP Pokemon in Pvp! Find out who is strongest in Great League, Master League, Ultra League and all the Silph Cups!",
+      "description": "Peringkat PvP Pokémon GO Battle League dari Pokebattler menemukan Pokémon PvP terbaik di PvP! Cari tahu siapa yang terkuat di Great League, Master League, Ultra League, dan semua Silph Cup!",
       "image": "https://static.pokebattler.com/images/og_pvp_rankings.PNG"
     },
     "welcome": {
-      "title": "Pokemon GO Battle League PvP is upon us!",
-      "paragraph1": "Pokebattler supports both GO Battle League and Silph Arena Cups. Our Random Shield settings are a great way to quickly analyze which Pokemon have the advantage over others. But dive in to see all the different shield scenarios. ",
-      "paragraph2": "The Top 30 rankings give you an idea of what wins against the general field. The Counters rankings lets you know which Pokemon beat the Top 30 mons.  Finally, current meta and predicted meta matrix links allow you to see how the top 24 most popular Pokemon fair against a short list of meta Pokemon.  Pokemon GO Battle League PVP is very complex but these rankings should get you started!",
-      "closing": "We hope you are as excited as we are about what PvP brings to Pokemon Go. We hope these lists help guide you to building a strong team. Pokebattler will continue working on providing more refined lists and additional PvP features as time goes on.",
-      "link": "Older Silph Cup Rankings"
+      "title": "PvP Pokémon GO Battle League sudah hadir!",
+      "paragraph1": "Pokebattler mendukung GO Battle League dan Silph Arena Cup. Pengaturan Perisai Acak kami adalah cara yang bagus untuk cepat menganalisis Pokémon mana yang lebih unggul. Tapi selami juga untuk melihat semua skenario perisai yang berbeda. ",
+      "paragraph2": "Peringkat 30 Teratas memberimu gambaran apa yang menang melawan lawan secara umum. Peringkat Counter memberi tahu Pokémon mana yang mengalahkan 30 Pokémon teratas. Terakhir, tautan matriks meta saat ini dan meta prediksi memungkinkanmu melihat bagaimana 24 Pokémon paling populer bersaing melawan daftar pendek Pokémon meta. PvP Pokémon GO Battle League sangat kompleks, tetapi peringkat ini bisa jadi titik awalmu!",
+      "closing": "Kami harap kamu sama antusiasnya dengan kami tentang apa yang dibawa PvP ke Pokémon GO. Kami harap daftar ini membantumu menyusun tim yang kuat. Pokebattler akan terus berupaya menyediakan daftar yang lebih matang dan fitur PvP tambahan seiring waktu.",
+      "link": "Peringkat Silph Cup Lama"
     },
     "old": {
-      "title": "Old Silph Cups!",
-      "paragraph1": "Silph Leagues are in person Pokemon Go PvP tournaments with rules that rotate each season. They have different rules each month and the Pokemon that are the best changes quite a bit month to month!",
-      "paragraph2": "Below are the older Silph Leagues that Pokebattler still supports",
-      "closing": "Silph Leagues are a lot of fun! Hope these old Silph Cup rankings help you see what types of Pokemon can be the best given different rules",
-      "link": "Current Pokemon GO Pvp Rankings"
+      "title": "Silph Cup Lama!",
+      "paragraph1": "Silph League adalah turnamen PvP Pokémon GO tatap muka dengan aturan yang berganti tiap musim. Aturannya berbeda setiap bulan dan Pokémon terbaiknya cukup banyak berubah dari bulan ke bulan!",
+      "paragraph2": "Di bawah ini Silph League lama yang masih didukung Pokebattler",
+      "closing": "Silph League sangat seru! Semoga peringkat Silph Cup lama ini membantumu melihat jenis Pokémon apa yang bisa jadi terbaik dengan aturan yang berbeda",
+      "link": "Peringkat PvP Pokémon GO Terkini"
     },
     "buttons": {
-      "attacker": "Well Rounded",
-      "defender": "Counters",
-      "gotoRankings": "Go to Ranking",
+      "attacker": "Serba Bisa",
+      "defender": "Counter",
+      "gotoRankings": "Buka Peringkat",
       "predicted": {
-        "label": "Predicted Meta",
-        "description": "Matrix Analysis of the Top Tier Pokemon "
+        "label": "Meta Prediksi",
+        "description": "Analisis Matriks Pokémon Tier Teratas "
       },
       "current": {
-        "label": "Current Meta",
-        "description": "Matrix Analysis of the Top Tier Pokemon "
+        "label": "Meta Saat Ini",
+        "description": "Analisis Matriks Pokémon Tier Teratas "
       },
       "defenders": {
-        "label": "Top 30",
-        "description": "Toughest Pokemon To Beat Overall"
+        "label": "30 Teratas",
+        "description": "Pokémon Tersulit Dikalahkan Secara Keseluruhan"
       },
       "attackers": {
-        "label": "Counters",
-        "description": "Best Counters to the Top 30"
+        "label": "Counter",
+        "description": "Counter Terbaik untuk 30 Teratas"
       },
       "pokedex": {
-        "label": "Pokedex",
-        "description": "Matchups and Counters to every Pokemon"
+        "label": "Pokédex",
+        "description": "Matchup dan Counter untuk setiap Pokémon"
       }
     },
     "featured": {
       "title": {
-        "attacker": "Avg Combat Stats Vs. Top 30 Well Rounded Pokemon",
-        "defender": "Avg Combat Stats Vs. All Possible Pokemon"
+        "attacker": "Rata-rata Stat Tarung Vs. 30 Pokémon Serba Bisa Teratas",
+        "defender": "Rata-rata Stat Tarung Vs. Semua Pokémon"
       },
-      "deepLink": "See more details for {{pokemon}}"
+      "deepLink": "Lihat detail {{pokemon}}"
     },
     "list": {
-      "title": "PvP {{league}} Rankings - {{typeSelection}}",
-      "titleBar": "PvP {{league}} Rankings",
-      "subtitle": "Top 30 {{typeSelection}}",
+      "title": "Peringkat PvP {{league}} - {{typeSelection}}",
+      "titleBar": "Peringkat PvP {{league}}",
+      "subtitle": "30 {{typeSelection}} Teratas",
       "meta": {
-        "description": "See The Pokemon GO {{typeSelection}} For {{league}} PvP With Pokebattler's Custom Simulation Based PvP Rankings!",
+        "description": "Lihat {{typeSelection}} Pokémon GO untuk PvP {{league}} dengan Peringkat PvP berbasis simulasi kustom dari Pokebattler!",
         "image": "https://static.pokebattler.com/images/og_pvp_rankings.png"
       },
       "descriptions": {
-        "title": "About these Rankings",
-        "text": "This PvP {{type}} ranking is based off simulating combat with {{league}} Pokemon. The ranking simulation was run with the {{strategies.attack}} attack strategy. $t(common:simulation, {'count': {{numSims}}}) performed with {{details}}.",
-        "help1": "You can click on any of the Pokemon below to see the results for different movesets or click the grouping icon second from the right in the top right to see them ungrouped. Sort order can be changed by clicking the top right sort icon and selecting the type of sort you prefer.",
-        "helpAlert": "Don't have all these moves? Change the Move Meta above to see non-dual and non-tm rankings!",
-        "attackers": "counters",
-        "defenders": "well rounded",
+        "title": "Tentang Peringkat Ini",
+        "text": "Peringkat PvP {{type}} ini didasarkan pada simulasi pertarungan dengan Pokémon {{league}}. Simulasi peringkat dijalankan dengan strategi serangan {{strategies.attack}}. $t(common:simulation, {'count': {{numSims}}}) dilakukan dengan {{details}}.",
+        "help1": "Kamu bisa mengeklik Pokémon mana pun di bawah untuk melihat hasil set serangan yang berbeda, atau mengeklik ikon pengelompokan kedua dari kanan di kanan atas untuk melihatnya tanpa dikelompokkan. Urutan bisa diubah dengan mengeklik ikon urutkan di kanan atas dan memilih jenis urutan yang kamu suka.",
+        "helpAlert": "Tidak punya semua serangan ini? Ubah Meta Serangan di atas untuk melihat peringkat tanpa dua serangan dan tanpa TM!",
+        "attackers": "counter",
+        "defenders": "serba bisa",
         "details": {
-          "attackers": "every currently available Pokemon with every possible moveset simulated against the top 30 well rounded Pokemon with every possible moveset. The best 30 counters with their best moveset based on {{sort}} with all Pokemon who each {{shieldStrategy}} were kept and are displayed here.",
-          "defenders": "each possible moveset simulated against Pokemon with every possible moveset. The results of all possible combats were averaged and the best 30 well rounded Pokemon with their best moveset based on {{sort}} with all Pokemon who each {{shieldStrategy}} were kept and are displayed here."
+          "attackers": "setiap Pokémon yang saat ini tersedia dengan setiap set serangan yang mungkin, disimulasikan melawan 30 Pokémon serba bisa teratas dengan setiap set serangan yang mungkin. 30 counter terbaik dengan set serangan terbaiknya berdasarkan {{sort}}, dengan semua Pokémon yang masing-masing {{shieldStrategy}}, disimpan dan ditampilkan di sini.",
+          "defenders": "setiap set serangan yang mungkin disimulasikan melawan Pokémon dengan setiap set serangan yang mungkin. Hasil semua pertarungan yang mungkin dirata-ratakan, dan 30 Pokémon serba bisa terbaik dengan set serangan terbaiknya berdasarkan {{sort}}, dengan semua Pokémon yang masing-masing {{shieldStrategy}}, disimpan dan ditampilkan di sini."
         }
       },
-      "loading": "Generating {{type}} ranking results. Many millions of simulations were required to perform this analysis but the results will be soon. Please do not reload your browser.",
+      "loading": "Membuat hasil peringkat {{type}}. Analisis ini memerlukan jutaan simulasi, tetapi hasilnya akan segera muncul. Jangan muat ulang browsermu.",
       "typeSelection": {
-        "label": "Ranking Type",
-        "attacker": "Counters",
-        "defender": "Well Rounded",
+        "label": "Jenis Peringkat",
+        "attacker": "Counter",
+        "defender": "Serba Bisa",
         "attackers": "$t(pvp:rankings.list.typeSelection.attacker)",
         "defenders": "$t(pvp:rankings.list.typeSelection.defender)"
       },
       "settings": {
-        "level": "Pokemon Levels"
+        "level": "Level Pokémon"
       }
     }
   },
   "pokedex": {
-    "title": "{{league}} Pokedex",
+    "title": "Pokédex {{league}}",
     "meta": {
-      "description": "Pokemon GO Battle League {{league}} Pokedex is a customizable guide to what Pokemon counter {{defender}} and what Pokemon {{defender}} has the best attack matchups against in PVP.",
+      "description": "Pokédex {{league}} Pokémon GO Battle League adalah panduan yang bisa disesuaikan tentang Pokémon apa yang meng-counter {{defender}} dan Pokémon apa yang paling unggul diserang oleh {{defender}} di PvP.",
       "image": "https://static.pokebattler.com/images/og_pvp_pokedex.jpg"
     },
-    "intro": "Welcome to the Pokebattler Pokemon Go Battle League PvP Pokedex for {{defender}}. You can find {{defender}}'s best PvP movesets as well as their matchups against the most common defenders in {{league}}. You can also find the best counters to {{defender}} as well as the moves that help defend best against those counters. Feel free to change the options below to see the effect of different combat situations or to change the ordering to your liking. As always, the results on this page are generated by the Pokebattler Pokemon Go PvP Simulator. You can drill down to any individual simulation by simply clicking on the image of the pokemon opponent",
-    "loading": "Generating detailed PvP analysis for {{defender}}. More than a million simulations are required to generate this page. It won't take long though.",
-    "invalid": "{{defender}} is not considered part of {{league}} by Pokebattler. Either its CP is too low to be useful or it is not possible to obtain one that has a low enough CP to qualify or it is in the ban list. The results below are for entertainment value only.",
+    "intro": "Selamat datang di Pokédex PvP Pokémon GO Battle League Pokebattler untuk {{defender}}. Kamu bisa menemukan set serangan PvP terbaik {{defender}} serta matchup-nya melawan pembela paling umum di {{league}}. Kamu juga bisa menemukan counter terbaik terhadap {{defender}} serta serangan yang paling membantu bertahan melawan counter tersebut. Silakan ubah opsi di bawah untuk melihat efek situasi pertarungan yang berbeda, atau ubah urutannya sesukamu. Seperti biasa, hasil di halaman ini dibuat oleh Simulator PvP Pokémon GO Pokebattler. Kamu bisa menelusuri tiap simulasi hanya dengan mengeklik gambar Pokémon lawan",
+    "loading": "Membuat analisis PvP rinci untuk {{defender}}. Perlu lebih dari satu juta simulasi untuk membuat halaman ini. Tapi tidak akan lama.",
+    "invalid": "{{defender}} tidak dianggap bagian dari {{league}} oleh Pokebattler. CP-nya terlalu rendah untuk berguna, atau tidak mungkin mendapatkan yang CP-nya cukup rendah untuk memenuhi syarat, atau ia ada di daftar larangan. Hasil di bawah hanya untuk hiburan.",
     "about": {
-      "title": "About this Pokemon GO Battle League PvP {{league}} Analysis",
-      "text1": "This analysis for {{pokemon}} is based off simulating {{league}} PvP combat. The ranking simulation was run using {{shieldStrategy}} based on the Monte Carlo simulation type. Every possible Pokemon with every possible moveset was considered to find the best counters to beat {{defender}}. Up to 10 simulations were performed against each of the best movesets for those counters/matchups for a total of {{simulationCount}} simulations. The best 30 counters as well as the results of the matchups against the {{league}} well rounded defenders is shown here based on {{sort}} are displayed here.",
-      "text2": "You can click on any of the attackers to see the results of additional movesets. Sort order can be changed by clicking the sort icon in the top right of each result and selecting the type of sort you prefer",
+      "title": "Tentang Analisis PvP {{league}} Pokémon GO Battle League Ini",
+      "text1": "Analisis untuk {{pokemon}} ini didasarkan pada simulasi pertarungan PvP {{league}}. Simulasi peringkat dijalankan memakai {{shieldStrategy}} berdasarkan jenis simulasi Monte Carlo. Setiap Pokémon yang mungkin dengan setiap set serangan yang mungkin dipertimbangkan untuk menemukan counter terbaik guna mengalahkan {{defender}}. Hingga 10 simulasi dilakukan terhadap masing-masing set serangan terbaik untuk counter/matchup tersebut, dengan total {{simulationCount}} simulasi. 30 counter terbaik serta hasil matchup melawan pembela serba bisa {{league}} berdasarkan {{sort}} ditampilkan di sini.",
+      "text2": "Kamu bisa mengeklik penyerang mana pun untuk melihat hasil set serangan tambahan. Urutan bisa diubah dengan mengeklik ikon urutkan di kanan atas tiap hasil dan memilih jenis urutan yang kamu suka",
       "text3": {
-        "text": "TBD Additional information can be found in the {{link}}",
-        "link": "help section"
+        "text": "TBD Informasi tambahan ada di {{link}}",
+        "link": "bagian bantuan"
       }
     },
     "bestAttack": {
-      "title": "Best General Movesets",
+      "title": "Set Serangan Umum Terbaik",
       "subtitle": "By {{sort}}",
-      "rankingTitle": "Avg Combat Stats Vs. Well Rounded Defenders"
+      "rankingTitle": "Rata-rata Stat Tarung Vs. Pembela Serba Bisa"
     },
     "bestDefense": {
-      "title": "Best Defensive Movesets",
+      "title": "Set Serangan Bertahan Terbaik",
       "subtitle": "By {{sort}}",
-      "rankingTitle": "Avg Combat Stats of Top 6 Counters Vs {{defender}} "
+      "rankingTitle": "Rata-rata Stat Tarung 6 Counter Teratas Vs {{defender}} "
     },
     "attackMatchups": {
-      "title": "General Matchups",
+      "title": "Matchup Umum",
       "subtitle": "By {{sort}}",
-      "text": "Below you can find the matchups for {{defender}} versus the most well rounded {{league}} opponents. This ranking show the best matchups in terms of {{sort}} first."
+      "text": "Di bawah ini matchup {{defender}} melawan lawan {{league}} paling serba bisa. Peringkat ini menampilkan matchup terbaik dari segi {{sort}} di urutan pertama."
     },
     "bestCounters": {
-      "title": "{{defender}} Counters",
+      "title": "Counter {{defender}}",
       "subtitle": "By {{sort}}",
-      "text": "The best counters for {{defender}} in {{league}} are below. You will find the best counters in terms of {{sort}} at the top of this list. These Pokemon might not be great in general but they are the best for defeating {{defender}} "
+      "text": "Counter terbaik untuk {{defender}} di {{league}} ada di bawah. Counter terbaik dari segi {{sort}} ada di urutan teratas daftar ini. Pokémon ini mungkin tidak hebat secara umum, tetapi merekalah yang terbaik untuk mengalahkan {{defender}} "
     }
   },
   "rankingTypes": {
-    "label": "Ranking Type",
+    "label": "Jenis Peringkat",
     "attackers": {
-      "label": "Counters",
-      "description": "The best counters against the top 30 well rounded Pokemon"
+      "label": "Counter",
+      "description": "Counter terbaik melawan 30 Pokémon serba bisa teratas"
     },
     "defenders": {
-      "label": "Well Rounded",
-      "description": "The top 30 well rounded Pokemon against every possible opponent and moveset"
+      "label": "Serba Bisa",
+      "description": "30 Pokémon serba bisa teratas melawan setiap lawan dan set serangan yang mungkin"
     }
   },
   "articles": {
-    "title": "Latest PvP News!",
-    "subtitle": "Articles and Videos From Top PvP Players"
+    "title": "Berita PvP Terbaru!",
+    "subtitle": "Artikel dan Video dari Pemain PvP Teratas"
   },
   "navigation": {
     "leagues": {
       "COMBAT_LEAGUE_DEFAULT_GREAT": {
         "title": "Great League",
-        "intro": "Pokemon GO Battle League begins each season with Great League. It is mostly free of legendaries and has a wide array of possible Pokemon. It is dominated by low attack defensive Pokemon like Galarian Stunfisk and Azumarill."
+        "intro": "Pokémon GO Battle League memulai setiap musim dengan Great League. Liga ini hampir bebas Pokémon Legendaris dan punya banyak pilihan Pokémon. Liga ini didominasi Pokémon bertahan berserangan rendah seperti Stunfisk Galar dan Azumarill."
       },
       "COMBAT_LEAGUE_DEFAULT_ULTRA": {
         "title": "Ultra League",
-        "intro": "Pokemon GO Battle League continues with Ultra League second in each season. Ultra league is a Pokemon Go PvP format that favors defensive heavy hitters such as Giratina and Cresselia. Most competitive Pokemon are expensive to power up but there are some lower stardust options."
+        "intro": "Pokémon GO Battle League berlanjut dengan Ultra League sebagai urutan kedua di tiap musim. Ultra League adalah format PvP Pokémon GO yang menguntungkan pemukul kuat bertahan seperti Giratina dan Cresselia. Kebanyakan Pokémon kompetitifnya mahal untuk ditingkatkan, tetapi ada beberapa pilihan yang lebih hemat stardust."
       },
       "COMBAT_LEAGUE_DEFAULT_MASTER": {
         "title": "Master League",
-        "intro": "Pokemon GO Battle League will then have Master League third in each season. Master League is a Pokemon Go PvP format without any limits and is dominated by level 40 defensive Legendaries and dragon types with dual charge moves. This is a very expensive league to be competitive in and is not recommended for beginners."
+        "intro": "Pokémon GO Battle League kemudian menghadirkan Master League sebagai urutan ketiga di tiap musim. Master League adalah format PvP Pokémon GO tanpa batasan apa pun dan didominasi Pokémon Legendaris bertahan level 40 serta tipe Naga dengan dua serangan charged. Liga ini sangat mahal untuk bisa bersaing dan tidak disarankan bagi pemula."
       },
       "COMBAT_LEAGUE_PREMIER_CUP": {
         "title": "Premier Cup",
-        "intro": "Pokemon GO Battle League has added Premier Cup to run at the same time as Master League. Premier Cup is like Master League but does not allow Mythical or Legendary Pokemon. It  is dominated by level 40 pseudo-legendaries with dual charge moves. This is a slightly more affordable league than Master league but is also not recommended for beginners."
+        "intro": "Pokémon GO Battle League menambahkan Premier Cup yang berjalan bersamaan dengan Master League. Premier Cup seperti Master League, tetapi tidak membolehkan Pokémon Mythical atau Legendaris. Liga ini didominasi pseudo-legendaris level 40 dengan dua serangan charged. Liga ini sedikit lebih terjangkau daripada Master League, tetapi juga tidak disarankan bagi pemula."
       },
       "COMBAT_LEAGUE_ULTRA_PREMIER_CUP": {
         "title": "Ultra Premier Cup",
-        "intro": "Pokemon GO Battle League has added an Ultra League version of Premier Cup to run at the same time as Ultra League. Ultra Premier Cup is like Ultra League but does not allow Mythical or Legendary Pokemon.  It is dominated by community day Pokemon with powerful legacy moves that are not available without elite TMs."
+        "intro": "Pokémon GO Battle League menambahkan Premier Cup versi Ultra League yang berjalan bersamaan dengan Ultra League. Ultra Premier Cup seperti Ultra League, tetapi tidak membolehkan Pokémon Mythical atau Legendaris. Liga ini didominasi Pokémon Community Day dengan serangan legacy kuat yang tidak bisa didapat tanpa elite TM."
       },
       "COMBAT_LEAGUE_VS_SEEKER_MASTER_PREMIER_CLASSIC": {
         "title": "Premier Cup Classic",
-        "intro": "Pokemon GO Battle League has added Premier Cup to run at the same time as Master League. Premier Cup is like Master League but does not allow Mythical or Legendary Pokemon. It  is dominated by level 40 pseudo-legendaries with dual charge moves. This is a slightly more affordable league than Master league but is also not recommended for beginners."
+        "intro": "Pokémon GO Battle League menambahkan Premier Cup yang berjalan bersamaan dengan Master League. Premier Cup seperti Master League, tetapi tidak membolehkan Pokémon Mythical atau Legendaris. Liga ini didominasi pseudo-legendaris level 40 dengan dua serangan charged. Liga ini sedikit lebih terjangkau daripada Master League, tetapi juga tidak disarankan bagi pemula."
       },
       "COMBAT_LEAGUE_VS_SEEKER_ULTRA_PREMIER_CLASSIC": {
         "title": "Ultra Premier Cup Classic",
-        "intro": "Pokemon GO Battle League has added an Ultra League version of Premier Cup to run at the same time as Ultra League. Ultra Premier Cup is like Ultra League but does not allow Mythical or Legendary Pokemon.  It is dominated by community day Pokemon with powerful legacy moves that are not available without elite TMs."
+        "intro": "Pokémon GO Battle League menambahkan Premier Cup versi Ultra League yang berjalan bersamaan dengan Ultra League. Ultra Premier Cup seperti Ultra League, tetapi tidak membolehkan Pokémon Mythical atau Legendaris. Liga ini didominasi Pokémon Community Day dengan serangan legacy kuat yang tidak bisa didapat tanpa elite TM."
       },
       "COMBAT_LEAGUE_VS_SEEKER_GREAT_REMIX": {
         "title": "Great League Remix",
-        "intro": "A special form of Great League with the 10 most popular Pokemon for Pokemon GO Battle League have been banned"
+        "intro": "Bentuk khusus Great League: 10 Pokémon paling populer di Pokémon GO Battle League dilarang"
       },
       "COMBAT_LEAGUE_VS_SEEKER_GREAT_ELEMENT": {
         "title": "Great League Element",
-        "intro": "A restricted cup with a maximum cp of 500."
+        "intro": "Cup terbatas dengan CP maksimum 500."
       },
       "COMBAT_LEAGUE_VS_SEEKER_GREAT_BIDOOF": {
         "title": "Great League Bidoof",
@@ -264,39 +264,44 @@
       },
       "COMBAT_LEAGUE_SILPH_SUNRISE_CUP": {
         "title": "{{title}}",
-        "intro": "The Silph Arena Season 3 cup for October featuring Pokemon that are Flying, Grass, Fire, Ground or Normal types that are not Rock types, or Megas. The Silph Arena is a monthly set of community tournaments that has different rules each month.  For more information, visit https://silph.gg/."
+        "intro": "Silph Arena Season 3 cup bulan Oktober, menampilkan Pokémon tipe Terbang, Rumput, Api, Tanah, atau Normal yang bukan tipe Batu atau Mega. Silph Arena adalah rangkaian turnamen komunitas bulanan dengan aturan berbeda setiap bulan. Untuk informasi lebih lanjut, kunjungi https://silph.gg/."
       },
       "COMBAT_LEAGUE_SILPH_MARSH_CUP": {
         "title": "{{title}}",
-        "intro": "The Silph Arena Season 3 cup for November featuring Pokemon that are Poison, Ghost, Bug, Grass or Water types except for Tropius, Abomasnow and Megas. The Silph Arena is a monthly set of community tournaments that has different rules each month.  For more information, visit https://silph.gg/."
+        "intro": "Silph Arena Season 3 cup bulan November, menampilkan Pokémon tipe Racun, Hantu, Serangga, Rumput, atau Air, kecuali Tropius, Abomasnow, dan Mega. Silph Arena adalah rangkaian turnamen komunitas bulanan dengan aturan berbeda setiap bulan. Untuk informasi lebih lanjut, kunjungi https://silph.gg/."
       },
       "COMBAT_LEAGUE_SILPH_LABYRINTH_CUP": {
         "title": "{{title}}",
-        "intro": "The Silph Arena Season 3 cup for February requiring all Pokemon be of different types, and banning the strongest Pokemon. The Silph Arena is a monthly set of community tournaments that has different rules each month.  For more information, visit https://silph.gg/."
+        "intro": "Silph Arena Season 3 cup bulan Februari mengharuskan semua Pokémon berbeda tipe, dan melarang Pokémon terkuat. Silph Arena adalah rangkaian turnamen komunitas bulanan dengan aturan berbeda setiap bulan. Untuk informasi lebih lanjut, kunjungi https://silph.gg/."
       },
       "COMBAT_LEAGUE_VS_SEEKER_GREAT_HALLOWEEN": {
         "title": "Halloween Cup",
-        "intro": "The Great League Halloween Cup is the first official typed cup from Niantic. Only Pokemon that are Poison, Bug, Ghost, Dark or Fairy type are allowed. It will be held from October 26th to November 3rd from 6pm til midnight."
+        "intro": "Great League Halloween Cup adalah cup bertipe resmi pertama dari Niantic. Hanya Pokémon tipe Racun, Serangga, Hantu, Kegelapan, atau Peri yang diizinkan. Akan diadakan dari 26 Oktober sampai 3 November, pukul 6 sore hingga tengah malam."
       },
       "COMBAT_LEAGUE_VS_SEEKER_GREAT_FLYING": {
         "title": "Flying Cup",
-        "intro": "The Great League Flying Cup is the second official typed cup from Niantic. Only Pokemon that can fly are allowed It will be held on November 5th from 6pm til midnight."
+        "intro": "Great League Flying Cup adalah cup bertipe resmi kedua dari Niantic. Hanya Pokémon yang bisa terbang yang diizinkan. Akan diadakan pada 5 November, pukul 6 sore hingga tengah malam."
       },
       "COMBAT_LEAGUE_VS_SEEKER_GREAT_KANTO": {
         "title": "Kanto Cup",
-        "intro": "The Great League Kanto Cup is an official typed cup from Niantic from November 16 to November 23. Only Kanto region Pokemon with pokedex numbers between 1 and 151 are eligible."
+        "intro": "Great League Kanto Cup adalah cup bertipe resmi dari Niantic dari 16 November sampai 23 November. Hanya Pokémon wilayah Kanto bernomor Pokédex antara 1 dan 151 yang memenuhi syarat."
       },
       "COMBAT_LEAGUE_VS_SEEKER_GREAT_HOLIDAY": {
         "title": "Holiday Cup",
-        "intro": "The Great League Holiday Cup is an official typed cup from Niantic from December 28 to January 4. Only Pokemon that are Normal, Grass, Electric, Ice, Flying, and Ghost types are eligible."
+        "intro": "Great League Holiday Cup adalah cup bertipe resmi dari Niantic dari 28 Desember sampai 4 Januari. Hanya Pokémon tipe Normal, Rumput, Listrik, Es, Terbang, dan Hantu yang memenuhi syarat."
       }
     },
     "pokemonCondition": {
-      "WITH_POKEMON_CP_LIMIT": "Max CP",
-      "WITH_POKEMON_TYPE": "Pokemon Types",
-      "WITH_POKEMON_CATEGORY": "Category",
-      "WITH_POKEDEX_GENERATION": "Generations",
-      "NONE": "No Limits"
+      "WITH_POKEMON_CP_LIMIT": "CP Maks",
+      "WITH_POKEMON_TYPE": "Tipe Pokémon",
+      "WITH_POKEMON_CATEGORY": "Kategori",
+      "WITH_POKEDEX_GENERATION": "Generasi",
+      "NONE": "Tanpa Batas"
     }
+  },
+  "maintenance": {
+    "title": "PvP sedang dalam pemeliharaan selama GoFest",
+    "body": "Kami memfokuskan server pada raid selama GoFest, jadi peringkat PvP dan simulator pertarungan untuk sementara tidak tersedia. Untuk peringkat PvP sementara ini, kami merekomendasikan pvpoke.com.",
+    "cta": "Buka pvpoke.com"
   }
 }

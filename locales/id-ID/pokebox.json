@@ -1,136 +1,136 @@
 {
   "title": "Pokebox",
   "meta": {
-    "description": "Store your Pokemon Go Pokemon for custom raid results and more!"
+    "description": "Simpan Pokémon GO-mu untuk hasil raid kustom dan lainnya!"
   },
-  "blurb": "Add your Pokemon for custom results!  You can add your Pokemon one at a time using the blue circle to the right. You also have the option of using the bulk import functionality to add Pokemon from other apps. There is a sort button in the top right to help you find your Pokemon",
+  "blurb": "Tambahkan Pokémon-mu untuk hasil yang disesuaikan! Kamu bisa menambahkan Pokémon satu per satu lewat lingkaran biru di kanan. Kamu juga bisa memakai fitur impor massal untuk menambahkan Pokémon dari aplikasi lain. Ada tombol urutkan di kanan atas untuk membantumu menemukan Pokémon",
   "pokemonList": {
-    "title": "Your Custom Pokebox",
+    "title": "Pokebox Kustommu",
     "meta": {
-      "description": "Store your Pokemon Go Pokemon for custom raid results and more!"
+      "description": "Simpan Pokémon GO-mu untuk hasil raid kustom dan lainnya!"
     },
-    "zero": "Add your Pokemon by clicking the box to the left.",
-    "zeroDescription": "If you already added Pokemon in the past, you may have logged in with a different account. Your accounts will automatically be linked if they use the same email address.",
-    "zeroHelp": "If they do not have the same email address, {{link}} with the userIds of the accounts you need to link",
-    "email": "email Pokebattler",
-    "showMore": "Show More",
+    "zero": "Tambahkan Pokémon dengan mengeklik kotak di kiri.",
+    "zeroDescription": "Jika dulu sudah pernah menambahkan Pokémon, mungkin kamu masuk dengan akun lain. Akunmu akan otomatis tertaut jika memakai alamat email yang sama.",
+    "zeroHelp": "Jika alamat emailnya tidak sama, {{link}} dengan menyertakan userId akun-akun yang perlu kamu tautkan",
+    "email": "kirim email ke Pokebattler",
+    "showMore": "Tampilkan Lainnya",
     "filter": {
-      "label": "Filter pokemon",
-      "hint": "Enter comma separated Pokemon or Types"
+      "label": "Filter Pokémon",
+      "hint": "Masukkan Pokémon atau Tipe, pisahkan dengan koma"
     }
   },
   "add": {
     "title": "Pokebox",
     "meta": {
-      "description": "Add a Pokemon to your Pokebox"
+      "description": "Tambahkan Pokémon ke Pokebox-mu"
     },
-    "description": "Add Pokemon",
-    "pokemon": "Choose Pokemon",
-    "pokemonSelect": "Choose Pokemon"
+    "description": "Tambah Pokémon",
+    "pokemon": "Pilih Pokémon",
+    "pokemonSelect": "Pilih Pokémon"
   },
   "deleteAll": {
-    "button": "Delete All",
-    "title": "Delete All",
+    "button": "Hapus Semua",
+    "title": "Hapus Semua",
     "meta": {
-      "description": "Remove a Pokemon from your Pokebox."
+      "description": "Hapus Pokémon dari Pokebox-mu."
     },
-    "confirmation": "This will delete all Pokemon in your Pokebox, are you sure?",
-    "irreversible": "This cannot be undone!"
+    "confirmation": "Ini akan menghapus semua Pokémon di Pokebox-mu, kamu yakin?",
+    "irreversible": "Tindakan ini tidak bisa dibatalkan!"
   },
   "export": {
-    "button": "Bulk Export"
+    "button": "Ekspor Massal"
   },
   "import": {
-    "button": "Bulk Import",
-    "title": "Pokebox Import",
+    "button": "Impor Massal",
+    "title": "Impor Pokebox",
     "meta": {
-      "description": "Add Pokemon to your Pokebox from 3rd party programs."
+      "description": "Tambahkan Pokémon ke Pokebox-mu dari program pihak ketiga."
     },
-    "description": "Import Pokemon",
-    "parse": "Begin Import",
-    "hintText": "Many formats are supported. Make sure to include a header row.",
-    "floatingLabel": "Copy and paste your Pokemon here",
-    "reverseSort": "Reverse Sort",
+    "description": "Impor Pokémon",
+    "parse": "Mulai Impor",
+    "hintText": "Banyak format didukung. Pastikan menyertakan baris header.",
+    "floatingLabel": "Salin dan tempel Pokémon-mu di sini",
+    "reverseSort": "Balik Urutan",
     "table": {
-      "header": "Select the Pokemon you wish to import below",
-      "selectAll": "Select All"
+      "header": "Pilih Pokémon yang ingin kamu impor di bawah",
+      "selectAll": "Pilih Semua"
     },
     "urlUpload": {
-      "title": "Upload from URL",
-      "description": "Import Pokemon from a URL such as Dropbox",
+      "title": "Unggah dari URL",
+      "description": "Impor Pokémon dari URL seperti Dropbox",
       "hintText": "https://www.dropbox.com/s/###############/scan_data.json?dl=0"
     },
     "fileUpload": {
-      "title": "Upload from File",
-      "description": "Import Pokemon from a file download such as csv"
+      "title": "Unggah dari File",
+      "description": "Impor Pokémon dari file unduhan seperti csv"
     },
     "advanced": {
-      "title": "Advanced Settings",
-      "description": "Custom support for 3rd party apps"
+      "title": "Pengaturan Lanjutan",
+      "description": "Dukungan khusus untuk aplikasi pihak ketiga"
     },
     "pasteUpload": {
-      "title": "Upload from Copy/Paste",
+      "title": "Unggah dari Salin/Tempel",
       "hintText": "$t(pokebox:import.hintText)",
       "description": "$t(pokebox:import.floatingLabel)"
     }
   },
   "pokeGenieImport": {
-    "button": "Poke Genie Import",
-    "title": "Poke Genie Dropbox Import",
+    "button": "Impor Poke Genie",
+    "title": "Impor Dropbox Poke Genie",
     "meta": {
-      "description": "Add Pokemon to your Pokebox from a Poke Genie Dropbox backup."
+      "description": "Tambahkan Pokémon ke Pokebox-mu dari cadangan Dropbox Poke Genie."
     },
-    "description": "Import Pokemon from Poke Genie Dropbox backup",
+    "description": "Impor Pokémon dari cadangan Dropbox Poke Genie",
     "hintText": "https://www.dropbox.com/s/###############/scan_data.json?dl=0",
-    "floatingLabel": "Paste dropbox shared link to scan_data.json",
-    "shinyStartLabel": "Shiny Pokemon Star (Poke Genie)",
+    "floatingLabel": "Tempel tautan berbagi Dropbox ke scan_data.json",
+    "shinyStartLabel": "Bintang Pokémon Shiny (Poke Genie)",
     "stars": {
-      "none": "No star for shiny Pokemon",
-      "yellow": "Yellow",
-      "blue": "Blue",
-      "green": "Green",
-      "orange": "Orange",
-      "purple": "Purple"
+      "none": "Tanpa bintang untuk Pokémon shiny",
+      "yellow": "Kuning",
+      "blue": "Biru",
+      "green": "Hijau",
+      "orange": "Oranye",
+      "purple": "Ungu"
     }
   },
   "update": {
     "title": "Pokebox",
     "meta": {
-      "description": "Update your Pokemon in your Pokebox"
+      "description": "Perbarui Pokémon di Pokebox-mu"
     },
-    "description": "Modify {{name}}"
+    "description": "Ubah {{name}}"
   },
-  "loading": "Loading your Pokemon",
-  "backPokebox": "Back to Pokebox",
-  "powerUp": "Power Up",
-  "powerDown": "Power Down",
+  "loading": "Memuat Pokémon-mu",
+  "backPokebox": "Kembali ke Pokebox",
+  "powerUp": "Tingkatkan",
+  "powerDown": "Turunkan",
   "full": {
-    "title": "Pokebox Full",
-    "subtitle": "Out of Space",
-    "explanation": "You have reached the maximum number of Pokemon for your Pokebox at your current membership level. This puts you in the top 5% of Pokebattler accounts and top 0.1% of Pokebattler users! Pokebattler depends on the support of heavy users like yourself to serve high quality simulations to everyone. You can increase your Pokemon storage by subscribing to a higher level plan."
+    "title": "Pokebox Penuh",
+    "subtitle": "Ruang Habis",
+    "explanation": "Kamu sudah mencapai jumlah maksimum Pokémon di Pokebox untuk level keanggotaanmu saat ini. Ini menempatkanmu di 5% teratas akun Pokebattler dan 0,1% teratas pengguna Pokebattler! Pokebattler bergantung pada dukungan pengguna berat sepertimu untuk menyajikan simulasi berkualitas tinggi kepada semua orang. Kamu bisa menambah penyimpanan Pokémon dengan berlangganan paket yang lebih tinggi."
   },
   "upgrade": {
     "title": "$t(common:upgrade)",
-    "subtitle": "This feature requires a higher subscription level",
-    "explanation": "Pokebattler is kept alive by just 0.1% of site visitors like yourself. Upgrade your account to keep Pokebattler going and to get more out of Pokebattler! Exclusive features, enhanced analysis, a larger Pokebox and more await!"
+    "subtitle": "Fitur ini memerlukan level langganan yang lebih tinggi",
+    "explanation": "Pokebattler tetap hidup berkat hanya 0,1% pengunjung situs sepertimu. Upgrade akunmu agar Pokebattler terus berjalan dan kamu bisa mendapat lebih banyak dari Pokebattler! Fitur eksklusif, analisis lebih mendalam, Pokebox lebih besar, dan lainnya menantimu!"
   },
-  "explanation": "Pokebattler Pokebox is an exciting new feature that lets you customize your Pokebattler experience based on the Pokemon you actually own! The Pokemon you add to your Pokebox can be used throughout the site. Be on the lookout for the box icon. A green icon means you are using the Pokebox, a black icon means you are not.",
+  "explanation": "Pokebox Pokebattler adalah fitur baru yang seru untuk menyesuaikan pengalaman Pokebattler berdasarkan Pokémon yang benar-benar kamu miliki! Pokémon yang kamu tambahkan ke Pokebox bisa dipakai di seluruh situs. Perhatikan ikon kotaknya. Ikon hijau berarti kamu sedang memakai Pokebox, ikon hitam berarti tidak.",
   "delete": {
-    "title": "Delete",
+    "title": "Hapus",
     "meta": {
-      "description": "Delete a Pokemon from your Pokebox"
+      "description": "Hapus Pokémon dari Pokebox-mu"
     },
-    "blurb": "You can quickly delete multiple pokemon at a time here. You can quickly clear out more space in your pokebox. Just select each pokemon you want to delete. When you are done, scroll to the bottom to find the Delete button.",
-    "button": "Bulk Delete",
+    "blurb": "Di sini kamu bisa cepat menghapus banyak Pokémon sekaligus dan mengosongkan lebih banyak ruang di Pokebox. Cukup pilih tiap Pokémon yang ingin dihapus. Setelah selesai, gulir ke bawah untuk menemukan tombol Hapus.",
+    "button": "Hapus Massal",
     "bulk": {
-      "title": "Delete",
+      "title": "Hapus",
       "meta": {
-        "description": "Bulk Delete Pokemon from your Pokebox."
+        "description": "Hapus Massal Pokémon dari Pokebox-mu."
       },
-      "toolbarTitle": "Bulk Delete",
-      "confirmation": "This will delete {{num}} Pokemon from your Pokebox, are you sure?"
+      "toolbarTitle": "Hapus Massal",
+      "confirmation": "Ini akan menghapus {{num}} Pokémon dari Pokebox-mu, kamu yakin?"
     },
-    "confirmation": "Are you sure you want to delete?",
-    "irreversible": "This cannot be undone!"
+    "confirmation": "Yakin ingin menghapus?",
+    "irreversible": "Tindakan ini tidak bisa dibatalkan!"
   }
 }
