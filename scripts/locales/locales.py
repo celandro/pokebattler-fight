@@ -94,8 +94,9 @@ def problems(root, lang, allowed):
 
 
 def allowed_file(root):
-    return os.path.join(root, 'same-as-english.json') if os.path.exists(os.path.join(root, 'same-as-english.json')) \
-        else os.path.join(HERE, 'same-as-english.json')
+    """The app keeps its list beside its folder, which holds languages only: src/config/locales-same-as-english.json."""
+    beside = root.rstrip('/') + '-same-as-english.json'
+    return beside if os.path.exists(beside) else os.path.join(HERE, 'same-as-english.json')
 
 
 def write(path, data):
