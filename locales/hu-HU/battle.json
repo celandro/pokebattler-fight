@@ -1,154 +1,307 @@
 {
-  "title": "Gym Battle Simulator",
+  "title": "Edzőtermi csata szimulátor",
   "meta": {
-    "description": "Pokebattler Gym Simulator gives the World's #1 most accurate results for gym battles including weather bonuses and second by second analysis.",
+    "description": "A Pokebattler edzőtermi szimulátora a világ legpontosabb eredményeit adja az edzőtermi csatákhoz, időjárás-bónuszokkal és másodpercről másodpercre történő elemzéssel.",
     "image": "https://static.pokebattler.com/images/og_gym_simulator.jpg"
   },
-  "raidBattlePartyTitle": "Raid Battle Party Simulator",
+  "raidBattlePartyTitle": "Raid harci csapat szimulátor",
   "raid": {
-    "title": "Raid Simulator",
+    "title": "Raid szimulátor",
     "meta": {
-      "description": "Pokebattler Raid Simulator is the World's #1 most accurate. Get results for up to 20 battle parties, friends bonuses and weather bonuses.",
+      "description": "A Pokebattler raid szimulátora a világ legpontosabbja. Akár 20 harci csapatra is kérhetsz eredményt, barátsági és időjárás-bónuszokkal.",
       "image": "https://static.pokebattler.com/images/og_raid_simulator.jpg"
     }
   },
   "pvp": {
-    "title": "PvP Simulator",
+    "title": "PvP szimulátor",
     "meta": {
-      "description": "Pokebattler PvP Simulator lets you battle your friends Pokemon to see how comes out on top with the World's #1 Most accurate simulator.",
+      "description": "A Pokebattler PvP szimulátorában megmérkőzhetsz a barátaid Pokémonjaival, és megnézheted, ki kerül ki győztesen – a világ legpontosabb szimulátorával.",
       "image": "https://static.pokebattler.com/images/og_pvp_simulator.jpg"
     }
   },
-  "recommended": "Recommended",
-  "startButton": "Battle",
-  "attacker": "Attacker",
-  "attackerPlaceHolder": "Choose $t(attacker)",
-  "defender": "Defender",
-  "defenderPlaceHolder": "Choose $t(defender)",
+  "recommended": "Ajánlott",
+  "startButton": "Harc",
+  "attacker": "Támadó",
+  "attackerPlaceHolder": "$t(attacker) választása",
+  "defender": "Védő",
+  "defenderPlaceHolder": "$t(defender) választása",
   "pokemonListTypes": {
-    "pokebox": "My Pokebox",
-    "all": "All Pokemon"
+    "pokebox": "Saját Pokebox",
+    "all": "Összes Pokémon"
   },
   "relatedBattles": {
-    "title": "Related Battles",
-    "description": "Choose the parameter you wish to change below and click the link to rerun the current simulation with the new parameter. Results are changed immediately.",
-    "modify": "Modify",
-    "switch": "Switch to modify {{type}}",
-    "parameterTitle": "Change Parameter"
+    "title": "Kapcsolódó csaták",
+    "description": "Válaszd ki alább a módosítani kívánt paramétert, és kattints a linkre, hogy az aktuális szimulációt az új paraméterrel újra lefuttasd. Az eredmények azonnal változnak.",
+    "modify": "Módosítás",
+    "switch": "Váltás: {{type}} módosítása",
+    "parameterTitle": "Paraméter módosítása"
   },
   "results": {
     "title": {
-      "base": "Battle Result: You",
-      "win": "$t(results.title.base) win!",
-      "lose": "$t(results.title.base) lose!"
+      "base": "Csata eredménye:",
+      "win": "$t(results.title.base) győztél!",
+      "lose": "$t(results.title.base) veszítettél!"
     },
-    "about": "About this Battle",
-    "description": "A level {{attacker.level}} {{attacker.name}} with {{attacker.cp}} CP {{result}} a level {{defender.level}} {{defender.name}} with {{defender.cp}} CP in this battle simulation. The attacking {{attacker.name}} was using {{attacker.quickMove}} as its quick and {{attacker.specialMove}} as its special move. The defending {{defender.name}} was using {{defender.quickMove}} as its quick and {{defender.specialMove}} as its special move. The combat simulation was run with the {{strategies.attack}} attack strategy using {{strategies.dodge}} based on the {{strategies.defense}} simulation type with {{weatherCondition}} weather. $t(common:simulation, {'count': {{numSims}}}) performed to generate this battle result.",
+    "about": "A csatáról",
+    "description": "Ebben a csataszimulációban a(z) {{attacker.level}}. szintű, {{attacker.cp}} CP-s {{attacker.name}} {{result}} a(z) {{defender.level}}. szintű, {{defender.cp}} CP-s {{defender.name}} ellen. A támadó {{attacker.name}} gyors támadása {{attacker.quickMove}}, töltött támadása {{attacker.specialMove}} volt. A védekező {{defender.name}} gyors támadása {{defender.quickMove}}, töltött támadása {{defender.specialMove}} volt. A harcot {{strategies.attack}} támadási stratégiával és {{strategies.dodge}} módszerrel, {{strategies.defense}} szimulációtípus alapján, {{weatherCondition}} időjárásban szimuláltuk. Az eredményhez $t(common:simulation, {'count': {{numSims}}}) futott le.",
     "gym": {
-      "title": "{{attacker.name}} vs. {{defender.name}} Battle Simulation",
+      "title": "{{attacker.name}} vs. {{defender.name}} csataszimuláció",
       "meta": {
-        "description": "Gym battle results for {{attacker.name}} with {{attacker.quickMove}} and {{attacker.specialMove}} vs. {{defender.name}} with {{defender.quickMove}} and {{defender.specialMove}}",
+        "description": "Edzőtermi csata eredménye: {{attacker.name}} ({{attacker.quickMove}} és {{attacker.specialMove}}) vs. {{defender.name}} ({{defender.quickMove}} és {{defender.specialMove}})",
         "image": "https://static.pokebattler.com/gym/{{attacker.id}}/{{defender.id}}.png"
       }
     },
     "explore": {
-      "title": "Explore this result",
-      "subtitle": "Click to load your breakdown",
-      "select": "Chart Type",
+      "title": "Fedezd fel az eredményt",
+      "subtitle": "Kattints a részletes bontás betöltéséhez",
+      "select": "Diagramtípus",
       "columns": {
         "attackerId": "Id",
-        "attackerGroup": "Group",
-        "attackerOrder": "Order",
-        "battlePartyUserId": "User",
-        "battlePartyTrainer": "Trainer",
-        "combatTime": "Combat Time",
-        "currentTime": "Current Time",
-        "damageDealt": "Damage Out",
-        "damageReceived": "Damage In",
-        "energy": "Energy",
-        "move": "Move",
-        "moveType": "Move Type",
-        "attacker": "Attacker",
-        "defender": "Defender",
-        "actor": "Actor"
+        "attackerGroup": "Csoport",
+        "attackerOrder": "Sorrend",
+        "battlePartyUserId": "Felhasználó",
+        "battlePartyTrainer": "Edző",
+        "combatTime": "Harci idő",
+        "currentTime": "Jelenlegi idő",
+        "damageDealt": "Okozott sebzés",
+        "damageReceived": "Kapott sebzés",
+        "energy": "Energia",
+        "move": "Támadás",
+        "moveType": "Támadás típusa",
+        "attacker": "Támadó",
+        "defender": "Védő",
+        "actor": "Szereplő"
       },
       "pivotTypes": {
         "damageByTrainer": {
-          "title": "Damage by Trainer",
-          "description": "Damage output by each trainer is shown here."
+          "title": "Sebzés edzőnként",
+          "description": "Itt látható az egyes edzők által okozott sebzés."
         },
         "damageByPokemon": {
-          "title": "Damage by Pokemon",
-          "description": "Damage output for each of your Pokemon is shown here."
+          "title": "Sebzés Pokémononként",
+          "description": "Itt látható, mennyit sebzett az egyes Pokémonjaid mindegyike."
         },
         "dpsByPokemon": {
-          "title": "DPS by Pokemon",
-          "description": "DPS for each of your Pokemon is shown here."
+          "title": "DPS Pokémononként",
+          "description": "Itt látható az egyes Pokémonjaid DPS-e."
         },
         "damageByGroup": {
-          "title": "Damage by Group",
-          "description": "Damage output for each Group by Pokemon is shown."
+          "title": "Sebzés csoportonként",
+          "description": "Itt látható az egyes csoportok sebzése Pokémononként."
         },
         "custom": {
-          "title": "Custom Analysis",
-          "description": "You can perform advanced analysis here! This works best on desktop or in landscape mode."
+          "title": "Egyedi elemzés",
+          "description": "Itt haladó elemzéseket végezhetsz! Ez asztali gépen vagy fekvő módban működik a legjobban."
         }
       }
     },
     "battleParty": {
-      "title": "{{attacker.name}} vs. {{defender.name}} Raid Simulation",
+      "title": "{{attacker.name}} vs. {{defender.name}} raid szimuláció",
       "meta": {
-        "description": "Raid simulator results for {{attacker.name}} vs. {{defender.name}} with {{defender.quickMove}} and {{defender.specialMove}}",
+        "description": "Raid szimulátor eredményei: {{attacker.name}} vs. {{defender.name}} ({{defender.quickMove}} és {{defender.specialMove}})",
         "image": "https://static.pokebattler.com/images/og_raid_simulator.jpg"
       },
-      "description": "User {{attacker.userId}} with battle party {{attacker.battlePartyId}} {{result}} a {{defender.tier}} {{defender.name}} with {{defender.cp}} CP in this battle simulation.  The combat simulation was run with the {{strategies.attack}} attack strategy using {{strategies.dodge}} based on the {{strategies.defense}} simulation type with {{weatherCondition}} weather. $t(common:simulation, {'count': {{numSims}}}) performed to generate this battle result."
+      "description": "Ebben a csataszimulációban a(z) {{attacker.userId}} felhasználó a(z) {{attacker.battlePartyId}} harci csapattal {{result}} a(z) {{defender.tier}} {{defender.name}} ({{defender.cp}} CP) ellen. A harcot {{strategies.attack}} támadási stratégiával és {{strategies.dodge}} módszerrel, {{strategies.defense}} szimulációtípus alapján, {{weatherCondition}} időjárásban szimuláltuk. Az eredményhez $t(common:simulation, {'count': {{numSims}}}) futott le."
     },
     "pvp": {
-      "title": "{{attacker.name}} vs. {{defender.name}} PvP Simulation",
+      "title": "{{attacker.name}} vs. {{defender.name}} PvP szimuláció",
       "meta": {
-        "description": "PvP simulator results for {{attacker.name}} vs. {{defender.name}}",
+        "description": "PvP szimulátor eredményei: {{attacker.name}} vs. {{defender.name}}",
         "image": "https://static.pokebattler.com/images/og_pvp_simulator.jpg"
       },
-      "description": "User {{attacker.userId}} with battle party {{attacker.battlePartyId}} {{result}} user {{defender.userId}} with battle party {{defender.battlePartyId}} in this battle simulation.  The combat simulation was run with the {{strategies.attack}} attack strategy using {{strategies.dodge}} versus the {{strategies.defense}} attack strategy using {{strategies.defenseDodge}} with {{weatherCondition}} weather. $t(common:simulation, {'count': {{numSims}}}) performed to generate this battle result.",
-      "descriptionShields": "User {{attacker.userId}} with battle party {{attacker.battlePartyId}} {{result}} user {{defender.userId}} with battle party {{defender.battlePartyId}} in this battle simulation.  The combat simulation was run with the {{strategies.attack}} attack strategy using {{strategies.shield}} versus the {{strategies.defense}} attack strategy using {{strategies.defenseShield}}. $t(common:simulation, {'count': {{numSims}}}) performed to generate this battle result."
+      "description": "Ebben a csataszimulációban a(z) {{attacker.userId}} felhasználó a(z) {{attacker.battlePartyId}} harci csapattal {{result}} a(z) {{defender.userId}} felhasználó {{defender.battlePartyId}} harci csapata ellen. A harcot {{strategies.attack}} támadási stratégiával és {{strategies.dodge}} módszerrel, a(z) {{strategies.defense}} támadási stratégia és {{strategies.defenseDodge}} ellen, {{weatherCondition}} időjárásban szimuláltuk. Az eredményhez $t(common:simulation, {'count': {{numSims}}}) futott le.",
+      "descriptionShields": "Ebben a csataszimulációban a(z) {{attacker.userId}} felhasználó a(z) {{attacker.battlePartyId}} harci csapattal {{result}} a(z) {{defender.userId}} felhasználó {{defender.battlePartyId}} harci csapata ellen. A harcot {{strategies.attack}} támadási stratégiával és {{strategies.shield}} pajzshasználattal, a(z) {{strategies.defense}} támadási stratégia és {{strategies.defenseShield}} ellen szimuláltuk. Az eredményhez $t(common:simulation, {'count': {{numSims}}}) futott le."
     },
     "help": {
-      "text": "You can find out more about the way that these simulations are calculated by looking at the {{helpLink}}. References to the Pokemon Go combat research can be found in the {{aboutLink}}.",
+      "text": "A szimulációk számításának módjáról itt tudhatsz meg többet: {{helpLink}}. A Pokémon GO harcrendszerét kutató anyagokra mutató hivatkozások itt találhatók: {{aboutLink}}.",
       "links": {
-        "repo": "project site"
+        "repo": "projektoldal"
       }
     },
     "result": {
-      "win": "defeats",
-      "lose": "is defeated by"
+      "win": "győzött",
+      "lose": "veszített"
     },
     "assistants": {
-      "title": "Extra Trainers Feature",
-      "both": "The results below include {{numExplicit}} additional trainers and {{numRandom}} random level additional battle parties level 30-40.  This is intended to simulate a realistic raid combat outcome with multiple trainers. The win% above shows the chance to win before your battle party faints if you have these additional people helping you. Often rejoining in this scenario will allow you to win. The power, time to win, potions and overall rating are all based on what your own battle party of 6 can do and does not include the other battle parties. This page will eventually show much more information - only the combat log is complete at this time. There is also be a better interface for selecting how many trainers and additional battle parties helping you on the ",
-      "explicit": "The results below include {{numExplicit}} additional trainers.  This is intended to simulate a realistic actual combat scenario.  The win% above shows the chance to win before your battle party faints if you have these additional people helping you. Often rejoining in this scenario will make you win. The power, time to win, potions and overall rating are all based on what your entire battle party of 6 can do. This page will eventually show much more information only the combat log is complete at this time. There is also be a better UI for selecting how many and which battle parties are helping you on the",
-      "random": "The results below include {{numRandom}} random additional battle parties between levels 30-40. This is intended to simulate a realistic raid combat outcome with multiple trainers. The win% above shows the chance to win before your battle party faints if you have these additional people helping you. Often rejoining in this scenario will allow you to win. The power, time to win, potions and overall rating are all based on what your own battle party of 6 can do and does not include the other battle parties. This page will eventually show much more information - only the combat log is complete at this time. ",
-      "link": "raid simulation page.",
-      "name": "Assistant"
+      "title": "Extra edzők funkció",
+      "both": "Az alábbi eredmények {{numExplicit}} további edzőt és {{numRandom}} véletlenszerű, 30–40. szintű további harci csapatot tartalmaznak. Ez egy több edzős, valósághű raid harc kimenetelét igyekszik szimulálni. A fenti győzelmi arány azt mutatja, mekkora eséllyel győzöl, mielőtt a harci csapatod elájul, ha ezek a további játékosok segítenek. Ilyen helyzetben a visszacsatlakozással gyakran meg lehet nyerni a csatát. Az erő, a győzelemig eltelt idő, a bájitalok és az összesített értékelés mind a saját, 6 tagú harci csapatod teljesítményén alapul, a többi harci csapat nincs benne. Ezen az oldalon idővel sokkal több információ lesz – jelenleg csak a harci napló teljes. Jobb felület is készül a segítő edzők és további harci csapatok számának kiválasztásához itt: ",
+      "explicit": "Az alábbi eredmények {{numExplicit}} további edzőt tartalmaznak. Ez egy valósághű tényleges harci helyzetet igyekszik szimulálni. A fenti győzelmi arány azt mutatja, mekkora eséllyel győzöl, mielőtt a harci csapatod elájul, ha ezek a további játékosok segítenek. Ilyen helyzetben a visszacsatlakozással gyakran megnyered a csatát. Az erő, a győzelemig eltelt idő, a bájitalok és az összesített értékelés mind a teljes, 6 tagú harci csapatod teljesítményén alapul. Ezen az oldalon idővel sokkal több információ lesz, jelenleg csak a harci napló teljes. Jobb felület is készül annak kiválasztásához, hány és melyik harci csapat segít, itt:",
+      "random": "Az alábbi eredmények {{numRandom}} véletlenszerű, 30–40. szintű további harci csapatot tartalmaznak. Ez egy több edzős, valósághű raid harc kimenetelét igyekszik szimulálni. A fenti győzelmi arány azt mutatja, mekkora eséllyel győzöl, mielőtt a harci csapatod elájul, ha ezek a további játékosok segítenek. Ilyen helyzetben a visszacsatlakozással gyakran meg lehet nyerni a csatát. Az erő, a győzelemig eltelt idő, a bájitalok és az összesített értékelés mind a saját, 6 tagú harci csapatod teljesítményén alapul, a többi harci csapat nincs benne. Ezen az oldalon idővel sokkal több információ lesz – jelenleg csak a harci napló teljes. ",
+      "link": "raid szimulációs oldal.",
+      "name": "Segítő"
     },
-    "logTitle": "Combat Log"
+    "logTitle": "Harci napló"
   },
-  "runAgain": "Run this random simulation again",
-  "runSolo": "Run as solo attempt",
-  "addBattleParty": "Save this battle party",
+  "runAgain": "Véletlen szimuláció újrafuttatása",
+  "runSolo": "Futtatás szóló próbaként",
+  "addBattleParty": "Harci csapat mentése",
   "maxSim": {
     "meta": {
-      "image": "https://static.pokebattler.com/images/og_raid_counters.jpg"
+      "image": "https://static.pokebattler.com/images/og_raid_counters.jpg",
+      "description": "Szimulálj Pokémon GO Max csatákat a saját harci csapatoddal, egyedi boss-értékekkel, gyógyítókkal és pajzsosokkal."
     },
     "slotRole": {
-      "none": "-"
-    }
+      "none": "-",
+      "title": "Szerep"
+    },
+    "title": "Max csata szimulátor",
+    "description": "Szimulálj egy teljes Max csatát. Válassz Dynamax vagy Gigantamax bosst (vagy adj meg teljesen egyedi boss-értékeket), válaszd ki a harci csapatodat, és nézd meg a teljes harci naplót a Max fázis gyógyításaival és pajzsaival együtt. Az eredményoldal URL-jének megosztásával pontosan ezt a szimulációt oszthatod meg.",
+    "boss": {
+      "title": "Max boss",
+      "custom": "Egyedi boss-értékek",
+      "customHp": "Egyedi boss HP",
+      "customCpm": "Egyedi boss CPM",
+      "customAtkMult": "Egyedi támadásszorzó",
+      "customEnergyGainMult": "Egyedi energiaszerzés-szorzó"
+    },
+    "players": "Játékosok",
+    "healers": "Gyógyító segítők",
+    "shielders": "Pajzsos segítők",
+    "maxStrategy": {
+      "title": "Max támadás stratégia",
+      "POWER_ONLY": "Csak Max támadás",
+      "HEAL_ONLY": "Csak Max gyógyítás",
+      "SHIELD_ONLY": "Csak Max pajzs",
+      "MAX_POWER_NONE": "Nincs Max támadás"
+    },
+    "picker": {
+      "role": "Szerep ehhez a helyhez",
+      "sortedBy": "Elöl a legjobb {{role}} ez ellen a boss ellen, majd CP szerint",
+      "sortedByCp": "CP szerint rendezve (nincs elérhető rangsor)",
+      "loadingRanking": "Rangsor betöltése... (addig CP szerint rendezve)",
+      "notDynamax": "Nem tud Dynamaxolni – Max csatában nem használható",
+      "unavailable": "Nem elérhető"
+    },
+    "party": {
+      "title": "Harci csapatod"
+    },
+    "results": {
+      "description": "Ezt a(z) {{defender.name}} elleni Max csata szimulációt a Pokebattler szimulátor {{numSims}} teljes csataszimulációval számolta ki, a Max fázis támadó, gyógyító és pajzs mozdulataival együtt."
+    },
+    "edit": "Szimuláció szerkesztése",
+    "error": "A szimulációt nem sikerült elvégezni. Ellenőrizd a megadott adatokat, és próbáld újra."
   },
   "soloAttempts": {
     "attempts": {
-      "unknownSpare": "-"
+      "unknownSpare": "-",
+      "seed": "Seed",
+      "result": "Eredmény",
+      "margin": "Különbség",
+      "deaths": "Ájulás",
+      "win": "Győzelem",
+      "loss": "Vereség",
+      "spare": "{{seconds}} mp maradt",
+      "hpLeft": "{{percent}} HP maradt",
+      "showing": "Az első {{shown}} próba a(z) {{total}} közül"
+    },
+    "title": "Szóló próbák",
+    "description": "Ugyanaz a harc sokszor lefuttatva. Minden próba egy önálló raid: a diagram megmutatja, mennyire került közel a győzelemhez, és bármelyiket megnyithatod teljes harci naplóként.",
+    "attemptsLabel": "Próbák",
+    "loading": "Próbák futtatása...",
+    "failed": "A próbákat most nem sikerült lefuttatni. Változtasd meg a próbák számát, vagy próbáld újra.",
+    "clickHint": "Kattints egy oszlopra vagy sorra, hogy az adott próbát önálló csataként, teljes harci naplóval nyisd meg.",
+    "notSolo": "A szóló próbák szóló raidhez jelennek meg: egy edző, más játékos segítsége nélkül. Ebben a harcban más edzők is részt vesznek.",
+    "runSolo": "Harc futtatása szólóban",
+    "headline": {
+      "winRatio": "Győzelmi esély egy próbára",
+      "withinFive": "Győzelmi esély 5 próbán belül",
+      "winsLosses": "Győzelem / vereség",
+      "attempts": "Szimulált próbák"
+    },
+    "chart": {
+      "axis": "Vereség: a boss megmaradt HP-ja az idő lejártakor. Győzelem: megmaradt másodpercek.",
+      "axisNoSpare": "Vereség: a boss megmaradt HP-ja az idő lejártakor. A győzelmek egyetlen oszlopban láthatók – ez az eredmény nem tartalmazta a raid időzítőjét.",
+      "lossBin": "{{from}}–{{to}}% HP maradt",
+      "winBin": "{{from}}–{{to}} mp maradt",
+      "winsAll": "Győzelmek",
+      "tooltip": "{{attempts}} próba – seedek: {{seeds}}",
+      "moreSeeds": "{{seeds}} +{{extra}} további",
+      "empty": "Nincs próba"
+    },
+    "slots": {
+      "slot": "Hely",
+      "pokemon": "Pokémon",
+      "damage": "Összsebzés",
+      "alive": "Életben (mp)",
+      "chargeMoves": "Töltött támadások",
+      "deaths": "Ájulás"
     }
   },
   "soloTechniques": {
-    "summaryOn": "{{count}} on"
+    "summaryOn": "{{count}} on",
+    "title": "Haladó szóló raid technikák",
+    "description": "Manuális technikák a Solo Raid Archive szószedetéből. Jelöld be azokat, amelyeket tényleg végre is hajtasz, és a harcot ezekkel újraszimuláljuk. A link megőrzi a választásaidat, így meg is oszthatod. Alapértelmezés szerint mind ki van kapcsolva.",
+    "subscribersOnly": "A szóló raid technikák előfizetői funkció. Fizess elő a bekapcsolásukhoz.",
+    "archiveLink": "Solo Raid Archive",
+    "archiveDescription": "minden technikát elmagyaráz, példavideókkal.",
+    "learnMore": "Tudj meg többet",
+    "clearAll": "Mind kikapcsolása",
+    "summaryOff": "Mind kikapcsolva: az alapszimuláció",
+    "notSimulated": {
+      "title": "Az archívumban szerepel, de még nem szimulált",
+      "description": "Ezeket a technikákat a szimulátor még nem modellezi, ezért nem kapcsolhatók be."
+    },
+    "types": {
+      "CATCH_TANK": {
+        "label": "Elkapó tank",
+        "description": "Cserélj be egy tankot, hogy felfogja a boss erős töltött támadását, majd a kapott energiával lőj vissza egy gyors töltött támadást."
+      },
+      "CLEAN_EXIT": {
+        "label": "Tiszta kilépés",
+        "description": "Lépj ki és csatlakozz vissza a boss töltött támadásának animációja alatt, így nem pazarolsz energiát és időt."
+      },
+      "HOT_SWAP": {
+        "label": "Villámcsere",
+        "description": "Válts a következő támadóra, amint a jelenlegi már nem tud újabb töltött támadásig eljutni."
+      },
+      "HOTSWAP_CHAIN": {
+        "label": "Villámcsere-lánc",
+        "description": "Ha a boss egymás után lő töltött támadásokat, az egyik támadóról egyenesen a következőre váltva fogd fel őket."
+      },
+      "CHARGE_MOVE_BUFFER": {
+        "label": "Töltött támadás pufferelése",
+        "description": "Puffereld a töltött támadást csere közben, hogy a beérkező támadó azonnal elsüsse."
+      },
+      "TRAILING_CATCH_TANK": {
+        "label": "Utólagos elkapó tank",
+        "description": "Egy 6. Pokémon olcsó támadásokkal, amelyet a visszacsatlakozás előtti utolsó töltött támadások felfogására tartasz."
+      },
+      "DOUBLE_CATCH_TANK": {
+        "label": "Dupla elkapó tank",
+        "description": "Egy elkapó tank külön cserékkel két töltött támadást fog fel, majd egy erős töltött támadást indít."
+      },
+      "SUBSTITUTE": {
+        "label": "Helyettes",
+        "description": "A 2. körtől a fő támadód a 2. helyen áll, így sosem csatlakozol vissza egy halálos töltött támadásba."
+      },
+      "TICK_PERFECT_CAST": {
+        "label": "Tickre pontos indítás",
+        "description": "Időzítsd az utolsó gyors támadás koppintását közvetlenül az indítás elé, hogy a töltött támadást ne késleltesse az energia jóváírása."
+      },
+      "REJOIN": {
+        "label": "Visszacsatlakozás",
+        "description": "6,5–7 másodperces visszacsatlakozás, amely csak bájitalokat használ, hogy gyorsan visszatérj a harcba."
+      },
+      "EXECUTE": {
+        "label": "Kivégzés",
+        "description": "Fejezd be a bosst egy rövid animációjú vagy olcsó töltött támadással."
+      },
+      "COMBO_CHARGE_MOVE": {
+        "label": "Kombó töltött támadás",
+        "description": "Indíts egy kis töltött támadást, ha a boss érkező töltött támadása túltöltené az energiádat."
+      },
+      "ADVANCED_REJOIN": {
+        "label": "Haladó visszacsatlakozás",
+        "description": "5,5 másodperces visszacsatlakozás: lapozz a csapatra, és kifelé menet a gyógyító táska megérintésével puffereld az animációt."
+      },
+      "CHARGE_MOVE_DELAY": {
+        "label": "Töltött támadás késleltetése",
+        "description": "1 sávos bossok ellen tartsd vissza a töltött támadásodat, hogy a boss gyors támadásokra kényszerüljön."
+      },
+      "DOUBLE_BATTLE_PARTY": {
+        "label": "Dupla harci csapat",
+        "description": "Két egyforma harci csapat: minden második visszacsatlakozás kb. 40%-kal rövidebb."
+      }
+    }
   }
 }

@@ -66,7 +66,7 @@
     "currentProduct": "Jelenlegi előnyök",
     "plans": {
       "6month": {
-        "shortTitle": "6 hónap {{localizedPrice}}",
+        "shortTitle": "6 hónap",
         "discount": "Spóroljon {{discount}}% - {{trialPeriodDays}} napos ingyenes próbaverziót",
         "monthlyPrice": "Vásároljon 6 hónapot előre havonta {{currency}} {{intervalCost}} áron.",
         "shortDiscount": "-{{discount}}%",
@@ -79,11 +79,11 @@
         "title": "3 hónap - ${{intervalCost}} / hó",
         "shortDiscount": "-{{discount}}%",
         "discount": "Spóroljon {{discount}}% - {{trialPeriodDays}} napos ingyenes próbaverziót",
-        "shortTitle": "3 hónap {{localizedPrice}}"
+        "shortTitle": "3 hónap"
       },
       "1month": {
         "monthlyPrice": "Vásároljon egyetlen hónapot. Takarítson meg egy több hónapos csomag kiválasztásával!",
-        "shortTitle": "1 hónap {{localizedPrice}}",
+        "shortTitle": "1 hónap",
         "discount": "Megtakarítás több hónapos csomag kiválasztásával",
         "subtitle": "A (z) {{trialPeriodDays}} napos ingyenes próbaidőszak után havonta {{cost}} dollárt kell fizetnie.",
         "title": "1 hónap - ${{intervalCost}} / hó"
@@ -106,7 +106,7 @@
       },
       "desktopOnly": "Csak asztali szolgáltatások",
       "allDevices": "Jellemzők",
-      "freeTrial": "Your account will be charged after the free trial period ends. You may cancel your subscription before the free trial ends to avoid any charges."
+      "freeTrial": "A fiókodat az ingyenes próbaidőszak vége után terheljük meg. A díj elkerüléséhez a próbaidőszak vége előtt lemondhatod az előfizetésedet."
     },
     "city": "Város",
     "transaction": {
@@ -124,7 +124,8 @@
       "cancelled": "Előfizetés törölve",
       "unknown": "Nem sikerült befejezni a tranzakciót! Kérjük, lépjen kapcsolatba az admin@pokebattler.com címen",
       "playLogin": "Nem sikerült befejezni a tranzakciót. Kérjük, jelentkezzen be a Google Playre, és próbálja újra",
-      "transactionRestore": "Nem alkalmazható tranzakció. Kérjük, jelentkezzen be az eredeti fiókba, vagy lépjen kapcsolatba az admin@pokebattler.com címmel"
+      "transactionRestore": "Nem alkalmazható tranzakció. Kérjük, jelentkezzen be az eredeti fiókba, vagy lépjen kapcsolatba az admin@pokebattler.com címmel",
+      "differentAccount": "Ez a vásárlás egy másik Pokébattler fiókhoz tartozik, ezért nem lett visszaállítva."
     },
     "requiresLogin": "Az előfizetéshez be kell jelentkeznie",
     "paymentRequest": "Egy kattintásos feliratkozás",
@@ -142,15 +143,16 @@
     },
     "upsell": {
       "rankingByType": "Az előfizetők hozzáférhetnek a rangsorolási szolgáltatásokhoz, amelyeket túl drága mindenkinek megadni, beleértve a típus szerinti rangsorolást is!",
-      "premium": "Premium ranking features"
+      "premium": "Prémium rangsorfunkciók"
     },
     "freeTrial": "{{trialPeriodDays}} napos ingyenes próbaidőszak",
     "state": "Utca",
-    "email": "Email",
+    "email": "E-mail",
     "ibanDescription": "Az IBAN megadásával és a fizetés visszaigazolásával felhatalmazza a Pokebattler.com-ot és a Stripe-t, fizetési szolgáltatónkat, hogy utasításokat küldjön a bankjának a számla terhelésére, a bank pedig az Ön utasításainak megfelelően történő számlázására. Ön jogosult a bankjának visszatérítésére a bankjával kötött megállapodás feltételei szerint. A visszatérítést 8 héten belül kell igényelni attól a naptól számítva, amikor a számláját megterhelték.",
     "paymentRequestDescription": "Az egy kattintásos feliratkozás a legtöbb mobileszközön támogatott. Azt is kiválaszthatja, hogy beírja-e az alábbi adatait",
     "purchase": "Indítsa el az ingyenes próbaidőszakát!",
-    "idealBank": "iDEAL Bank"
+    "idealBank": "iDEAL bank",
+    "pending": "A fizetésed függőben van. A vásárlás automatikusan érvénybe lép, amint a fizetés befejeződik."
   },
   "roles": {
     "role": {
@@ -183,8 +185,8 @@
     "matrixMaxType": "Mátrix - Max típusok",
     "maxBattleParties": "Max csata felek",
     "thanks": "Köszönjük, hogy támogatod a Pokebattlert! Hozzászólásait nagyra értékeljük.",
-    "maxNumParty": "Max Party Power Size",
-    "globalRaidHeadStartMs": "Global Raid Head Start"
+    "maxNumParty": "Max. Party Power csapatméret",
+    "globalRaidHeadStartMs": "Globális raid előny"
   },
   "link": {
     "description": "A Pokebattler-fiókot több bejelentkezési módszerrel is összekapcsolhatja. Amikor végrehajtja ezt a műveletet, a fiókot, amelyhez összekapcsolni próbál, beolvasztja az aktuális fiókba. Győződjön meg róla, hogy azzal a fiókkal van bejelentkezve, amelyet meg akar tartani!",
@@ -327,23 +329,28 @@
         "description": "A Pvpoke egy nyílt forráskódú eszköz a Pokemon GO PvP (játékos versus játékos) csaták szimulálására, rangsorolására és felépítésére."
       },
       "nexus": {
-        "description": "Nexus is a discord bot for coordinating raids, trades and getting useful information for Pokémon Go",
-        "quote": "By sponsoring Nexus you are helping to cover costs as the application grows",
-        "thanks": "Thank you for sponsoring Nexus! You make it possible to keep the bot up and running",
+        "description": "A Nexus egy Discord bot raidek és cserék szervezéséhez, valamint hasznos Pokémon GO információk lekéréséhez",
+        "quote": "A Nexus szponzorálásával segítesz fedezni a költségeket, ahogy az alkalmazás növekszik",
+        "thanks": "Köszönjük, hogy szponzorálod a Nexust! Neked köszönhetően a bot tovább működhet",
         "name": "10Criz",
         "app": "Nexus",
         "iconUrl": "https://static.pokebattler.com/images/nexus_logo.png"
       },
       "minpoke": {
-        "description": "Minpoke is a Pokémon Go website that provides is a discord bot for coordinating raids, trades and getting useful information for Pokémon Go",
-        "quote": "By sponsoring Minpoke you are helping to cover costs as the application grows",
-        "thanks": "Thank you for sponsoring Minpoke! You make it possible to keep the website up and running",
+        "description": "A Minpoke egy Pokémon GO weboldal, amely egy Discord botot kínál raidek és cserék szervezéséhez, valamint hasznos Pokémon GO információk lekéréséhez",
+        "quote": "A Minpoke szponzorálásával segítesz fedezni a költségeket, ahogy az alkalmazás növekszik",
+        "thanks": "Köszönjük, hogy szponzorálod a Minpoke-ot! Neked köszönhetően a weboldal tovább működhet",
         "name": "Minpoke",
         "app": "Minpoke",
         "iconUrl": "https://static.pokebattler.com/images/minpokelogo.png"
       },
       "leekduck": {
-        "iconUrl": "https://leekduck.com/assets/img/favicon/apple-touch-icon.png"
+        "iconUrl": "https://leekduck.com/assets/img/favicon/apple-touch-icon.png",
+        "description": "A LeekDuck.com a legfontosabb forrás a Pokémon GO eseménynaptárakhoz, raid boss listákhoz, kutatási feladatokhoz és tojáskészletekhez",
+        "quote": "Örömmel fogunk össze a Pokebattlerrel! Az előfizetésed segít, hogy a LeekDuck eseményútmutatói és eszközei minden edző számára ingyenesek maradjanak.",
+        "thanks": "Köszönjük, hogy szponzorálod a LeekDuckot! A támogatásodnak köszönhetően folyamatosan érkeznek az eseményútmutatók.",
+        "name": "LeekDuck",
+        "app": "LeekDuck.com"
       }
     },
     "description": "A Pokebattler most lehetőséget kínál kiválasztott Pokebattler partnerek szponzorálására, akik értékes szolgáltatásokat nyújtanak a közösség számára. Pokebattler reméli, hogy fontolóra veszi ezen alkotók támogatását a közösség életben tartása és virágzása érdekében",
@@ -391,12 +398,12 @@
     "NO": "Norvégia",
     "FR": "Franciaország",
     "IE": "Írország",
-    "HK": "Hong Kong",
+    "HK": "Hongkong",
     "DK": "Dánia",
     "AT": "Ausztria",
-    "AR": "Argentina",
-    "BG": "Bulgaria",
-    "HU": "Hungary"
+    "AR": "Argentína",
+    "BG": "Bulgária",
+    "HU": "Magyarország"
   },
   "loggedIn": {
     "discordLink": {
@@ -456,7 +463,9 @@
       "fromApi": "$t(login.success.title)! Várjon egy kicsit a folytatáshoz.",
       "title": "Sikeresen bejelentkezett"
     },
-    "loginReason": "Jelentkezzen be, hogy engedélyezhesse az eszközök és platformok közötti funkcionalitást fiókjában a Pokebattler.com webhelyen és harmadik féltől származó alkalmazásokkal, például discord botokkal"
+    "loginReason": "Jelentkezzen be, hogy engedélyezhesse az eszközök és platformok közötti funkcionalitást fiókjában a Pokebattler.com webhelyen és harmadik féltől származó alkalmazásokkal, például discord botokkal",
+    "appleUnknownError": "Az Apple bejelentkezést nem sikerült befejezni. Ellenőrizd a Beállításokban, hogy be vagy-e jelentkezve az iCloudba az Apple ID-ddal, majd próbáld újra.",
+    "incomplete": "A bejelentkezés nem fejeződött be. Koppints a bejelentkezés gombra, és próbáld újra."
   },
   "details": {
     "description": "Az alábbi oktatói információkat felhasználja a webhely testreszabására, és azokat a többi felhasználó is megjeleníti.",
@@ -484,12 +493,87 @@
     "showListImages": "Képek megjelenítése"
   },
   "delete": {
-    "title": "Remove your Pokebattler account",
-    "privacy": "Pokebattler protects your privacy. The only personal data collected for your account is your email address. We only use the email address for account support and linking accounts, never for spam emails. ",
-    "description": "Not using your account and never coming back? You can delete your account from the Pokebattler servers. This will NOT affect your actual Pokemon Go account because we aren't Niantic",
-    "confirmation": "Account removal is permanent and can not be undone! Are you sure?",
-    "success": "Your account has been successfully deleted. You can recreate an empty account by logging back in again.",
-    "back": "Back to Pokebattler",
-    "button": "Delete Account"
+    "title": "Pokebattler fiókod eltávolítása",
+    "privacy": "A Pokebattler védi az adataidat. A fiókodhoz kapcsolódó egyetlen gyűjtött személyes adat az e-mail-címed. Az e-mail-címet csak fiókokkal kapcsolatos támogatásra és fiókok összekapcsolására használjuk, spam e-mailekre soha. ",
+    "description": "Nem használod a fiókodat, és nem is jössz vissza? Törölheted a fiókodat a Pokebattler szervereiről. Ez NEM érinti a tényleges Pokémon GO fiókodat, mert mi nem a Niantic vagyunk",
+    "confirmation": "A fiók eltávolítása végleges, és nem vonható vissza! Biztos vagy benne?",
+    "success": "A fiókodat sikeresen töröltük. Ha újra bejelentkezel, üres fiókot hozhatsz létre.",
+    "back": "Vissza a Pokebattlerhez",
+    "button": "Fiók törlése"
+  },
+  "ads": {
+    "watchToEarn": "Nézz meg egy hirdetést {{coins}} érméért",
+    "rewardPending": "Érméid jóváírása…",
+    "rewardGranted": "{{coins}} érmét szereztél!",
+    "notReady": "Még nincs elérhető hirdetés. Próbáld újra egy pillanat múlva.",
+    "failed": "A hirdetést nem sikerült megjeleníteni. Próbáld újra később.",
+    "primer": {
+      "title": "Mostantól hirdetések vannak a Pokebattlerben",
+      "body1": "A Pokebattler szerverköltségei jelentősen megnőttek a közösség növekedésével. Hirdetéseket adtunk hozzá, hogy fedezzük őket, és a Pokebattler tovább működhessen.",
+      "body2": "A következő képernyőn az iOS megkérdezi, engedélyezed-e a követést. Ha engedélyezed, relevánsabb hirdetéseket mutathatunk – ez többet hoz, és segít, hogy a Pokebattler mindenkinek ingyenesen működhessen tovább. Ezt bármikor módosíthatod itt: Beállítások > Adatvédelem és biztonság > Követés.",
+      "continue": "Folytatás"
+    }
+  },
+  "coinHistory": {
+    "title": "Érmetörténet",
+    "recent": "Legutóbbi tranzakciók",
+    "empty": "Még nincsenek tranzakciók.",
+    "loading": "Betöltés…",
+    "types": {
+      "earnedAds": "Hirdetés megnézése",
+      "payment": "Vásárolt érmék",
+      "refund": "Visszatérítés",
+      "incomingVote": "Szavazatot kaptál",
+      "outgoingVote": "Szavazat leadása",
+      "joinEarly": "Korai csatlakozás raidhez",
+      "hostBoost": "Raid kiemelése"
+    }
+  },
+  "store": {
+    "coins": {
+      "title": "Érmék vásárlása",
+      "description": "Az érmékkel raid kiemeléseket (házigazdáknak) és egyebeket oldhatsz fel. Ingyen is szerezhetsz érmét, ha lájkot kapsz, vagy megnézel egy hirdetést. Támogasd az alkalmazást egy csomag megvásárlásával.  A nagyobb csomagokra nagy kedvezmény jár!",
+      "bonus": "+{{percent}}% bónusz",
+      "save": "{{percent}}% megtakarítás",
+      "unavailable": "Az érmecsomagok jelenleg nem elérhetők. Próbáld újra később.",
+      "purchaseComplete": "{{coins}} érme jóváírva!",
+      "disclosure": "Az érmék felhasználható virtuális pénznemek, amelyek csak a Pokebattler Raid Partyn belül használhatók. Nincs pénzbeli értékük, nem téríthetők vissza, és nem válthatók készpénzre."
+    }
+  },
+  "account": {
+    "title": "A fiókod",
+    "email": "E-mail",
+    "noEmail": "Nincs megadott e-mail",
+    "linkedAccounts": "Összekapcsolt fiókok",
+    "linked": "Összekapcsolva",
+    "notLinked": "Nincs összekapcsolva",
+    "noneLinked": "Ehhez a fiókhoz még nincs bejelentkezési mód kapcsolva. Kapcsolj egyet alább, hogy ne veszítsd el a Pokeboxodat, ha eszközt váltasz.",
+    "providers": {
+      "google": "Google",
+      "apple": "Apple",
+      "facebook": "Facebook",
+      "discord": "Discord",
+      "patreon": "Patreon",
+      "device": "Csak ez az eszköz"
+    }
+  },
+  "mcp": {
+    "title": "Claude MCP hozzáférés",
+    "subtitle": "Használd a Pokebattler szimulációit a saját Claude-odban",
+    "description": "Az előfizetők közvetlenül összekapcsolhatják a Claude-ot (Claude Code vagy Claude Desktop) a Pokebattler harcszimulátorával. Kérj Claude-tól raid countereket, harcszimulációkat, támadáskészleteket és típuspárosításokat – ugyanazzal a motorral, mint ez az oldal.",
+    "generateButton": "MCP token létrehozása",
+    "tokenLabel": "Az MCP tokened",
+    "commandLabel": "Claude Code telepítőparancs",
+    "geminiCommandLabel": "Gemini CLI telepítőparancs",
+    "codexConfigLabel": "OpenAI Codex beállítás — add hozzá ehhez: ~/.codex/config.toml",
+    "expires": "Ez a token eddig érvényes:",
+    "keepSecret": "Kezeld úgy, mint egy jelszót – bárki, akinél ez a token van, használhatja az előfizetésedet. Lecseréléséhez hozz létre új tokent.",
+    "subscribePrompt": "Az MCP hozzáférés a Standard és magasabb előfizetések része.",
+    "error": "Nem sikerült tokent létrehozni. Próbáld újra, vagy keresd az ügyfélszolgálatot."
+  },
+  "lostAccess": {
+    "title": "Elvesztetted a hozzáférést a fiókodhoz, vagy fizetsz, de nem látsz előfizetést?",
+    "description": "Ha korábban előfizettél, de itt nem látszik semmi, vagy már nem tudsz bejelentkezni abba az e-mail-címbe vagy fiókba, amellyel előfizettél, meg tudjuk találni – kérjük, írj nekünk e-mailt, mielőtt banki reklamációt indítanál. Küldj el bármit a nyugtádról (nyugtaszám, számlaszám vagy a kártyád utolsó 4 számjegye), és mi megkeressük az előfizetésedet, majd átvisszük a jelenlegi fiókodba, lemondjuk vagy visszatérítjük. Általában 24 órán belül válaszolunk.",
+    "emailSubject": "Segítsetek megtalálni a Pokebattler fiókomat vagy előfizetésemet"
   }
 }

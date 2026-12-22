@@ -10,7 +10,7 @@
       "quickMove": "$t(pokeform.quickMove.label) nem érvényes.",
       "individualDefense": "$t(pokeform.individualDefense.label) szám nem 0-15 között helyezkedik el.",
       "cinematicMove": "$t(pokeform.cinematicMove.label) nem érvényes.",
-      "parse": "Pasted data was not a supported format. Please make sure to include a header row."
+      "parse": "A beillesztett adatok formátuma nem támogatott. Ne felejts el fejlécsort megadni."
     },
     "beginImport": "Kezdje az importálást",
     "clearSelection": "Kijelölés törlése",
@@ -51,7 +51,7 @@
       "placeholder": "$t(common:placeholders.dropdown.optional)"
     },
     "cinematicMove": {
-      "label": "Charge Move",
+      "label": "Töltött támadás",
       "placeholder": "$t(common:placeholders.dropdown.required)"
     },
     "edit": {
@@ -77,7 +77,11 @@
       "placeholder": "$t(common:placeholders.dropdown.required)"
     },
     "megaLevel": {
-      "placeholder": "$t(common:placeholders.dropdown.optional)"
+      "placeholder": "$t(common:placeholders.dropdown.optional)",
+      "label": "Mega szint"
+    },
+    "megaFormLevel": {
+      "label": "{{form}} szint"
     }
   },
   "errors": {
@@ -103,5 +107,20 @@
     "title": "Pokemon törlése"
   },
   "title": "Pokebox",
-  "addPokemon": "Add Pokemon"
+  "addPokemon": "Pokémon hozzáadása",
+  "verify": {
+    "title": "Ellenőrzés",
+    "helpBody": "Válaszd ki az ellenőrizni kívánt Pokémonokat, másold ki a keresőszöveget, illeszd be a Pokémon GO tárolójának keresőjébe, készíts képernyőképet az eredményről, majd töltsd fel ide. Az ellenőrzés {{coins}} érmébe kerül, és {{days}} napig érvényes – amíg aktív, az újraolvasás ingyenes.",
+    "helpBodyVerified": "A fiókod ellenőrzött. Válaszd ki a Pokémonokat, másold ki a keresőszöveget, készíts képernyőképet a szűrt tárolódról a Pokémon GO-ban, és töltsd fel – amíg az ellenőrzésed aktív, az újraolvasás ingyenes.",
+    "copySearchString": "Keresés másolása",
+    "searchStringCopied": "Keresőszöveg kimásolva – illeszd be a Pokémon GO tárolójának keresőjébe, majd készíts képernyőképet.",
+    "numSelected": "{{count}} kiválasztva",
+    "clearSelection": "Törlés",
+    "uploadButton": "Képernyőkép feltöltése és ellenőrzés ({{count}})",
+    "noPermission": "A képernyőkép feltöltéséhez fotótár-hozzáférés szükséges.",
+    "success": "{{count}} Pokémon ellenőrizve! ✓",
+    "noneMatched": "A szerver egyetlen kiválasztott Pokémont sem tudott azonosítani a képernyőképen. Töröld a beceneveket, ügyelj rá, hogy a CP látható legyen, és próbáld újra.",
+    "notEnoughCoins": "Nincs elég érme az ellenőrzéshez.",
+    "failed": "Az ellenőrzés nem sikerült. Próbáld újra."
+  }
 }

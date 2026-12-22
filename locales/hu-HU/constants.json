@@ -3163,185 +3163,209 @@
     "CHILLING_WATER_PLUS_4": "$t(constants:moves.CHILLING_WATER_PLUS) 4"
   },
   "types": {
-    "POKEMON_TYPE_ALL": "All",
-    "POKEMON_TYPE_NONE": "Unknown",
-    "POKEMON_TYPE_NORMAL": "Normal",
-    "POKEMON_TYPE_FIGHTING": "Fighting",
-    "POKEMON_TYPE_FLYING": "Flying",
-    "POKEMON_TYPE_POISON": "Poison",
-    "POKEMON_TYPE_GROUND": "Ground",
-    "POKEMON_TYPE_ROCK": "Rock",
-    "POKEMON_TYPE_BUG": "Bug",
-    "POKEMON_TYPE_GHOST": "Ghost",
-    "POKEMON_TYPE_STEEL": "Steel",
-    "POKEMON_TYPE_FIRE": "Fire",
-    "POKEMON_TYPE_WATER": "Water",
-    "POKEMON_TYPE_GRASS": "Grass",
-    "POKEMON_TYPE_ELECTRIC": "Electric",
-    "POKEMON_TYPE_PSYCHIC": "Psychic",
-    "POKEMON_TYPE_ICE": "Ice",
-    "POKEMON_TYPE_DRAGON": "Dragon",
-    "POKEMON_TYPE_DARK": "Dark",
-    "POKEMON_TYPE_FAIRY": "Fairy"
+    "POKEMON_TYPE_ALL": "Összes",
+    "POKEMON_TYPE_NONE": "Ismeretlen",
+    "POKEMON_TYPE_NORMAL": "Normál",
+    "POKEMON_TYPE_FIGHTING": "Harci",
+    "POKEMON_TYPE_FLYING": "Repülő",
+    "POKEMON_TYPE_POISON": "Méreg",
+    "POKEMON_TYPE_GROUND": "Föld",
+    "POKEMON_TYPE_ROCK": "Kő",
+    "POKEMON_TYPE_BUG": "Bogár",
+    "POKEMON_TYPE_GHOST": "Szellem",
+    "POKEMON_TYPE_STEEL": "Acél",
+    "POKEMON_TYPE_FIRE": "Tűz",
+    "POKEMON_TYPE_WATER": "Víz",
+    "POKEMON_TYPE_GRASS": "Fű",
+    "POKEMON_TYPE_ELECTRIC": "Elektromos",
+    "POKEMON_TYPE_PSYCHIC": "Pszichikus",
+    "POKEMON_TYPE_ICE": "Jég",
+    "POKEMON_TYPE_DRAGON": "Sárkány",
+    "POKEMON_TYPE_DARK": "Sötét",
+    "POKEMON_TYPE_FAIRY": "Tündér"
   },
   "strategies": {
     "attack": {
       "CINEMATIC_ATTACK_WHEN_POSSIBLE": {
-        "label": "No Dodging",
-        "description": "Use your fast attacks as quick as possible until you can unleash your charge attack"
+        "label": "Nincs kitérés",
+        "description": "Használd a gyors támadásaidat a lehető leggyorsabban, amíg el nem sütheted a töltött támadást"
       },
       "QUICK_ATTACK_ONLY": {
-        "label": "Only Fast Moves",
-        "description": "Use your fast moves as quick as possible!"
+        "label": "Csak gyors támadás",
+        "description": "Használd a gyors támadásaidat a lehető leggyorsabban!"
       },
       "DODGE_SPECIALS2": {
-        "label": "Dodge Specials",
-        "description": "Use fast attacks until you can dodge their special, then use your charge attack."
+        "label": "Kitérés töltött elől",
+        "description": "Használj gyors támadásokat, amíg ki nem tudsz térni az ellenfél töltött támadása elől, majd vesd be a sajátodat."
       },
       "DODGE_SPECIALS": {
-        "label": "Dodge Specials PRO",
-        "description": "Use fast and charge moves as soon as you can, but dodge their charge attack!"
+        "label": "Kitérés töltött elől PRO",
+        "description": "Használd a gyors és töltött támadásokat, amint tudod, de térj ki az ellenfél töltött támadása elől!"
       },
       "DODGE_ALL2": {
-        "label": "Dodge All",
-        "description": "Use fast attacks and dodge their moves until you can dodge their charge attack, then use your charge attack!"
+        "label": "Mindent kikerül",
+        "description": "Használj gyors támadásokat, és térj ki a támadásaik elől, amíg a töltött támadásuk elől is ki tudsz térni, aztán vesd be a töltött támadásodat!"
       },
       "DODGE_ALL": {
-        "label": "Dodge All PRO",
-        "description": "Use fast attacks and charge attacks in between dodging all their moves!"
+        "label": "Mindent kikerül PRO",
+        "description": "Használj gyors és töltött támadásokat, miközben minden támadásuk elől kitérsz!"
       },
       "DODGE_WEAVE_CAUTIOUS": {
-        "label": "Dodge All Weave",
-        "description": "This uses an attack pattern strategy that assumes that the worst case 1.5s delay between attacks could happen every time. This strategy should be reproducible by a human."
+        "label": "Kitérés-fűzés",
+        "description": "Ez a támadási minta azt feltételezi, hogy a támadások között minden alkalommal előfordulhat a legrosszabb esetben fellépő 1,5 mp-es késés. Ezt a stratégiát egy ember is képes megismételni."
       },
       "PVP": {
         "label": "PvP",
         "description": "This strategy uses pvp mechanices."
       },
       "undefined": {
-        "label": "Unknown",
-        "description": "This should not occur. Please let us know this happened!"
+        "label": "Ismeretlen",
+        "description": "Ennek nem kellene előfordulnia. Kérjük, jelezd nekünk, hogy megtörtént!"
+      },
+      "PVP_POKE": {
+        "label": "PvPoke AI",
+        "description": "PvPoke harci AI: pajzscsalogatás és támadásoptimalizálás a Pokébattler Monte Carlo szimulációival."
+      },
+      "BAIT_NONE": {
+        "label": "PvPoke AI - Nincs csalogatás",
+        "description": "PvPoke harci AI, amely sosem csalogatja ki a pajzsot: mindig a legerősebb töltött támadását használja."
+      },
+      "BAIT_17": {
+        "label": "PvPoke AI - 17% csalogatás",
+        "description": "PvPoke harci AI, amely a szimulációk 17%-ában csalogatja ki a pajzsot."
+      },
+      "BAIT_33": {
+        "label": "PvPoke AI - 33% csalogatás",
+        "description": "PvPoke harci AI, amely a szimulációk 33%-ában csalogatja ki a pajzsot."
+      },
+      "BAIT_50": {
+        "label": "PvPoke AI - 50% csalogatás",
+        "description": "PvPoke harci AI, amely a szimulációk 50%-ában csalogatja ki a pajzsot."
+      },
+      "LEGACY_RAID_STRATEGY": {
+        "label": "Optimális",
+        "description": "Ez a stratégia elkerül egy hibát. Lásd: https://www.reddit.com/r/TheSilphRoad/comments/1rrf4ef/_/"
       }
     },
     "dodge": {
-      "label": "Dodge Strategy",
+      "label": "Kitérési stratégia",
       "DODGE_100": {
-        "label": "Perfect Dodging",
-        "description": "Tries to dodge 100% of the time. This dodge strategy will almost never miss a dodge. You may still get hit in certain unavoidable situations such as when using a special move"
+        "label": "Tökéletes kitérés",
+        "description": "Az idő 100%-ában próbál kitérni. Ez a stratégia szinte sosem hibáz el egy kitérést. Bizonyos elkerülhetetlen helyzetekben, például töltött támadás használata közben, így is eltalálhatnak"
       },
       "DODGE_REACTION_TIME": {
-        "label": "Realistic Dodging",
-        "description": "Attempts to simulate a realistic human dodger. Dodges vary from 50% success rate for a fast 1 second move to 90% success rate for a slow 3.5s move. In addition, if the attacker is using either super effective or not effective attacks, there is an additional 25% penalty to dodging, dropping the success rate to 37.5% to 67.5%. Finally a small bonus for faster attacker moves is added based on how much faster the move is than the dodge flash."
+        "label": "Valósághű kitérés",
+        "description": "Egy valósághű emberi kitérőt próbál szimulálni. A kitérés sikeressége 50% egy gyors, 1 mp-es támadásnál és 90% egy lassú, 3,5 mp-es támadásnál. Ha a támadó szuperhatékony vagy nem hatékony támadásokat használ, további 25% büntetés jár a kitérésre, így a sikeresség 37,5–67,5%-ra csökken. Végül egy kis bónusz jár a gyorsabb támadásokért, attól függően, mennyivel gyorsabb a támadás a kitérés felvillanásánál."
       },
       "DODGE_REACTION_TIME2": {
-        "label": "Realistic Dodging Pro",
-        "description": "Attempts to simulate a realistic experienced human dodger. Dodges vary from 70% success rate for a fast 1 second move to 90% success rate for a slow 3.5s move. In addition, if the attacker is using either super effective or not effective attacks, there is an additional 10% penalty to dodging, dropping the success rate to 63.0% to 81.0%. Finally a small bonus for faster attack moves is added based on how much faster the move is than the dodge flash."
+        "label": "Valósághű kitérés Pro",
+        "description": "Egy tapasztalt emberi kitérőt próbál valósághűen szimulálni. A kitérés sikeressége 70% egy gyors, 1 mp-es támadásnál és 90% egy lassú, 3,5 mp-es támadásnál. Ha a támadó szuperhatékony vagy nem hatékony támadásokat használ, további 10% büntetés jár a kitérésre, így a sikeresség 63,0–81,0%-ra csökken. Végül egy kis bónusz jár a gyorsabb támadásokért, attól függően, mennyivel gyorsabb a támadás a kitérés felvillanásánál."
       },
       "DODGE_25": {
-        "label": "25% Dodging",
-        "description": "Chooses to dodge 25% of the time"
+        "label": "25% kitérés",
+        "description": "Az idő 25%-ában tér ki"
       },
       "DODGE_50": {
-        "label": "50% Dodging",
-        "description": "Chooses to dodge 50% of the time"
+        "label": "50% kitérés",
+        "description": "Az idő 50%-ában tér ki"
       },
       "DODGE_75": {
-        "label": "75% Dodging",
-        "description": "Chooses to dodge 75% of the time"
+        "label": "75% kitérés",
+        "description": "Az idő 75%-ában tér ki"
       },
       "DODGE_90": {
-        "label": "90% Dodging",
-        "description": "Chooses to dodge 90% of the time"
+        "label": "90% kitérés",
+        "description": "Az idő 90%-ában tér ki"
       }
     },
     "meta": {
-      "label": "Move Meta",
+      "label": "Támadás-meta",
       "DUAL_MOVE": {
-        "label": "All Dual Charge Moves",
-        "description": "All Pokemon use the best charge move combinations. Up to 30 movesets are returned."
+        "label": "Minden dupla töltött támadás",
+        "description": "Minden Pokémon a legjobb töltött támadás-kombinációkat használja. Legfeljebb 30 támadáskészletet adunk vissza."
       },
       "SINGLE_MOVE": {
-        "label": "All Single Charge Moves",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 12 movesets are returned."
+        "label": "Minden szimpla töltött támadás",
+        "description": "Minden Pokémon a legjobb töltött támadásokat használja második támadás megtanítása nélkül. Legfeljebb 12 támadáskészletet adunk vissza."
       },
       "DUAL_MOVE_6": {
-        "label": "Dual Charge Moves - Top 6",
-        "description": "All Pokemon use the best charge move combinations. Up to 6 movesets are considered"
+        "label": "Dupla töltött - Top 6",
+        "description": "Minden Pokémon a legjobb töltött támadás-kombinációkat használja. Legfeljebb 6 támadáskészletet veszünk figyelembe"
       },
       "SINGLE_MOVE_6": {
-        "label": "Single Charge Move - Top 6 ",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 6 movesets are considered"
+        "label": "Szimpla töltött - Top 6 ",
+        "description": "Minden Pokémon a legjobb töltött támadásokat használja második támadás megtanítása nélkül. Legfeljebb 6 támadáskészletet veszünk figyelembe"
       },
       "DUAL_MOVE_3": {
-        "label": "Dual Charge Moves - Top 3",
-        "description": "All Pokemon use the best charge move combinations. Up to 3 movesets are considered"
+        "label": "Dupla töltött - Top 3",
+        "description": "Minden Pokémon a legjobb töltött támadás-kombinációkat használja. Legfeljebb 3 támadáskészletet veszünk figyelembe"
       },
       "SINGLE_MOVE_3": {
-        "label": "Single Charge Move - Top 3 ",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 3 movesets are considered"
+        "label": "Szimpla töltött - Top 3 ",
+        "description": "Minden Pokémon a legjobb töltött támadásokat használja második támadás megtanítása nélkül. Legfeljebb 3 támadáskészletet veszünk figyelembe"
       },
       "DUAL_MOVE_1": {
-        "label": "Top Dual Charge Moves",
-        "description": "All Pokemon use the best charge move combinations. Only the best moveset is considered"
+        "label": "Legjobb dupla töltött",
+        "description": "Minden Pokémon a legjobb töltött támadás-kombinációkat használja. Csak a legjobb támadáskészletet veszünk figyelembe"
       },
       "SINGLE_MOVE_1": {
-        "label": "Best Single Charge Move",
-        "description": "All Pokemon use the best charge moves without learning a second move. Only the best moveset is considered"
+        "label": "Legjobb szimpla töltött",
+        "description": "Minden Pokémon a legjobb töltött támadásokat használja második támadás megtanítása nélkül. Csak a legjobb támadáskészletet veszünk figyelembe"
       },
       "CURRENT_DUAL_MOVE": {
-        "label": "Current Dual Charge Moves",
-        "description": "All Pokemon use the best charge move combinations. Up to 30 currently available movesets are returned."
+        "label": "Jelenlegi dupla töltött",
+        "description": "Minden Pokémon a legjobb töltött támadás-kombinációkat használja. Legfeljebb 30, jelenleg elérhető támadáskészletet adunk vissza."
       },
       "CURRENT_SINGLE_MOVE": {
-        "label": "Current Single Charge Moves",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 12 currently available movesets are returned."
+        "label": "Jelenlegi szimpla töltött",
+        "description": "Minden Pokémon a legjobb töltött támadásokat használja második támadás megtanítása nélkül. Legfeljebb 12, jelenleg elérhető támadáskészletet adunk vissza."
       },
       "CURRENT_DUAL_MOVE_6": {
-        "label": "Dual Charge Moves - Current 6",
-        "description": "All Pokemon use the best charge move combinations. Up to 6currently available  movesets are considered"
+        "label": "Dupla töltött - jelenlegi 6",
+        "description": "Minden Pokémon a legjobb töltött támadás-kombinációkat használja. Legfeljebb 6, jelenleg elérhető támadáskészletet veszünk figyelembe"
       },
       "CURRENT_SINGLE_MOVE_6": {
-        "label": "Single Charge Move - Current 6 ",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 6 currently available movesets are considered"
+        "label": "Szimpla töltött - jelenlegi 6 ",
+        "description": "Minden Pokémon a legjobb töltött támadásokat használja második támadás megtanítása nélkül. Legfeljebb 6, jelenleg elérhető támadáskészletet veszünk figyelembe"
       },
       "CURRENT_DUAL_MOVE_3": {
-        "label": "Dual Charge Moves - Current 3",
-        "description": "All Pokemon use the best charge move combinations. Up to 3 currently available movesets are considered"
+        "label": "Dupla töltött - jelenlegi 3",
+        "description": "Minden Pokémon a legjobb töltött támadás-kombinációkat használja. Legfeljebb 3, jelenleg elérhető támadáskészletet veszünk figyelembe"
       },
       "CURRENT_SINGLE_MOVE_3": {
-        "label": "Single Charge Move - Current 3 ",
-        "description": "All Pokemon use the best charge moves without learning a second move. Up to 3 currently available movesets are considered"
+        "label": "Szimpla töltött - jelenlegi 3 ",
+        "description": "Minden Pokémon a legjobb töltött támadásokat használja második támadás megtanítása nélkül. Legfeljebb 3, jelenleg elérhető támadáskészletet veszünk figyelembe"
       },
       "CURRENT_DUAL_MOVE_1": {
-        "label": "Top Current Dual Charge Moves",
-        "description": "All Pokemon use the best charge move combinations. Only the best moveset currently available is considered"
+        "label": "Jelenlegi legjobb dupla",
+        "description": "Minden Pokémon a legjobb töltött támadás-kombinációkat használja. Csak a jelenleg elérhető legjobb támadáskészletet veszünk figyelembe"
       },
       "CURRENT_SINGLE_MOVE_1": {
-        "label": "Top Current Single Charge Move",
-        "description": "All Pokemon use the best charge moves without learning a second move. Only the best moveset currently available is considered"
+        "label": "Jelenlegi legjobb szimpla",
+        "description": "Minden Pokémon a legjobb töltött támadásokat használja második támadás megtanítása nélkül. Csak a jelenleg elérhető legjobb támadáskészletet veszünk figyelembe"
       }
     },
     "shield": {
-      "label": "Shield Strategy",
+      "label": "Pajzs stratégia",
       "SHIELD_RANDOM": {
-        "label": "Randomly Shield",
-        "description": "Shields once 33% of the time and twice 17% of the time"
+        "label": "Véletlen pajzsolás",
+        "description": "Az esetek 33%-ában egyszer, 17%-ában kétszer pajzsol"
       },
       "SHIELD_0": {
-        "label": "Never Shield",
-        "description": "Never tries to shield"
+        "label": "Sosem pajzsol",
+        "description": "Sosem próbál pajzsolni"
       },
       "SHIELD_1": {
-        "label": "Shield Once",
-        "description": "Shields the first special move it can"
+        "label": "Egy pajzs",
+        "description": "Az első töltött támadást pajzsolja, amelyet tud"
       },
       "SHIELD_2": {
-        "label": "Shield Twice",
-        "description": "Shields the first two special moves it can"
+        "label": "Két pajzs",
+        "description": "Az első két töltött támadást pajzsolja, amelyet tud"
       }
     },
     "defenderShield": {
-      "label": "Defender Shield Strategy",
+      "label": "Védő pajzs stratégiája",
       "SHIELD_RANDOM": {
         "label": "$t(strategies.shield.SHIELD_RANDOM.label)",
         "description": "$t(strategies.shield.SHIELD_RANDOM.description)"
@@ -3361,80 +3385,80 @@
     },
     "defense": {
       "DEFENSE": {
-        "label": "Expected Defender",
-        "description": "Statistically valid expected result. Attacks come every 2 seconds and special attacks are always 1 attack late."
+        "label": "Várható védő",
+        "description": "Statisztikailag helytálló várható eredmény. A támadások 2 másodpercenként érkeznek, a töltött támadások mindig 1 támadással később."
       },
       "DEFENSE_LUCKY": {
-        "label": "Lucky Defender",
-        "description": "About as bad as it can get. Attacks come every 1.95s and special attacks are as early as possible"
+        "label": "Szerencsés védő",
+        "description": "Körülbelül a lehető legrosszabb eset. A támadások 1,95 mp-enként érkeznek, a töltött támadások pedig a lehető leghamarabb"
       },
       "DEFENSE_RANDOM": {
-        "label": "Random",
-        "description": "Full random simulation! Attacks come between 1.5 and 2.5s apart. Special attacks are used 50% of the time if the defender has enough energy"
+        "label": "Véletlen",
+        "description": "Teljesen véletlen szimuláció! A támadások 1,5–2,5 mp-enként érkeznek. Ha a védőnek van elég energiája, az esetek 50%-ában használ töltött támadást"
       },
       "DEFENSE_RANDOM_MC_FAST": {
-        "label": "Monte Carlo - Bronze",
-        "description": "A more accurate result. 10 random simulations are run and averaged together to make one overall result. The median result based on overall rating is used for combat logs as an example. Most useful in combination with non-perfect dodge strategies."
+        "label": "Monte Carlo - Bronz",
+        "description": "Pontosabb eredmény. 10 véletlen szimulációt futtatunk és átlagolunk egyetlen összesített eredménnyé. A harci naplóban példaként az összesített értékelés szerinti medián eredmény szerepel. Főleg nem tökéletes kitérési stratégiákkal együtt hasznos."
       },
       "DEFENSE_RANDOM_MC_MID": {
-        "label": "Monte Carlo - Silver",
-        "description": "A highly accurate result. 50 random simulations are run and averaged together to make one overall result. The median result based on overall rating is used for combat logs as an example. Most useful in combination with non-perfect dodge strategies."
+        "label": "Monte Carlo - Ezüst",
+        "description": "Nagyon pontos eredmény. 50 véletlen szimulációt futtatunk és átlagolunk egyetlen összesített eredménnyé. A harci naplóban példaként az összesített értékelés szerinti medián eredmény szerepel. Főleg nem tökéletes kitérési stratégiákkal együtt hasznos."
       },
       "DEFENSE_RANDOM_MC": {
-        "label": "Monte Carlo - Gold",
-        "description": "The most accurate result. 200 random simulations are run and averaged together to make one overall result. The median result based on overall rating is used for combat logs as an example. Most useful in combination with non-perfect dodge strategies."
+        "label": "Monte Carlo - Arany",
+        "description": "A legpontosabb eredmény. 200 véletlen szimulációt futtatunk és átlagolunk egyetlen összesített eredménnyé. A harci naplóban példaként az összesített értékelés szerinti medián eredmény szerepel. Főleg nem tökéletes kitérési stratégiákkal együtt hasznos."
       },
       "DEFENSE_RANDOM_MC_EX": {
-        "label": "Monte Carlo - Platinum",
-        "description": "A special benefit for Fanatics and Champions. An excessively accurate result. 500 random simulations are run and combined together to make one overall result based on your aggregation choice. Most useful when looking at percentiles"
+        "label": "Monte Carlo - Platina",
+        "description": "Különleges előny a Fanatic és Champion tagoknak. Rendkívül pontos eredmény. 500 véletlen szimulációt futtatunk és egyesítünk egyetlen összesített eredménnyé a választott összesítés szerint. Főleg percentilisek vizsgálatakor hasznos"
       },
       "DEFENSE_PATTERN": {
-        "label": "Defense Pattern - RNG",
-        "description": "An extremely predictable random number generator is used for this single simulation. This is used internally by Pokebattler for optimizing Monte Carlo simulations with random dodging"
+        "label": "Védekezési minta - RNG",
+        "description": "Ehhez az egyetlen szimulációhoz egy rendkívül kiszámítható véletlenszám-generátort használunk. A Pokebattler belsőleg erre támaszkodik a véletlen kitérést használó Monte Carlo szimulációk optimalizálásához"
       },
       "DEFENSE_PATTERN2": {
-        "label": "Defense Pattern",
-        "description": "A pattern of delays and attacks is used for this single simulation. This is used internally by Pokebattler for optimizing Monte-Carlo simulations without dodging"
+        "label": "Védekezési minta",
+        "description": "Ehhez az egyetlen szimulációhoz késleltetések és támadások rögzített mintáját használjuk. A Pokebattler belsőleg erre támaszkodik a kitérés nélküli Monte Carlo szimulációk optimalizálásához"
       }
     },
     "max": {
       "shield": {
-        "label": "Max Shield Level",
+        "label": "Max pajzs szint",
         "MAX_SHIELD0": {
-          "label": "No Shield"
+          "label": "Nincs pajzs"
         },
         "MAX_SHIELD1": {
-          "label": "Level 1"
+          "label": "1. szint"
         },
         "MAX_SHIELD2": {
-          "label": "Level 2"
+          "label": "2. szint"
         },
         "MAX_SHIELD3": {
           "label": "Max!"
         }
       },
       "heal": {
-        "label": "Max Heal Level",
+        "label": "Max gyógyítás szint",
         "MAX_HEAL0": {
-          "label": "No Heal"
+          "label": "Nincs gyógyítás"
         },
         "MAX_HEAL1": {
-          "label": "Level 1"
+          "label": "1. szint"
         },
         "MAX_HEAL2": {
-          "label": "Level 2"
+          "label": "2. szint"
         },
         "MAX_HEAL3": {
           "label": "Max!"
         }
       },
       "power": {
-        "label": "Max Power Level",
+        "label": "Max támadás szint",
         "MAX_POWER1": {
-          "label": "Level 1"
+          "label": "1. szint"
         },
         "MAX_POWER2": {
-          "label": "Level 2"
+          "label": "2. szint"
         },
         "MAX_POWER3": {
           "label": "Max!"
@@ -3443,320 +3467,330 @@
     }
   },
   "generations": {
-    "label": "Generations",
+    "label": "Generációk",
     "GEN_1": {
-      "label": "Gen 1"
+      "label": "1. gen."
     },
     "GEN_2": {
-      "label": "Gen 2"
+      "label": "2. gen."
     },
     "GEN_3": {
-      "label": "Gen 3"
+      "label": "3. gen."
     },
     "GEN_4": {
-      "label": "Gen 4"
+      "label": "4. gen."
     },
     "GEN_5": {
-      "label": "Gen 5"
+      "label": "5. gen."
     },
     "GEN_6": {
-      "label": "Gen 6"
+      "label": "6. gen."
     },
     "GEN_7": {
-      "label": "Gen 7"
+      "label": "7. gen."
     },
     "GEN_8": {
-      "label": "Gen 8"
+      "label": "8. gen."
     }
   },
   "sorts": {
-    "label": "Sort Order",
+    "label": "Rendezés",
     "OVERALL": {
       "label": "$t(common:properties.overall)",
-      "description": "A weighted strength score"
+      "description": "Súlyozott erősségpontszám"
     },
     "POWER": {
       "label": "$t(common:properties.power)",
-      "description": "The percent of opponents health removed within the time limit"
+      "description": "Az ellenfél HP-jának időkorláton belül leszedett százaléka"
     },
     "WIN": {
       "label": "$t(common:properties.win)",
-      "description": "Chance of victory"
+      "description": "Győzelmi esély"
     },
     "TIME": {
       "label": "$t(common:properties.time)",
-      "description": "Time to win assuming infinite number of Pokemon"
+      "description": "A győzelemig eltelt idő végtelen számú Pokémont feltételezve"
     },
     "POTIONS": {
       "label": "$t(common:properties.potions)",
-      "description": "1 point for each potion and 5 points for each revive"
+      "description": "Minden bájital 1 pont, minden élesztő 5 pont"
     },
     "TDO": {
       "label": "$t(common:properties.tdo)",
-      "description": "Damage done per Pokemon"
+      "description": "Okozott sebzés Pokémononként"
     },
     "ESTIMATOR": {
       "label": "$t(common:properties.estimator)",
-      "description": "Approximate number of players required to win"
+      "description": "A győzelemhez szükséges játékosok hozzávetőleges száma"
     },
     "WEATHER": {
-      "label": "Weather",
-      "description": "Best in weather"
+      "label": "Időjárás",
+      "description": "Legjobb az időjárásban"
     },
     "DODGE_SPECIALS": {
-      "label": "Dodge Specials",
-      "description": "Best when dodging"
+      "label": "Kitérés töltött elől",
+      "description": "Legjobb kitéréssel"
     },
     "40+W+F": {
-      "label": "40 + Boosts",
-      "description": "Level 40, Weather, Best Friends"
+      "label": "40 + bónuszok",
+      "description": "40. szint, időjárás, legjobb barátok"
     }
   },
   "levels": {
-    "20": "Level 20",
-    "25": "Level 25",
-    "30": "Level 30",
-    "35": "Level 35",
-    "40": "Level 40",
-    "40+W+F": "40 + Boosts"
+    "20": "20. szint",
+    "25": "25. szint",
+    "30": "30. szint",
+    "35": "35. szint",
+    "40": "40. szint",
+    "40+W+F": "40 + bónuszok"
   },
   "weatherConditions": {
     "NO_WEATHER": {
-      "label": "Extreme",
-      "description": "No bonus to any Pokemon"
+      "label": "Extrém",
+      "description": "Egyik Pokémon sem kap bónuszt"
     },
     "CLEAR": {
-      "label": "Sunny/Clear",
-      "description": "20% bonus to Grass, Ground and Fire attacks"
+      "label": "Napos/Derült",
+      "description": "20% bónusz a Fű, Föld és Tűz támadásokra"
     },
     "RAINY": {
-      "label": "Rainy",
-      "description": "20% bonus to Water, Electric and Bug attacks"
+      "label": "Esős",
+      "description": "20% bónusz a Víz, Elektromos és Bogár támadásokra"
     },
     "PARTLY_CLOUDY": {
-      "label": "Partly Cloudy",
-      "description": "20% bonus to Normal and Rock attacks"
+      "label": "Részben felhős",
+      "description": "20% bónusz a Normál és Kő támadásokra"
     },
     "OVERCAST": {
-      "label": "Cloudy",
-      "description": "20% bonus to Fairy, Fighting and Poison attacks"
+      "label": "Felhős",
+      "description": "20% bónusz a Tündér, Harci és Méreg támadásokra"
     },
     "WINDY": {
-      "label": "Windy",
-      "description": "20% bonus to Dragon, Flying and Psychic attacks"
+      "label": "Szeles",
+      "description": "20% bónusz a Sárkány, Repülő és Pszichikus támadásokra"
     },
     "SNOW": {
-      "label": "Snow",
-      "description": "20% bonus to Ice and Steel attacks"
+      "label": "Havas",
+      "description": "20% bónusz a Jég és Acél támadásokra"
     },
     "FOG": {
-      "label": "Fog",
-      "description": "20% bonus to Dark and Ghost attacks"
+      "label": "Ködös",
+      "description": "20% bónusz a Sötét és Szellem támadásokra"
     }
   },
   "aggregations": {
     "AVERAGE": {
-      "label": "Average",
-      "description": "Average the results of the Monte Carlo simulations together. Note: The combat log and detailed damage reports are based on the median"
+      "label": "Átlag",
+      "description": "A Monte Carlo szimulációk eredményeit átlagoljuk. Megjegyzés: a harci napló és a részletes sebzésjelentések a mediánon alapulnak"
     },
     "MEDIAN": {
-      "label": "Expected - 50%",
-      "description": "Order the results of the Monte Carlo simulations together by Overall Rating and return the 50th percentile."
+      "label": "Várható - 50%",
+      "description": "A Monte Carlo szimulációk eredményeit az összesített értékelés szerint rendezzük, és az 50. percentilist adjuk vissza."
     },
     "PERCENTILE_99": {
-      "label": "Extremely lucky - 99%",
-      "description": "Order the results of the Monte Carlo simulations together by Overall Rating and return the 99th percentile."
+      "label": "Rendkívül szerencsés - 99%",
+      "description": "A Monte Carlo szimulációk eredményeit az összesített értékelés szerint rendezzük, és a 99. percentilist adjuk vissza."
     },
     "PERCENTILE_95": {
-      "label": "Very lucky - 95%",
-      "description": "Order the results of the Monte Carlo simulations together by Overall Rating and return the 95th percentile."
+      "label": "Nagyon szerencsés - 95%",
+      "description": "A Monte Carlo szimulációk eredményeit az összesített értékelés szerint rendezzük, és a 95. percentilist adjuk vissza."
     },
     "PERCENTILE_75": {
-      "label": "Lucky - 75%",
-      "description": "Order the results of the Monte Carlo simulations together by Overall Rating and return the 75th percentile."
+      "label": "Szerencsés - 75%",
+      "description": "A Monte Carlo szimulációk eredményeit az összesített értékelés szerint rendezzük, és a 75. percentilist adjuk vissza."
     },
     "PERCENTILE_25": {
-      "label": "Unlucky - 25%",
-      "description": "Order the results of the Monte Carlo simulations together by Overall Rating and return the 25th percentile."
+      "label": "Szerencsétlen - 25%",
+      "description": "A Monte Carlo szimulációk eredményeit az összesített értékelés szerint rendezzük, és a 25. percentilist adjuk vissza."
     },
     "PERCENTILE_5": {
-      "label": "Very Unlucky - 5%",
-      "description": "Order the results of the Monte Carlo simulations together by Overall Rating and return the 5th percentile."
+      "label": "Nagyon szerencsétlen - 5%",
+      "description": "A Monte Carlo szimulációk eredményeit az összesített értékelés szerint rendezzük, és az 5. percentilist adjuk vissza."
     },
     "PERCENTILE_1": {
-      "label": "Extremely unlucky - 1%",
-      "description": "Order the results of the Monte Carlo simulations together by Overall Rating and return the 1st percentile."
+      "label": "Rendkívül szerencsétlen - 1%",
+      "description": "A Monte Carlo szimulációk eredményeit az összesített értékelés szerint rendezzük, és az 1. percentilist adjuk vissza."
     }
   },
   "friendLevels": {
     "FRIENDSHIP_LEVEL_UNSET": {
-      "label": "Not Friends",
-      "description": "If you are not friends with anyone else in the raid, you get no bonus to attack."
+      "label": "Nem barátok",
+      "description": "Ha a raidben senkivel sem vagy barát, nem kapsz támadásbónuszt."
     },
     "FRIENDSHIP_LEVEL_0": {
-      "label": "New Friends",
-      "description": "If you are new friends with anyone else in the raid, you get no bonus to attack. You can only trade regular Pokemon both players already own."
+      "label": "Új barátok",
+      "description": "Ha a raidben valakivel csak új barátok vagytok, nem kapsz támadásbónuszt. Csak olyan normál Pokémonokat cserélhettek, amelyek mindkettőtöknek már megvannak."
     },
     "FRIENDSHIP_LEVEL_1": {
-      "label": "Good Friends",
-      "description": "The maximum friend level you have with anyone at the raid. Good Friends get a 3% bonus to attack and can trade non-mythical Pokemon."
+      "label": "Jó barátok",
+      "description": "A legmagasabb barátsági szint, amellyel a raidben bárkivel rendelkezel. A jó barátok 3% támadásbónuszt kapnak, és nem mitikus Pokémonokat cserélhetnek."
     },
     "FRIENDSHIP_LEVEL_2": {
-      "label": "Great Friends",
-      "description": "The maximum friend level you have with anyone at the raid. Great Friends get a 5% bonus to attack, 1 extra bonus ball in raids. They can trade non-mythical Pokemon with a 20% stardust discount."
+      "label": "Nagyszerű barátok",
+      "description": "A legmagasabb barátsági szint, amellyel a raidben bárkivel rendelkezel. A nagyszerű barátok 5% támadásbónuszt és 1 extra bónuszlabdát kapnak a raidekben. Nem mitikus Pokémonokat cserélhetnek 20% csillagpor-kedvezménnyel."
     },
     "FRIENDSHIP_LEVEL_3": {
-      "label": "Ultra Friends",
-      "description": "The maximum friend level you have with anyone at the raid. Ultra Friends get a 7% bonus to attack, 2 extra bonus balls in raids. They can trade non-mythical Pokemon with a 92% stardust discount."
+      "label": "Ultra barátok",
+      "description": "A legmagasabb barátsági szint, amellyel a raidben bárkivel rendelkezel. Az ultra barátok 7% támadásbónuszt és 2 extra bónuszlabdát kapnak a raidekben. Nem mitikus Pokémonokat cserélhetnek 92% csillagpor-kedvezménnyel."
     },
     "FRIENDSHIP_LEVEL_4": {
-      "label": "Best Friends",
-      "description": "The maximum friend level you have with anyone at the raid. Best Friends get a 10% bonus to attack and 4 extra bonus balls in raids. They can trade non-mythical Pokemon with a 96% stardust discount."
+      "label": "Legjobb barátok",
+      "description": "A legmagasabb barátsági szint, amellyel a raidben bárkivel rendelkezel. A legjobb barátok 10% támadásbónuszt és 4 extra bónuszlabdát kapnak a raidekben. Nem mitikus Pokémonokat cserélhetnek 96% csillagpor-kedvezménnyel."
     },
     "FRIENDSHIP_LEVEL_5": {
-      "label": "Forever Friends",
-      "description": "The maximum friend level you have with anyone at the raid. Forever Friends get a 12% bonus to attack and can trade remotely."
+      "label": "Örök barátok",
+      "description": "A legmagasabb barátsági szint, amellyel a raidben bárkivel rendelkezel. Az örök barátok 12% támadásbónuszt kapnak, és távolról is cserélhetnek."
     }
   },
   "autoBattlePartyTypes": {
-    "label": "Auto Raid Party",
+    "label": "Auto raidcsapat",
     "BATTLE_PARTY_POKEBOX": {
       "label": "Pokebox",
-      "description": "Use the best Pokemon from your Pokebox"
+      "description": "A Pokeboxod legjobb Pokémonjainak használata"
     },
     "BATTLE_PARTY_LEVEL_20": {
-      "label": "Level 20",
-      "description": "Use the best level 20 Pokemon"
+      "label": "20. szint",
+      "description": "A legjobb 20. szintű Pokémonok használata"
     },
     "BATTLE_PARTY_LEVEL_25": {
-      "label": "Level 25",
-      "description": "Use the best level 25 Pokemon"
+      "label": "25. szint",
+      "description": "A legjobb 25. szintű Pokémonok használata"
     },
     "BATTLE_PARTY_LEVEL_30": {
-      "label": "Level 30",
-      "description": "Use the best level 30 Pokemon"
+      "label": "30. szint",
+      "description": "A legjobb 30. szintű Pokémonok használata"
     },
     "BATTLE_PARTY_LEVEL_35": {
-      "label": "Level 35",
-      "description": "Use the best level 35 Pokemon"
+      "label": "35. szint",
+      "description": "A legjobb 35. szintű Pokémonok használata"
     },
     "BATTLE_PARTY_LEVEL_40": {
-      "label": "Level 40",
-      "description": "Use the best level 40 Pokemon"
+      "label": "40. szint",
+      "description": "A legjobb 40. szintű Pokémonok használata"
     },
     "BATTLE_PARTY_LEVEL_45": {
-      "label": "Level 45",
-      "description": "Use the best level 45 Pokemon"
+      "label": "45. szint",
+      "description": "A legjobb 45. szintű Pokémonok használata"
     },
     "BATTLE_PARTY_LEVEL_50": {
-      "label": "Level 50",
-      "description": "Use the best level 50 Pokemon"
+      "label": "50. szint",
+      "description": "A legjobb 50. szintű Pokémonok használata"
     }
   },
   "battlePartyTypes": {
-    "label": "League",
+    "label": "Liga",
     "COMBAT_LEAGUE_RAIDS_GYMS": {
-      "label": "Raids & Gyms",
-      "description": "6 pokemon with no limits."
+      "label": "Raidek és edzőtermek",
+      "description": "6 Pokémon korlátozás nélkül."
     },
     "COMBAT_LEAGUE_DEFAULT_GREAT": {
       "label": "Great League",
-      "description": "3 Pokemon with a maximum CP of 1500."
+      "description": "3 Pokémon legfeljebb 1500 CP-vel."
     },
     "COMBAT_LEAGUE_DEFAULT_ULTRA": {
       "label": "Ultra League",
-      "description": "3 Pokemon with a maximum CP of 2500."
+      "description": "3 Pokémon legfeljebb 2500 CP-vel."
     },
     "COMBAT_LEAGUE_DEFAULT_MASTER": {
       "label": "Master League",
-      "description": "3 Pokemon with no limits."
+      "description": "3 Pokémon korlátozás nélkül."
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_FLYING": {
-      "label": "Flying Cup",
-      "description": "3 Flying Pokemon with a maximum CP of 1500."
+      "label": "Repülő Kupa",
+      "description": "3 Repülő típusú Pokémon legfeljebb 1500 CP-vel."
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_HALLOWEEN": {
-      "label": "Halloween Cup",
-      "description": "3 Pokemon of Poison, Bug, Ghost, Dark or Fairy types with a maximum CP of 1500."
+      "label": "Halloween Kupa",
+      "description": "3 Méreg, Bogár, Szellem, Sötét vagy Tündér típusú Pokémon legfeljebb 1500 CP-vel."
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_KANTO": {
-      "label": "Kanto Cup",
-      "description": "3 Pokemon from Gen 1 with a maximum CP of 1500."
+      "label": "Kanto Kupa",
+      "description": "3 Pokémon az 1. generációból legfeljebb 1500 CP-vel."
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_HOLIDAY": {
-      "label": "Holiday Cup",
-      "description": "3 Pokemon of Normal, Grass, Electric, Ice, Flying, or Ghost types with a maximum CP of 1500."
+      "label": "Ünnepi Kupa",
+      "description": "3 Normál, Fű, Elektromos, Jég, Repülő vagy Szellem típusú Pokémon legfeljebb 1500 CP-vel."
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_REMIX": {
       "label": "Great League - Remix",
-      "description": "10 most popular Great League Pokemon are banned with a maximum CP of 1500."
+      "description": "A 10 legnépszerűbb Great League Pokémon ki van tiltva, legfeljebb 1500 CP."
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_ELEMENT": {
-      "label": "Great League - Element",
-      "description": "A restricted cup with a maximum CP of 500."
+      "label": "Great League - Elemek",
+      "description": "Korlátozott kupa legfeljebb 500 CP-vel."
     },
     "COMBAT_LEAGUE_VS_SEEKER_GREAT_BIDOOF": {
       "label": "Great League - Bidoof",
       "description": "Bidoof? Bidoof!"
     },
     "COMBAT_LEAGUE_PREMIER_CUP": {
-      "label": "Premier Cup",
-      "description": "3 non-legendary, non-mythical Pokemon."
+      "label": "Premier Kupa",
+      "description": "3 nem legendás, nem mitikus Pokémon."
     },
     "COMBAT_LEAGUE_ULTRA_PREMIER_CUP": {
-      "label": "Ultra Premier Cup",
-      "description": "3 non-legendary, non-mythical Pokemon with a maximum CP of 2500."
+      "label": "Ultra Premier Kupa",
+      "description": "3 nem legendás, nem mitikus Pokémon legfeljebb 2500 CP-vel."
     },
     "COMBAT_LEAGUE_VS_SEEKER_MASTER_PREMIER_CLASSIC": {
-      "label": "Premier Cup Classic",
-      "description": "3 non-legendary, non-mythical Pokemon."
+      "label": "Premier Kupa Classic",
+      "description": "3 nem legendás, nem mitikus Pokémon."
     },
     "COMBAT_LEAGUE_VS_SEEKER_ULTRA_PREMIER_CLASSIC": {
-      "label": "Ultra Premier Cup Classic",
-      "description": "3 non-legendary, non-mythical Pokemon with a maximum CP of 2500."
+      "label": "Ultra Premier Kupa Classic",
+      "description": "3 nem legendás, nem mitikus Pokémon legfeljebb 2500 CP-vel."
     },
     "COMBAT_LEAGUE_SILPH_SUNRISE_CUP": {
-      "label": "Silph Arena Sunrise Cup",
-      "description": "The October Silph Arena Season 3 Cup tournament."
+      "label": "Silph Arena Sunrise Kupa",
+      "description": "A Silph Arena 3. szezonjának októberi kupaversenye."
     },
     "COMBAT_LEAGUE_SILPH_MARSH_CUP": {
-      "label": "Silph Arena Marsh Cup",
-      "description": "The November Silph Arena Season 3 Cup tournament."
+      "label": "Silph Arena Marsh Kupa",
+      "description": "A Silph Arena 3. szezonjának novemberi kupaversenye."
     },
     "COMBAT_LEAGUE_SILPH_NIGHTFALL_CUP": {
-      "label": "Silph Arena Nightfall Cup",
-      "description": "The December Silph Arena Season 3 Cup tournament."
+      "label": "Silph Arena Nightfall Kupa",
+      "description": "A Silph Arena 3. szezonjának decemberi kupaversenye."
     },
     "COMBAT_LEAGUE_SILPH_LABYRINTH_CUP": {
-      "label": "Silph Arena Labyrinth Cup",
-      "description": "The February Silph Arena Season 3 Cup tournament."
+      "label": "Silph Arena Labyrinth Kupa",
+      "description": "A Silph Arena 3. szezonjának februári kupaversenye."
     }
   },
   "privacy": {
     "PRIVATE": {
-      "label": "Private",
-      "description": "A raid that can only be joined by people who know the raid party id"
+      "label": "Privát",
+      "description": "Olyan raid, amelyhez csak az csatlakozhat, aki ismeri a raidcsapat azonosítóját"
     },
     "FRIEND": {
-      "label": "Friend",
-      "description": "A raid for your friends to join. A push notification will be sent to your friends"
+      "label": "Barát",
+      "description": "Raid, amelyhez a barátaid csatlakozhatnak. A barátaid push értesítést kapnak"
     },
     "GLOBAL": {
-      "label": "Global",
-      "description": "A raid for anyone to join"
+      "label": "Globális",
+      "description": "Raid, amelyhez bárki csatlakozhat"
     }
   },
-  "levelVs": "Level {{attackerLevel}} Attacker Vs. Level {{defenderLevel}} Defender",
-  "levelVsPokebox": "Level {{attackerLevel}} Attacker Vs. Pokebox {{userId}} Defenders",
-  "pokeboxVsLevel": "Pokebox {{userId}} Attackers Vs. Level {{defenderLevel}} Defender",
+  "levelVs": "{{attackerLevel}}. szintű támadó vs. {{defenderLevel}}. szintű védő",
+  "levelVsPokebox": "{{attackerLevel}}. szintű támadó vs. {{userId}} Pokebox védői",
+  "pokeboxVsLevel": "{{userId}} Pokebox támadói vs. {{defenderLevel}}. szintű védő",
   "resists": {
-    "title": "{{name}} Weaknesses in Pokemon Go",
-    "subtitle": "{{name}} is weak to {{types}} attacks",
-    "resistAlt": "{{name}} is {{resistType}} weak to {{resist}} attacks`}",
+    "title": "{{name}} gyengeségei a Pokémon GO-ban",
+    "subtitle": "{{name}} gyenge a(z) {{types}} támadásokkal szemben",
+    "resistAlt": "{{name}} {{resistType}} gyenge a(z) {{resist}} támadásokkal szemben",
     "types": {
       "1_600000": "1.6 ×",
       "2_560000": "2.56 ×",
       "4_096000": "4.096 ×"
+    }
+  },
+  "adventureEffects": {
+    "BEHEMOTH_BLADE": {
+      "label": "Behemoth Blade (Zacian)",
+      "description": "+10% okozott sebzés raidekben, +5% Max csatákban."
+    },
+    "BEHEMOTH_BASH": {
+      "label": "Behemoth Bash (Zamazenta)",
+      "description": "+10% védelem raidekben, +5% Max csatákban."
     }
   }
 }

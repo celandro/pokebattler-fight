@@ -2,442 +2,518 @@
   "title": "Raid Counterek",
   "meta": {
     "image": "https://static.pokebattler.com/images/og_raid_counters.jpg",
-    "description": "Find Pokemon Go raid counters with weather, friendship and even your own Pokebox. Get the 30 best counters with the world's #1 custom raid guide."
+    "description": "Keress Pokémon GO raid countereket időjárással, barátsággal és akár a saját Pokeboxoddal. Kapd meg a 30 legjobb countert a világ első számú egyedi raid útmutatójával."
   },
   "linkLabel": "Raid számlálók",
   "intro": "Itt vannak a Pokemon Go raidek! A világ legpontosabb egyedi Pokemon Go Raid Guide segítségével megtudhatja, melyik Pokémon fogja a legjobban sebezni a raidfőnököket. Csak válassza ki az alábbi raidet, hogy megnézze az egyes támadások  legjobb counterét!",
   "breakingNews": {
     "title": "Friss hírek",
     "subtitle": "Népszerű raidek a Pokemon Go-ban",
-    "header": "$t(constants:pokemon.{{pokemonId}}) Counters"
+    "header": "$t(constants:pokemon.{{pokemonId}}) counterek",
+    "maxLink": "Jelenlegi Max csaták"
   },
   "articles": {
-    "title": "Latest Raid News!",
-    "subtitle": "Articles and Videos About Pokemon Go Raids From Top Players And Researchers"
+    "title": "Legfrissebb raid hírek!",
+    "subtitle": "Cikkek és videók a Pokémon GO raidekről a legjobb játékosoktól és kutatóktól"
   },
   "guide": {
-    "title": "Pokebattler $t(constants:pokemon.{{pokemonId}}) Raid Counter Guides",
-    "subtitle": "How To Defeat $t(constants:pokemon.{{pokemonId}}) in Pokemon Go",
-    "infographicDownload": "Download $t(constants:pokemon.{{pokemonId}}) Infographic",
-    "infographicDownloadButton": "Download High Resolution Infographic",
-    "article": "Read The Full $t(constants:pokemon.{{pokemonId}}) Raid Counter Guide Below"
+    "title": "Pokebattler $t(constants:pokemon.{{pokemonId}}) raid counter útmutatók",
+    "subtitle": "Hogyan győzd le: $t(constants:pokemon.{{pokemonId}}) a Pokémon GO-ban",
+    "infographicDownload": "$t(constants:pokemon.{{pokemonId}}) infografika letöltése",
+    "infographicDownloadButton": "Nagy felbontású infografika letöltése",
+    "article": "Olvasd el alább a teljes $t(constants:pokemon.{{pokemonId}}) raid counter útmutatót"
   },
   "tierList": {
-    "raidTier": "Raid Tier",
-    "guessTier": "Guess Tier",
+    "raidTier": "Raid szint",
+    "guessTier": "Becsült szint",
     "common": {
       "boss": "Boss",
-      "raidTier": "Raid Tier",
-      "difficulty": "Difficulty"
+      "raidTier": "Raid szint",
+      "difficulty": "Nehézség"
     },
     "RAID_LEVEL_NEWS": {
-      "title": "News",
-      "subtitle": "Scheduled Raids",
-      "intro": "Currently scheduled Pokemon Go raids."
+      "title": "Hírek",
+      "subtitle": "Ütemezett raidek",
+      "intro": "A jelenleg ütemezett Pokémon GO raidek."
     },
     "RAID_LEVEL_BREAKING_NEWS": {
-      "title": "News",
-      "subtitle": "Scheduled Raids",
-      "intro": "Currently scheduled Pokemon Go raids."
+      "title": "Hírek",
+      "subtitle": "Ütemezett raidek",
+      "intro": "A jelenleg ütemezett Pokémon GO raidek."
     },
     "RAID_LEVEL_REMOTE": {
-      "title": "Remote",
-      "subtitle": "Multi-person raids",
-      "intro": "Difficult Pokemon Go raids, designed for 2 or more players."
+      "title": "Távoli",
+      "subtitle": "Többszemélyes raidek",
+      "intro": "Nehéz Pokémon GO raidek, 2 vagy több játékosra tervezve."
     },
     "RAID_LEVEL_MAX": {
       "title": "Max",
-      "subtitle": "In person Dynamax and Gigantamax Raids raids",
-      "intro": "Very difficult max battles you can only fight with Max Pokemon that reward Max Pokemon"
+      "subtitle": "Személyes Dynamax és Gigantamax raidek",
+      "intro": "Nagyon nehéz Max csaták, amelyekben csak Max Pokémonokkal harcolhatsz, és Max Pokémonokat kapsz jutalmul"
     },
     "RAID_LEVEL_SHADOW": {
-      "title": "Shadow",
-      "subtitle": "In person shadow raids",
-      "intro": "More difficult raids that reward Shadow Pokemon"
+      "title": "Árnyék",
+      "subtitle": "Személyes árnyék raidek",
+      "intro": "Nehezebb raidek, amelyek árnyék Pokémonokat adnak jutalmul"
     },
     "RAID_LEVEL_LOCAL": {
-      "title": "Local",
-      "subtitle": "Local raids",
-      "intro": "Easy Pokemon Go raids, designed to be defeated by a single player."
+      "title": "Helyi",
+      "subtitle": "Helyi raidek",
+      "intro": "Könnyű Pokémon GO raidek, egyetlen játékos általi legyőzésre tervezve."
     },
     "RAID_LEVEL_ALL_RAIDS": {
-      "title": "Raids",
-      "subtitle": "Standard raids",
-      "intro": "The original Pokemon Go raids, uses a standard raid pass or remote raid pass."
+      "title": "Raidek",
+      "subtitle": "Normál raidek",
+      "intro": "Az eredeti Pokémon GO raidek; normál vagy távoli raid bérlettel."
     },
     "RAID_LEVEL_MEGAS": {
-      "title": "Megas",
-      "subtitle": "Mega raids",
-      "intro": "Mega and super mega raids only."
+      "title": "Megák",
+      "subtitle": "Mega raidek",
+      "intro": "Csak Mega és super mega raidek."
     },
     "RAID_LEVEL_NO_MEGAS": {
-      "title": "Non-Mega",
-      "subtitle": "Non-mega raids",
-      "intro": "All standard raids except megas."
+      "title": "Nem Mega",
+      "subtitle": "Nem Mega raidek",
+      "intro": "Minden normál raid a Megák kivételével."
     },
     "RAID_LEVEL_1": {
-      "title": "Tier 1",
-      "subtitle": "Solo Raid",
-      "intro": "Tier 1 raids are quite easy to defeat by yourself. A level 20 player with imperfect pokemon should be able to beat this by themselves. These raids are a good way to collect candy for pokemon that are not common in your area."
+      "title": "1. szint",
+      "subtitle": "Szóló raid",
+      "intro": "Az 1. szintű raideket elég könnyű egyedül legyőzni. Egy 20. szintű játékos tökéletlen Pokémonokkal is képes rá egyedül. Ezek a raidek jó módszert jelentenek arra, hogy a környékeden ritka Pokémonok cukorkáját gyűjtsd."
     },
     "RAID_LEVEL_2": {
-      "title": "Tier 2",
-      "subtitle": "Hard Solo Raid",
-      "intro": "Tier 2 raids are targeted at level 30-40 players who can easily defeat these Pokemon. Lower level players should team up to beat these Pokemon."
+      "title": "2. szint",
+      "subtitle": "Nehéz szóló raid",
+      "intro": "A 2. szintű raidek a 30–40. szintű játékosoknak szólnak, akik könnyen legyőzik ezeket a Pokémonokat. Az alacsonyabb szintű játékosoknak érdemes összefogniuk ellenük."
     },
     "RAID_LEVEL_3": {
-      "title": "Tier 3",
-      "subtitle": "Group Raid",
-      "intro": "Tier 3 raids are targeted at groups of 2 level 30-40 players. They can be soloed by a level 40 player with a little luck and perfect play with awesome Pokemon."
+      "title": "3. szint",
+      "subtitle": "Csoportos raid",
+      "intro": "A 3. szintű raidek 2 fős, 30–40. szintű csoportoknak szólnak. Egy 40. szintű játékos egy kis szerencsével és tökéletes játékkal, remek Pokémonokkal egyedül is legyőzheti őket."
     },
     "RAID_LEVEL_4": {
-      "title": "Tier 4",
-      "subtitle": "Hard Group Raid",
-      "intro": "Tier 4 raids are targeted at groups of 2-3 level 30-40 players with higher attack and defense than a legendary raid but lower hp"
+      "title": "4. szint",
+      "subtitle": "Nehéz csoportos raid",
+      "intro": "A 4. szintű raidek 2–3 fős, 30–40. szintű csoportoknak szólnak; a támadásuk és védelmük magasabb, mint egy legendás raidé, de a HP-juk alacsonyabb"
     },
     "RAID_LEVEL_4_5": {
-      "title": "Tier 4.5",
-      "subtitle": "Easy Legendary Raid",
-      "intro": "Tier 4.5 raids are easier versions of legendary bosses intended at groups of 2-4 level 30-40 players. They are typically seen during short duration events."
+      "title": "4.5. szint",
+      "subtitle": "Könnyű legendás raid",
+      "intro": "A 4.5. szintű raidek a legendás bossok könnyebb változatai, 2–4 fős, 30–40. szintű csoportoknak. Jellemzően rövid események alatt jelennek meg."
     },
     "RAID_LEVEL_5": {
-      "title": "Tier 5",
-      "subtitle": "Legendary Raid",
-      "intro": "The current legendary raids are a great way to obtain strong pokemon! They are often done with groups of 4-10 level 30-40 players. Some intrepid experts have done some of these raids with as few as 2-3 players."
+      "title": "5. szint",
+      "subtitle": "Legendás raid",
+      "intro": "A jelenlegi legendás raidek remek módot adnak erős Pokémonok szerzésére! Gyakran 4–10 fős, 30–40. szintű csoportokban csinálják őket. Néhány bátor szakértő akár 2–3 játékossal is teljesített ilyen raideket."
     },
     "RAID_LEVEL_MEGA": {
-      "title": "Mega Tier",
-      "subtitle": "Easy Mega Raid",
-      "intro": "The current mega raids are the best way to obtain mega energy to power up the strongest pokemon! They are often done with groups of 2-3 level 30-40 players. "
+      "title": "Mega szint",
+      "subtitle": "Könnyű Mega raid",
+      "intro": "A jelenlegi Mega raidek a legjobb módot adják a Mega energia szerzésére, amellyel a legerősebb Pokémonokat erősítheted fel! Gyakran 2–3 fős, 30–40. szintű csoportokban csinálják őket. "
     },
     "RAID_LEVEL_MEGA_5": {
-      "title": "Mega Legendary Tier",
-      "subtitle": "Mega Legendary Raid",
-      "intro": "The current mega raids are the best way to obtain mega energy to power up the strongest pokemon! They are often done with groups of 6-10 level 30-40 players. Some intrepid experts have done some of these raids with as few as 2-5 players."
+      "title": "Mega legendás szint",
+      "subtitle": "Mega legendás raid",
+      "intro": "A jelenlegi Mega raidek a legjobb módot adják a Mega energia szerzésére, amellyel a legerősebb Pokémonokat erősítheted fel! Gyakran 6–10 fős, 30–40. szintű csoportokban csinálják őket. Néhány bátor szakértő akár 2–5 játékossal is teljesített ilyen raideket."
     },
     "RAID_LEVEL_PRIMAL": {
-      "title": "Primal Tier",
-      "subtitle": "Primal Raid",
-      "intro": "Primal raids feature Primal Reversion pokemon and are among the most difficult raids available. They are typically done with groups of 6-10 level 30-40 players."
+      "title": "Primal szint",
+      "subtitle": "Primal raid",
+      "intro": "A Primal raidekben Primal Reversion Pokémonok szerepelnek, és a legnehezebb elérhető raidek közé tartoznak. Jellemzően 6–10 fős, 30–40. szintű csoportokban csinálják őket."
     },
     "RAID_LEVEL_ULTRA_BEAST": {
-      "title": "Ultra Beast Tier",
-      "subtitle": "Ultra Beast Raid",
-      "intro": "Ultra Beast raids are equivalent to the legendary tier in difficulty"
+      "title": "Ultra Beast szint",
+      "subtitle": "Ultra Beast raid",
+      "intro": "Az Ultra Beast raidek nehézségben a legendás szinttel egyenértékűek"
     },
     "RAID_LEVEL_6": {
-      "title": "Tier 6",
-      "subtitle": "Legendary Raid - Bonus Hp",
-      "intro": "These raids have bonus hp compared to Tier 5 raids.  These are in person raids typically done with groups of 5-10 players."
+      "title": "6. szint",
+      "subtitle": "Legendás raid – bónusz HP",
+      "intro": "Ezek a raidek bónusz HP-val rendelkeznek az 5. szintű raidekhez képest.  Személyes raidek, jellemzően 5–10 fős csoportokkal."
     },
     "RAID_LEVEL_ELITE": {
-      "title": "Elite Tier",
-      "subtitle": "Elite Raid - Bonus Hp",
-      "intro": "These raids have bonus hp and stats compared to Tier 5 raids.   These are in person raids typically done with groups of 6-12 players."
+      "title": "Elite szint",
+      "subtitle": "Elite raid – bónusz HP",
+      "intro": "Ezek a raidek bónusz HP-val és értékekkel rendelkeznek az 5. szintű raidekhez képest.   Személyes raidek, jellemzően 6–12 fős csoportokkal."
     },
     "RAID_LEVEL_1_SHADOW": {
-      "title": "Shadow Tier 1",
-      "subtitle": "Easy Shadow Raid",
-      "intro": "Shadow Tier 1 raids are fairly easy to defeat by yourself. A level 20 player with imperfect pokemon should be able to beat this by themselves. These raids are a good way to collect candy for pokemon that are not common in your area."
+      "title": "Árnyék 1. szint",
+      "subtitle": "Könnyű árnyék raid",
+      "intro": "Az 1. szintű árnyék raideket elég könnyű egyedül legyőzni. Egy 20. szintű játékos tökéletlen Pokémonokkal is képes rá egyedül. Ezek a raidek jó módszert jelentenek arra, hogy a környékeden ritka Pokémonok cukorkáját gyűjtsd."
     },
     "RAID_LEVEL_3_SHADOW": {
-      "title": "Shadow Tier 3",
-      "subtitle": "Easy Group Shadow Raid",
-      "intro": "Shadow Tier 3 raids are targeted at groups of 2 level 30-40 players. They can be soloed by a level 40+ player with a little luck and perfect play with awesome Pokemon."
+      "title": "Árnyék 3. szint",
+      "subtitle": "Könnyű csoportos árnyék raid",
+      "intro": "A 3. szintű árnyék raidek 2 fős, 30–40. szintű csoportoknak szólnak. Egy 40+. szintű játékos egy kis szerencsével és tökéletes játékkal, remek Pokémonokkal egyedül is legyőzheti őket."
     },
     "RAID_LEVEL_5_SHADOW": {
-      "title": "Shadow Tier 5",
-      "subtitle": "Shadow Legendary Raid",
-      "intro": "Shadow Legendary raids are extremely difficult but are the best way to obtain strong pokemon! They are in person only raids that are often done with groups of 5-10 level 30-50 players. Some intrepid experts have done some of these raids with as few as 2-3 players. The Campfire feature is a great way to find other players for these very difficult raids"
+      "title": "Árnyék 5. szint",
+      "subtitle": "Árnyék legendás raid",
+      "intro": "Az árnyék legendás raidek rendkívül nehezek, de a legjobb módot adják erős Pokémonok szerzésére! Csak személyesen teljesíthetők, gyakran 5–10 fős, 30–50. szintű csoportokban. Néhány bátor szakértő akár 2–3 játékossal is teljesített ilyen raideket. A Campfire funkció remek módja annak, hogy más játékosokat találj ezekhez a nagyon nehéz raidekhez"
     },
     "RAID_LEVEL_1_MAX": {
-      "title": "Max Tier 1",
-      "subtitle": "Easy Dynamax Max Battle",
-      "intro": "Max Tier 1 Dynamax raids are fairly easy to defeat by yourself but you can only use Dynamax pokemon. A level 20 player with imperfect pokemon should be able to beat this by themselves. These raids are a good way to begin your dynamax pokemon collection."
+      "title": "Max 1. szint",
+      "subtitle": "Könnyű Dynamax Max csata",
+      "intro": "Az 1. szintű Max Dynamax raideket elég könnyű egyedül legyőzni, de csak Dynamax Pokémonokat használhatsz. Egy 20. szintű játékos tökéletlen Pokémonokkal is képes rá egyedül. Ezek a raidek jó módszert jelentenek a Dynamax Pokémon gyűjteményed elkezdéséhez."
     },
     "RAID_LEVEL_2_MAX": {
-      "title": "Max Tier 2",
-      "subtitle": "Difficult Dynamax Max Battle",
-      "intro": "Max Tier 2 Dynamax raids are possible to defeat by yourself but you can only use Dynamax pokemon. A level 20 player with imperfect evolved pokemon should be able to beat this by themselves. These raids are a good way to begin your dynamax pokemon collection."
+      "title": "Max 2. szint",
+      "subtitle": "Nehéz Dynamax Max csata",
+      "intro": "A 2. szintű Max Dynamax raideket egyedül is le lehet győzni, de csak Dynamax Pokémonokat használhatsz. Egy 20. szintű játékos tökéletlen fejlett Pokémonokkal is képes lehet rá egyedül. Ezek a raidek jó módszert jelentenek a Dynamax Pokémon gyűjteményed elkezdéséhez."
     },
     "RAID_LEVEL_3_MAX": {
-      "title": "Max Tier 3",
-      "subtitle": "Easy Group Dynamax Max Battle",
-      "intro": "Max Tier 3 Dynamax raids are targeted at groups of 2-4 in person level 30-40 players with 3x lvl 30-40 powered up Dynamax Pokemon. They can typically be soloed by a level 40+ player with dodging and awesome Pokemon."
+      "title": "Max 3. szint",
+      "subtitle": "Könnyű csoportos Dynamax Max csata",
+      "intro": "A 3. szintű Max Dynamax raidek 2–4 fős, személyesen jelen lévő, 30–40. szintű csoportoknak szólnak, 3x 30–40. szintű, felerősített Dynamax Pokémonnal. Egy 40+. szintű játékos kitéréssel és remek Pokémonokkal jellemzően egyedül is legyőzheti őket."
     },
     "RAID_LEVEL_4_MAX": {
-      "title": "Max Event Tier 4",
-      "subtitle": "Event Dynamax Group Max Battle",
-      "intro": "Max Tier 4 Event Dynamax battles are found in special events! They are in person only raids that are often done with groups of 2-4 level 30-50 players. The Campfire feature is a great way to find other players for these very difficult raids"
+      "title": "Max esemény 4. szint",
+      "subtitle": "Eseményes Dynamax csoportos Max csata",
+      "intro": "A 4. szintű eseményes Max Dynamax csaták különleges események során jelennek meg! Csak személyesen teljesíthetők, gyakran 2–4 fős, 30–50. szintű csoportokban. A Campfire funkció remek módja annak, hogy más játékosokat találj ezekhez a nagyon nehéz raidekhez"
     },
     "RAID_LEVEL_5_MAX": {
-      "title": "Legendary Max Tier 5",
-      "subtitle": "Group Legendary Max Battle",
-      "intro": "Max Tier 5 Legendary battles are difficult but are the best way to obtain strong Dynamax Pokemon! They are in person only raids that are often done with groups of 2-8 level 30-50 players. The Campfire feature is a great way to find other players for these very difficult raids"
+      "title": "Legendás Max 5. szint",
+      "subtitle": "Csoportos legendás Max csata",
+      "intro": "Az 5. szintű legendás Max csaták nehezek, de a legjobb módot adják erős Dynamax Pokémonok szerzésére! Csak személyesen teljesíthetők, gyakran 2–8 fős, 30–50. szintű csoportokban. A Campfire funkció remek módja annak, hogy más játékosokat találj ezekhez a nagyon nehéz raidekhez"
     },
     "RAID_LEVEL_6_MAX": {
-      "title": "G-Max Tier 6",
-      "subtitle": "Group Gigantamax Max Battle",
-      "intro": "Max Tier 6 Gigantamax battles are difficult but are the source of  Gigantamax Pokemon! They are in person only raids that are often done with groups of 5-20 level 30-40 players. The Campfire feature is a great way to find other players for these very difficult raids"
+      "title": "G-Max 6. szint",
+      "subtitle": "Csoportos Gigantamax Max csata",
+      "intro": "A 6. szintű Gigantamax Max csaták nehezek, de ez a Gigantamax Pokémonok forrása! Csak személyesen teljesíthetők, gyakran 5–20 fős, 30–40. szintű csoportokban. A Campfire funkció remek módja annak, hogy más játékosokat találj ezekhez a nagyon nehéz raidekhez"
     },
     "RAID_LEVEL_6_5_MAX": {
-      "title": "G-Max Tier 6.5",
-      "subtitle": "Difficult Group Gigantamax Max Battle",
-      "intro": "Max Tier 6.5 Gigantamax battles are even more difficult! They are in person only raids that are often done with groups of 10-30 level 30-40 players. The Campfire feature is a great way to find other players for these very difficult raids"
+      "title": "G-Max 6.5. szint",
+      "subtitle": "Nehéz csoportos Gigantamax Max csata",
+      "intro": "A 6.5. szintű Gigantamax Max csaták még nehezebbek! Csak személyesen teljesíthetők, gyakran 10–30 fős, 30–40. szintű csoportokban. A Campfire funkció remek módja annak, hogy más játékosokat találj ezekhez a nagyon nehéz raidekhez"
     },
     "RAID_LEVEL_UNSET": {
-      "title": "Tier ?",
-      "subtitle": "Unknown Raids",
-      "intro": "These Pokemon may be parts of future Pokemon raid tiers. Use this if a new raid has come out and the site has not been updated yet. You can also use this section for analysis of what would happen if you had a legendary Magikarp raid too!"
+      "title": "? szint",
+      "subtitle": "Ismeretlen raidek",
+      "intro": "Ezek a Pokémonok jövőbeli raid szintek részei lehetnek. Használd ezt, ha új raid jelent meg, és az oldal még nem frissült. Ezt a részt arra is használhatod, hogy elemezd, mi történne, ha legendás Magikarp raid lenne!"
     },
     "RAID_LEVEL_4_EVENTS": {
-      "title": "Special Tier 4",
-      "subtitle": "Special Event Raids",
-      "intro": "These Pokemon have been raids at past events such as Yokohama. They may come back again unannounced."
+      "title": "Különleges 4. szint",
+      "subtitle": "Különleges eseményes raidek",
+      "intro": "Ezek a Pokémonok korábbi eseményeken, például Yokohamában voltak raidekben. Bejelentés nélkül visszatérhetnek."
     },
     "RAID_LEVEL_1_LEGACY": {
-      "title": "Legacy Tier 1",
-      "subtitle": "Easy Solo Raid",
-      "intro": "These raids are not currently in the raid rotations."
+      "title": "Régi 1. szint",
+      "subtitle": "Könnyű szóló raid",
+      "intro": "Ezek a raidek jelenleg nincsenek a raid rotációban."
     },
     "RAID_LEVEL_2_LEGACY": {
-      "title": "Legacy Tier 2",
-      "subtitle": "Hard Solo Raid",
-      "intro": "These raids are not currently in the raid rotations."
+      "title": "Régi 2. szint",
+      "subtitle": "Nehéz szóló raid",
+      "intro": "Ezek a raidek jelenleg nincsenek a raid rotációban."
     },
     "RAID_LEVEL_3_LEGACY": {
-      "title": "Legacy Tier 3",
-      "subtitle": "Easy Group Raid",
-      "intro": "These raids are not currently in the raid rotations."
+      "title": "Régi 3. szint",
+      "subtitle": "Könnyű csoportos raid",
+      "intro": "Ezek a raidek jelenleg nincsenek a raid rotációban."
     },
     "RAID_LEVEL_4_LEGACY": {
-      "title": "Legacy Tier 4",
-      "subtitle": "Hard Group Raid",
-      "intro": "These raids are not currently in the raid rotations."
+      "title": "Régi 4. szint",
+      "subtitle": "Nehéz csoportos raid",
+      "intro": "Ezek a raidek jelenleg nincsenek a raid rotációban."
     },
     "RAID_LEVEL_4_5_LEGACY": {
-      "title": "Legacy Tier 4.5",
-      "subtitle": "Easy Legendary Raid",
-      "intro": "These are previously seen easy legendary raid bosses."
+      "title": "Régi 4.5. szint",
+      "subtitle": "Könnyű legendás raid",
+      "intro": "Ezek korábban látott könnyű legendás raid bossok."
     },
     "RAID_LEVEL_5_LEGACY": {
-      "title": "Legacy Tier 5",
-      "subtitle": "Legendary Raid",
-      "intro": "These raids have been available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "Régi 5. szint",
+      "subtitle": "Legendás raid",
+      "intro": "Ezek a raidek korábban elérhetők voltak, de jelenleg nincsenek a raid rotációban. A jövőben különleges eseményeken visszatérhetnek."
     },
     "RAID_LEVEL_MEGA_LEGACY": {
-      "title": "Legacy Mega Tier",
-      "subtitle": "Easy Mega Raid",
-      "intro": "These mega raids are no longer available in raids."
+      "title": "Régi Mega szint",
+      "subtitle": "Könnyű Mega raid",
+      "intro": "Ezek a Mega raidek már nem elérhetők."
     },
     "RAID_LEVEL_MEGA_5_LEGACY": {
-      "title": "Legacy Legendary Mega Tier",
-      "subtitle": "Mega Raid",
-      "intro": "These legendary mega raids are no longer available in raids."
+      "title": "Régi legendás Mega szint",
+      "subtitle": "Mega raid",
+      "intro": "Ezek a legendás Mega raidek már nem elérhetők."
     },
     "RAID_LEVEL_ULTRA_BEAST_LEGACY": {
-      "title": "Legacy Ultra Beast Tier",
-      "subtitle": "Ultra Beast Raid",
-      "intro": "Ultra Beast raids have been datamined but information is not currently available. Current assumption is they are equivalent to the mega legendary tier in difficulty"
+      "title": "Régi Ultra Beast szint",
+      "subtitle": "Ultra Beast raid",
+      "intro": "Az Ultra Beast raidek adatait adatbányászattal tárták fel, de információ jelenleg nem elérhető. A jelenlegi feltételezés szerint nehézségben a Mega legendás szinttel egyenértékűek"
     },
     "RAID_LEVEL_6_LEGACY": {
-      "title": "Legacy Tier 6",
-      "subtitle": "Legendary Raid - Bonus Hp",
-      "intro": "These legendary raids with bonus hp have been available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "Régi 6. szint",
+      "subtitle": "Legendás raid – bónusz HP",
+      "intro": "Ezek a bónusz HP-s legendás raidek korábban elérhetők voltak, de jelenleg nincsenek a raid rotációban. A jövőben különleges eseményeken visszatérhetnek."
     },
     "RAID_LEVEL_ELITE_LEGACY": {
-      "title": "Legacy Elite Tier",
-      "subtitle": "Elite Raid - Bonus Hp",
-      "intro": "These elite raids have been available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "Régi Elite szint",
+      "subtitle": "Elite raid – bónusz HP",
+      "intro": "Ezek az elite raidek korábban elérhetők voltak, de jelenleg nincsenek a raid rotációban. A jövőben különleges eseményeken visszatérhetnek."
     },
     "RAID_LEVEL_1_SHADOW_LEGACY": {
-      "title": "Legacy Shadow Tier 1",
-      "subtitle": "Easy Shadow Raid",
-      "intro": "These Shadow Tier 1 raids  were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "Régi árnyék 1. szint",
+      "subtitle": "Könnyű árnyék raid",
+      "intro": "Ezek az 1. szintű árnyék raidek  korábban elérhetők voltak, de jelenleg nincsenek a raid rotációban. A jövőben különleges eseményeken visszatérhetnek."
     },
     "RAID_LEVEL_3_SHADOW_LEGACY": {
-      "title": "Legacy Shadow Tier 3",
-      "subtitle": "Easy Group Shadow Raid",
-      "intro": "These Shadow Tier 3 raids were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "Régi árnyék 3. szint",
+      "subtitle": "Könnyű csoportos árnyék raid",
+      "intro": "Ezek a 3. szintű árnyék raidek korábban elérhetők voltak, de jelenleg nincsenek a raid rotációban. A jövőben különleges eseményeken visszatérhetnek."
     },
     "RAID_LEVEL_5_SHADOW_LEGACY": {
-      "title": "Legacy Shadow Tier 5",
-      "subtitle": "Shadow Legendary Raid",
-      "intro": "These Shadow Legendary raids  were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "Régi árnyék 5. szint",
+      "subtitle": "Árnyék legendás raid",
+      "intro": "Ezek az árnyék legendás raidek  korábban elérhetők voltak, de jelenleg nincsenek a raid rotációban. A jövőben különleges eseményeken visszatérhetnek."
     },
     "RAID_LEVEL_1_MAX_LEGACY": {
-      "title": "Legacy Max Tier 1",
-      "subtitle": "Easy Max Dynamax Battle",
-      "intro": "These Max Tier 1 Dynamax battles  were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "Régi Max 1. szint",
+      "subtitle": "Könnyű Max Dynamax csata",
+      "intro": "Ezek az 1. szintű Max Dynamax csaták  korábban elérhetők voltak, de jelenleg nincsenek a raid rotációban. A jövőben különleges eseményeken visszatérhetnek."
     },
     "RAID_LEVEL_2_MAX_LEGACY": {
-      "title": "Legacy Max Tier 2",
-      "subtitle": "Difficult Dynamax Max Battle",
-      "intro": "These Max Tier 2 Dynamax battles  were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "Régi Max 2. szint",
+      "subtitle": "Nehéz Dynamax Max csata",
+      "intro": "Ezek a 2. szintű Max Dynamax csaták  korábban elérhetők voltak, de jelenleg nincsenek a raid rotációban. A jövőben különleges eseményeken visszatérhetnek."
     },
     "RAID_LEVEL_3_MAX_LEGACY": {
-      "title": "Legacy Max Tier 3",
-      "subtitle": "Easy Group Dynamax Max Battle",
-      "intro": "These Max Tier 3 Dynamax battles were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "Régi Max 3. szint",
+      "subtitle": "Könnyű csoportos Dynamax Max csata",
+      "intro": "Ezek a 3. szintű Max Dynamax csaták korábban elérhetők voltak, de jelenleg nincsenek a raid rotációban. A jövőben különleges eseményeken visszatérhetnek."
     },
     "RAID_LEVEL_4_MAX_LEGACY": {
-      "title": "Legacy Max Event Tier 4",
-      "subtitle": "Event Dynamax Group Max Battle",
-      "intro": "Max Tier 4 Event Dynamax battles are found in special events! They are in person only raids that are often done with groups of 4-8 level 30-50 players. The Campfire feature is a great way to find other players for these very difficult raids"
+      "title": "Régi Max esemény 4. szint",
+      "subtitle": "Eseményes Dynamax csoportos Max csata",
+      "intro": "A 4. szintű eseményes Max Dynamax csaták különleges események során jelennek meg! Csak személyesen teljesíthetők, gyakran 4–8 fős, 30–50. szintű csoportokban. A Campfire funkció remek módja annak, hogy más játékosokat találj ezekhez a nagyon nehéz raidekhez"
     },
     "RAID_LEVEL_5_MAX_LEGACY": {
-      "title": "Legacy Max Tier 5",
-      "subtitle": "Legendary Group Dynamax Max Battle",
-      "intro": "These Legendaary Max Tier 5 Dynamax battles were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "Régi Max 5. szint",
+      "subtitle": "Legendás csoportos Dynamax Max csata",
+      "intro": "Ezek az 5. szintű legendás Max Dynamax csaták korábban elérhetők voltak, de jelenleg nincsenek a raid rotációban. A jövőben különleges eseményeken visszatérhetnek."
     },
     "RAID_LEVEL_6_MAX_LEGACY": {
-      "title": "Legacy G-Max Tier 6",
-      "subtitle": "Group Gigantamax Max Battle",
-      "intro": "These Tier 6 Gigantamax battles were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "Régi G-Max 6. szint",
+      "subtitle": "Csoportos Gigantamax Max csata",
+      "intro": "Ezek a 6. szintű Gigantamax csaták korábban elérhetők voltak, de jelenleg nincsenek a raid rotációban. A jövőben különleges eseményeken visszatérhetnek."
     },
     "RAID_LEVEL_6_5_MAX_LEGACY": {
-      "title": "Legacy Difficult G-Max Tier 6.5",
-      "subtitle": "Difficult Group Gigantamax Max Battle",
-      "intro": "These Tier 6.5 Gigantamax battles were available in the past but are not currently in the raid rotations. They may return in the future for special events."
+      "title": "Régi nehéz G-Max 6.5. szint",
+      "subtitle": "Nehéz csoportos Gigantamax Max csata",
+      "intro": "Ezek a 6.5. szintű Gigantamax csaták korábban elérhetők voltak, de jelenleg nincsenek a raid rotációban. A jövőben különleges eseményeken visszatérhetnek."
     },
     "RAID_LEVEL_4_5_FUTURE": {
-      "title": "Future Tier 4.5",
-      "subtitle": "Easy Legendary Raid",
-      "intro": "These are  easy legendary raid bosses that are not in the game yet. Their stats and moves are still subject to change"
+      "title": "Jövőbeli 4.5. szint",
+      "subtitle": "Könnyű legendás raid",
+      "intro": "Ezek  könnyű legendás raid bossok, amelyek még nincsenek a játékban. Az értékeik és támadásaik még változhatnak"
     },
     "RAID_LEVEL_5_FUTURE": {
-      "title": "Future Tier 5",
-      "subtitle": "Legendary Raid",
-      "intro": "These tier 5 raids are not in the game yet! Their stats and moves are still subject to change."
+      "title": "Jövőbeli 5. szint",
+      "subtitle": "Legendás raid",
+      "intro": "Ezek az 5. szintű raidek még nincsenek a játékban! Az értékeik és támadásaik még változhatnak."
     },
     "RAID_LEVEL_6_FUTURE": {
-      "title": "Future Tier 6",
-      "subtitle": "Legendary Raid - Bonus Hp",
-      "intro": "These legendary raids with bonus hp are not in the game yet! Their stats and moves are still subject to change."
+      "title": "Jövőbeli 6. szint",
+      "subtitle": "Legendás raid – bónusz HP",
+      "intro": "Ezek a bónusz HP-s legendás raidek még nincsenek a játékban! Az értékeik és támadásaik még változhatnak."
     },
     "RAID_LEVEL_ELITE_FUTURE": {
-      "title": "Future Elite Tier",
-      "subtitle": "Elite Raid - Bonus Hp",
-      "intro": "These elite raids are not in the game yet! Their stats and moves are still subject to change."
+      "title": "Jövőbeli Elite szint",
+      "subtitle": "Elite raid – bónusz HP",
+      "intro": "Ezek az elite raidek még nincsenek a játékban! Az értékeik és támadásaik még változhatnak."
     },
     "RAID_LEVEL_MEGA_FUTURE": {
-      "title": "Future Mega Tier",
-      "subtitle": "Mega Raid",
-      "intro": "These mega raids are not in the game yet."
+      "title": "Jövőbeli Mega szint",
+      "subtitle": "Mega raid",
+      "intro": "Ezek a Mega raidek még nincsenek a játékban."
     },
     "RAID_LEVEL_MEGA_5_FUTURE": {
-      "title": "Future Mega Legendary Tier",
-      "subtitle": "Mega Legendary Raid",
-      "intro": "These mega legendary raids are not in the game yet."
+      "title": "Jövőbeli Mega legendás szint",
+      "subtitle": "Mega legendás raid",
+      "intro": "Ezek a Mega legendás raidek még nincsenek a játékban."
     },
     "RAID_LEVEL_ULTRA_BEAST_FUTURE": {
-      "title": "Future Ultra Beast Tier",
-      "subtitle": "Ultra Beast Raid",
-      "intro": "Ultra Beast raids have been datamined but information is not currently available. They are equivalent to the mega legendary tier in difficulty"
+      "title": "Jövőbeli Ultra Beast szint",
+      "subtitle": "Ultra Beast raid",
+      "intro": "Az Ultra Beast raidek adatait adatbányászattal tárták fel, de információ jelenleg nem elérhető. Nehézségben a Mega legendás szinttel egyenértékűek"
     },
     "RAID_LEVEL_1_SHADOW_FUTURE": {
-      "title": "Future Shadow Tier 1",
-      "subtitle": "Easy Shadow Raid",
-      "intro": "These Shadow Tier 1 raids are not in the game yet. They may appear in the future for special events."
+      "title": "Jövőbeli árnyék 1. szint",
+      "subtitle": "Könnyű árnyék raid",
+      "intro": "Ezek az 1. szintű árnyék raidek még nincsenek a játékban. A jövőben különleges eseményeken megjelenhetnek."
     },
     "RAID_LEVEL_3_SHADOW_FUTURE": {
-      "title": "Future Shadow Tier 3",
-      "subtitle": "Easy Group Shadow Raid",
-      "intro": "These Shadow Tier 3 raids are not in the game yet. They may appear in the future for special events."
+      "title": "Jövőbeli árnyék 3. szint",
+      "subtitle": "Könnyű csoportos árnyék raid",
+      "intro": "Ezek a 3. szintű árnyék raidek még nincsenek a játékban. A jövőben különleges eseményeken megjelenhetnek."
     },
     "RAID_LEVEL_5_SHADOW_FUTURE": {
-      "title": "Future Shadow Tier 5",
-      "subtitle": "Shadow Legendary Raid",
-      "intro": "These Shadow Tier 5 raids are not in the game yet. They may appear in the future for special events."
+      "title": "Jövőbeli árnyék 5. szint",
+      "subtitle": "Árnyék legendás raid",
+      "intro": "Ezek az 5. szintű árnyék raidek még nincsenek a játékban. A jövőben különleges eseményeken megjelenhetnek."
     },
     "RAID_LEVEL_1_MAX_FUTURE": {
-      "title": "Future Max Tier 1",
-      "subtitle": "Easy Dynamax Max Battle",
-      "intro": "These Max Tier 1 Dynamax battles are not in the game yet. They may appear in the future for special events."
+      "title": "Jövőbeli Max 1. szint",
+      "subtitle": "Könnyű Dynamax Max csata",
+      "intro": "Ezek az 1. szintű Max Dynamax csaták még nincsenek a játékban. A jövőben különleges eseményeken megjelenhetnek."
     },
     "RAID_LEVEL_2_MAX_FUTURE": {
-      "title": "Future Max Tier 2",
-      "subtitle": "Difficult Dynamax Max Battle",
-      "intro": "These Max Tier 2 Dynamax battles are not in the game yet. They may appear in the future for special events."
+      "title": "Jövőbeli Max 2. szint",
+      "subtitle": "Nehéz Dynamax Max csata",
+      "intro": "Ezek a 2. szintű Max Dynamax csaták még nincsenek a játékban. A jövőben különleges eseményeken megjelenhetnek."
     },
     "RAID_LEVEL_3_MAX_FUTURE": {
-      "title": "Future Max Tier 3",
-      "subtitle": "Easy Dynamax Group Max Battle",
-      "intro": "These Max Tier 3 Dynamax battles are not in the game yet. They may appear in the future for special events."
+      "title": "Jövőbeli Max 3. szint",
+      "subtitle": "Könnyű Dynamax csoportos Max csata",
+      "intro": "Ezek a 3. szintű Max Dynamax csaták még nincsenek a játékban. A jövőben különleges eseményeken megjelenhetnek."
     },
     "RAID_LEVEL_4_MAX_FUTURE": {
-      "title": "Future Max Event Tier 4",
-      "subtitle": "Event Dynamax Group Max Battle",
-      "intro": "These Max Tier 4 Dynamax battles that are found in special events! They are in person only raids that are often done with groups of 2-8 level 30-50 players. The Campfire feature is a great way to find other players for these very difficult raids"
+      "title": "Jövőbeli Max esemény 4. szint",
+      "subtitle": "Eseményes Dynamax csoportos Max csata",
+      "intro": "Ezek a 4. szintű Max Dynamax csaták különleges események során jelennek meg! Csak személyesen teljesíthetők, gyakran 2–8 fős, 30–50. szintű csoportokban. A Campfire funkció remek módja annak, hogy más játékosokat találj ezekhez a nagyon nehéz raidekhez"
     },
     "RAID_LEVEL_5_MAX_FUTURE": {
-      "title": "Future Legendary Max Tier 5",
-      "subtitle": "Difficult Group Legendary Max Battle",
-      "intro": "These Max Tier 5 Legendary battles are not in the game yet. They may appear in the future for special events."
+      "title": "Jövőbeli legendás Max 5. szint",
+      "subtitle": "Nehéz csoportos legendás Max csata",
+      "intro": "Ezek az 5. szintű legendás Max csaták még nincsenek a játékban. A jövőben különleges eseményeken megjelenhetnek."
     },
     "RAID_LEVEL_6_MAX_FUTURE": {
-      "title": "Future G-Max Tier 6",
-      "subtitle": "Difficult Group Gigantamax Max Battle",
-      "intro": "These Max Tier 6 Gigantamax battles are not in the game yet. They may appear in the future for special events."
+      "title": "Jövőbeli G-Max 6. szint",
+      "subtitle": "Nehéz csoportos Gigantamax Max csata",
+      "intro": "Ezek a 6. szintű Gigantamax Max csaták még nincsenek a játékban. A jövőben különleges eseményeken megjelenhetnek."
     },
     "RAID_LEVEL_6_5_MAX_FUTURE": {
-      "title": "Future G-Max Tier 6.5",
-      "subtitle": "Difficult Group Gigantamax Max Battle",
-      "intro": "These Max Tier 6 Gigantamax battles are not in the game yet. They may appear in the future for special events."
+      "title": "Jövőbeli G-Max 6.5. szint",
+      "subtitle": "Nehéz csoportos Gigantamax Max csata",
+      "intro": "Ezek a 6. szintű Gigantamax Max csaták még nincsenek a játékban. A jövőben különleges eseményeken megjelenhetnek."
+    },
+    "RAID_LEVEL_MEGA_ENHANCED_4": {
+      "title": "Super Mega szint",
+      "subtitle": "Super Mega raid",
+      "intro": "A Super Mega raidek 7. szintű raidek. A mechanikájukat még aktívan kutatják, és a feltételezések változhatnak, ahogy több adatot ellenőriznek."
+    },
+    "RAID_LEVEL_MEGA_ENHANCED_5": {
+      "title": "Super Mega legendás szint",
+      "subtitle": "Super Mega legendás raid",
+      "intro": "A Super Mega legendás raideknek (7. szint) 12 pajzsa van, és a boss sérthetetlen, amíg pajzs védi. Csak Mega Pokémonok tudják a pajzsokat törni és sebzést okozni, ezért Mega szükséges – a Primalok nem tudnak pajzsot törni, és minden raid eredményből ki vannak zárva."
+    },
+    "RAID_LEVEL_MEGA_ENHANCED_4_LEGACY": {
+      "title": "Régi Super Mega szint",
+      "subtitle": "Super Mega raid",
+      "intro": "Ezek a Super Mega raidek már nem elérhetők."
+    },
+    "RAID_LEVEL_MEGA_ENHANCED_5_LEGACY": {
+      "title": "Régi Super Mega legendás szint",
+      "subtitle": "Super Mega legendás raid",
+      "intro": "Ezek a Super Mega legendás raidek már nem elérhetők."
+    },
+    "RAID_LEVEL_MEGA_ENHANCED_4_FUTURE": {
+      "title": "Jövőbeli Super Mega szint",
+      "subtitle": "Super Mega raid",
+      "intro": "Ezek a Super Mega raidek még nincsenek a játékban."
+    },
+    "RAID_LEVEL_MEGA_ENHANCED_5_FUTURE": {
+      "title": "Jövőbeli Super Mega legendás szint",
+      "subtitle": "Super Mega legendás raid",
+      "intro": "Ezek a Super Mega legendás raidek még nincsenek a játékban."
     }
   },
   "custom": {
-    "title": "Custom Raid",
-    "levelsLabel": "Attacker Levels",
-    "buttonLabel": "Find best raider",
-    "attackersLabel": "Attackers"
+    "title": "Egyedi raid",
+    "levelsLabel": "Támadók szintjei",
+    "buttonLabel": "Legjobb raidelő keresése",
+    "attackersLabel": "Támadók"
   },
   "results": {
-    "title": "{{defender}} Counters",
+    "title": "{{defender}} counterek",
     "meta": {
-      "description": "The best Pokemon Go {{defender}} counters are {{counter1}}, {{counter2}}, {{counter3}}, {{counter4}}, {{counter5}} & {{counter6}}. Login to see your custom results!",
+      "description": "A legjobb Pokémon GO {{defender}} counterek: {{counter1}}, {{counter2}}, {{counter3}}, {{counter4}}, {{counter5}} & {{counter6}}. Jelentkezz be az egyedi eredményeidért!",
       "image": "{{infographicShareURL}}"
     },
-    "calculating": "Calculating Raid Results",
+    "calculating": "Raid eredmények számítása",
     "counters": {
-      "title": "counters",
-      "subtitle": "Best Attackers by",
-      "description": "The following analysis shows the Pokemon that are the strongest raiders in terms of {{sort}} against {{pokemon}}.",
-      "moveSetOrderingDescription": "The move sets are ordered from hardest to raid against to the easiest, make sure to check multiple, the results can vary greatly!",
-      "difficultyNote": "Raid bosses are much harder than a normal battle, you should consider carefully your options.",
-      "chooseMovesetLabel": "Choose Moveset"
+      "title": "counterek",
+      "subtitle": "Legjobb támadók eszerint:",
+      "description": "Az alábbi elemzés azokat a Pokémonokat mutatja, amelyek {{sort}} szempontjából a legerősebb raidelők {{pokemon}} ellen.",
+      "moveSetOrderingDescription": "A támadáskészletek a legnehezebb raidtől a legkönnyebbig vannak rendezve. Érdemes többet is megnézni, mert az eredmények nagyon eltérhetnek!",
+      "difficultyNote": "A raid bossok sokkal nehezebbek egy normál csatánál, érdemes alaposan átgondolni a lehetőségeidet.",
+      "chooseMovesetLabel": "Támadáskészlet"
     },
     "hardestMovesets": {
-      "title": "Most Difficult Raids",
-      "subtitle": "For {{pokemon}} by {{sort}}",
-      "tableTitle": "Hardest movesets to raid against",
-      "description": "Raid difficulty can vary greatly based on the moveset of the defending pokemon!"
+      "title": "Legnehezebb raidek",
+      "subtitle": "{{pokemon}} – {{sort}} szerint",
+      "tableTitle": "Legnehezebb támadáskészletek raidben",
+      "description": "A raid nehézsége nagyon eltérhet a védekező Pokémon támadáskészletétől függően!"
     },
     "analysis": {
-      "title": "About This Analysis",
-      "description": "This raid analysis was based off simulating combat with a defending {{defender.pokemon}} with {{defender.cp}} CP and {{attackers}}. The simulation was run with the {{attackStrategy}} attack strategy based on the {{defenseStrategy}} simulation type. {{numSims}} simulations were performed with each possible moveset of {{defender.pokemon}} simulated against every single Pokemon with every possible moveset. The best 30 attackers with their best moveset based on {{sort}} were kept and are displayed here. You can click on any of the attackers to see the simulation that was performed and to try different movesets.",
+      "title": "Az elemzésről",
+      "description": "Ez a raid elemzés egy {{defender.cp}} CP-s, védekező {{defender.pokemon}} és {{attackers}} közötti harc szimulációján alapul. A szimuláció {{attackStrategy}} támadási stratégiával, {{defenseStrategy}} szimulációtípus alapján futott. {{defender.pokemon}} minden lehetséges támadáskészletével {{numSims}} szimulációt végeztünk minden egyes Pokémon minden lehetséges támadáskészlete ellen. A(z) {{sort}} alapján a 30 legjobb támadót a legjobb támadáskészletével tartottuk meg, és ezek láthatók itt. Bármelyik támadóra kattintva megnézheted a lefuttatott szimulációt, és kipróbálhatsz más támadáskészleteket is.",
       "attackers": {
-        "byLevel": "level {{attackerLevel}} attackers",
-        "pokebox": "the custom Pokemon from user #{{userId}}'s pokebox"
+        "byLevel": "{{attackerLevel}}. szintű támadók",
+        "pokebox": "a(z) #{{userId}} felhasználó Pokeboxának saját Pokémonjai"
       },
-      "numParty": "Party power is complicated to simulate, the results below are estimates."
+      "numParty": "A csapaterő szimulálása bonyolult, az alábbi eredmények becslések."
     },
     "related": {
-      "title": "Related Counters"
+      "title": "Kapcsolódó counterek"
     },
-    "description": "Pokebattler's {{pokemon}} raid counters guide is designed to help you beat {{pokemon}} with your best counters. You can find the best counters overall to defeat {{pokemon}} in the infographic and article and use our customizable tool for results from millions of simulations of Pokemon, or your own Pokebox full of Pokemon for a truly personalized experience. ",
+    "description": "A Pokebattler {{pokemon}} raid counter útmutatója segít legyőzni {{pokemon}} a legjobb countereiddel. Az infografikán és a cikkben megtalálod a(z) {{pokemon}} elleni összességében legjobb countereket, testre szabható eszközünkkel pedig több millió Pokémon-szimuláció, vagy a saját Pokémonokkal teli Pokeboxod alapján kaphatsz igazán személyre szabott eredményeket. ",
     "patreon": {
-      "description": "More accurate results for unknown movesets provided thanks to the support of subscribers. Subscribers receive additional pokebox space, even higher accuracy results for all movesets and more.",
-      "link": "See all the benefits you get for signing up",
-      "thanks": "Thanks for your support!"
+      "description": "Az ismeretlen támadáskészletek pontosabb eredményeit az előfizetők támogatásának köszönhetjük. Az előfizetők további Pokebox-helyet, minden támadáskészletre még pontosabb eredményeket és egyebeket kapnak.",
+      "link": "Nézd meg az összes előnyt, amit előfizetéssel kapsz",
+      "thanks": "Köszönjük a támogatást!"
+    },
+    "superMegaWarning": {
+      "title": "Super Mega raid figyelmeztetés",
+      "invulnerable": "A feldühödési fázisban a boss SÉRTHETETLEN, amíg van pajzsa — egyetlen Pokémon sem sebezheti meg, amíg minden pajzs össze nem tört.",
+      "shieldBreaking": "Pajzsot csak egy valódi Mega Evolúció töltött támadása törhet szét, és feldühödésenként minden játékos legfeljebb egy pajzsot törhet. Primalokat NEM használhatsz: a Primal Groudon és a Primal Kyogre nem tud pajzsot törni, ezért nem szerepelnek a javasolt counterek között.",
+      "playersNeeded": "Július 11-től a Mega Mewtwo raidekhez 10, Megát használó játékos kell a pajzs áttöréséhez.",
+      "megaMewtwoX": "Kivétel: a Dynamic Punch-ot használó Mega Mewtwo X egy helyett KÉT pajzsot tör szét.",
+      "research": "Kérjük, oszd meg a raid naplókat és megfigyeléseket a Pokebattler Raid Party Discord kutatási csatornáján:"
     }
   },
   "raidAttackers": {
-    "title": "Best Raid Attackers Pokemon GO - {{type}} {{move}} | Pokebattler",
+    "title": "Legjobb raid támadók Pokémon GO - {{type}} {{move}} | Pokebattler",
     "meta": {
       "description": "The best Pokemon Go {{type}} {{move}} raid attackers are {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}} & {{top6}}. Find the best attackers for all raid bosses with Pokebattler!"
     },
-    "details": "Attackers are aggregated using a ranking algorithm that gives points based on performance, at level 40 with no friend or weather boost ordered by estimator. 5 points are given for a first place showing, 4 points for a second place, 3 points for a fourth place, 2 points for an 8th place, 1 point for a 16th place. Points are then weighted by the tier, (10x for tier 5/mega, 4x for tier 3 and 0x for tier 1)"
+    "details": "A támadókat egy rangsoroló algoritmus összesíti, amely a teljesítmény alapján ad pontokat, 40. szinten, barátsági és időjárás-bónusz nélkül, estimator szerint rendezve. Az 1. helyért 5 pont, a 2. helyért 4 pont, a 4. helyért 3 pont, a 8. helyért 2 pont, a 16. helyért 1 pont jár. A pontokat ezután a szint szerint súlyozzuk (10x az 5./Mega szintre, 4x a 3. szintre és 0x az 1. szintre)",
+    "pokemonTypeFilterLabel": "Pokémon típus",
+    "moveTypeFilterLabel": "Támadás típusa",
+    "filterHints": {
+      "pokemonType": "Bármelyik típushelynek egyeznie kell",
+      "moveType": "A gyors vagy a töltött támadásnak ilyen típusúnak kell lennie"
+    },
+    "pageTitles": {
+      "all": "A legjobb raid támadók a Pokémon GO-ban",
+      "pokemon": "A legjobb {{typeNamePokemon}} raid támadók a Pokémon GO-ban",
+      "move": "A legjobb raid támadók {{typeNameMove}} támadásokkal",
+      "both": "A legjobb {{typeNamePokemon}} raid támadók {{typeNameMove}} támadásokkal"
+    },
+    "intros": {
+      "all": "A Pokémon GO legjobb raid támadói a raid bossok összesítése alapján: {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}} és {{top6}}.",
+      "pokemon": "A Pokémon GO legjobb {{typeNamePokemon}} raid támadói: {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}} és {{top6}}.",
+      "move": "A Pokémon GO legjobb, {{typeNameMove}} támadást használó raid támadói: {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}} és {{top6}}.",
+      "both": "A Pokémon GO legjobb, {{typeNameMove}} támadást használó {{typeNamePokemon}} raid támadói: {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}} és {{top6}}."
+    },
+    "seo": {
+      "titles": {
+        "all": "Legjobb raid támadók a Pokémon GO-ban (minden típus) | Pokebattler",
+        "pokemon": "Legjobb {{typeNamePokemon}} raid támadók a Pokémon GO-ban | Pokebattler",
+        "move": "Legjobb raid támadók {{typeNameMove}} támadásokkal | Pokémon GO | Pokebattler",
+        "both": "Legjobb {{typeNamePokemon}} raid támadók {{typeNameMove}} támadásokkal | Pokebattler"
+      },
+      "descriptions": {
+        "all": "Pokémon GO raid támadó rangsorok típusszűrő nélkül. A legjobbak között: {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}} és {{top6}}. Hasonlítsd össze pontok, párharcok vagy estimator szerint a Pokebattleren.",
+        "pokemon": "Pokémon GO raid támadók {{typeNamePokemon}} típusú fajokra szűrve (bármelyik típushely). Kiemelkedők: {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}}, {{top6}}. Egyedi oldal — nem azonos a támadástípus szerinti rangsorokkal.",
+        "move": "Pokémon GO raid támadók legalább egy {{typeNameMove}} típusú gyors vagy töltött támadással. Kiemelkedők: {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}}, {{top6}}. Egyedi oldal — nem azonos a Pokémon-típus szerinti rangsorokkal.",
+        "both": "Pokémon GO {{typeNamePokemon}} raid támadók {{typeNameMove}} típusú támadásokkal. Kiemelkedők: {{top1}}, {{top2}}, {{top3}}, {{top4}}, {{top5}}, {{top6}}. A faj típusa és a támadás típusa szerint is szűrve."
+      }
+    },
+    "superMega": {
+      "helpTitle": "Hogyan győzd le a Super Mega raideket",
+      "helpBody": "A Super Mega bossok a harc közben feldühödnek, és pajzsokat emelnek. Amíg a pajzsok fent vannak, a boss sérthetetlen, és CSAK egy valódi Mega Evolúció töltött támadása sebezheti (például Mega Rayquaza — a Primalok, mint a Primal Groudon és a Primal Kyogre, NEM számítanak). Hozz egy Megát a csapatod utolsó helyén, hogy automatikusan becserélődjön, amikor a boss feldühödik, és töltött támadásával törjön szét egy pajzsot. A Primalok és a nem Megák is nagyot sebeznek, de pajzsot nem tudnak törni, ezért egy kb. 12 pajzsos mitikus Super Mega bosshoz körülbelül 12 vagy több játékosból álló teli lobbi kell, akik mind Megát hoznak.",
+      "primalNote": "Megjegyzés: a javasolt counter lista nem tartalmaz Primalokat. A Primalok nagyot sebeznek, de nem tudják szétzúzni a Super Mega boss pajzsait — erre csak a valódi Mega Evolúciók képesek."
+    }
   },
   "raidAttackerDetails": {
     "title": "{{attackerName}} Raid Attacker Analysis",
@@ -446,157 +522,270 @@
       "title": "Raid Attacker - {{attackerName}} {{move1Name}} {{move2Name}}",
       "description": "The best raid bosses for {{attackerName}} to defeat in Pokemon Go using {{move1Name}} and {{move2Name}} are {{counter1}}, {{counter2}}, {{counter3}}, {{counter4}}, {{counter5}} & {{counter6}}. Find the best raid bosses for {{attackerName}} to defeat in Pokemon Go using {{move1Name}} and {{move2Name}}. Find out exactly how useful {{attackerName}} is in Pokemon Go raids!"
     },
-    "availableMoves": "Available Moves",
-    "counters": "Counters"
+    "availableMoves": "Elérhető támadások",
+    "counters": "Counterek"
   },
   "raidParty": {
     "title": "Pokebattler Raid Party",
     "meta": {
-      "description": "Pokebattler Raid Party v1.0 is here!  Designed to help you raid with confidence and minimal effort to defeat those raid bosses the first try. Pokebattler Raid Party App was created by Pokebattler.com to help organize and promote Pokemon Go raids by providing key features that are not provided by the game.",
+      "description": "Megérkezett a Pokebattler Raid Party v1.0!  Úgy terveztük, hogy magabiztosan, minimális erőfeszítéssel raidelhess, és már elsőre legyőzd a raid bossokat. A Pokebattler Raid Party App a Pokebattler.com alkotása, amely a Pokémon GO raidek szervezését és népszerűsítését segíti a játékból hiányzó kulcsfunkciókkal.",
       "image": "https://static.pokebattler.com/images/pokebattler_raid_party.png"
     },
     "result": {
       "title": "Pokebattler Raid Party #{{raidPartyId}}",
-      "info": "Pokebattler Raid Party is currently only available in app form. Website version coming soon! To see this raid party, simply download the app, login and reload this page.",
-      "deepLink": "If you have the app installed, this page should automatically open the app. On IOS, you may need to open this link in Safari and pull down the page for the open in Pokebattler Raid Party to appear.",
-      "deepLink2": "If you are having trouble, you can manually join raid party #{{raidPartyId}}."
+      "info": "A Pokebattler Raid Party jelenleg csak alkalmazásként érhető el. A webes verzió hamarosan érkezik! A raid party megtekintéséhez töltsd le az alkalmazást, jelentkezz be, és töltsd újra ezt az oldalt.",
+      "deepLink": "Ha telepítve van az alkalmazás, ennek az oldalnak automatikusan meg kell nyitnia. iOS-en előfordulhat, hogy a linket Safariban kell megnyitnod, és lefelé kell húznod az oldalt, hogy megjelenjen a Megnyitás a Pokebattler Raid Partyban lehetőség.",
+      "deepLink2": "Ha gondod akad, manuálisan is csatlakozhatsz a(z) #{{raidPartyId}} raid partihoz."
     },
     "download": {
-      "installation": "Download the Pokebattler Raid Party App for your device",
+      "installation": "Töltsd le a Pokebattler Raid Party Appot az eszközödre",
       "android": {
         "title": "Android",
-        "subtitle": "Download from the Play Store"
+        "subtitle": "Letöltés a Play Áruházból"
       },
       "ios": {
         "title": "iOS",
-        "subtitle": "Download from the Apple App Store"
+        "subtitle": "Letöltés az Apple App Store-ból"
       }
     },
     "screenshots": {
-      "title": "Prepare for remote raids with friends",
-      "description": "Here are just a few of the features in the Pokebattler Raid Party App. Additional functionality is being added rapidly, download the app to see the newest features"
+      "title": "Készülj fel a barátokkal való távoli raidekre",
+      "description": "Íme néhány a Pokebattler Raid Party App funkciói közül. Gyorsan bővül új funkciókkal; töltsd le az alkalmazást, hogy lásd a legújabbakat"
     }
   },
   "raidPartyResult": {
     "title": "Pokebattler Raid Party #{{raidPartyId}}",
     "meta": {
-      "description": "Join the Pokebattler Raid Party #{{raidPartyId}} to see if your group will win. Download the app and raid with confidence with just one click!",
+      "description": "Csatlakozz a Pokebattler Raid Party #{{raidPartyId}} csapathoz, és nézd meg, győz-e a csoportod. Töltsd le az alkalmazást, és raidelj magabiztosan egyetlen kattintással!",
       "image": "https://static.pokebattler.com/images/pokebattler_raid_party.png"
     },
-    "info": "Pokebattler Raid Party is currently only available in app form. Website version coming soon! To see this raid party, simply download the app, login and reload this page.",
-    "deepLink": "If you have the app installed, this page should automatically open the app. On IOS, you may need to open this link in Safari and pull down the page for the open in Pokebattler Raid Party to appear.",
-    "deepLink2": "If you are having trouble, you can manually join raid party #{{raidPartyId}}.",
-    "deepLink3": "Discord users: You will need to change your Discord settings for Browser to open in Safari or Chrome",
-    "customLink": "Open in App"
+    "info": "A Pokebattler Raid Party jelenleg csak alkalmazásként érhető el. A webes verzió hamarosan érkezik! A raid party megtekintéséhez töltsd le az alkalmazást, jelentkezz be, és töltsd újra ezt az oldalt.",
+    "deepLink": "Ha telepítve van az alkalmazás, ennek az oldalnak automatikusan meg kell nyitnia. iOS-en előfordulhat, hogy a linket Safariban kell megnyitnod, és lefelé kell húznod az oldalt, hogy megjelenjen a Megnyitás a Pokebattler Raid Partyban lehetőség.",
+    "deepLink2": "Ha gondod akad, manuálisan is csatlakozhatsz a(z) #{{raidPartyId}} raid partihoz.",
+    "deepLink3": "Discord felhasználók: módosítanod kell a Discord beállításait, hogy a böngésző Safariban vagy Chrome-ban nyíljon meg",
+    "customLink": "Megnyitás az alkalmazásban"
   },
   "raidNetworkDiscords": {
-    "title": "Raid Network",
-    "info": "Discord servers in the Pokebattler Raid Network are available to join in the Pokebattler Raid Party app if they do not fill up. You can join their servers directly to fill raids sooner!",
-    "join": "Have a raiding discord and interested in joining the Pokebattler Raid Network? Join the Pokebattler Raid App discord and ping an admin",
-    "discordLink": "Go to {{guildName}} Discord server",
+    "title": "Raid hálózat",
+    "info": "A Pokebattler Raid Network Discord szerverei a Pokebattler Raid Party alkalmazásban csatlakozhatók, ha nem telnek meg. Közvetlenül is beléphetsz a szervereikre, hogy hamarabb megtöltsd a raideket!",
+    "join": "Van raidelős Discordod, és szeretnél csatlakozni a Pokebattler Raid Networkhöz? Lépj be a Pokebattler Raid App Discordra, és szólj egy adminnak",
+    "discordLink": "Ugrás a(z) {{guildName}} Discord szerverre",
     "properties": {
-      "activeRaidersCount": "Avg Raiders",
-      "raidsCreated": "# Raids",
-      "yesterday": "Yesterday",
-      "lastWeek": "Last Week",
-      "lastMonth": "Last Month",
-      "lastYear": "Last Year",
-      "country": "Country",
-      "language": "Language",
+      "activeRaidersCount": "Átl. raidelők",
+      "raidsCreated": "Raidek száma",
+      "yesterday": "Tegnap",
+      "lastWeek": "Múlt hét",
+      "lastMonth": "Múlt hónap",
+      "lastYear": "Tavaly",
+      "country": "Ország",
+      "language": "Nyelv",
       "name": "$t(common:name)"
     }
   },
   "infographics": {
-    "title": "Infographics",
-    "subTitle": "Pokemon Go Raid Counter Infographics",
+    "title": "Infografikák",
+    "subTitle": "Pokémon GO raid counter infografikák",
     "meta": {
-      "description": "Get your Pokemon Go Raid Infographics from CaptGoldfish and JaceMakings. These infographics are intended for new players and do not include megas or shadow. These raid counters will help you beat the raid boss with the fewest number of trainers!",
+      "description": "Szerezd meg a Pokémon GO raid infografikákat CaptGoldfish-től és JaceMakings-től. Ezek az infografikák új játékosoknak készültek, és nem tartalmaznak Megákat és árnyékokat. Ezekkel a raid counterekkel a legkevesebb edzővel győzheted le a raid bosst!",
       "image": "https://static.pokebattler.com/images/og_raid_counters.jpg"
     },
     "articles": {
-      "title": "Pokemon Go Raid Infographics",
-      "subtitle": "High quality counters with hand drawn graphics"
+      "title": "Pokémon GO raid infografikák",
+      "subtitle": "Kiváló minőségű counterek kézzel rajzolt grafikával"
     },
     "authors": {
       "captgoldfish": {
         "name": "CaptGoldfish",
         "link": "https://twitter.com/CaptGoldfish",
-        "title": "CaptGoldfish's Raid Counter Infographics",
+        "title": "CaptGoldfish raid counter infografikái",
         "button": {
           "title": "CaptGoldfish",
-          "subtitle": "Hand drawn Pokemon Go raid boss infographics designed for portrait mode"
+          "subtitle": "Kézzel rajzolt Pokémon GO raid boss infografikák álló módra tervezve"
         },
         "meta": {
-          "description": "Pokemon Go Raid Infographics from CaptGoldfish! These infographics are intended for new players and do not include megas or shadow. These raid counters will help you beat the raid boss with the fewest number of trainers!",
+          "description": "Pokémon GO raid infografikák CaptGoldfish-től! Ezek az infografikák új játékosoknak készültek, és nem tartalmaznak Megákat és árnyékokat. Ezekkel a raid counterekkel a legkevesebb edzővel győzheted le a raid bosst!",
           "image": "https://static.pokebattler.com/CaptGoldfish/icon.png"
         }
       },
       "jace": {
         "name": "Jace",
         "link": "https://twitter.com/JaceMakings",
-        "title": "Jace's Raid Counter Infographics",
+        "title": "Jace raid counter infografikái",
         "button": {
           "title": "Jace",
-          "subtitle": "High quality Pokemon Go raid boss infographics designed for landscape mode"
+          "subtitle": "Kiváló minőségű Pokémon GO raid boss infografikák fekvő módra tervezve"
         },
         "meta": {
-          "description": "Pokemon Go Raid Infographics from Jace! These infographics are intended for new players and do not include megas or shadow. These raid counters will help you beat the raid boss with the fewest number of trainers!",
+          "description": "Pokémon GO raid infografikák Jace-től! Ezek az infografikák új játékosoknak készültek, és nem tartalmaznak Megákat és árnyékokat. Ezekkel a raid counterekkel a legkevesebb edzővel győzheted le a raid bosst!",
           "image": "https://static.pokebattler.com/graphics/Jace.jpg"
         }
       }
     }
   },
   "pokebox": {
-    "login": "Pokebattler Raid counters can be customized to show you the exact Pokemon you actually own using your own personal Pokebox. Log in, add your best Pokemon to your personal Pokebox, and  see which pokemon you own are the best!",
-    "enabled": "Showing custom results for your Pokebox. The 30 best counters that you own are shown below.",
-    "disabled": "Showing results for level {{level}} attackers. The best 30 counters at that level are shown below.",
-    "friend": "Showing results for user {{userId}}. Their best 30 counters are shown below.",
-    "switchLevel": "Switch To $t(common:attackerTypes.level)",
-    "switchPokebox": "Switch To $t(common:attackerTypes.pokebox)"
+    "login": "A Pokebattler raid countereit testre szabhatod, hogy a saját Pokeboxod segítségével pontosan a ténylegesen meglévő Pokémonjaidat mutassa. Jelentkezz be, add hozzá a legjobb Pokémonjaidat a saját Pokeboxodhoz, és  nézd meg, melyik Pokémonod a legjobb!",
+    "enabled": "Egyedi eredmények a Pokeboxodhoz. Alább a 30 legjobb meglévő countered látható.",
+    "disabled": "Eredmények {{level}}. szintű támadókra. Alább a 30 legjobb counter látható ezen a szinten.",
+    "friend": "Eredmények a(z) {{userId}} felhasználóhoz. Alább a 30 legjobb counterük látható.",
+    "switchLevel": "Váltás erre: $t(common:attackerTypes.level)",
+    "switchPokebox": "Váltás erre: $t(common:attackerTypes.pokebox)"
   },
   "emptyResults": {
-    "LEVEL": "There were no results returned for this calculation. The server may be having issues.",
-    "POKEBOX": "There were no results returned for this calculation. Perhaps you have not entered any pokemon in your pokebox yet?",
-    "FRIEND": "There were no results returned for this calculation. Perhaps your friend has not entered any Pokemon in their pokebox yet? Try a different trainer."
+    "LEVEL": "Ehhez a számításhoz nem érkezett eredmény. Lehet, hogy a szervernek problémái vannak.",
+    "POKEBOX": "Ehhez a számításhoz nem érkezett eredmény. Lehet, hogy még nem adtál Pokémonokat a Pokeboxodhoz?",
+    "FRIEND": "Ehhez a számításhoz nem érkezett eredmény. Lehet, hogy a barátod még nem adott Pokémonokat a Pokeboxához? Próbálj meg egy másik edzőt."
   },
   "people": {
     "title": "Pokebattler Estimator",
-    "difficultyRating": "Difficulty rating: {{rating}}",
-    "adviceLink": "See what happens if you power up",
+    "difficultyRating": "Nehézségi értékelés: {{rating}}",
+    "adviceLink": "Nézd meg, mi történik, ha erősítesz",
     "estimate": {
-      "close": "Beating {{pokemon}} should take {{numPeople}} trainers with Pokemon of this strength. It will be a very close fight. Bring one more trainer if you can to be safe.",
-      "almost": "Beating {{pokemon}} should take {{numPeople}} trainers with Pokemon of this strength. If you are very lucky, you might be able to beat it with 1 less trainer.",
-      "trivial": "Beating {{pokemon}} should take {{numPeople}} trainer with Pokemon of this strength. This fight will be over before it's begun. It's so easy you could just use the in game suggestions and win.",
-      "normal": "Beating {{pokemon}} should take {{numPeople}} trainers with Pokemon of this strength. Make sure your group is prepared before the fight.",
-      "difficult": "Beating {{pokemon}} should take {{numPeople}} trainers with Pokemon of this strength. It will be a difficult fight, make sure everyone uses their best Pokemon."
+      "close": "{{pokemon}} legyőzéséhez {{numPeople}} ilyen erejű Pokémonokkal rendelkező edzőre lesz szükség. Nagyon szoros harc lesz. Ha teheted, a biztonság kedvéért hozz még egy edzőt.",
+      "almost": "{{pokemon}} legyőzéséhez {{numPeople}} ilyen erejű Pokémonokkal rendelkező edzőre lesz szükség. Ha nagyon szerencsés vagy, lehet, hogy 1 edzővel kevesebbel is legyőzöd.",
+      "trivial": "{{pokemon}} legyőzéséhez {{numPeople}} ilyen erejű Pokémonokkal rendelkező edzőre lesz szükség. Ez a harc még el sem kezdődött, és már vége is. Olyan könnyű, hogy a játékbeli ajánlásokkal is nyerhetsz.",
+      "normal": "{{pokemon}} legyőzéséhez {{numPeople}} ilyen erejű Pokémonokkal rendelkező edzőre lesz szükség. Gondoskodj róla, hogy a csoportod felkészült legyen a harc előtt.",
+      "difficult": "{{pokemon}} legyőzéséhez {{numPeople}} ilyen erejű Pokémonokkal rendelkező edzőre lesz szükség. Nehéz harc lesz, gondoskodj róla, hogy mindenki a legjobb Pokémonjait használja."
     }
   },
   "battle": {
-    "resultLink": "See this result as a battle party"
+    "resultLink": "Eredmény megtekintése harci csapatként",
+    "soloAttemptsLink": "Szóló próbák szimulálása a legjobb counterrel",
+    "soloTechniquesLink": "Haladó szóló raid technikák"
   },
-  "helpLink": "Watch the Raid tutorial video",
+  "helpLink": "Nézd meg a raid oktatóvideót",
   "silph": {
-    "text": "Current raid boss list provided by",
+    "text": "A jelenlegi raid boss listát biztosítja:",
     "link": "The Silph Road"
   },
   "guides": {
     "meta": {
-      "image": "https://static.pokebattler.com/images/professor_geekbeek_generic.jpg"
+      "image": "https://static.pokebattler.com/images/professor_geekbeek_generic.jpg",
+      "description": "Szerezd meg Geekbeak professzor Pokémon GO raid útmutatóit. Ezek a képes útmutatók segítenek felkészülni a raid bossokra a legjobb counterekkel és stratégiákkal!"
     },
     "author": {
       "meta": {
-        "image": "https://static.pokebattler.com/images/professor_geekbeek_generic.jpg"
-      }
+        "image": "https://static.pokebattler.com/images/professor_geekbeek_generic.jpg",
+        "description": "Pokémon GO raid útmutatók Geekbeak professzortól! Ezek a képes útmutatók segítenek felkészülni a raid bossokra a legjobb counterekkel és stratégiákkal!"
+      },
+      "name": "Geekbeak professzor",
+      "title": "Geekbeak professzor raid útmutatói"
+    },
+    "title": "Útmutatók",
+    "subTitle": "Pokémon GO raid útmutatók Geekbeak professzortól",
+    "articles": {
+      "title": "Pokémon GO raid útmutatók",
+      "subtitle": "Geekbeak professzor képes raid útmutatói"
     }
   },
   "max": {
     "meta": {
-      "image": "https://static.pokebattler.com/images/og_raid_counters.jpg"
+      "image": "https://static.pokebattler.com/images/og_raid_counters.jpg",
+      "description": "Keress Pokémon GO Dynamax és Gigantamax Max csata countereket. Szerezd meg a legjobb támadókat, gyógyítókat és pajzsosokat a világ első számú egyedi Max csata útmutatójával."
     },
     "boss": {
       "meta": {
-        "image": "https://static.pokebattler.com/images/og_raid_counters.jpg"
-      }
+        "image": "https://static.pokebattler.com/images/og_raid_counters.jpg",
+        "description": "Keresd meg a legjobb countereket, gyógyítókat és pajzsosokat a(z) {{pokemon}} Max csatához a Pokémon GO-ban a világ első számú egyedi Max csata útmutatójával."
+      },
+      "title": "{{pokemon}} Max csata counterek ({{tier}})",
+      "intro": "Íme a legjobb counterek a(z) {{pokemon}} Max csatához. Válassz alább támadó, védő, töltő, gyógyító vagy pajzsos szerepet, hogy lásd a legjobb Pokémonokat a csapatodhoz, majd koppints tovább a teljes egyedi counter listához.",
+      "rankings": {
+        "attack": {
+          "label": "Támadók",
+          "description": "Nagy sebzés a Max fázisban"
+        },
+        "charge": {
+          "label": "Védők",
+          "description": "Tölti a mérőt, állja az ütéseket"
+        },
+        "meterCharge": {
+          "label": "Töltők",
+          "description": "Gyors mérő, túléli a területi támadásokat"
+        },
+        "heal": {
+          "label": "Gyógyítók",
+          "description": "Gyógyítja a csapatot"
+        },
+        "shield": {
+          "label": "Pajzsosok",
+          "description": "Pajzsol és provokál"
+        },
+        "party": {
+          "label": "Lobbi",
+          "description": "Állíts össze egy 4 edzős lobbit, és szimuláld harcban."
+        }
+      },
+      "counters": {
+        "attack": "Legjobb {{pokemon}} támadók",
+        "charge": "Legjobb {{pokemon}} védők",
+        "meterCharge": "Legjobb {{pokemon}} töltők",
+        "heal": "Legjobb {{pokemon}} gyógyítók",
+        "shield": "Legjobb {{pokemon}} pajzsosok"
+      },
+      "party": {
+        "title": "{{pokemon}} Max csata lobbi",
+        "description": "Egy Max csata lobbiban legfeljebb 4 edző lehet, egyenként 3 Pokémonnal: a Támadó 2 Töltőt és 1 Támadót hoz, a Védekező edző 2 Védőt és 1 Támadót, a Gyógyító 1 Gyógyítót és 2 Védőt, a Pajzsos 3 Pajzsost. Válaszd ki a saját szerepedet és a többi edző szerepét – vagy állíts egy helyet Nincsre a kisebb lobbihoz –, majd nézd meg, hogyan teljesít az egész lobbi {{pokemon}} ellen.",
+        "roles": {
+          "attack": "Támadó",
+          "defensive": "Védekező",
+          "heal": "Gyógyító",
+          "shield": "Pajzsos",
+          "none": "Nincs"
+        },
+        "slotRoles": {
+          "attack": "Támadó",
+          "charge": "Védő",
+          "meter_charge": "Töltő",
+          "shield": "Pajzsos",
+          "heal": "Gyógyító"
+        },
+        "slotHints": {
+          "attack": "Csak Max fázis",
+          "charge": "Tölti a Max mérőt",
+          "meter_charge": "Gyorsan tölti a Max mérőt",
+          "shield": "Pajzsolja a csapatot",
+          "heal": "Gyógyítja a csapatot"
+        },
+        "you": "Te",
+        "trainer": "{{number}}. edző",
+        "yourRole": "A szereped",
+        "theirRole": "A szerepük",
+        "lobbyNote": "A többi edzőt a nekik adott szerephez tartozó általános csapatként szimuláljuk.",
+        "swapNote": "A Töltők gyorsan töltik a Max mérőt, és túlélnek két területi támadást; a Védők lassabban töltik, de tovább maradnak a pályán. A Támadó csak a Max fázisra cserélődik be, majd visszacserél.",
+        "teamUnavailable": "Most nem tudtunk {{role}} csapatot választani ehhez a bosshoz.",
+        "teamFailed": "Nem sikerült betölteni a(z) {{role}} csapatot. Próbáld újra.",
+        "error": "Nem sikerült szimulálni ezt a lobbit. Próbáld újra később.",
+        "openSimulator": "Testreszabás a Max csata szimulátorban",
+        "viewLog": "Harci napló megtekintése",
+        "emptySeat": "Ezen a helyen senki sincs.",
+        "genericFallback": "Általános választás",
+        "alternatives": "Csere",
+        "unavailable": "Most nem tudtuk összeállítani a csapatodat ehhez a bosshoz. Próbáld újra egy pillanat múlva.",
+        "retry": "Újra",
+        "tankUptime": "Pajzsos aktivitási idő"
+      },
+      "pokeboxToggle": "Saját Pokebox használata",
+      "fullCounters": "A teljes {{pokemon}} counter lista megtekintése"
+    },
+    "title": "Max csata counterek",
+    "linkLabel": "Max csata counterek",
+    "raidsLink": "Jelenlegi raidek",
+    "breakingNews": {
+      "title": "Max csata hírek",
+      "subtitle": "Most elérhető vagy egy héten belül induló Max csaták"
+    },
+    "intro": "Itt vannak a Max csaták! Tudd meg, mely Pokémonok a legjobb counterek a Dynamax és Gigantamax bossok ellen a világ legpontosabb egyedi Pokémon GO Max csata útmutatójával. Csak válassz ki alább egy Max csata bosst, és nézd meg a legjobb countereket minden támadáskészletre!",
+    "current": {
+      "title": "Jelenlegi Max csaták",
+      "description": "A Power Spotokon jelenleg megjelenő Dynamax és Gigantamax bossok."
+    },
+    "upcoming": {
+      "title": "Közelgő Max csaták",
+      "description": "A Power Spotokon hamarosan megjelenő Dynamax és Gigantamax bossok."
+    },
+    "legacy": {
+      "title": "Régi Max csaták",
+      "description": "Korábban a Power Spotokon megjelent Dynamax és Gigantamax bossok."
     }
   }
 }

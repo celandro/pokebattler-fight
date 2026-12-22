@@ -9,128 +9,128 @@
     "zero": "Adja hozzá Pokemonját a bal oldali mezőre kattintva.",
     "zeroDescription": "Ha korábban már hozzáadta a Pokemont, akkor valószínűleg másik fiókkal jelentkezett be. A fiókok automatikusan összekapcsolódnak, ha ugyanazt az e-mail címet használja.",
     "meta": {
-      "description": "Store your Pokemon Go Pokemon for custom raid results and more!"
+      "description": "Tárold Pokémon GO Pokémonjaidat egyedi raid eredményekhez és még sok máshoz!"
     },
-    "zeroHelp": "If they do not have the same email address, {{link}} with the userIds of the accounts you need to link",
-    "email": "email Pokebattler",
-    "showMore": "Show More",
+    "zeroHelp": "Ha nem ugyanaz az e-mail címük, {{link}} az összekapcsolni kívánt fiókok felhasználói azonosítóival",
+    "email": "írj e-mailt a Pokebattlernek",
+    "showMore": "Több mutatása",
     "filter": {
-      "label": "Filter pokemon",
-      "hint": "Enter comma separated Pokemon or Types"
+      "label": "Pokémonok szűrése",
+      "hint": "Adj meg Pokémonokat vagy típusokat vesszővel elválasztva"
     }
   },
   "add": {
     "title": "Pokebox",
     "meta": {
-      "description": "Add a Pokemon to your Pokebox"
+      "description": "Adj hozzá egy Pokémont a Pokeboxodhoz"
     },
-    "description": "Add Pokemon",
-    "pokemon": "Choose Pokemon",
-    "pokemonSelect": "Choose Pokemon"
+    "description": "Pokémon hozzáadása",
+    "pokemon": "Pokémon választása",
+    "pokemonSelect": "Pokémon választása"
   },
   "deleteAll": {
-    "button": "Delete All",
-    "title": "Delete All",
+    "button": "Összes törlése",
+    "title": "Összes törlése",
     "meta": {
-      "description": "Remove a Pokemon from your Pokebox."
+      "description": "Pokémon eltávolítása a Pokeboxodból."
     },
-    "confirmation": "This will delete all Pokemon in your Pokebox, are you sure?",
-    "irreversible": "This cannot be undone!"
+    "confirmation": "Ez törli a Pokeboxod összes Pokémonját, biztos vagy benne?",
+    "irreversible": "Ez nem vonható vissza!"
   },
   "export": {
-    "button": "Bulk Export"
+    "button": "Tömeges export"
   },
   "import": {
-    "button": "Bulk Import",
-    "title": "Pokebox Import",
+    "button": "Tömeges import",
+    "title": "Pokebox importálás",
     "meta": {
-      "description": "Add Pokemon to your Pokebox from 3rd party programs."
+      "description": "Adj Pokémonokat a Pokeboxodhoz külső programokból."
     },
-    "description": "Import Pokemon",
-    "parse": "Begin Import",
-    "hintText": "Many formats are supported. Make sure to include a header row.",
-    "floatingLabel": "Copy and paste your Pokemon here",
-    "reverseSort": "Reverse Sort",
+    "description": "Pokémonok importálása",
+    "parse": "Importálás indítása",
+    "hintText": "Sokféle formátum támogatott. Ne felejts el fejlécsort megadni.",
+    "floatingLabel": "Másold és illeszd be ide a Pokémonjaidat",
+    "reverseSort": "Fordított rendezés",
     "table": {
-      "header": "Select the Pokemon you wish to import below",
-      "selectAll": "Select All"
+      "header": "Válaszd ki alább az importálni kívánt Pokémonokat",
+      "selectAll": "Összes kijelölése"
     },
     "urlUpload": {
-      "title": "Upload from URL",
-      "description": "Import Pokemon from a URL such as Dropbox",
+      "title": "Feltöltés URL-ről",
+      "description": "Pokémonok importálása URL-ről, például Dropboxból",
       "hintText": "https://www.dropbox.com/s/###############/scan_data.json?dl=0"
     },
     "fileUpload": {
-      "title": "Upload from File",
-      "description": "Import Pokemon from a file download such as csv"
+      "title": "Feltöltés fájlból",
+      "description": "Pokémonok importálása letöltött fájlból, például csv-ből"
     },
     "advanced": {
-      "title": "Advanced Settings",
-      "description": "Custom support for 3rd party apps"
+      "title": "Haladó beállítások",
+      "description": "Egyedi támogatás külső alkalmazásokhoz"
     },
     "pasteUpload": {
-      "title": "Upload from Copy/Paste",
+      "title": "Feltöltés másolás-beillesztéssel",
       "hintText": "$t(pokebox:import.hintText)",
       "description": "$t(pokebox:import.floatingLabel)"
     }
   },
   "pokeGenieImport": {
-    "button": "Poke Genie Import",
-    "title": "Poke Genie Dropbox Import",
+    "button": "Poke Genie import",
+    "title": "Poke Genie Dropbox import",
     "meta": {
-      "description": "Add Pokemon to your Pokebox from a Poke Genie Dropbox backup."
+      "description": "Adj Pokémonokat a Pokeboxodhoz egy Poke Genie Dropbox biztonsági mentésből."
     },
-    "description": "Import Pokemon from Poke Genie Dropbox backup",
+    "description": "Pokémonok importálása Poke Genie Dropbox mentésből",
     "hintText": "https://www.dropbox.com/s/###############/scan_data.json?dl=0",
-    "floatingLabel": "Paste dropbox shared link to scan_data.json",
-    "shinyStartLabel": "Shiny Pokemon Star (Poke Genie)",
+    "floatingLabel": "Illeszd be a scan_data.json Dropbox megosztási linkjét",
+    "shinyStartLabel": "Shiny Pokémon csillag (Poke Genie)",
     "stars": {
-      "none": "No star for shiny Pokemon",
-      "yellow": "Yellow",
-      "blue": "Blue",
-      "green": "Green",
-      "orange": "Orange",
-      "purple": "Purple"
+      "none": "Shiny Pokémonokhoz nincs csillag",
+      "yellow": "Sárga",
+      "blue": "Kék",
+      "green": "Zöld",
+      "orange": "Narancssárga",
+      "purple": "Lila"
     }
   },
   "update": {
     "title": "Pokebox",
     "meta": {
-      "description": "Update your Pokemon in your Pokebox"
+      "description": "Frissítsd a Pokémonodat a Pokeboxodban"
     },
-    "description": "Modify {{name}}"
+    "description": "{{name}} módosítása"
   },
-  "loading": "Loading your Pokemon",
-  "backPokebox": "Back to Pokebox",
-  "powerUp": "Power Up",
-  "powerDown": "Power Down",
+  "loading": "Pokémonjaid betöltése",
+  "backPokebox": "Vissza a Pokeboxhoz",
+  "powerUp": "Erősítés",
+  "powerDown": "Gyengítés",
   "full": {
-    "title": "Pokebox Full",
-    "subtitle": "Out of Space",
-    "explanation": "You have reached the maximum number of Pokemon for your Pokebox at your current membership level. This puts you in the top 5% of Pokebattler accounts and top 0.1% of Pokebattler users! Pokebattler depends on the support of heavy users like yourself to serve high quality simulations to everyone. You can increase your Pokemon storage by subscribing to a higher level plan."
+    "title": "Megtelt a Pokebox",
+    "subtitle": "Nincs több hely",
+    "explanation": "Elérted a Pokeboxodban a jelenlegi tagsági szinteden tárolható Pokémonok maximumát. Ezzel a Pokebattler fiókok felső 5%-ában és a Pokebattler felhasználók felső 0,1%-ában vagy! A Pokebattler a hozzád hasonló aktív felhasználók támogatására számít, hogy mindenki kiváló minőségű szimulációkat kaphasson. Magasabb szintű előfizetéssel több Pokémont tárolhatsz."
   },
   "upgrade": {
     "title": "$t(common:upgrade)",
-    "subtitle": "This feature requires a higher subscription level",
-    "explanation": "Pokebattler is kept alive by just 0.1% of site visitors like yourself. Upgrade your account to keep Pokebattler going and to get more out of Pokebattler! Exclusive features, enhanced analysis, a larger Pokebox and more await!"
+    "subtitle": "Ehhez a funkcióhoz magasabb előfizetési szint szükséges",
+    "explanation": "A Pokebattlert az oldal látogatóinak mindössze 0,1%-a tartja életben, köztük te is. Bővítsd a fiókodat, hogy a Pokebattler tovább működhessen, és még többet hozz ki belőle! Exkluzív funkciók, mélyebb elemzések, nagyobb Pokebox és még sok más vár!"
   },
-  "explanation": "Pokebattler Pokebox is an exciting new feature that lets you customize your Pokebattler experience based on the Pokemon you actually own! The Pokemon you add to your Pokebox can be used throughout the site. Be on the lookout for the box icon. A green icon means you are using the Pokebox, a black icon means you are not.",
+  "explanation": "A Pokebattler Pokebox egy izgalmas új funkció, amellyel a ténylegesen meglévő Pokémonjaidra szabhatod a Pokebattler-élményt! A Pokeboxodba felvett Pokémonok az egész oldalon használhatók. Figyeld a doboz ikont. A zöld ikon azt jelenti, hogy a Pokeboxot használod, a fekete azt, hogy nem.",
   "delete": {
-    "title": "Delete",
+    "title": "Törlés",
     "meta": {
-      "description": "Delete a Pokemon from your Pokebox"
+      "description": "Pokémon törlése a Pokeboxodból"
     },
-    "blurb": "You can quickly delete multiple pokemon at a time here. You can quickly clear out more space in your pokebox. Just select each pokemon you want to delete. When you are done, scroll to the bottom to find the Delete button.",
-    "button": "Bulk Delete",
+    "blurb": "Itt egyszerre több Pokémont is gyorsan törölhetsz, és így gyorsan felszabadíthatsz helyet a Pokeboxodban. Csak jelöld ki a törölni kívánt Pokémonokat. Ha kész vagy, görgess le az aljára a Törlés gombhoz.",
+    "button": "Tömeges törlés",
     "bulk": {
-      "title": "Delete",
+      "title": "Törlés",
       "meta": {
-        "description": "Bulk Delete Pokemon from your Pokebox."
+        "description": "Pokémonok tömeges törlése a Pokeboxodból."
       },
-      "toolbarTitle": "Bulk Delete",
-      "confirmation": "This will delete {{num}} Pokemon from your Pokebox, are you sure?"
+      "toolbarTitle": "Tömeges törlés",
+      "confirmation": "Ez {{num}} Pokémont töröl a Pokeboxodból, biztos vagy benne?"
     },
-    "confirmation": "Are you sure you want to delete?",
-    "irreversible": "This cannot be undone!"
+    "confirmation": "Biztosan törölni szeretnéd?",
+    "irreversible": "Ez nem vonható vissza!"
   }
 }

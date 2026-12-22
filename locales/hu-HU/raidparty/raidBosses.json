@@ -3,10 +3,11 @@
     "cancel": "Visszavonás",
     "partyIdPlaceholder": "Pokebattler Raid Party #",
     "errors": {
-      "pokemonMismatch": "A Raid Party {{id}} a {{raidPartyPokemon}} számára készült, nem pedig {{pokemon}}."
+      "pokemonMismatch": "A Raid Party {{id}} a {{raidPartyPokemon}} számára készült, nem pedig {{pokemon}}.",
+      "notFound": "A(z) #{{id}} raid party nem található. Ellenőrizd a csapatkódot, és próbáld újra."
     },
     "description": "Írja be barátja parti azonosítóját, hogy lássa a raid parti eredményeit",
-    "fetch": "Fetch",
+    "fetch": "Lekérés",
     "join": "Csatlakozás",
     "title": "Csatlakozz a párthoz"
   },
@@ -20,7 +21,7 @@
     "win": "Esély nyerni",
     "power": "Csoportos sebzés",
     "time": "Harci idő",
-    "deaths": "Pokemon Faints",
+    "deaths": "Pokémon ájulások",
     "tdo": "Sebzés"
   },
   "loadParty": "Raid Party #{{id}} megtekintése",
@@ -34,7 +35,7 @@
     "id": "#{{id}}",
     "title": "{{name}}",
     "addFriendCode": "Add hozzá a Friend Code-ot",
-    "userLevel": "Level {{level}}"
+    "userLevel": "{{level}}. szint"
   },
   "counters": {
     "settings": {
@@ -42,7 +43,7 @@
     },
     "description": "Ez az első 6 ellenfeled egy {{tier}} {{defender}} raidfőnök legyőzéséhez. Kattintson a RaidParty létrehozása vagy a Csatlakozás a Raid Party-hoz elemre, ha segítséget szeretne kapni ehhez a főnökhöz!",
     "title": "{{defender}} counterek",
-    "tab": "Counters"
+    "tab": "Counterek"
   },
   "customBoss": "Testreszab",
   "copyTrainers": "Oktatók másolása",
@@ -51,7 +52,12 @@
     "egg": "Tojás",
     "id": "$t(raidBosses:joinParty) #{{id}}",
     "emptyPokebox": "Üres Pokebox, az alapértelmezések használatával",
-    "summary": "{{numReadyPlayers}} out of {{players}} players are ready. {{ownerName}}'s party was created at {{createdAt}}"
+    "summary": "{{players}} játékosból {{numReadyPlayers}} áll készen. {{ownerName}} csapata ekkor jött létre: {{createdAt}}",
+    "maxComposition": {
+      "DPS": "{{num}} TÁM",
+      "TANK": "{{num}} PAJZS",
+      "HEALER": "{{num}} GYÓGY"
+    }
   },
   "joinParty": "Csatlakozz a partihoz",
   "quickSettings": {
@@ -70,39 +76,84 @@
   "createParty": "Hozz létre partit",
   "ready": "Kész",
   "raidParties": "$t(raidParties:title)",
-  "joinPrivate": "Join Private Party",
-  "finishParty": "Finish Raid",
-  "confirmFriend": "Confirm Friend",
-  "remoteReady": "Remote ✅",
-  "needsFriend": "Friend Invite Sent",
+  "joinPrivate": "Csatlakozás privát csapathoz",
+  "finishParty": "Raid befejezése",
+  "confirmFriend": "Barát megerősítése",
+  "remoteReady": "Távoli ✅",
+  "needsFriend": "Barátkérelem elküldve",
   "summary": {
-    "title": "{{defender}} Raid Simulation",
-    "tab": "Summary",
+    "title": "{{defender}} raid szimuláció",
+    "tab": "Összegzés",
     "tabIcon": "poll",
-    "description": "These are your top 6 counters to defeat a {{tier}} {{defender}} raid boss. Click Create RaidParty or Join Raid Party to get help vs. this boss!",
-    "rejoin": "Rejoined in {{rejoinSeconds}}s",
+    "description": "Ez a top 6 countered egy {{tier}} {{defender}} raid boss legyőzéséhez. Kattints a Raid Party létrehozása vagy a Csatlakozás Raid Partyhoz gombra, hogy segítséget kapj ez ellen a boss ellen!",
+    "rejoin": "{{rejoinSeconds}} mp alatt visszacsatlakoztál",
     "settings": {
-      "suggestPokebox": "Once you get a hang of things, you should tweak your settings to use your Pokebox which you can quickly fill on the alternative tab",
-      "BATTLE_PARTY_LEVEL_20": "Using best level 20 counters. This is a great default setting to get started.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_25": "Using best level 25 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_30": "Using best level 30 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_35": "Using best level 35 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_40": "Using best level 40 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_45": "Using best level 45 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_LEVEL_50": "Using best level 50 counters.  $t(raidBosses:counters.settings.suggestPokebox)",
-      "BATTLE_PARTY_POKEBOX": "Using your best counters. Don't see what you have here? Add Pokemon in your Pokebox which you can quickly fill on the counters tab"
+      "suggestPokebox": "Ha már belejöttél, érdemes módosítani a beállításaidat, hogy a Pokeboxodat használd, amelyet a másik fülön gyorsan feltölthetsz",
+      "BATTLE_PARTY_LEVEL_20": "A legjobb 20. szintű counterek használata. Ez remek alapbeállítás a kezdéshez.  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_25": "A legjobb 25. szintű counterek használata.  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_30": "A legjobb 30. szintű counterek használata.  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_35": "A legjobb 35. szintű counterek használata.  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_40": "A legjobb 40. szintű counterek használata.  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_45": "A legjobb 45. szintű counterek használata.  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_LEVEL_50": "A legjobb 50. szintű counterek használata.  $t(raidBosses:counters.settings.suggestPokebox)",
+      "BATTLE_PARTY_POKEBOX": "A legjobb countereid használata. Nem látod itt, ami megvan? Add hozzá a Pokémonokat a Pokeboxodhoz, amelyet a counterek fülön gyorsan feltölthetsz"
     },
-    "emptyPokebox": "Custom results will be here after you add Pokemon to your Pokebox. Try adding pokemon that you have on the 3rd tab."
+    "emptyPokebox": "Az egyedi eredmények itt jelennek meg, miután Pokémonokat adtál a Pokeboxodhoz. Próbáld meg a 3. fülön hozzáadni a meglévő Pokémonjaidat."
   },
   "combatants": {
     "title": "{{defender}} Raid Party",
-    "tab": "Party",
-    "description": "Pokebattler performed 200 simulations of the raid battle for each possible counter to choose which Pokemon to use. The top 6 were then run in 200 simulations as a party. The following is the combatant details from a typical result."
+    "tab": "Csapat",
+    "description": "A Pokebattler minden lehetséges counterre 200 raid csata szimulációt futtatott, hogy kiválassza, melyik Pokémont használja. A top 6-ot ezután csapatként 200 szimulációban futtatta le. Az alábbiak egy tipikus eredmény harcosainak adatai."
   },
   "advice": {
     "colImprove": "Δ",
     "colLevel": "Lv",
     "colXl": "XL",
-    "vs": "vs."
+    "vs": "vs.",
+    "analyzeCta": "Jelenlegi raidek elemzése",
+    "analyzeHint": "Vesd össze a Pokéboxodat mind a {{count}} jelenlegi raiddel.",
+    "analyzing": "Pokéboxod elemzése…",
+    "apply": "Alkalmaz",
+    "biggestTop6": "Legnagyobb javulás a top 6 Pokémonban: {{pct}}% Estimator",
+    "budgetHint": "A tanácsok ezzel a kerettel újraszámolódnak.",
+    "budgetTitle": "Erősítéshez rendelkezésre álló erőforrások",
+    "candy": "Cukorka",
+    "colCandy": "Cukorka",
+    "colDust": "Por",
+    "colEstimator": "Est",
+    "colNow": "most",
+    "current": "Jelenlegi",
+    "detailError": "Nem sikerült betölteni az erősítési tanácsokat ehhez a Pokémonhoz.",
+    "detailFootnote2": "Koppints egy sorra a célszint kiválasztásához, majd Alkalmaz. Δ = estimator-változás a jelenlegihez képest; a költségek összesítettek.",
+    "detailNone": "Nincs elérhető erősítési lépés.",
+    "detailTitle": "Erősítési tanácsok",
+    "excludeFuture": "Jövőbeli raidek kizárása",
+    "filterHint": "A Jelenlegi raidek és a Saját Pokémonok fülre vonatkozik.",
+    "filterTitle": "Raidek szűrése",
+    "ifMaxed": "ha erősítve",
+    "ifPoweredUp": "Ha felerősíted",
+    "noBox": "Adj Pokémonokat a Pokéboxodhoz a személyre szabott tanácsokért.",
+    "noRaids": "Jelenleg nincs raid, amelyhez tanácsot adhatnánk.",
+    "none": "Nincs használható counter a Pokéboxodban ehhez a bosshoz.",
+    "perMonHint": "Pokémonjaid aszerint rangsorolva, hány jelenlegi raidben a legjobb counterek. Koppints a helyezések és erősítések megtekintéséhez.",
+    "processing": "Erősítési javulások feldolgozása {{done}}/{{total}}…",
+    "progress": "{{done}}/{{total}} raid elemzése…",
+    "progressImprove": "Erősítési javulások számítása {{done}}/{{total}}…",
+    "rankN": "#{{n}}. hely",
+    "stardust": "Csillagpor",
+    "tabPerBoss": "Jelenlegi raidek",
+    "tabPerMon": "Saját Pokémonok",
+    "tabPickBoss": "Elemzés",
+    "title": "Raid tanácsadó",
+    "topFor": "A legjobb counter {{total}} raidből {{n}} esetben",
+    "xlCandy": "XL cukorka"
+  },
+  "roleBadge": {
+    "ATTACK": "Támadó",
+    "DPS": "Támadó",
+    "TANK": "Pajzsos",
+    "SHIELD": "Pajzsos",
+    "HEAL": "Gyógyító",
+    "HEALER": "Gyógyító"
   }
 }

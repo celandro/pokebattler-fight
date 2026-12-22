@@ -26,16 +26,20 @@
         "description": "Raid party készítés barátoknak."
       },
       "kickedUser": {
-        "name": "Kicked User",
-        "description": "User was kicked from party."
+        "name": "Kirúgott felhasználó",
+        "description": "A felhasználót kirúgták a csapatból."
       },
       "raidInvitingNow": {
-        "name": "Raid Inviting",
-        "description": "Raid invites going out now"
+        "name": "Raid meghívás",
+        "description": "Most küldik a raid meghívókat"
       },
       "raidStartingNow": {
-        "name": "Raid Starting",
-        "description": "Raid starting now"
+        "name": "Indul a raid",
+        "description": "A raid most kezdődik"
+      },
+      "raidMarket": {
+        "name": "Raid kínálat és kereslet",
+        "description": "Házigazdára váró bossok, az általad kért raidértesítések és egyéb raidpiaci hírek."
       }
     },
     "liveStatus": {
@@ -47,7 +51,8 @@
         "description": "Tájékoztatja a razziákról, amelyek érdekelheti.",
         "name": "Raid parti"
       }
-    }
+    },
+    "pausedOffline": "Szünetel, amíg Offline vagy a Raid oldalon – ott kapcsold vissza, hogy újra kapj raid értesítéseket."
   },
   "simulationSettings": {
     "title": "Szimulációs beállítások",
@@ -147,36 +152,48 @@
     "includeMegas": "Mega",
     "autoRaidParty": "Counterek",
     "weather": "Időjárás",
-    "title": "Global Raid Setup",
-    "subtitle": "Required player information",
+    "title": "Globális raid beállítása",
+    "subtitle": "Kötelező játékosadatok",
     "karma": "Karma",
-    "coins": "Coins",
-    "numRemoteInvites": "Remote Invites",
-    "randomAssistants": "Additional Players",
-    "theme": "Theme",
+    "coins": "Érmék",
+    "numRemoteInvites": "Távoli meghívók",
+    "randomAssistants": "További játékosok",
+    "theme": "Téma",
     "themeOptions": {
-      "system": "System Default",
-      "light": "Light",
-      "dark": "Dark"
+      "system": "Rendszer alapértelmezett",
+      "light": "Világos",
+      "dark": "Sötét"
     },
     "themeWarnings": {
       "light": "",
       "dark": "",
-      "system": "Requires app restart"
+      "system": "Az alkalmazás újraindítása szükséges"
     },
     "artStyleWarnings": {
-      "default": ""
+      "default": "",
+      "goldfish": "Stilizált grafika egyes Pokémonokhoz"
     },
-    "discordConnect": "Pokebattler Raid Party Network includes raids that are coordinated using Discord. To join a Discord raid connect your Pokebattler account with a new or existing Discord account.",
-    "correctness": "Correct Trainer Name and Friend Code are required for smooth Raid Party coordination",
-    "friendCodeHint": "Paste your friend code here. It should be 12 digits, no spaces"
+    "discordConnect": "A Pokebattler Raid Party Network Discordon egyeztetett raideket is tartalmaz. Discord raidhez való csatlakozáshoz kapcsold össze Pokebattler fiókodat egy új vagy meglévő Discord fiókkal.",
+    "correctness": "A zökkenőmentes Raid Party egyeztetéshez helyes edzőnév és barátkód szükséges",
+    "friendCodeHint": "Illeszd be ide a barátkódodat. 12 számjegy, szóközök nélkül",
+    "maxBattleRole": "Max csata szerep",
+    "megaPokemon": "A te Megád",
+    "megaAuto": "Auto (legjobbra rangsorolt)",
+    "megaLevel": "Mega szint",
+    "artStyle": "Pokémon grafika",
+    "artStyleOptions": {
+      "default": "Klasszikus",
+      "goldfish": "CaptGoldfish"
+    },
+    "hostNeedsFriendCode": "A rendezéshez szükség van az edzőnevedre és a barátkódodra: mindenki, aki csatlakozik, barátkérelmet küld neked.",
+    "backToHosting": "Vissza a rendezéshez"
   },
   "updateSetting": {
     "autoBattleParty": "Counterek váltása a Pokeboxban",
     "errors": {
       "friendCodeLength": "A barátkódnak pontosan 12 szám hosszúnak kell lennie",
       "updateSettingGeneral": "Hiba történt a beállítások frissítésekor",
-      "themeSaveFailed": "Failed to save theme preference"
+      "themeSaveFailed": "Nem sikerült menteni a téma beállítását"
     },
     "success": "A felhasználói beállítások helyesen frissültek"
   },
@@ -218,5 +235,45 @@
       "partySize": "{{count}} fős csapat",
       "soloTechniques": "{{count}} szóló technika"
     }
+  },
+  "megaLevelOptions": {
+    "1": "1. szint",
+    "2": "2. szint",
+    "3": "3. szint",
+    "4": "4. szint"
+  },
+  "maxBattleRoleOptions": {
+    "ANY": "Bármelyik",
+    "DPS": "Támadó (DPS)",
+    "TANK": "Pajzsos",
+    "HEALER": "Gyógyító"
+  },
+  "adventureEffects": {
+    "title": "Kalandeffektek",
+    "BEHEMOTH_BLADE": {
+      "label": "Behemoth Blade (Crowned Zacian)",
+      "description": "+10% okozott sebzés raidekben, +5% Max csatákban"
+    },
+    "BEHEMOTH_BASH": {
+      "label": "Behemoth Bash (Crowned Zamazenta)",
+      "description": "+10% védelem raidekben, +5% Max csatákban"
+    }
+  },
+  "betaProgram": {
+    "title": "Béta program",
+    "useBetaServers": "Béta szerverek használata",
+    "hosts": "Most használt: {{api}} és {{auth}}",
+    "warning": "A béta szerverek kapják meg először az új funkciókat, és lehetnek lassabbak, hibásak vagy nem elérhetők. Ha valami hibásnak tűnik, válts vissza az éles rendszerre.",
+    "restartRequired": "A módosítás alkalmazásához indítsd újra az alkalmazást.",
+    "join": {
+      "title": "Csatlakozz az alkalmazás bétájához",
+      "description": "A béta alkalmazásverziók napokkal vagy hetekkel az áruházi kiadás előtt megérkeznek. Ez független a fenti szerverkapcsolótól.",
+      "ios": "iPhone / iPad — TestFlight",
+      "iosInstructions": "Telepítsd az Apple ingyenes TestFlight alkalmazását az App Store-ból, majd nyisd meg az alábbi meghívót, koppints az Elfogadás, majd a Telepítés gombra. A TestFlight szól, ha elérhető egy új béta verzió.",
+      "android": "Android — Google Play",
+      "androidInstructions": "Nyisd meg az alábbi meghívót úgy, hogy a Google Playbe azzal a fiókkal vagy bejelentkezve, amelyet a Pokebattlerhez használsz, koppints a Legyél tesztelő gombra, majd frissítsd a Pokebattlert a Play Áruházból. Ezután a Play automatikusan a béta verziókon tart.",
+      "link": "Meghívó megnyitása"
+    },
+    "unreachable": "A béta szerverek nem érhetők el, ezért ez a munkamenet az éles rendszert használja. Kapcsold ki a kapcsolót, ha az éles rendszeren szeretnél maradni."
   }
 }

@@ -13,7 +13,7 @@
       "value": "[via {{botName}}](https://discord.com/channels/{{discordGuildId}}/{{discordChannelId}}/{{discordMessageId}})"
     },
     "username": "Pokebattler Raid Network",
-    "footer": "$t(pushNotifications:defaultBody.line1) - $t(pushNotifications:defaultBody.line2) - $t(pushNotifications:defaultBody.line3) - $t(pushNotifications:defaultBody.line4)",
+    "footer": "{{numAttackers}} játékos - $t(pushNotifications:defaultBody.line2) - $t(pushNotifications:defaultBody.line3) - $t(pushNotifications:defaultBody.line4)",
     "field3": {
       "value": "[via Pokebattler Raid Network](https://www.pokebattler.com/raidParty/{{raidPartyId}}/join)",
       "name": "Egy kattintással csatlakozz azonnal a raidhez!"
@@ -21,26 +21,26 @@
     "avatar": "https://static.pokebattler.com/images/pokebattler_raid_party_logo.png",
     "url": "https://www.pokebattler.com/raidParty/{{raidPartyId}}",
     "title": "{{discordFlag}}**{{defender}}** - {{tier}} ({{discordLanguage}})",
-    "description": "{{remoteSlotsEmoji}} db játékosra van szükséges a {{tier}} ** {{defender}} ** raidhez - # {{raidPartyId}}\n\n>>> Csatlakozzon a [Pokebattler Raid Party App](https://www.pokebattler.com/raidParty/{{raidPartyId}}) használatával, vagy csatlakozzon a Discord szerverhez és lépjen kapcsolatba a {{botName}} Discord Raid Linkkel.\n\nA [Pokémon Magyarország Official](https://discord.gg/Un9cXNA) fordítása.\n",
+    "description": "{{remoteSlotsEmoji}} szabad hely - {{hostName}} ({{hostKarma}}:+1:)\n\n>>> Csatlakozz egy kattintással a [Pokebattler Raid Party App](https://www.pokebattler.com/raidParty/{{raidPartyId}}/join) segítségével, vagy lépj be véglegesen a Discord szerverre.\n",
     "field1NonDiscord": {
       "name": "Csak az alkalmazásban érhető el",
-      "value": "[Pokebattler Raid Party Alkalmazás](https://www.pokebattler.com/raidParty/{{raidPartyId}}/discord)"
+      "value": "[Pokebattler Raid Party App](https://www.pokebattler.com/raidParty/{{raidPartyId}}/join)"
     },
     "thumbnail": "{{pokemonIcon}}",
     "titleUnknownLanguage": "{{discordFlag}}**{{defender}}** - {{tier}}",
-    "descriptionNonDiscord": "{{remoteSlotsEmoji}} slots open - {{hostName}} ({{hostKarma}}:+1:)\n",
+    "descriptionNonDiscord": "{{remoteSlotsEmoji}} szabad hely - {{hostName}} ({{hostKarma}}:+1:)\n",
     "appAuthor": {
       "name": "Pokebattler Raid Party App",
       "icon_url": "https://static.pokebattler.com/images/pokebattler_raid_party_logo.png"
     }
   },
   "UPDATE_USER": {
-    "title": "{{attackerName}} módosította a (z) {{tier}} {{defender}} beállításait",
+    "title": "{{defender}} Raid Party frissítés",
     "line3": "$t(pushNotifications:defaultBody.line3)",
     "line1": "$t(pushNotifications:defaultBody.line1)",
     "line4": "$t(pushNotifications:defaultBody.line4)",
     "line2": "$t(pushNotifications:defaultBody.line2)",
-    "subtitle": "Raid Party #{{raidPartyId}}"
+    "subtitle": "$t(pushNotifications:defaultBody.subtitle)"
   },
   "discordLine": "#{{discordChannel}} - {{discordServerName}}",
   "defaultBody": {
@@ -55,13 +55,13 @@
     "line4": "$t(pushNotifications:defaultBody.line4)",
     "line2": "$t(pushNotifications:defaultBody.line2)",
     "line3": "$t(pushNotifications:defaultBody.line3)",
-    "subtitle": "Raid Party #{{raidPartyId}}",
+    "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
     "title": "{{attackerName}} kilépett a raid partiból"
   },
   "UPDATE_PARTY": {
-    "subtitle": "Raid Party #{{raidPartyId}}",
+    "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
     "line3": "$t(pushNotifications:defaultBody.line3)",
-    "title": "{{attackerName}} frissítette a raid beállításait a (z) {{tier}} {{defender}} számára",
+    "title": "{{defender}} Raid Party frissítés",
     "line2": "$t(pushNotifications:defaultBody.line2)",
     "line4": "$t(pushNotifications:defaultBody.line4)",
     "line1": "$t(pushNotifications:defaultBody.line1)"
@@ -75,15 +75,15 @@
     "line4": "$t(pushNotifications:defaultBody.line4)"
   },
   "ADD_USER": {
-    "title": "{{attackerName}} csatlakozott a {{tier}} {{defender}} raidhez.",
-    "subtitle": "Raid Party #{{raidPartyId}}",
+    "title": "{{attackerName}} csatlakozott a(z) {{defender}} raidhez",
+    "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
     "line1": "$t(pushNotifications:defaultBody.line1)",
     "line2": "$t(pushNotifications:defaultBody.line2)",
     "line3": "$t(pushNotifications:defaultBody.line3)",
     "line4": "$t(pushNotifications:defaultBody.line4)"
   },
   "UPDATE_PRIVACY": {
-    "title": "{{defender}} Raid Party Global",
+    "title": "{{defender}} Raid Party globális",
     "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
     "line1": "$t(pushNotifications:defaultBody.line1)",
     "line2": "$t(pushNotifications:defaultBody.line2)",
@@ -91,8 +91,8 @@
     "line4": "$t(pushNotifications:defaultBody.line4)"
   },
   "RAID_STARTING": {
-    "title": "{{defender}} Raid Starting In {{timeUntilRaidSeconds}} Seconds",
-    "subtitle": "Look for the invite in game",
+    "title": "{{defender}} raid {{timeUntilRaidSeconds}} másodperc múlva indul",
+    "subtitle": "Keresd a meghívót a játékban",
     "line1": "$t(pushNotifications:defaultBody.line1)",
     "line2": "$t(pushNotifications:defaultBody.line2)",
     "line3": "$t(pushNotifications:defaultBody.line3)",
@@ -100,34 +100,47 @@
   },
   "RAID_STARTING_NOW": {
     "title": "A raid most kezdődik!",
-    "subtitle": "Look for the invite in game",
+    "subtitle": "Keresd a meghívót a játékban",
     "line1": "",
     "line2": "",
     "line3": "",
     "line4": ""
   },
   "RAID_INVITING_NOW": {
-    "title": "Send Raid Invites Now!",
+    "title": "Küldd el most a raid meghívókat!",
     "subtitle": "",
-    "line1": "First copy trainer names with the Copy Trainers Button in the Pokebattler Raid Party App",
-    "line2": "Then in Pokemon Go, join the raid, click invite friends, paste the trainer names",
+    "line1": "Először másold ki az edzőneveket a Pokebattler Raid Party App „Edzők másolása” gombjával",
+    "line2": "Ezután a Pokémon GO-ban csatlakozz a raidhez, kattints a barátok meghívására, és illeszd be az edzőneveket",
     "line3": "",
     "line4": ""
   },
   "RAID_DONE": {
-    "title": "{{defender}} Raid Complete",
+    "title": "{{defender}} raid teljesítve",
     "subtitle": "",
-    "line1": "Thanks for raiding with Pokebattler Raid Party",
+    "line1": "Köszönjük, hogy a Pokebattler Raid Party segítségével raideltél",
     "line2": "",
     "line3": "",
     "line4": ""
   },
   "KICKED_USER": {
-    "title": "You have been kicked from the {{defender}} raid",
-    "subtitle": "The host has removed you.",
-    "line1": "Hosts can remove you for a variety of reasons. The most common are:",
-    "line2": "1. You have not sent the friend invite to the host",
-    "line3": "2. Trainer name or level does not match your settings",
-    "line4": "3. The boss is too difficult for someone of your level"
+    "title": "Kirúgtak a(z) {{defender}} raidből",
+    "subtitle": "A házigazda eltávolított.",
+    "line1": "A házigazdák sokféle okból eltávolíthatnak. A leggyakoribbak:",
+    "line2": "1. Nem küldtél barátkérelmet a házigazdának",
+    "line3": "2. Az edzőneved vagy a szinted nem egyezik a beállításaiddal",
+    "line4": "3. A boss túl nehéz egy ilyen szintű játékosnak"
+  },
+  "actions": {
+    "start": "Indítás",
+    "open": "Megnyitás",
+    "ready": "Készen állok",
+    "goodHost": "Jó házigazda",
+    "badHost": "Rossz házigazda",
+    "upvoteAll": "Mindenki felszavazása",
+    "ratePlayers": "Játékosok értékelése"
+  },
+  "actionFailed": {
+    "title": "Ez nem sikerült",
+    "body": "Koppints a Raid Party #{{raidPartyId}} megnyitásához, és próbáld újra."
   }
 }
