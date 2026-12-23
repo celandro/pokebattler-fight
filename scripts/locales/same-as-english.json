@@ -5676,7 +5676,8 @@
             "[\"moves\", \"GMAX_ONE_BLOW3\"]",
             "[\"moves\", \"GMAX_RAPID_FLOW3\"]",
             "[\"moves\", \"GLAIVE_RUSH\"]",
-            "[\"moves\", \"KOWTOW_CLEAVE\"]"
+            "[\"moves\", \"KOWTOW_CLEAVE\"]",
+            "[\"autoBattlePartyTypes\", \"BATTLE_PARTY_POKEBOX\", \"label\"]"
         ],
         "battle.json": [
             "[\"results\", \"assistants\", \"name\"]",
@@ -5713,7 +5714,9 @@
             "[\"numParty\", \"title\"]",
             "[\"errors\", \"url\"]",
             "[\"errors\", \"info\"]",
-            "[\"errors\", \"message\"]"
+            "[\"errors\", \"message\"]",
+            "[\"pokebox\"]",
+            "[\"menu\", \"mainMenu\", \"pokebox\"]"
         ],
         "help.json": [
             "[\"pages\", \"raids\", \"title\"]",
@@ -5721,10 +5724,14 @@
             "[\"pages\", \"patreon\", \"title\"]",
             "[\"sections\", \"articles\", \"title\"]",
             "[\"definitions\", \"sort\", \"options[4]\", \"label\"]",
-            "[\"definitions\", \"sort\", \"options[5]\", \"label\"]"
+            "[\"definitions\", \"sort\", \"options[5]\", \"label\"]",
+            "[\"pages\", \"pokebox\", \"title\"]"
         ],
         "pokebox.json": [
-            "[\"pokeGenieImport\", \"stars\", \"orange\"]"
+            "[\"pokeGenieImport\", \"stars\", \"orange\"]",
+            "[\"title\"]",
+            "[\"add\", \"title\"]",
+            "[\"update\", \"title\"]"
         ],
         "profiles.json": [
             "[\"search\", \"results\", \"subtitle\"]"
@@ -5788,7 +5795,8 @@
             "[\"form\", \"karma\"]",
             "[\"form\", \"artStyleOptions\", \"goldfish\"]",
             "[\"betaProgram\", \"join\", \"ios\"]",
-            "[\"betaProgram\", \"join\", \"android\"]"
+            "[\"betaProgram\", \"join\", \"android\"]",
+            "[\"autoRaidPartyOptions\", \"BATTLE_PARTY_POKEBOX\"]"
         ],
         "raids.json": [
             "[\"tierList\", \"common\", \"boss\"]",
@@ -5861,6 +5869,9 @@
             "[\"countryCodes\", \"HK\"]",
             "[\"countryCodes\", \"LU\"]",
             "[\"countryCodes\", \"PT\"]"
+        ],
+        "raidparty/pokebox.json": [
+            "[\"title\"]"
         ]
     },
     "id-ID": {

@@ -19,7 +19,7 @@
       "title": "À propos de cette analyse",
       "attackers": {
         "byLevel": "attaquants de niveau {{attackerLevel}}",
-        "pokebox": "le Pokémon personnalisé de la Pokébox de l'utilisateur #{{userId}}"
+        "pokebox": "le Pokémon personnalisé de la Pokebox de l'utilisateur #{{userId}}"
       },
       "description": "Cette analyse de raid est basée sur une simulation de combat avec un {{defender.pokemon}} en défense avec {{defender.cp}} PC, et {{attackers}}. Cette simulation a été effectuée avec la stratégie d'attaque {{attackStrategy}}et la stratégie de défense {{defenseStrategy}}. {{numSims}} simulations ont été effectuées avec chaque combinaison d'attaques de {{defender.pokemon}} contre toutes les combinaisons d'attaques de tous les Pokémon. Les 20 meilleurs attaquants et leur meilleure combinaison d'attaques en termes de {{sort}} ont été sélectionnés et sont affichés ci-dessous. Vous pouvez cliquer sur un attaquant pour voir le déroulement de la simulation et comparer ses différentes combinaisons d'attaques.",
       "numParty": "La Puissance de groupe est compliquée à simuler, les résultats ci-dessous sont des estimations."
@@ -28,7 +28,7 @@
     "calculating": "Calcul des Résultats du Raid",
     "description": "Bienvenue dans le guide de raid Pokebattler pour {{pokemon}}. Vous pouvez trouver les meilleurs contres en fonction des attaques de chaque boss. Ce guide est modifiable de plusieurs façons. Vous pouvez choisir le niveau et la stratégie d'attaque que vous souhaitez utiliser, ainsi que diverses options de tri.",
     "patreon": {
-      "description": "Des résultats plus fidèles pour les attaques inconnues sont disponibles grâce au soutien des abonnés sur Patreon. Les abonnés sur Patreon bénéficient — entre autres — de davantage d'espace dans leur Pokébox, et d'une meilleure précision sur toutes leurs simulations.",
+      "description": "Des résultats plus fidèles pour les attaques inconnues sont disponibles grâce au soutien des abonnés sur Patreon. Les abonnés sur Patreon bénéficient — entre autres — de davantage d'espace dans leur Pokebox, et d'une meilleure précision sur toutes leurs simulations.",
       "link": "Consulter tous les avantages réservés aux abonnés",
       "thanks": "Merci pour votre soutien !"
     },
@@ -451,8 +451,8 @@
     "attackersLabel": "Attaquants"
   },
   "pokebox": {
-    "login": "Le Guide de Raid Pokebattler peut être personnalisé pour n'inclure que les Pokémon que vous possédez, en utilisant votre Pokébox personnelle. Connectez-vous, ajoutez vos meilleurs Pokémon à votre Pokébox, et vous pourrez alterner entre ne voir que les meilleurs Pokémon que vous avez dans votre Pokébox, et voir tous les meilleurs Pokémon afin de mieux prévoir vos combats de Raid.",
-    "enabled": "Résultats personnalisés pour votre Pokébox. Les 30 meilleurs contres que vous possédez sont affichés ci-dessous.",
+    "login": "Le Guide de Raid Pokebattler peut être personnalisé pour n'inclure que les Pokémon que vous possédez, en utilisant votre Pokebox personnelle. Connectez-vous, ajoutez vos meilleurs Pokémon à votre Pokebox, et vous pourrez alterner entre ne voir que les meilleurs Pokémon que vous avez dans votre Pokebox, et voir tous les meilleurs Pokémon afin de mieux prévoir vos combats de Raid.",
+    "enabled": "Résultats personnalisés pour votre Pokebox. Les 30 meilleurs contres que vous possédez sont affichés ci-dessous.",
     "disabled": "Résultats pour des attaquants de niveau {{level}}. Les 30 meilleurs contres à ce niveau sont affichés ci-dessous.",
     "friend": "Résultats pour l'utilisateur #{{userId}}. Leurs 30 meilleurs contres sont affichés ci-dessous.",
     "switchLevel": "Passer à : $t(common:attackerTypes.level)",
@@ -460,8 +460,8 @@
   },
   "emptyResults": {
     "LEVEL": "Aucun résultat n'a été renvoyé pour ce calcul. Il est possible que le serveur ait rencontré un problème.",
-    "POKEBOX": "Aucun résultat n'a été renvoyé pour ce calcul. Avez-vous bien d'abord ajouté des Pokémon à votre Pokébox ?",
-    "FRIEND": "Aucun résultat n'a été renvoyé pour ce calcul. Votre ami a-t-il bien d'abord ajouté des Pokémon à sa Pokébox ? Essayez un autre dresseur."
+    "POKEBOX": "Aucun résultat n'a été renvoyé pour ce calcul. Avez-vous bien d'abord ajouté des Pokémon à votre Pokebox ?",
+    "FRIEND": "Aucun résultat n'a été renvoyé pour ce calcul. Votre ami a-t-il bien d'abord ajouté des Pokémon à sa Pokebox ? Essayez un autre dresseur."
   },
   "people": {
     "title": "Estimateur Pokebattler",
@@ -482,7 +482,7 @@
   },
   "helpLink": "Regarder la vidéo de tutoriel sur les raids",
   "meta": {
-    "description": "Trouvez les contres de raid Pokémon Go selon la météo, l'amitié et même votre propre Pokébox. Obtenez les 30 meilleurs contres avec le guide de raid personnalisé n° 1 au monde.",
+    "description": "Trouvez les contres de raid Pokémon Go selon la météo, l'amitié et même votre propre Pokebox. Obtenez les 30 meilleurs contres avec le guide de raid personnalisé n° 1 au monde.",
     "image": "https://static.pokebattler.com/images/og_raid_counters.jpg"
   },
   "breakingNews": {
@@ -764,7 +764,7 @@
         "retry": "Réessayer",
         "tankUptime": "Présence des protecteurs"
       },
-      "pokeboxToggle": "Utiliser ma Pokébox",
+      "pokeboxToggle": "Utiliser ma Pokebox",
       "fullCounters": "Voir tous les contres de {{pokemon}}"
     },
     "title": "Contres de Combat Max",

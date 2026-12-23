@@ -17,6 +17,8 @@ import collections, json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 TOKENS = re.compile(r'\{\{[^{}]*\}\}|\$t\([^()]*\)|https?://[^\s<>)"]+|</?[A-Za-z0-9]+[^<>]*>')
 
+ACCENTED = re.compile('[Pp]ok[éÉ](battler|box|plan)')  # Pokebattler, Pokebox and Pokeplan have no accent (owner's rule)
+
 
 def read(path):
     if not os.path.exists(path):
@@ -89,6 +91,8 @@ def problems(root, lang, allowed):
                 yield name, key, english, 'placeholders'
             elif is_broken(lang, text, english):
                 yield name, key, english, 'broken characters'
+            elif ACCENTED.search(text):
+                yield name, key, english, 'accent in a product name'
             elif text == english and has_words(english) and key not in allowed.get(lang, {}).get(name, []):
                 yield name, key, english, 'untranslated'
 
