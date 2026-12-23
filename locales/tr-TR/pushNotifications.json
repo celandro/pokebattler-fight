@@ -8,7 +8,7 @@
     "line4": "$t(pushNotifications:defaultBody.line4)"
   },
   "ADD_USER": {
-    "title": "{{attackerName}}, {{defender}} akınına katıldı",
+    "title": "{{attackerNames}}, {{defender}} akınına katıldı",
     "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
     "line1": "$t(pushNotifications:defaultBody.line1)",
     "line2": "$t(pushNotifications:defaultBody.line2)",
@@ -16,7 +16,7 @@
     "line4": "$t(pushNotifications:defaultBody.line4)"
   },
   "REMOVE_USER": {
-    "title": "{{attackerName}}, {{defender}} akınından ayrıldı",
+    "title": "{{attackerNames}}, {{defender}} akınından ayrıldı",
     "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
     "line1": "$t(pushNotifications:defaultBody.line1)",
     "line2": "$t(pushNotifications:defaultBody.line2)",
@@ -142,5 +142,54 @@
   "actionFailed": {
     "title": "İşlem gerçekleşmedi",
     "body": "#{{raidPartyId}} Akın Grubunu açıp tekrar denemek için dokun."
+  },
+  "RAID_DONE_JOINER": {
+    "line2": "",
+    "line3": "",
+    "line4": "",
+    "title": "{{defender}} Akını Tamamlandı",
+    "subtitle": "Ev sahibin nasıldı?",
+    "line1": "Puan ver, diğer eğitmenler kimin iyi akın kurduğunu bilsin."
+  },
+  "RAID_DONE_HOST": {
+    "line2": "",
+    "line3": "",
+    "line4": "",
+    "title": "{{defender}} Akını Tamamlandı",
+    "subtitle": "Akıncılarını oyla",
+    "line1": "Karma paylaşmak için herkese olumlu oy ver ya da tek tek oyla."
+  },
+  "MEMBER_READY": {
+    "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
+    "line1": "$t(pushNotifications:defaultBody.line1)",
+    "line3": "",
+    "line4": "",
+    "title": "{{attackerName}}, {{defender}} için hazır",
+    "line2": "Herkes hazır olunca akını başlat."
+  },
+  "nameList": {
+    "separator": ", ",
+    "last": "{{names}} ve {{lastName}}",
+    "overflow": "{{names}} ve {{count}} kişi daha"
+  },
+  "WANT_MATCH": {
+    "line3": "",
+    "line4": "",
+    "title": "{{defender}} akını başladı!",
+    "subtitle": "Haber vermemizi istemiştin",
+    "line1": "Akın Ağı'nda yeni bir {{tier}} {{defender}} akını açıldı.",
+    "line2": "Dolmadan katıl!"
+  },
+  "CALL_UP": {
+    "line3": "",
+    "line4": "",
+    "title": "{{defender}} için ev sahibi aranıyor!",
+    "subtitle": "Şu an talep yüksek",
+    "line1": "⚡ {{demandCount}} eğitmen {{defender}} akını bekliyor.",
+    "line2": "Ev sahibi ol: lobin hızla dolar, oylar 2x karma kazandırır."
+  },
+  "LIVE_ACTIVITY_START": {
+    "title": "{{defender}} Akın Grubu",
+    "body": "Bir Akın Grubuna eklendin. Buradan canlı takip et."
   }
 }

@@ -8,7 +8,7 @@
     "line4": "$t(pushNotifications:defaultBody.line4)"
   },
   "ADD_USER": {
-    "title": "{{attackerName}}님이 {{defender}} 레이드에 참가했습니다",
+    "title": "{{attackerNames}}님이 {{defender}} 레이드에 참가했습니다",
     "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
     "line1": "$t(pushNotifications:defaultBody.line1)",
     "line2": "$t(pushNotifications:defaultBody.line2)",
@@ -16,7 +16,7 @@
     "line4": "$t(pushNotifications:defaultBody.line4)"
   },
   "REMOVE_USER": {
-    "title": "{{attackerName}}님이 {{defender}} 레이드에서 나갔습니다",
+    "title": "{{attackerNames}}님이 {{defender}} 레이드에서 나갔습니다",
     "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
     "line1": "$t(pushNotifications:defaultBody.line1)",
     "line2": "$t(pushNotifications:defaultBody.line2)",
@@ -142,5 +142,54 @@
   "actionFailed": {
     "title": "처리되지 않았습니다",
     "body": "탭해서 레이드 파티 #{{raidPartyId}}을(를) 열고 다시 시도하세요."
+  },
+  "RAID_DONE_JOINER": {
+    "line2": "",
+    "line3": "",
+    "line4": "",
+    "title": "{{defender}} 레이드 완료",
+    "subtitle": "호스트는 어땠나요?",
+    "line1": "호스트를 평가해 좋은 호스트를 다른 트레이너에게 알려주세요."
+  },
+  "RAID_DONE_HOST": {
+    "line2": "",
+    "line3": "",
+    "line4": "",
+    "title": "{{defender}} 레이드 완료",
+    "subtitle": "참가자를 평가하세요",
+    "line1": "모두 추천하거나 한 명씩 평가해 카르마를 나누세요."
+  },
+  "MEMBER_READY": {
+    "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
+    "line1": "$t(pushNotifications:defaultBody.line1)",
+    "line3": "",
+    "line4": "",
+    "title": "{{attackerName}}님, {{defender}} 준비 완료",
+    "line2": "모두 준비되면 레이드를 시작하세요."
+  },
+  "nameList": {
+    "separator": ", ",
+    "last": "{{names}} 및 {{lastName}}",
+    "overflow": "{{names}} 외 {{count}}명"
+  },
+  "WANT_MATCH": {
+    "line3": "",
+    "line4": "",
+    "title": "{{defender}} 레이드 진행 중!",
+    "subtitle": "요청하신 알림입니다",
+    "line1": "Raid Network에 {{tier}} {{defender}} 레이드가 열렸습니다.",
+    "line2": "가득 차기 전에 참가하세요!"
+  },
+  "CALL_UP": {
+    "line3": "",
+    "line4": "",
+    "title": "{{defender}} 호스트 모집!",
+    "subtitle": "지금 수요가 많아요",
+    "line1": "⚡ 트레이너 {{demandCount}}명이 {{defender}} 레이드를 기다립니다.",
+    "line2": "지금 호스트하면 금방 차고, 투표 카르마가 2배예요."
+  },
+  "LIVE_ACTIVITY_START": {
+    "title": "{{defender}} 레이드 파티",
+    "body": "레이드 파티에 추가되었습니다. 여기서 실시간으로 확인하세요."
   }
 }

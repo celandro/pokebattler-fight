@@ -8,7 +8,7 @@
     "line4": "$t(pushNotifications:defaultBody.line4)"
   },
   "ADD_USER": {
-    "title": "{{attackerName}} Joined {{defender}} Raid",
+    "title": "{{attackerNames}} Joined {{defender}} Raid",
     "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
     "line1": "$t(pushNotifications:defaultBody.line1)",
     "line2": "$t(pushNotifications:defaultBody.line2)",
@@ -16,7 +16,7 @@
     "line4": "$t(pushNotifications:defaultBody.line4)"
   },
   "REMOVE_USER": {
-    "title": "{{attackerName}} Left {{defender}} Raid",
+    "title": "{{attackerNames}} Left {{defender}} Raid",
     "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
     "line1": "$t(pushNotifications:defaultBody.line1)",
     "line2": "$t(pushNotifications:defaultBody.line2)",
@@ -142,5 +142,54 @@
   "actionFailed": {
     "title": "That didn't go through",
     "body": "Tap to open Raid Party #{{raidPartyId}} and try again."
+  },
+  "RAID_DONE_JOINER": {
+    "title": "{{defender}} Raid Complete",
+    "subtitle": "How was your host?",
+    "line1": "Rate your host so other trainers know who runs a good raid.",
+    "line2": "",
+    "line3": "",
+    "line4": ""
+  },
+  "RAID_DONE_HOST": {
+    "title": "{{defender}} Raid Complete",
+    "subtitle": "Rate your raiders",
+    "line1": "Upvote everyone, or rate players one by one, to share karma.",
+    "line2": "",
+    "line3": "",
+    "line4": ""
+  },
+  "MEMBER_READY": {
+    "title": "{{attackerName}} is ready for {{defender}}",
+    "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
+    "line1": "$t(pushNotifications:defaultBody.line1)",
+    "line2": "Start the raid when everyone is ready.",
+    "line3": "",
+    "line4": ""
+  },
+  "LIVE_ACTIVITY_START": {
+    "title": "{{defender}} Raid Party",
+    "body": "You were added to a raid party. Follow it live here."
+  },
+  "nameList": {
+    "separator": ", ",
+    "last": "{{names}} and {{lastName}}",
+    "overflow": "{{names}} and {{count}} others"
+  },
+  "WANT_MATCH": {
+    "title": "{{defender}} raid is live!",
+    "subtitle": "You asked to be notified",
+    "line1": "A {{tier}} {{defender}} raid just opened on the Raid Network.",
+    "line2": "Join now before it fills!",
+    "line3": "",
+    "line4": ""
+  },
+  "CALL_UP": {
+    "title": "Hosts needed for {{defender}}!",
+    "subtitle": "High demand right now",
+    "line1": "⚡ {{demandCount}} trainers are waiting for {{defender}} raids.",
+    "line2": "Host now — your lobby will fill fast and votes earn 2x karma.",
+    "line3": "",
+    "line4": ""
   }
 }

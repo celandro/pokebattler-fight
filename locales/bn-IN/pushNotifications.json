@@ -8,7 +8,7 @@
     "line4": "$t(pushNotifications:defaultBody.line4)"
   },
   "ADD_USER": {
-    "title": "{{attackerName}} {{defender}} রেইডে যোগ দিয়েছেন",
+    "title": "{{attackerNames}} {{defender}} রেইডে যোগ দিয়েছেন",
     "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
     "line1": "$t(pushNotifications:defaultBody.line1)",
     "line2": "$t(pushNotifications:defaultBody.line2)",
@@ -16,7 +16,7 @@
     "line4": "$t(pushNotifications:defaultBody.line4)"
   },
   "REMOVE_USER": {
-    "title": "{{attackerName}} {{defender}} রেইড ছেড়ে গেছেন",
+    "title": "{{attackerNames}} {{defender}} রেইড ছেড়ে গেছেন",
     "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
     "line1": "$t(pushNotifications:defaultBody.line1)",
     "line2": "$t(pushNotifications:defaultBody.line2)",
@@ -142,5 +142,54 @@
   "actionFailed": {
     "title": "কাজটি সম্পন্ন হয়নি",
     "body": "রেইড পার্টি #{{raidPartyId}} খুলতে ট্যাপ করুন এবং আবার চেষ্টা করুন।"
+  },
+  "RAID_DONE_JOINER": {
+    "line2": "",
+    "line3": "",
+    "line4": "",
+    "title": "{{defender}} রেইড সম্পন্ন",
+    "subtitle": "হোস্ট কেমন ছিলেন?",
+    "line1": "হোস্টকে রেট দিন, যাতে অন্য ট্রেনাররা জানেন কে ভালো রেইড চালান।"
+  },
+  "RAID_DONE_HOST": {
+    "line2": "",
+    "line3": "",
+    "line4": "",
+    "title": "{{defender}} রেইড সম্পন্ন",
+    "subtitle": "রেইডারদের রেট দিন",
+    "line1": "কার্মা দিতে সবাইকে আপভোট দিন, বা একে একে রেট দিন।"
+  },
+  "MEMBER_READY": {
+    "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
+    "line1": "$t(pushNotifications:defaultBody.line1)",
+    "line3": "",
+    "line4": "",
+    "title": "{{attackerName}} {{defender}}-এর জন্য প্রস্তুত",
+    "line2": "সবাই প্রস্তুত হলে রেইড শুরু করুন।"
+  },
+  "nameList": {
+    "separator": ", ",
+    "last": "{{names}} এবং {{lastName}}",
+    "overflow": "{{names}} এবং আরও {{count}} জন"
+  },
+  "WANT_MATCH": {
+    "line3": "",
+    "line4": "",
+    "title": "{{defender}} রেইড চালু!",
+    "subtitle": "আপনি জানাতে বলেছিলেন",
+    "line1": "Raid Network-এ এইমাত্র {{tier}} {{defender}} রেইড খুলেছে।",
+    "line2": "ভরে যাওয়ার আগেই যোগ দিন!"
+  },
+  "CALL_UP": {
+    "line3": "",
+    "line4": "",
+    "title": "{{defender}}-এর জন্য হোস্ট চাই!",
+    "subtitle": "এখন চাহিদা বেশি",
+    "line1": "⚡ {{demandCount}} জন ট্রেনার {{defender}} রেইডের অপেক্ষায়।",
+    "line2": "এখনই হোস্ট করুন — লবি দ্রুত ভরবে, ভোটে 2x কার্মা।"
+  },
+  "LIVE_ACTIVITY_START": {
+    "title": "{{defender}} রেইড পার্টি",
+    "body": "আপনাকে রেইড পার্টিতে যোগ করা হয়েছে। এখানে লাইভ দেখুন।"
   }
 }

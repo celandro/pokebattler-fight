@@ -8,7 +8,7 @@
     "line4": "$t(pushNotifications:defaultBody.line4)"
   },
   "ADD_USER": {
-    "title": "{{attackerName}} เข้าร่วมเรด {{defender}}",
+    "title": "{{attackerNames}} เข้าร่วมเรด {{defender}}",
     "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
     "line1": "$t(pushNotifications:defaultBody.line1)",
     "line2": "$t(pushNotifications:defaultBody.line2)",
@@ -16,7 +16,7 @@
     "line4": "$t(pushNotifications:defaultBody.line4)"
   },
   "REMOVE_USER": {
-    "title": "{{attackerName}} ออกจากเรด {{defender}}",
+    "title": "{{attackerNames}} ออกจากเรด {{defender}}",
     "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
     "line1": "$t(pushNotifications:defaultBody.line1)",
     "line2": "$t(pushNotifications:defaultBody.line2)",
@@ -142,5 +142,54 @@
   "actionFailed": {
     "title": "ดำเนินการไม่สำเร็จ",
     "body": "แตะเพื่อเปิดปาร์ตี้เรด #{{raidPartyId}} แล้วลองอีกครั้ง"
+  },
+  "RAID_DONE_JOINER": {
+    "line2": "",
+    "line3": "",
+    "line4": "",
+    "title": "เรด {{defender}} เสร็จสิ้น",
+    "subtitle": "โฮสต์เป็นอย่างไร?",
+    "line1": "ให้คะแนนโฮสต์ ให้เทรนเนอร์คนอื่นรู้ว่าใครจัดเรดดี"
+  },
+  "RAID_DONE_HOST": {
+    "line2": "",
+    "line3": "",
+    "line4": "",
+    "title": "เรด {{defender}} เสร็จสิ้น",
+    "subtitle": "ให้คะแนนผู้ร่วมเรด",
+    "line1": "โหวตให้ทุกคน หรือให้คะแนนทีละคน เพื่อแบ่งปันคาร์มา"
+  },
+  "MEMBER_READY": {
+    "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
+    "line1": "$t(pushNotifications:defaultBody.line1)",
+    "line3": "",
+    "line4": "",
+    "title": "{{attackerName}} พร้อมสำหรับ {{defender}} แล้ว",
+    "line2": "เริ่มเรดเมื่อทุกคนพร้อม"
+  },
+  "nameList": {
+    "separator": ", ",
+    "last": "{{names}} และ {{lastName}}",
+    "overflow": "{{names}} และอีก {{count}} คน"
+  },
+  "WANT_MATCH": {
+    "line3": "",
+    "line4": "",
+    "title": "เรด {{defender}} เปิดแล้ว!",
+    "subtitle": "คุณขอให้แจ้งเตือน",
+    "line1": "เรด {{tier}} {{defender}} เพิ่งเปิดใน Raid Network",
+    "line2": "เข้าร่วมก่อนเต็ม!"
+  },
+  "CALL_UP": {
+    "line3": "",
+    "line4": "",
+    "title": "ต้องการโฮสต์สำหรับ {{defender}}!",
+    "subtitle": "ตอนนี้ต้องการสูง",
+    "line1": "⚡ เทรนเนอร์ {{demandCount}} คนกำลังรอเรด {{defender}}",
+    "line2": "โฮสต์เลย — ล็อบบี้เต็มไว และโหวตได้คาร์มา 2 เท่า"
+  },
+  "LIVE_ACTIVITY_START": {
+    "title": "ปาร์ตี้เรด {{defender}}",
+    "body": "คุณถูกเพิ่มเข้าปาร์ตี้เรด ติดตามสดได้ที่นี่"
   }
 }

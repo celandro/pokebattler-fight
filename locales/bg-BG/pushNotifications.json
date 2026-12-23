@@ -8,7 +8,7 @@
     "line4": "$t(pushNotifications:defaultBody.line4)"
   },
   "ADD_USER": {
-    "title": "{{attackerName}} се включи в рейда срещу {{defender}}",
+    "title": "{{attackerNames}} се включи в рейда срещу {{defender}}",
     "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
     "line1": "$t(pushNotifications:defaultBody.line1)",
     "line2": "$t(pushNotifications:defaultBody.line2)",
@@ -16,7 +16,7 @@
     "line4": "$t(pushNotifications:defaultBody.line4)"
   },
   "REMOVE_USER": {
-    "title": "{{attackerName}} напусна рейда срещу {{defender}}",
+    "title": "{{attackerNames}} напусна рейда срещу {{defender}}",
     "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
     "line1": "$t(pushNotifications:defaultBody.line1)",
     "line2": "$t(pushNotifications:defaultBody.line2)",
@@ -142,5 +142,54 @@
   "actionFailed": {
     "title": "Това не се получи",
     "body": "Докосни, за да отвориш рейд група #{{raidPartyId}}, и опитай отново."
+  },
+  "RAID_DONE_JOINER": {
+    "line2": "",
+    "line3": "",
+    "line4": "",
+    "title": "Рейдът срещу {{defender}} приключи",
+    "subtitle": "Как беше домакинът?",
+    "line1": "Оцени домакина, за да знаят другите кой прави добри рейдове."
+  },
+  "RAID_DONE_HOST": {
+    "line2": "",
+    "line3": "",
+    "line4": "",
+    "title": "Рейдът срещу {{defender}} приключи",
+    "subtitle": "Оцени участниците",
+    "line1": "Гласувай „за“ за всички или ги оцени един по един, за да дадеш карма."
+  },
+  "MEMBER_READY": {
+    "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
+    "line1": "$t(pushNotifications:defaultBody.line1)",
+    "line3": "",
+    "line4": "",
+    "title": "{{attackerName}} е готов за {{defender}}",
+    "line2": "Започни рейда, щом всички са готови."
+  },
+  "nameList": {
+    "separator": ", ",
+    "last": "{{names}} и {{lastName}}",
+    "overflow": "{{names}} и още {{count}}"
+  },
+  "WANT_MATCH": {
+    "line3": "",
+    "line4": "",
+    "title": "Има рейд срещу {{defender}}!",
+    "subtitle": "Поиска да те известим",
+    "line1": "Нов {{tier}} рейд срещу {{defender}} в Raid Network.",
+    "line2": "Включи се, преди да се запълни!"
+  },
+  "CALL_UP": {
+    "line3": "",
+    "line4": "",
+    "title": "Трябват домакини за {{defender}}!",
+    "subtitle": "Голямо търсене в момента",
+    "line1": "⚡ {{demandCount}} треньори чакат рейдове срещу {{defender}}.",
+    "line2": "Стани домакин — лобито се пълни бързо, а гласовете дават 2x карма."
+  },
+  "LIVE_ACTIVITY_START": {
+    "title": "Рейд група: {{defender}}",
+    "body": "Добавиха те в рейд група. Следи я на живо тук."
   }
 }
