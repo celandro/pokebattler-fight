@@ -47,7 +47,7 @@
     "line3": "{{powerPercent}}%-os a csoportos sebzés",
     "line2": "{{winPercent}}% esély a győzelemre",
     "line4": "{{estimator}} db játékosokra van szükség a raid legyőzéséhez",
-    "line1": "{{numAttackers}} db játékos",
+    "line1": "{{numAttackers}} játékosból {{numReadyAttackers}} kész",
     "subtitle": "{{tier}} {{defender}} #{{raidPartyId}}"
   },
   "REMOVE_USER": {
@@ -56,7 +56,7 @@
     "line2": "$t(pushNotifications:defaultBody.line2)",
     "line3": "$t(pushNotifications:defaultBody.line3)",
     "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
-    "title": "{{attackerNames}} kilépett a raid partiból"
+    "title": "{{attackerNames}} kilépett a(z) {{defender}} raidből"
   },
   "UPDATE_PARTY": {
     "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
