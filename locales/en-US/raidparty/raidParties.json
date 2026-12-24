@@ -436,6 +436,7 @@
     "chat": {
         "costHint": "Preset messages cost 1 coin \u2014 translated for every trainer's language.",
         "notEnoughCoins": "You need coins to send chat messages. Earn them by raiding or visit the Store.",
+        "rateLimited": "You've reached the message limit for this raid. Try again later.",
         "presets": {
             "READY": "I'm ready! \u2705",
             "LETS_GO": "Let's go! \ud83d\ude80",
@@ -461,6 +462,68 @@
         },
         "HEALER": {
             "description": "Bring high-HP support Pokémon like Blissey. Use Max Spirit to keep the team alive."
+        }
+    },
+    "raidAlerts": {
+        "title": "My raid alerts",
+        "description": "You get an alert each time a trainer hosts one of these bosses, until you join a raid. An alert ends after 24 hours.",
+        "alertMe": "Alert me",
+        "on": "Alert on",
+        "bellLabel": "Raid alert for {{defender}}",
+        "isOn": "You get an alert when a trainer hosts {{defender}}.",
+        "offer": "Get an alert when a trainer hosts {{defender}}.",
+        "offerBoth": "Get an alert when a trainer hosts {{defender}}, as a raid or a Max Battle.",
+        "wanted": "{{count}} trainer wants this",
+        "wanted_plural": "{{count}} trainers want this",
+        "until": "On until {{time}}",
+        "onceUntil": "One alert, until {{time}}",
+        "remove": "Remove",
+        "removeLabel": "Remove the raid alert for {{defender}}",
+        "none": "No raid alerts yet. Tap the bell next to a raid boss to get one.",
+        "noneShort": "No raid alerts yet",
+        "countOn": "{{count}} alert on",
+        "countOn_plural": "{{count}} alerts on",
+        "myAlerts": "My raid alerts ({{count}})",
+        "limit": "You can have {{count}} raid alerts at a time. Remove one to add another.",
+        "paused": "Raid alerts are paused: you are Offline on the Raid page, or \"Raid supply & demand\" notifications are off.",
+        "onFailed": "The raid alert could not be switched on. Please try again.",
+        "offFailed": "The raid alert could not be removed. Please try again.",
+        "openNowTitle": "A {{defender}} raid is open now",
+        "openNow": "Your alert is on too, for the raids that open later.",
+        "openNowOnly": "Join it before it fills up.",
+        "seeRaid": "See the raid",
+        "empty": "No raid to join here right now. Choose a boss and get an alert when a trainer hosts it.",
+        "emptyBoss": "No {{defender}} raid to join right now. Get an alert when a trainer hosts one.",
+        "chooseBoss": "Choose a boss",
+        "countdown": {
+            "soon": "This raid opens for you in a moment.",
+            "now": "This raid is open for you now.",
+            "joinIn": "Join in {{time}}"
+        },
+        "push": {
+            "join": "Join",
+            "stop": "Stop alerts",
+            "joinedTitle": "You're in the {{defender}} raid",
+            "joined": "Send {{host}} a friend request so you can be invited.",
+            "joinedFriend": "{{host}} is your friend. Get ready for the invite.",
+            "waitTitle": "{{defender}} raid opens soon",
+            "wait": "You can join at {{time}}. You get a reminder then.",
+            "nowTitle": "Join the {{defender}} raid now",
+            "now": "The raid is open for you.",
+            "fullTitle": "The {{defender}} raid filled up",
+            "endedTitle": "The {{defender}} raid is no longer open",
+            "staysOn": "Your alert stays on for the next one.",
+            "appTitle": "Finish joining the {{defender}} raid",
+            "app": {
+                "settings": "Tap to add your trainer name and friend code.",
+                "role": "Tap to choose your role.",
+                "team": "This raid needs a verified team. Tap to see how.",
+                "coins": "Joining this raid costs coins. Tap to see the raid.",
+                "openApp": "Tap to open the app and join."
+            },
+            "failedTitle": "Could not join the {{defender}} raid",
+            "stopFailedTitle": "Could not stop the {{defender}} alerts",
+            "failed": "Something went wrong. Please try again."
         }
     },
     "wants": {

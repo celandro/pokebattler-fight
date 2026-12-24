@@ -194,7 +194,8 @@
             "THANKS": "Grazie! 🙏"
         },
         "costHint": "I messaggi predefiniti costano 1 moneta e vengono tradotti nella lingua di ogni Allenatore.",
-        "notEnoughCoins": "Ti servono monete per inviare messaggi in chat. Guadagnale facendo raid o visita il Negozio."
+        "notEnoughCoins": "Ti servono monete per inviare messaggi in chat. Guadagnale facendo raid o visita il Negozio.",
+        "rateLimited": "Hai raggiunto il limite di messaggi per questo raid. Riprova più tardi."
     },
     "provisional": {
         "on": "On",
@@ -484,6 +485,68 @@
         },
         "HEALER": {
             "description": "Porta Pokémon di supporto con tanti PS, come Blissey. Usa Dynaspirito per tenere in vita la squadra."
+        }
+    },
+    "raidAlerts": {
+        "title": "I miei avvisi raid",
+        "description": "Ricevi un avviso ogni volta che un Allenatore ospita uno di questi boss, finché non entri in un raid. Un avviso termina dopo 24 ore.",
+        "alertMe": "Avvisami",
+        "on": "Avviso attivo",
+        "bellLabel": "Avviso raid per {{defender}}",
+        "isOn": "Riceverai un avviso quando un Allenatore ospiterà {{defender}}.",
+        "offer": "Ricevi un avviso quando un Allenatore ospita {{defender}}.",
+        "offerBoth": "Ricevi un avviso quando un Allenatore ospita {{defender}}, in un raid o in una Lotta Max.",
+        "wanted": "Allenatori interessati: {{count}}",
+        "wanted_plural": "{{count}} Allenatori vogliono questo boss",
+        "until": "Attivo fino alle {{time}}",
+        "onceUntil": "Un solo avviso, fino alle {{time}}",
+        "remove": "Rimuovi",
+        "removeLabel": "Rimuovi l'avviso raid per {{defender}}",
+        "none": "Ancora nessun avviso raid. Tocca la campanella accanto a un boss raid per riceverne uno.",
+        "noneShort": "Ancora nessun avviso raid",
+        "countOn": "Avvisi attivi: {{count}}",
+        "countOn_plural": "{{count}} avvisi attivi",
+        "myAlerts": "I miei avvisi raid ({{count}})",
+        "limit": "Numero massimo di avvisi raid contemporanei: {{count}}. Rimuovine uno per aggiungerne un altro.",
+        "paused": "Gli avvisi raid sono in pausa: sei Offline nella pagina Raid oppure le notifiche “Domanda e offerta raid” sono disattivate.",
+        "onFailed": "Non è stato possibile attivare l'avviso raid. Riprova.",
+        "offFailed": "Non è stato possibile rimuovere l'avviso raid. Riprova.",
+        "openNowTitle": "C'è un raid di {{defender}} aperto adesso",
+        "openNow": "Anche il tuo avviso è attivo, per i raid che si apriranno più tardi.",
+        "openNowOnly": "Entra prima che si riempia.",
+        "seeRaid": "Vedi il raid",
+        "empty": "Al momento qui non ci sono raid a cui partecipare. Scegli un boss e ricevi un avviso quando un Allenatore lo ospita.",
+        "emptyBoss": "Al momento non ci sono raid di {{defender}} a cui partecipare. Ricevi un avviso quando un Allenatore ne ospita uno.",
+        "chooseBoss": "Scegli un boss",
+        "countdown": {
+            "soon": "Questo raid si apre per te tra un attimo.",
+            "now": "Questo raid ora è aperto per te.",
+            "joinIn": "Entra tra {{time}}"
+        },
+        "push": {
+            "join": "Entra",
+            "stop": "Ferma avvisi",
+            "joinedTitle": "Sei nel raid di {{defender}}",
+            "joined": "Invia una richiesta di amicizia a {{host}} per ricevere l'invito.",
+            "joinedFriend": "{{host}} è tra i tuoi amici. Preparati a ricevere l'invito.",
+            "waitTitle": "Il raid di {{defender}} si apre presto",
+            "wait": "Puoi entrare alle {{time}}. Riceverai un promemoria.",
+            "nowTitle": "Entra ora nel raid di {{defender}}",
+            "now": "Il raid è aperto per te.",
+            "fullTitle": "Il raid di {{defender}} è al completo",
+            "endedTitle": "Il raid di {{defender}} non è più aperto",
+            "staysOn": "Il tuo avviso resta attivo per il prossimo.",
+            "appTitle": "Completa l'ingresso nel raid di {{defender}}",
+            "app": {
+                "settings": "Tocca per aggiungere il nome Allenatore e il codice amico.",
+                "role": "Tocca per scegliere il tuo ruolo.",
+                "team": "Questo raid richiede una squadra verificata. Tocca per vedere come fare.",
+                "coins": "Entrare in questo raid costa monete. Tocca per vedere il raid.",
+                "openApp": "Tocca per aprire l'app ed entrare."
+            },
+            "failedTitle": "Impossibile entrare nel raid di {{defender}}",
+            "stopFailedTitle": "Impossibile fermare gli avvisi per {{defender}}",
+            "failed": "Qualcosa è andato storto. Riprova."
         }
     },
     "wants": {

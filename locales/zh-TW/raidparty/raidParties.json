@@ -434,7 +434,8 @@
       "THANKS": "謝謝！🙏"
     },
     "costHint": "預設訊息每則 1 硬幣——會翻譯成每位訓練家的語言。",
-    "notEnoughCoins": "傳送聊天訊息需要硬幣。打團體戰即可獲得，或前往商店。"
+    "notEnoughCoins": "傳送聊天訊息需要硬幣。打團體戰即可獲得，或前往商店。",
+    "rateLimited": "你已達到這場團體戰的訊息上限。請稍後再試。"
   },
   "provisional": {
     "on": "On",
@@ -484,6 +485,68 @@
     },
     "HEALER": {
       "description": "帶幸福蛋等高 HP 的輔助寶可夢。用極巨氣場讓隊伍撐下去。"
+    }
+  },
+  "raidAlerts": {
+    "title": "我的團體戰提醒",
+    "description": "每當有訓練家主揪這些頭目時，你都會收到提醒，直到你加入團體戰為止。提醒會在 24 小時後結束。",
+    "alertMe": "提醒我",
+    "on": "提醒已開啟",
+    "bellLabel": "{{defender}} 的團體戰提醒",
+    "isOn": "有訓練家主揪 {{defender}} 時會通知你。",
+    "offer": "有訓練家主揪 {{defender}} 時接收提醒。",
+    "offerBoth": "有訓練家主揪 {{defender}} 的團體戰或極巨對戰時接收提醒。",
+    "wanted": "{{count}} 位訓練家想打這隻",
+    "wanted_plural": "{{count}} 位訓練家想打這隻",
+    "until": "開啟至 {{time}}",
+    "onceUntil": "提醒一次，有效至 {{time}}",
+    "remove": "移除",
+    "removeLabel": "移除 {{defender}} 的團體戰提醒",
+    "none": "目前沒有團體戰提醒。點一下團體戰頭目旁的鈴鐺即可設定。",
+    "noneShort": "目前沒有團體戰提醒",
+    "countOn": "已開啟 {{count}} 個提醒",
+    "countOn_plural": "已開啟 {{count}} 個提醒",
+    "myAlerts": "我的團體戰提醒（{{count}}）",
+    "limit": "最多可同時設定 {{count}} 個團體戰提醒。移除一個後才能新增。",
+    "paused": "團體戰提醒已暫停：你在團體戰頁面處於離線狀態，或「團體戰供需」通知已關閉。",
+    "onFailed": "無法開啟團體戰提醒。請再試一次。",
+    "offFailed": "無法移除團體戰提醒。請再試一次。",
+    "openNowTitle": "現在有開放中的 {{defender}} 團體戰",
+    "openNow": "你的提醒也已開啟，之後開放的團體戰會通知你。",
+    "openNowOnly": "趁額滿前快加入。",
+    "seeRaid": "查看團體戰",
+    "empty": "目前這裡沒有可加入的團體戰。選擇一個頭目，有訓練家主揪時通知你。",
+    "emptyBoss": "目前沒有可加入的 {{defender}} 團體戰。有訓練家主揪時接收提醒。",
+    "chooseBoss": "選擇頭目",
+    "countdown": {
+      "soon": "這場團體戰即將對你開放。",
+      "now": "這場團體戰現在對你開放。",
+      "joinIn": "{{time}} 後可加入"
+    },
+    "push": {
+      "join": "加入",
+      "stop": "停止提醒",
+      "joinedTitle": "你已加入 {{defender}} 團體戰",
+      "joined": "傳送好友申請給 {{host}}，才能收到邀請。",
+      "joinedFriend": "{{host}} 是你的好友。準備接收邀請。",
+      "waitTitle": "{{defender}} 團體戰即將開放",
+      "wait": "你可以在 {{time}} 加入，屆時會提醒你。",
+      "nowTitle": "立即加入 {{defender}} 團體戰",
+      "now": "這場團體戰已對你開放。",
+      "fullTitle": "{{defender}} 團體戰已額滿",
+      "endedTitle": "{{defender}} 團體戰已不再開放",
+      "staysOn": "你的提醒會保持開啟，等待下一場。",
+      "appTitle": "完成加入 {{defender}} 團體戰",
+      "app": {
+        "settings": "點一下以新增你的訓練家名稱與好友代碼。",
+        "role": "點一下以選擇你的角色。",
+        "team": "這場團體戰需要已驗證的小隊。點一下查看方法。",
+        "coins": "加入這場團體戰需要硬幣。點一下查看團體戰。",
+        "openApp": "點一下開啟應用程式並加入。"
+      },
+      "failedTitle": "無法加入 {{defender}} 團體戰",
+      "stopFailedTitle": "無法停止 {{defender}} 的提醒",
+      "failed": "發生錯誤。請再試一次。"
     }
   },
   "wants": {

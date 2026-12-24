@@ -434,7 +434,8 @@
       "THANKS": "Köszi! 🙏"
     },
     "costHint": "Az előre megadott üzenetek 1 érmébe kerülnek – minden edző nyelvére lefordítjuk őket.",
-    "notEnoughCoins": "Csevegőüzenet küldéséhez érme szükséges. Szerezz raideléssel, vagy látogass el az Áruházba."
+    "notEnoughCoins": "Csevegőüzenet küldéséhez érme szükséges. Szerezz raideléssel, vagy látogass el az Áruházba.",
+    "rateLimited": "Elérted az üzenetkorlátot ebben a raidben. Próbáld újra később."
   },
   "provisional": {
     "on": "On",
@@ -484,6 +485,68 @@
     },
     "HEALER": {
       "description": "Hozz magas HP-jú támogató Pokémonokat, például Blisseyt. A Max Spirit segítségével tartsd életben a csapatot."
+    }
+  },
+  "raidAlerts": {
+    "title": "Saját raidriasztásaim",
+    "description": "Riasztást kapsz minden alkalommal, amikor egy edző ezek közül a bossok közül rendez egyet, amíg nem csatlakozol egy raidhez. A riasztás 24 óra után lejár.",
+    "alertMe": "Riassz",
+    "on": "Riasztás bekapcsolva",
+    "bellLabel": "Raidriasztás: {{defender}}",
+    "isOn": "Riasztást kapsz, amikor egy edző ezt a bosst rendezi: {{defender}}.",
+    "offer": "Kérj riasztást arra, amikor egy edző ezt a bosst rendezi: {{defender}}.",
+    "offerBoth": "Kérj riasztást arra, amikor egy edző ezt a bosst rendezi raidként vagy Max csataként: {{defender}}.",
+    "wanted": "{{count}} edző szeretné ezt",
+    "wanted_plural": "{{count}} edző szeretné ezt",
+    "until": "Bekapcsolva eddig: {{time}}",
+    "onceUntil": "Egyetlen riasztás, eddig: {{time}}",
+    "remove": "Eltávolítás",
+    "removeLabel": "Raidriasztás eltávolítása: {{defender}}",
+    "none": "Még nincs raidriasztásod. Koppints a harang ikonra egy raid boss mellett.",
+    "noneShort": "Még nincs raidriasztás",
+    "countOn": "{{count}} riasztás bekapcsolva",
+    "countOn_plural": "{{count}} riasztás bekapcsolva",
+    "myAlerts": "Saját raidriasztásaim ({{count}})",
+    "limit": "Egyszerre legfeljebb {{count}} raidriasztásod lehet. Távolíts el egyet, hogy újat adhass hozzá.",
+    "paused": "A raidriasztások szünetelnek: Offline vagy a Raid oldalon, vagy a „Raid kínálat és kereslet” értesítések ki vannak kapcsolva.",
+    "onFailed": "A raidriasztást nem sikerült bekapcsolni. Próbáld újra.",
+    "offFailed": "A raidriasztást nem sikerült eltávolítani. Próbáld újra.",
+    "openNowTitle": "Most nyitva van egy {{defender}} raid",
+    "openNow": "A riasztásod is be van kapcsolva a később nyíló raidekhez.",
+    "openNowOnly": "Csatlakozz, mielőtt megtelik.",
+    "seeRaid": "Raid megtekintése",
+    "empty": "Itt most nincs raid, amelyhez csatlakozhatnál. Válassz egy bosst, és riasztást kapsz, amikor egy edző megrendezi.",
+    "emptyBoss": "Most nincs {{defender}} raid, amelyhez csatlakozhatnál. Kérj riasztást arra, amikor egy edző rendez egyet.",
+    "chooseBoss": "Boss választása",
+    "countdown": {
+      "soon": "Ez a raid mindjárt megnyílik számodra.",
+      "now": "Ez a raid már nyitva áll számodra.",
+      "joinIn": "Csatlakozás: {{time}} múlva"
+    },
+    "push": {
+      "join": "Csatlakozás",
+      "stop": "Riasztás ki",
+      "joinedTitle": "Bent vagy a {{defender}} raidben",
+      "joined": "Küldj barátkérelmet neki: {{host}}, hogy meghívhasson.",
+      "joinedFriend": "{{host}} már a barátod. Készülj a meghívásra.",
+      "waitTitle": "Hamarosan nyílik a {{defender}} raid",
+      "wait": "Csatlakozás ekkortól: {{time}}. Akkor emlékeztetőt kapsz.",
+      "nowTitle": "Csatlakozz most a {{defender}} raidhez",
+      "now": "A raid nyitva áll számodra.",
+      "fullTitle": "A {{defender}} raid megtelt",
+      "endedTitle": "A {{defender}} raid már nincs nyitva",
+      "staysOn": "A riasztásod bekapcsolva marad a következőre.",
+      "appTitle": "Fejezd be a csatlakozást a {{defender}} raidhez",
+      "app": {
+        "settings": "Koppints az edzőneved és a barátkódod megadásához.",
+        "role": "Koppints a szereped kiválasztásához.",
+        "team": "Ehhez a raidhez ellenőrzött csapat kell. Koppints, hogy megnézd, hogyan.",
+        "coins": "A raidhez való csatlakozás érmébe kerül. Koppints a raid megtekintéséhez.",
+        "openApp": "Koppints az alkalmazás megnyitásához és a csatlakozáshoz."
+      },
+      "failedTitle": "Nem sikerült csatlakozni a {{defender}} raidhez",
+      "stopFailedTitle": "Nem sikerült kikapcsolni a riasztásokat: {{defender}}",
+      "failed": "Valami hiba történt. Próbáld újra."
     }
   },
   "wants": {

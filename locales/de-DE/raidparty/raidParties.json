@@ -438,6 +438,7 @@
   "chat": {
     "costHint": "Vorgefertigte Nachrichten kosten 1 Münze – übersetzt in die Sprache jedes Trainers.",
     "notEnoughCoins": "Du brauchst Münzen, um Chatnachrichten zu senden. Verdiene sie beim Raiden oder besuche den Store.",
+    "rateLimited": "Du hast das Nachrichtenlimit für diesen Raid erreicht. Versuche es später erneut.",
     "presets": {
       "READY": "Ich bin bereit! ✅",
       "LETS_GO": "Los geht's! 🚀",
@@ -463,6 +464,68 @@
     },
     "HEALER": {
       "description": "Bring unterstützende Pokémon mit vielen KP wie Heiteira mit. Nutze Dyna-Kampfgeist, um das Team am Leben zu halten."
+    }
+  },
+  "raidAlerts": {
+    "title": "Meine Raid-Alarme",
+    "description": "Du wirst jedes Mal benachrichtigt, wenn ein Trainer einen dieser Bosse hostet, bis du einem Raid beitrittst. Ein Alarm endet nach 24 Stunden.",
+    "alertMe": "Alarm an",
+    "on": "Alarm aktiv",
+    "bellLabel": "Raid-Alarm für {{defender}}",
+    "isOn": "Du wirst benachrichtigt, wenn ein Trainer {{defender}} hostet.",
+    "offer": "Lass dich benachrichtigen, wenn ein Trainer {{defender}} hostet.",
+    "offerBoth": "Lass dich benachrichtigen, wenn ein Trainer {{defender}} hostet, als Raid oder Dyna-Kampf.",
+    "wanted": "Interessierte Trainer: {{count}}",
+    "wanted_plural": "{{count}} Trainer wollen diesen Boss",
+    "until": "Aktiv bis {{time}}",
+    "onceUntil": "Ein Alarm, bis {{time}}",
+    "remove": "Entfernen",
+    "removeLabel": "Raid-Alarm für {{defender}} entfernen",
+    "none": "Noch keine Raid-Alarme. Tippe auf die Glocke neben einem Raid-Boss, um einen einzurichten.",
+    "noneShort": "Noch keine Raid-Alarme",
+    "countOn": "Aktive Alarme: {{count}}",
+    "countOn_plural": "{{count}} Alarme aktiv",
+    "myAlerts": "Meine Raid-Alarme ({{count}})",
+    "limit": "Maximale Anzahl gleichzeitiger Raid-Alarme: {{count}}. Entferne einen, um einen neuen hinzuzufügen.",
+    "paused": "Raid-Alarme sind pausiert: Du bist auf der Raid-Seite offline, oder die Benachrichtigungen für „Raid-Angebot & -Nachfrage“ sind aus.",
+    "onFailed": "Der Raid-Alarm konnte nicht eingeschaltet werden. Bitte versuche es erneut.",
+    "offFailed": "Der Raid-Alarm konnte nicht entfernt werden. Bitte versuche es erneut.",
+    "openNowTitle": "Ein Raid gegen {{defender}} ist jetzt offen",
+    "openNow": "Dein Alarm ist auch an, für Raids, die später öffnen.",
+    "openNowOnly": "Tritt bei, bevor er voll ist.",
+    "seeRaid": "Raid ansehen",
+    "empty": "Gerade gibt es hier keinen Raid zum Beitreten. Wähle einen Boss und lass dich benachrichtigen, wenn ein Trainer ihn hostet.",
+    "emptyBoss": "Gerade kein Raid gegen {{defender}} zum Beitreten. Lass dich benachrichtigen, wenn ein Trainer einen hostet.",
+    "chooseBoss": "Boss wählen",
+    "countdown": {
+      "soon": "Dieser Raid öffnet gleich für dich.",
+      "now": "Dieser Raid ist jetzt für dich offen.",
+      "joinIn": "Beitritt in {{time}}"
+    },
+    "push": {
+      "join": "Beitreten",
+      "stop": "Alarme stoppen",
+      "joinedTitle": "Du bist im Raid gegen {{defender}}",
+      "joined": "Schicke {{host}} eine Freundschaftsanfrage, damit du eingeladen werden kannst.",
+      "joinedFriend": "{{host}} ist mit dir befreundet. Mach dich bereit für die Einladung.",
+      "waitTitle": "Raid gegen {{defender}} öffnet bald",
+      "wait": "Du kannst um {{time}} beitreten. Dann bekommst du eine Erinnerung.",
+      "nowTitle": "Tritt jetzt dem Raid gegen {{defender}} bei",
+      "now": "Der Raid ist für dich offen.",
+      "fullTitle": "Der Raid gegen {{defender}} ist voll",
+      "endedTitle": "Der Raid gegen {{defender}} ist nicht mehr offen",
+      "staysOn": "Dein Alarm bleibt für den nächsten an.",
+      "appTitle": "Beitritt zum Raid gegen {{defender}} abschließen",
+      "app": {
+        "settings": "Tippe, um deinen Trainernamen und Freundescode einzugeben.",
+        "role": "Tippe, um deine Rolle zu wählen.",
+        "team": "Dieser Raid erfordert ein verifiziertes Team. Tippe, um zu sehen, wie das geht.",
+        "coins": "Der Beitritt zu diesem Raid kostet Münzen. Tippe, um den Raid anzusehen.",
+        "openApp": "Tippe, um die App zu öffnen und beizutreten."
+      },
+      "failedTitle": "Beitritt zum Raid gegen {{defender}} nicht möglich",
+      "stopFailedTitle": "Alarme für {{defender}} konnten nicht gestoppt werden",
+      "failed": "Etwas ist schiefgelaufen. Bitte versuche es erneut."
     }
   },
   "wants": {

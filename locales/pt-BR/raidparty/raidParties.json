@@ -439,6 +439,7 @@
   "chat": {
     "costHint": "As mensagens prontas custam 1 moeda — traduzidas para o idioma de cada treinador.",
     "notEnoughCoins": "Você precisa de moedas para enviar mensagens no chat. Ganhe moedas fazendo reides ou visite a Loja.",
+    "rateLimited": "Você atingiu o limite de mensagens desta reide. Tente novamente mais tarde.",
     "presets": {
       "READY": "Estou pronto! ✅",
       "LETS_GO": "Vamos lá! 🚀",
@@ -464,6 +465,68 @@
     },
     "HEALER": {
       "description": "Leve Pokémon de suporte com muito PS, como Blissey. Use Espírito Max para manter a equipe viva."
+    }
+  },
+  "raidAlerts": {
+    "title": "Meus alertas de reide",
+    "description": "Você recebe um alerta cada vez que um treinador hospeda um desses chefes, até você entrar em uma reide. Um alerta termina depois de 24 horas.",
+    "alertMe": "Alertar-me",
+    "on": "Alerta ativo",
+    "bellLabel": "Alerta de reide para {{defender}}",
+    "isOn": "Você receberá um alerta quando um treinador hospedar {{defender}}.",
+    "offer": "Receba um alerta quando um treinador hospedar {{defender}}.",
+    "offerBoth": "Receba um alerta quando um treinador hospedar {{defender}}, em reide ou Batalha Max.",
+    "wanted": "Treinadores interessados: {{count}}",
+    "wanted_plural": "{{count}} treinadores querem este chefe",
+    "until": "Ativo até {{time}}",
+    "onceUntil": "Um único alerta, até {{time}}",
+    "remove": "Remover",
+    "removeLabel": "Remover o alerta de reide para {{defender}}",
+    "none": "Nenhum alerta de reide ainda. Toque no sino ao lado de um chefe de reide para receber um.",
+    "noneShort": "Nenhum alerta de reide ainda",
+    "countOn": "Alertas ativos: {{count}}",
+    "countOn_plural": "{{count}} alertas ativos",
+    "myAlerts": "Meus alertas de reide ({{count}})",
+    "limit": "Máximo de alertas de reide ao mesmo tempo: {{count}}. Remova um para adicionar outro.",
+    "paused": "Os alertas de reide estão pausados: você está Offline na página de Reides, ou as notificações de “Oferta e procura de reides” estão desativadas.",
+    "onFailed": "Não foi possível ativar o alerta de reide. Tente novamente.",
+    "offFailed": "Não foi possível remover o alerta de reide. Tente novamente.",
+    "openNowTitle": "Há uma reide de {{defender}} aberta agora",
+    "openNow": "Seu alerta também está ativo, para as reides que abrirem mais tarde.",
+    "openNowOnly": "Entre antes que ela lote.",
+    "seeRaid": "Ver a reide",
+    "empty": "Nenhuma reide para entrar aqui agora. Escolha um chefe e receba um alerta quando um treinador o hospedar.",
+    "emptyBoss": "Nenhuma reide de {{defender}} para entrar agora. Receba um alerta quando um treinador hospedar uma.",
+    "chooseBoss": "Escolher um chefe",
+    "countdown": {
+      "soon": "Esta reide abre para você em instantes.",
+      "now": "Esta reide está aberta para você agora.",
+      "joinIn": "Entre em {{time}}"
+    },
+    "push": {
+      "join": "Entrar",
+      "stop": "Parar alertas",
+      "joinedTitle": "Você está na reide de {{defender}}",
+      "joined": "Envie um pedido de amizade para {{host}} para poder receber o convite.",
+      "joinedFriend": "{{host}} está na sua lista de amigos. Prepare-se para o convite.",
+      "waitTitle": "A reide de {{defender}} abre em breve",
+      "wait": "Você pode entrar às {{time}}. Você receberá um lembrete nessa hora.",
+      "nowTitle": "Entre agora na reide de {{defender}}",
+      "now": "A reide está aberta para você.",
+      "fullTitle": "A reide de {{defender}} lotou",
+      "endedTitle": "A reide de {{defender}} não está mais aberta",
+      "staysOn": "Seu alerta continua ativo para a próxima.",
+      "appTitle": "Termine de entrar na reide de {{defender}}",
+      "app": {
+        "settings": "Toque para adicionar seu nome de treinador e código de amigo.",
+        "role": "Toque para escolher sua função.",
+        "team": "Esta reide exige uma equipe verificada. Toque para ver como.",
+        "coins": "Entrar nesta reide custa moedas. Toque para ver a reide.",
+        "openApp": "Toque para abrir o app e entrar."
+      },
+      "failedTitle": "Não foi possível entrar na reide de {{defender}}",
+      "stopFailedTitle": "Não foi possível parar os alertas de {{defender}}",
+      "failed": "Algo deu errado. Tente novamente."
     }
   },
   "wants": {

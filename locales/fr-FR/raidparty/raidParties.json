@@ -434,7 +434,8 @@
       "THANKS": "Merci ! 🙏"
     },
     "costHint": "Les messages prédéfinis coûtent 1 pièce et sont traduits dans la langue de chaque Dresseur.",
-    "notEnoughCoins": "Il vous faut des pièces pour envoyer des messages. Gagnez-en en faisant des raids ou visitez la Boutique."
+    "notEnoughCoins": "Il vous faut des pièces pour envoyer des messages. Gagnez-en en faisant des raids ou visitez la Boutique.",
+    "rateLimited": "Vous avez atteint la limite de messages pour ce raid. Réessayez plus tard."
   },
   "provisional": {
     "on": "On",
@@ -484,6 +485,68 @@
     },
     "HEALER": {
       "description": "Amenez des Pokémon de soutien à PV élevés comme Leuphorie. Utilisez Régémax pour garder l'équipe en vie."
+    }
+  },
+  "raidAlerts": {
+    "title": "Mes alertes de raid",
+    "description": "Vous recevez une alerte chaque fois qu'un Dresseur héberge l'un de ces boss, jusqu'à ce que vous rejoigniez un raid. Une alerte prend fin après 24 heures.",
+    "alertMe": "M'alerter",
+    "on": "Alerte active",
+    "bellLabel": "Alerte de raid pour {{defender}}",
+    "isOn": "Vous recevrez une alerte quand un Dresseur hébergera {{defender}}.",
+    "offer": "Recevez une alerte quand un Dresseur héberge {{defender}}.",
+    "offerBoth": "Recevez une alerte quand un Dresseur héberge {{defender}}, en raid ou en Combat Max.",
+    "wanted": "Dresseurs intéressés : {{count}}",
+    "wanted_plural": "{{count}} Dresseurs veulent ce boss",
+    "until": "Active jusqu'à {{time}}",
+    "onceUntil": "Une seule alerte, jusqu'à {{time}}",
+    "remove": "Retirer",
+    "removeLabel": "Retirer l'alerte de raid pour {{defender}}",
+    "none": "Aucune alerte de raid pour l'instant. Touchez la cloche à côté d'un boss de raid pour en créer une.",
+    "noneShort": "Aucune alerte de raid",
+    "countOn": "Alertes actives : {{count}}",
+    "countOn_plural": "{{count}} alertes actives",
+    "myAlerts": "Mes alertes de raid ({{count}})",
+    "limit": "Nombre maximal d'alertes de raid simultanées : {{count}}. Retirez-en une pour en ajouter une autre.",
+    "paused": "Les alertes de raid sont en pause : vous êtes hors ligne sur la page Raid, ou les notifications « Offre et demande de raids » sont désactivées.",
+    "onFailed": "Impossible d'activer l'alerte de raid. Veuillez réessayer.",
+    "offFailed": "Impossible de retirer l'alerte de raid. Veuillez réessayer.",
+    "openNowTitle": "Un raid {{defender}} est ouvert en ce moment",
+    "openNow": "Votre alerte est aussi active, pour les raids qui ouvriront plus tard.",
+    "openNowOnly": "Rejoignez-le avant qu'il soit complet.",
+    "seeRaid": "Voir le raid",
+    "empty": "Aucun raid à rejoindre ici pour le moment. Choisissez un boss et recevez une alerte quand un Dresseur l'héberge.",
+    "emptyBoss": "Aucun raid {{defender}} à rejoindre pour le moment. Recevez une alerte quand un Dresseur en héberge un.",
+    "chooseBoss": "Choisir un boss",
+    "countdown": {
+      "soon": "Ce raid s'ouvre pour vous dans un instant.",
+      "now": "Ce raid est maintenant ouvert pour vous.",
+      "joinIn": "Rejoindre dans {{time}}"
+    },
+    "push": {
+      "join": "Rejoindre",
+      "stop": "Arrêter les alertes",
+      "joinedTitle": "Vous êtes dans le raid {{defender}}",
+      "joined": "Envoyez une demande d'ami à {{host}} pour recevoir une invitation.",
+      "joinedFriend": "{{host}} fait partie de vos amis. Préparez-vous à recevoir l'invitation.",
+      "waitTitle": "Le raid {{defender}} ouvre bientôt",
+      "wait": "Vous pourrez rejoindre à {{time}}. Vous recevrez alors un rappel.",
+      "nowTitle": "Rejoignez le raid {{defender}} maintenant",
+      "now": "Le raid est ouvert pour vous.",
+      "fullTitle": "Le raid {{defender}} est complet",
+      "endedTitle": "Le raid {{defender}} n'est plus ouvert",
+      "staysOn": "Votre alerte reste active pour le prochain.",
+      "appTitle": "Terminez de rejoindre le raid {{defender}}",
+      "app": {
+        "settings": "Touchez pour ajouter votre nom de Dresseur et votre code ami.",
+        "role": "Touchez pour choisir votre rôle.",
+        "team": "Ce raid exige une équipe vérifiée. Touchez pour voir comment faire.",
+        "coins": "Rejoindre ce raid coûte des pièces. Touchez pour voir le raid.",
+        "openApp": "Touchez pour ouvrir l'application et rejoindre."
+      },
+      "failedTitle": "Impossible de rejoindre le raid {{defender}}",
+      "stopFailedTitle": "Impossible d'arrêter les alertes {{defender}}",
+      "failed": "Une erreur s'est produite. Veuillez réessayer."
     }
   },
   "wants": {

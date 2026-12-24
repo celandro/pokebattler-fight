@@ -330,6 +330,7 @@
   "chat": {
     "costHint": "Los mensajes predefinidos cuestan 1 moneda y se traducen al idioma de cada Entrenador.",
     "notEnoughCoins": "Necesitas monedas para enviar mensajes en el chat. Consíguelas haciendo incursiones o visita la Tienda.",
+    "rateLimited": "Has alcanzado el límite de mensajes de esta incursión. Vuelve a intentarlo más tarde.",
     "presets": {
       "READY": "¡Estoy listo! ✅",
       "LETS_GO": "¡Vamos! 🚀",
@@ -355,6 +356,68 @@
     },
     "HEALER": {
       "description": "Lleva Pokémon de apoyo con muchos PS, como Blissey. Usa Maxivigor para mantener al equipo con vida."
+    }
+  },
+  "raidAlerts": {
+    "title": "Mis avisos de incursión",
+    "description": "Recibes un aviso cada vez que un Entrenador organiza uno de estos jefes, hasta que te unas a una incursión. Cada aviso termina a las 24 horas.",
+    "alertMe": "Avísame",
+    "on": "Aviso activado",
+    "bellLabel": "Aviso de incursión para {{defender}}",
+    "isOn": "Recibirás un aviso cuando un Entrenador organice a {{defender}}.",
+    "offer": "Recibe un aviso cuando un Entrenador organice a {{defender}}.",
+    "offerBoth": "Recibe un aviso cuando un Entrenador organice a {{defender}}, en incursión o en Combate Max.",
+    "wanted": "Entrenadores interesados: {{count}}",
+    "wanted_plural": "{{count}} Entrenadores quieren este jefe",
+    "until": "Activo hasta las {{time}}",
+    "onceUntil": "Un solo aviso, hasta las {{time}}",
+    "remove": "Quitar",
+    "removeLabel": "Quitar el aviso de incursión para {{defender}}",
+    "none": "Aún no tienes avisos de incursión. Toca la campana junto a un jefe de incursión para recibir uno.",
+    "noneShort": "Aún no tienes avisos de incursión",
+    "countOn": "Avisos activados: {{count}}",
+    "countOn_plural": "{{count}} avisos activados",
+    "myAlerts": "Mis avisos de incursión ({{count}})",
+    "limit": "Máximo de avisos de incursión a la vez: {{count}}. Quita uno para añadir otro.",
+    "paused": "Los avisos de incursión están en pausa: estás Desconectado en la página de Incursiones o las notificaciones de «Oferta y demanda de incursiones» están desactivadas.",
+    "onFailed": "No se pudo activar el aviso de incursión. Vuelve a intentarlo.",
+    "offFailed": "No se pudo quitar el aviso de incursión. Vuelve a intentarlo.",
+    "openNowTitle": "Hay una incursión de {{defender}} abierta ahora",
+    "openNow": "Tu aviso también está activado, para las incursiones que se abran más tarde.",
+    "openNowOnly": "Únete antes de que se llene.",
+    "seeRaid": "Ver la incursión",
+    "empty": "Ahora no hay ninguna incursión a la que unirse aquí. Elige un jefe y recibe un aviso cuando un Entrenador lo organice.",
+    "emptyBoss": "Ahora no hay ninguna incursión de {{defender}} a la que unirse. Recibe un aviso cuando un Entrenador organice una.",
+    "chooseBoss": "Elegir un jefe",
+    "countdown": {
+      "soon": "Esta incursión se abrirá para ti en un momento.",
+      "now": "Esta incursión ya está abierta para ti.",
+      "joinIn": "Únete en {{time}}"
+    },
+    "push": {
+      "join": "Unirse",
+      "stop": "Parar avisos",
+      "joinedTitle": "Estás en la incursión de {{defender}}",
+      "joined": "Envía una solicitud de amistad a {{host}} para que pueda invitarte.",
+      "joinedFriend": "{{host}} está en tus amigos. Prepárate para la invitación.",
+      "waitTitle": "La incursión de {{defender}} se abre pronto",
+      "wait": "Puedes unirte a las {{time}}. Entonces recibirás un recordatorio.",
+      "nowTitle": "Únete ya a la incursión de {{defender}}",
+      "now": "La incursión está abierta para ti.",
+      "fullTitle": "La incursión de {{defender}} se ha llenado",
+      "endedTitle": "La incursión de {{defender}} ya no está abierta",
+      "staysOn": "Tu aviso sigue activado para la próxima.",
+      "appTitle": "Termina de unirte a la incursión de {{defender}}",
+      "app": {
+        "settings": "Toca para añadir tu nombre de entrenador y tu código de amigo.",
+        "role": "Toca para elegir tu rol.",
+        "team": "Esta incursión requiere un equipo verificado. Toca para ver cómo.",
+        "coins": "Unirse a esta incursión cuesta monedas. Toca para ver la incursión.",
+        "openApp": "Toca para abrir la app y unirte."
+      },
+      "failedTitle": "No se pudo unir a la incursión de {{defender}}",
+      "stopFailedTitle": "No se pudieron parar los avisos de {{defender}}",
+      "failed": "Algo ha fallado. Vuelve a intentarlo."
     }
   },
   "wants": {

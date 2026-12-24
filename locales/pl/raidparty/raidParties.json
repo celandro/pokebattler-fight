@@ -438,6 +438,7 @@
   "chat": {
     "costHint": "Gotowe wiadomości kosztują 1 monetę — są tłumaczone na język każdego trenera.",
     "notEnoughCoins": "Potrzebujesz monet, aby wysyłać wiadomości na czacie. Zdobywaj je w raidach lub odwiedź Sklep.",
+    "rateLimited": "Osiągnięto limit wiadomości w tym raidzie. Spróbuj ponownie później.",
     "presets": {
       "READY": "Jestem gotowy! ✅",
       "LETS_GO": "Startujemy! 🚀",
@@ -463,6 +464,68 @@
     },
     "HEALER": {
       "description": "Zabierz wspierające Pokémony z dużą ilością HP, jak Blissey. Używaj Max Spirit, aby utrzymać drużynę przy życiu."
+    }
+  },
+  "raidAlerts": {
+    "title": "Moje alerty o raidach",
+    "description": "Dostajesz alert za każdym razem, gdy trener hostuje jednego z tych bossów, dopóki nie dołączysz do raidu. Alert wygasa po 24 godzinach.",
+    "alertMe": "Powiadom mnie",
+    "on": "Alert włączony",
+    "bellLabel": "Alert o raidzie: {{defender}}",
+    "isOn": "Dostaniesz alert, gdy trener będzie hostować raid na {{defender}}.",
+    "offer": "Dostań alert, gdy trener będzie hostować raid na {{defender}}.",
+    "offerBoth": "Dostań alert, gdy trener będzie hostować {{defender}} — jako raid lub Walkę Max.",
+    "wanted": "Chętni trenerzy: {{count}}",
+    "wanted_plural": "Chętni trenerzy: {{count}}",
+    "until": "Włączony do {{time}}",
+    "onceUntil": "Jeden alert, do {{time}}",
+    "remove": "Usuń",
+    "removeLabel": "Usuń alert o raidzie: {{defender}}",
+    "none": "Nie masz jeszcze alertów o raidach. Dotknij dzwonka obok bossa raidu, aby go włączyć.",
+    "noneShort": "Brak alertów o raidach",
+    "countOn": "Włączone alerty: {{count}}",
+    "countOn_plural": "Włączone alerty: {{count}}",
+    "myAlerts": "Moje alerty o raidach ({{count}})",
+    "limit": "Maksymalna liczba alertów o raidach naraz: {{count}}. Usuń jeden, aby dodać kolejny.",
+    "paused": "Alerty o raidach są wstrzymane: jesteś Offline na stronie Raidów albo powiadomienia „Podaż i popyt raidów” są wyłączone.",
+    "onFailed": "Nie udało się włączyć alertu o raidzie. Spróbuj ponownie.",
+    "offFailed": "Nie udało się usunąć alertu o raidzie. Spróbuj ponownie.",
+    "openNowTitle": "Raid na {{defender}} jest teraz otwarty",
+    "openNow": "Twój alert też jest włączony — dla raidów, które otworzą się później.",
+    "openNowOnly": "Dołącz, zanim się zapełni.",
+    "seeRaid": "Zobacz raid",
+    "empty": "Nie ma tu teraz raidu, do którego można dołączyć. Wybierz bossa i dostań alert, gdy trener będzie go hostować.",
+    "emptyBoss": "Nie ma teraz raidu na {{defender}}, do którego można dołączyć. Dostań alert, gdy trener będzie go hostować.",
+    "chooseBoss": "Wybierz bossa",
+    "countdown": {
+      "soon": "Ten raid za chwilę się dla Ciebie otworzy.",
+      "now": "Ten raid jest już dla Ciebie otwarty.",
+      "joinIn": "Dołącz za {{time}}"
+    },
+    "push": {
+      "join": "Dołącz",
+      "stop": "Wyłącz alerty",
+      "joinedTitle": "Jesteś w raidzie na {{defender}}",
+      "joined": "Wyślij do {{host}} zaproszenie do znajomych, aby móc dostać zaproszenie do raidu.",
+      "joinedFriend": "{{host}} to Twój znajomy. Przygotuj się na zaproszenie.",
+      "waitTitle": "Raid na {{defender}} wkrótce się otworzy",
+      "wait": "Możesz dołączyć o {{time}}. Wtedy dostaniesz przypomnienie.",
+      "nowTitle": "Dołącz teraz do raidu na {{defender}}",
+      "now": "Raid jest dla Ciebie otwarty.",
+      "fullTitle": "Raid na {{defender}} jest już pełny",
+      "endedTitle": "Raid na {{defender}} nie jest już otwarty",
+      "staysOn": "Twój alert pozostaje włączony na następny raz.",
+      "appTitle": "Dokończ dołączanie do raidu na {{defender}}",
+      "app": {
+        "settings": "Dotknij, aby dodać nazwę trenera i kod przyjaciela.",
+        "role": "Dotknij, aby wybrać rolę.",
+        "team": "Ten raid wymaga zweryfikowanej drużyny. Dotknij, aby zobaczyć, jak to zrobić.",
+        "coins": "Dołączenie do tego raidu kosztuje monety. Dotknij, aby zobaczyć raid.",
+        "openApp": "Dotknij, aby otworzyć aplikację i dołączyć."
+      },
+      "failedTitle": "Nie udało się dołączyć do raidu na {{defender}}",
+      "stopFailedTitle": "Nie udało się wyłączyć alertów: {{defender}}",
+      "failed": "Coś poszło nie tak. Spróbuj ponownie."
     }
   },
   "wants": {
