@@ -196,5 +196,29 @@
   "LIVE_ACTIVITY_START": {
     "title": "{{defender}} Raid Party",
     "body": "Hozzáadtak egy Raid Partyhoz. Kövesd itt élőben."
+  },
+  "RAID_ALERT": {
+    "title": "Találtunk egy {{defender}} raidet!",
+    "subtitle": "Értesítést kértél",
+    "line1": "{{tier}} {{defender}}. Szabad helyek: {{openSeats}}.",
+    "line2": "Az értesítés addig marad bekapcsolva, amíg nem csatlakozol egy raidhez.",
+    "line3": "",
+    "line4": ""
+  },
+  "RAID_UP": {
+    "title": "$t(pushNotifications:LIVE_ACTIVITY_START.title)",
+    "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
+    "line1": "A Raid Partyd elindult.",
+    "line2": "$t(pushNotifications:MEMBER_READY.line2)",
+    "line3": "",
+    "line4": ""
+  },
+  "RAID_ADDED": {
+    "title": "$t(pushNotifications:LIVE_ACTIVITY_START.title)",
+    "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
+    "line1": "Hozzáadtak egy Raid Partyhoz.",
+    "line2": "",
+    "line3": "",
+    "line4": ""
   }
 }

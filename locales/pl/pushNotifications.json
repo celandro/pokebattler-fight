@@ -196,5 +196,29 @@
   "LIVE_ACTIVITY_START": {
     "title": "Drużyna raidowa: {{defender}}",
     "body": "Dodano Cię do drużyny raidowej. Śledź ją tu na żywo."
+  },
+  "RAID_ALERT": {
+    "title": "Znaleziono raid {{defender}}!",
+    "subtitle": "Powiadomienie na Twoją prośbę",
+    "line1": "{{tier}} {{defender}}. Wolne miejsca: {{openSeats}}.",
+    "line2": "Powiadomienia działają, dopóki nie dołączysz do raidu.",
+    "line3": "",
+    "line4": ""
+  },
+  "RAID_UP": {
+    "title": "$t(pushNotifications:LIVE_ACTIVITY_START.title)",
+    "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
+    "line1": "Twoja drużyna raidowa jest gotowa.",
+    "line2": "$t(pushNotifications:MEMBER_READY.line2)",
+    "line3": "",
+    "line4": ""
+  },
+  "RAID_ADDED": {
+    "title": "$t(pushNotifications:LIVE_ACTIVITY_START.title)",
+    "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
+    "line1": "Dodano Cię do drużyny raidowej.",
+    "line2": "",
+    "line3": "",
+    "line4": ""
   }
 }

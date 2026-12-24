@@ -196,5 +196,29 @@
   "LIVE_ACTIVITY_START": {
     "title": "{{defender}} 레이드 파티",
     "body": "레이드 파티에 추가되었습니다. 여기서 실시간으로 확인하세요."
+  },
+  "RAID_ALERT": {
+    "title": "{{defender}} 레이드를 찾았어요!",
+    "subtitle": "요청하신 알림입니다",
+    "line1": "{{tier}} {{defender}}. 빈자리: {{openSeats}}",
+    "line2": "레이드에 참가할 때까지 알림이 계속됩니다.",
+    "line3": "",
+    "line4": ""
+  },
+  "RAID_UP": {
+    "title": "$t(pushNotifications:LIVE_ACTIVITY_START.title)",
+    "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
+    "line1": "내 레이드 파티가 만들어졌습니다.",
+    "line2": "$t(pushNotifications:MEMBER_READY.line2)",
+    "line3": "",
+    "line4": ""
+  },
+  "RAID_ADDED": {
+    "title": "$t(pushNotifications:LIVE_ACTIVITY_START.title)",
+    "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
+    "line1": "레이드 파티에 추가되었습니다.",
+    "line2": "",
+    "line3": "",
+    "line4": ""
   }
 }

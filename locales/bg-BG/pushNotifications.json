@@ -196,5 +196,29 @@
   "LIVE_ACTIVITY_START": {
     "title": "Рейд група: {{defender}}",
     "body": "Добавиха те в рейд група. Следи я на живо тук."
+  },
+  "RAID_ALERT": {
+    "title": "Намерен е рейд срещу {{defender}}!",
+    "subtitle": "Поиска да те известяваме",
+    "line1": "{{tier}} {{defender}}. Свободни места: {{openSeats}}.",
+    "line2": "Известията продължават, докато се включиш в рейд.",
+    "line3": "",
+    "line4": ""
+  },
+  "RAID_UP": {
+    "title": "$t(pushNotifications:LIVE_ACTIVITY_START.title)",
+    "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
+    "line1": "Твоята рейд група е готова.",
+    "line2": "$t(pushNotifications:MEMBER_READY.line2)",
+    "line3": "",
+    "line4": ""
+  },
+  "RAID_ADDED": {
+    "title": "$t(pushNotifications:LIVE_ACTIVITY_START.title)",
+    "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
+    "line1": "Добавиха те в рейд група.",
+    "line2": "",
+    "line3": "",
+    "line4": ""
   }
 }

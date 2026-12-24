@@ -196,5 +196,29 @@
   "LIVE_ACTIVITY_START": {
     "title": "{{defender}} রেইড পার্টি",
     "body": "আপনাকে রেইড পার্টিতে যোগ করা হয়েছে। এখানে লাইভ দেখুন।"
+  },
+  "RAID_ALERT": {
+    "title": "{{defender}} রেইড পাওয়া গেছে!",
+    "subtitle": "আপনি অ্যালার্ট চেয়েছিলেন",
+    "line1": "{{tier}} {{defender}}। খালি আসন: {{openSeats}}।",
+    "line2": "আপনি কোনো রেইডে যোগ না দেওয়া পর্যন্ত অ্যালার্ট চালু থাকবে।",
+    "line3": "",
+    "line4": ""
+  },
+  "RAID_UP": {
+    "title": "$t(pushNotifications:LIVE_ACTIVITY_START.title)",
+    "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
+    "line1": "আপনার রেইড পার্টি চালু হয়েছে।",
+    "line2": "$t(pushNotifications:MEMBER_READY.line2)",
+    "line3": "",
+    "line4": ""
+  },
+  "RAID_ADDED": {
+    "title": "$t(pushNotifications:LIVE_ACTIVITY_START.title)",
+    "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
+    "line1": "আপনাকে রেইড পার্টিতে যোগ করা হয়েছে।",
+    "line2": "",
+    "line3": "",
+    "line4": ""
   }
 }

@@ -196,5 +196,29 @@
   "LIVE_ACTIVITY_START": {
     "title": "{{defender}}-Raid-Party",
     "body": "Du bist jetzt in einer Raid Party. Verfolge sie hier live."
+  },
+  "RAID_ALERT": {
+    "title": "{{defender}}-Raid gefunden!",
+    "subtitle": "Du wolltest benachrichtigt werden",
+    "line1": "{{tier}} {{defender}}. Freie Plätze: {{openSeats}}.",
+    "line2": "Dein Alarm bleibt an, bis du einem Raid beitrittst.",
+    "line3": "",
+    "line4": ""
+  },
+  "RAID_UP": {
+    "title": "$t(pushNotifications:LIVE_ACTIVITY_START.title)",
+    "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
+    "line1": "Deine Raid Party ist online.",
+    "line2": "$t(pushNotifications:MEMBER_READY.line2)",
+    "line3": "",
+    "line4": ""
+  },
+  "RAID_ADDED": {
+    "title": "$t(pushNotifications:LIVE_ACTIVITY_START.title)",
+    "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
+    "line1": "Du bist jetzt in einer Raid Party.",
+    "line2": "",
+    "line3": "",
+    "line4": ""
   }
 }
