@@ -23,7 +23,8 @@
       "createRaidPartyPrecondition": "Ez a raid nem rendezhető meg ezekkel a beállításokkal. Frissíts az alkalmazás legújabb verziójára, és próbáld újra.",
       "addUserToRaidPartyRoleSlotFull": "Ez a szerep betelt ehhez a raidhez – válassz másik szerepet vagy a Bármelyik lehetőséget.",
       "createRaidPartyCompositionConflict": "Ezek a szerephelyek nem működnek ehhez a raidhez. Módosítsd a Támadó/Pajzsos/Gyógyító számokat, és próbáld újra.",
-      "updateRaidPartyCompositionConflict": "Nem távolíthatsz el olyan szerephelyeket, amelyeket edzők már betöltöttek. Inkább adj hozzá helyeket, vagy várd meg, amíg kilépnek."
+      "updateRaidPartyCompositionConflict": "Nem távolíthatsz el olyan szerephelyeket, amelyeket edzők már betöltöttek. Inkább adj hozzá helyeket, vagy várd meg, amíg kilépnek.",
+      "removeUserFromRaidPartyOver": "A(z) #{{raidPartyId}} raid parti már véget ért. Visszaviszünk a raid partik listájára."
     }
   },
   "raidPartyPlayer": {
@@ -167,7 +168,9 @@
         "label": "Gyógyítók",
         "description": "Hozz magas HP-jú támogató Pokémonokat, például Blisseyt. A Max Spirit segítségével tartsd életben a csapatot."
       },
-      "slotTotal": "{{total}}/{{max}} edző"
+      "slotTotal": "{{total}}/{{max}} edző",
+      "fewer": "-",
+      "more": "+"
     },
     "yourRole": {
       "title": "A szereped",
@@ -178,7 +181,8 @@
       "shortageBody": "{{count}} edző várja ezt a bosst – a raided gyorsan megtelik, és a csúcsidőben való rendezésért dupla karmát kapsz.",
       "shortageBodyGeneric": "Edzők várják ezt a bosst – a raided gyorsan megtelik, és a csúcsidőben való rendezésért bónusz karmát kapsz.",
       "glutBody": "🌊 Most sok nyitott lobbi van ehhez a bosshoz. Egy majdnem teli raidhez csatlakozni gyorsabb lehet, mint újat rendezni."
-    }
+    },
+    "selectTierAndBoss": "Válassz raid szintet és bosst is!"
   },
   "helpModal": {
     "raidNetwork": {
@@ -331,8 +335,8 @@
   },
   "highMaxPlayers": {
     "title": "FIGYELMEZTETÉS",
-    "description": "Inviting more than 5 remote players is quite tricky! Please make sure you know how to do it.",
-    "button": "Watch how to invite 10 players!",
+    "description": "10-nél több távoli játékost meghívni elég trükkös! Győződj meg róla, hogy tudod, hogyan kell. A videó a régi, 5 meghívásos körökkel mutatja be a módszert — ma pontosan ugyanígy működik, csak körönként 10 meghívással.",
+    "button": "Nézd meg, hogyan hívhatsz meg egy teli lobbyt!",
     "url": "https://youtube.com/shorts/Bn9kwYhm1M0"
   },
   "goCommand": "Go",

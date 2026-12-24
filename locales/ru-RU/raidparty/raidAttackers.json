@@ -19,7 +19,15 @@
         "type": "Тип",
         "move": "Атака",
         "sort": "Сортировка",
-        "all": "Все"
+        "all": "Все",
+        "moves": "Атаки",
+        "allTiers": "Все уровни",
+        "topPerType": "По типам",
+        "topPerTypeAll": "Все атакующие",
+        "topPerTypeOption_one": "Топ-{{count}}",
+        "topPerTypeOption_other": "Топ-{{count}}",
+        "topPerTypeOption_few": "Топ-{{count}}",
+        "topPerTypeOption_many": "Топ-{{count}}"
     },
     "sorts": {
         "POINTS_DESC": "Очки",
@@ -48,5 +56,8 @@
         "error": "Не удалось загрузить данные об атакующих. Проверьте подключение.",
         "noData": "Нет атакующих, подходящих под фильтры.",
         "refresh": "Обновить"
+    },
+    "list": {
+        "chargedMoveType": "Мощные атаки типа {{type}}"
     }
 }

@@ -26,7 +26,8 @@
             "[\"randomAssistants\", \"default\"]",
             "[\"errors\", \"url\"]",
             "[\"errors\", \"error\"]",
-            "[\"errors\", \"info\"]"
+            "[\"errors\", \"info\"]",
+            "[\"regional\"]"
         ],
         "constants.json": [
             "[\"types\", \"POKEMON_TYPE_NORMAL\"]",
@@ -1219,7 +1220,9 @@
             "[\"screen\", \"title\"]"
         ],
         "raidparty/raidAttackers.json": [
-            "[\"filterBar\", \"mega\"]"
+            "[\"filterBar\", \"mega\"]",
+            "[\"filterBar\", \"topPerTypeOption_one\"]",
+            "[\"filterBar\", \"topPerTypeOption_other\"]"
         ],
         "raidparty/raidBosses.json": [
             "[\"advice\", \"colEstimator\"]",
@@ -1334,7 +1337,8 @@
             "[\"menu\", \"social\", \"instagram\"]",
             "[\"menu\", \"mainMenu\", \"pokebox\"]",
             "[\"errors\", \"url\"]",
-            "[\"errors\", \"info\"]"
+            "[\"errors\", \"info\"]",
+            "[\"regional\"]"
         ],
         "constants.json": [
             "[\"types\", \"POKEMON_TYPE_NORMAL\"]",
@@ -2578,7 +2582,9 @@
         ],
         "raidparty/raidAttackers.json": [
             "[\"filterBar\", \"mega\"]",
-            "[\"columns\", \"alt\"]"
+            "[\"columns\", \"alt\"]",
+            "[\"filterBar\", \"topPerTypeOption_one\"]",
+            "[\"filterBar\", \"topPerTypeOption_other\"]"
         ],
         "raidparty/raidBosses.json": [
             "[\"advice\", \"colEstimator\"]",
@@ -2601,7 +2607,8 @@
             "[\"autoRaidPartyOptions\", \"BATTLE_PARTY_POKEBOX\"]",
             "[\"betaProgram\", \"join\", \"ios\"]",
             "[\"betaProgram\", \"join\", \"android\"]",
-            "[\"bossCounters\", \"summary\", \"names\", \"mega\"]"
+            "[\"bossCounters\", \"summary\", \"names\", \"mega\"]",
+            "[\"form\", \"autoRaidParty\"]"
         ],
         "raids.json": [
             "[\"tierList\", \"RAID_LEVEL_MAX\", \"title\"]",
@@ -2688,7 +2695,9 @@
             "[\"menu\", \"mainMenu\", \"guides\"]",
             "[\"randomAssistants\", \"default\"]",
             "[\"errors\", \"url\"]",
-            "[\"errors\", \"info\"]"
+            "[\"errors\", \"info\"]",
+            "[\"regional\"]",
+            "[\"menu\", \"mainMenu\", \"rocket\"]"
         ],
         "constants.json": [
             "[\"types\", \"POKEMON_TYPE_NORMAL\"]",
@@ -3046,7 +3055,8 @@
             "[\"privacy\", \"heading5\"]",
             "[\"dev\", \"title\"]",
             "[\"about\", \"pokebattler\", \"title\"]",
-            "[\"about\", \"pokebattler\", \"version\"]"
+            "[\"about\", \"pokebattler\", \"version\"]",
+            "[\"about\", \"releaseNotes\", \"version\"]"
         ],
         "raidparty/dashboard.json": [
             "[\"title\"]"
@@ -3079,12 +3089,15 @@
             "[\"detailSorts\", \"BOSS_ASC\"]",
             "[\"columns\", \"matchups\"]",
             "[\"columns\", \"estimator\"]",
-            "[\"columns\", \"boss\"]"
+            "[\"columns\", \"boss\"]",
+            "[\"filterBar\", \"topPerTypeOption_one\"]",
+            "[\"filterBar\", \"topPerTypeOption_other\"]"
         ],
         "raidparty/raidBosses.json": [
             "[\"advice\", \"colEstimator\"]",
             "[\"joinPartyDialog\", \"partyIdPlaceholder\"]",
-            "[\"raidPartyPlayer\", \"userLevel\"]"
+            "[\"raidPartyPlayer\", \"userLevel\"]",
+            "[\"chips\", \"estimator\"]"
         ],
         "raidparty/raidParties.json": [
             "[\"helpModal\", \"raidNetwork\", \"title\"]",
@@ -4893,7 +4906,11 @@
         "raidparty/raidAttackers.json": [
             "[\"filterBar\", \"mega\"]",
             "[\"detailSorts\", \"BOSS_ASC\"]",
-            "[\"columns\", \"boss\"]"
+            "[\"columns\", \"boss\"]",
+            "[\"filterBar\", \"topPerTypeOption_one\"]",
+            "[\"filterBar\", \"topPerTypeOption_other\"]",
+            "[\"filterBar\", \"topPerTypeOption_few\"]",
+            "[\"filterBar\", \"topPerTypeOption_many\"]"
         ],
         "raidparty/raidBosses.json": [
             "[\"advice\", \"colEstimator\"]",
@@ -5071,7 +5088,8 @@
             "[\"columns\", \"estimator\"]"
         ],
         "raidparty/raidBosses.json": [
-            "[\"advice\", \"colEstimator\"]"
+            "[\"advice\", \"colEstimator\"]",
+            "[\"chips\", \"estimator\"]"
         ],
         "raidparty/raidParties.json": [
             "[\"helpModal\", \"raidNetwork\", \"title\"]",
@@ -5749,7 +5767,8 @@
             "[\"contact\", \"button\", \"facebook\", \"title\"]",
             "[\"privacy\", \"heading5\"]",
             "[\"about\", \"pokebattler\", \"title\"]",
-            "[\"about\", \"pokebattler\", \"version\"]"
+            "[\"about\", \"pokebattler\", \"version\"]",
+            "[\"about\", \"releaseNotes\", \"version\"]"
         ],
         "raidparty/dashboard.json": [
             "[\"title\"]"
@@ -5777,10 +5796,13 @@
             "[\"columns\", \"estimator\"]",
             "[\"columns\", \"points\"]",
             "[\"columns\", \"boss\"]",
-            "[\"columns\", \"alt\"]"
+            "[\"columns\", \"alt\"]",
+            "[\"filterBar\", \"topPerTypeOption_one\"]",
+            "[\"filterBar\", \"topPerTypeOption_other\"]"
         ],
         "raidparty/raidBosses.json": [
-            "[\"advice\", \"colEstimator\"]"
+            "[\"advice\", \"colEstimator\"]",
+            "[\"chips\", \"estimator\"]"
         ],
         "raidparty/raidParties.json": [
             "[\"helpModal\", \"raidNetwork\", \"title\"]",
@@ -8754,7 +8776,8 @@
             "[\"menu\", \"mainMenu\", \"privacy\"]",
             "[\"numParty\", \"title\"]",
             "[\"errors\", \"url\"]",
-            "[\"errors\", \"stack\"]"
+            "[\"errors\", \"stack\"]",
+            "[\"menu\", \"mainMenu\", \"rocket\"]"
         ],
         "help.json": [
             "[\"pages\", \"pokebox\", \"title\"]",
@@ -8804,7 +8827,9 @@
             "[\"detailSorts\", \"BOSS_ASC\"]",
             "[\"columns\", \"estimator\"]",
             "[\"columns\", \"boss\"]",
-            "[\"columns\", \"alt\"]"
+            "[\"columns\", \"alt\"]",
+            "[\"filterBar\", \"topPerTypeOption_one\"]",
+            "[\"filterBar\", \"topPerTypeOption_other\"]"
         ],
         "raidparty/raidBosses.json": [
             "[\"advice\", \"colEstimator\"]",
@@ -10648,7 +10673,8 @@
             "[\"columns\", \"estimator\"]"
         ],
         "raidparty/raidBosses.json": [
-            "[\"advice\", \"colEstimator\"]"
+            "[\"advice\", \"colEstimator\"]",
+            "[\"chips\", \"estimator\"]"
         ],
         "raidparty/raidParties.json": [
             "[\"createRaidForm\", \"karmaBoost\", \"selectLabel\"]"
@@ -10978,7 +11004,8 @@
             "[\"columns\", \"estimator\"]"
         ],
         "raidparty/raidBosses.json": [
-            "[\"advice\", \"colEstimator\"]"
+            "[\"advice\", \"colEstimator\"]",
+            "[\"chips\", \"estimator\"]"
         ],
         "raidparty/settings.json": [
             "[\"form\", \"artStyleOptions\", \"goldfish\"]",
@@ -12719,7 +12746,8 @@
             "[\"tdo\"]"
         ],
         "raidparty/pokebox.json": [
-            "[\"title\"]"
+            "[\"title\"]",
+            "[\"bulkImport\", \"shinyValue\"]"
         ],
         "raidparty/pokeplans.json": [
             "[\"nav\", \"title\"]",
@@ -12735,7 +12763,9 @@
             "[\"detailSorts\", \"BOSS_ASC\"]",
             "[\"columns\", \"estimator\"]",
             "[\"columns\", \"boss\"]",
-            "[\"columns\", \"alt\"]"
+            "[\"columns\", \"alt\"]",
+            "[\"filterBar\", \"topPerTypeOption_one\"]",
+            "[\"filterBar\", \"topPerTypeOption_other\"]"
         ],
         "raidparty/raidBosses.json": [
             "[\"advice\", \"colEstimator\"]",
@@ -14527,7 +14557,8 @@
             "[\"columns\", \"estimator\"]"
         ],
         "raidparty/raidBosses.json": [
-            "[\"advice\", \"colEstimator\"]"
+            "[\"advice\", \"colEstimator\"]",
+            "[\"chips\", \"estimator\"]"
         ],
         "raidparty/raidParties.json": [
             "[\"helpModal\", \"raidNetwork\", \"title\"]",
@@ -16277,7 +16308,8 @@
             "[\"columns\", \"estimator\"]"
         ],
         "raidparty/raidBosses.json": [
-            "[\"advice\", \"colEstimator\"]"
+            "[\"advice\", \"colEstimator\"]",
+            "[\"chips\", \"estimator\"]"
         ],
         "raidparty/raidParties.json": [
             "[\"helpModal\", \"raidNetwork\", \"title\"]",

@@ -70,6 +70,10 @@
     },
     "megaFormLevel": {
       "label": "Nivel de {{form}}"
+    },
+    "megaPlusMove": {
+      "label": "Megaataque",
+      "locked": "Automático"
     }
   },
   "poketile": {
@@ -106,6 +110,15 @@
       "cancel": "Cancelar",
       "submit": "Informar",
       "done": "Listo"
+    },
+    "error": {
+      "unsupportedType": "Ese formato de imagen no es compatible. Usa una captura de pantalla PNG o JPEG.",
+      "tooLarge": "Esa captura de pantalla es demasiado grande para subirla. Prueba con una más pequeña.",
+      "badImage": "No se pudo leer esa captura de pantalla. Haz una nueva e inténtalo de nuevo.",
+      "noSelection": "Selecciona al menos un Pokémon para verificar.",
+      "tooMany": "Puedes verificar como máximo 200 Pokémon por captura. Deselecciona algunos e inténtalo de nuevo.",
+      "badId": "Uno de los Pokémon seleccionados aún no está guardado en tu Pokebox. Guárdalo primero y luego verifícalo.",
+      "duplicateIds": "Se seleccionó dos veces el mismo Pokémon. Deselecciona el duplicado e inténtalo de nuevo."
     }
   },
   "noPokemon": {
@@ -136,7 +149,9 @@
       "noDataToImport": "Primero pega algunos Pokémon para importar.",
       "noPokemonSelected": "Selecciona al menos un Pokémon para importar."
     },
-    "pastePrompt": "Pega aquí una hoja de cálculo con tus Pokémon, incluida la fila de encabezado (Pokemon, Level, Attack IV, Defense IV, Stamina IV, Fast Move, Charge Move, ...)"
+    "pastePrompt": "Pega aquí una hoja de cálculo con tus Pokémon, incluida la fila de encabezado (Pokemon, Level, Attack IV, Defense IV, Stamina IV, Fast Move, Charge Move, ...)",
+    "luckyValue": "Con suerte: {{value}}",
+    "shinyValue": "Variocolor: {{value}}"
   },
   "bulkDelete": {
     "title": "Eliminación masiva de Pokémon",

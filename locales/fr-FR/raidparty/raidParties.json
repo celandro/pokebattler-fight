@@ -167,7 +167,8 @@
       "createRaidPartyPrecondition": "Ce raid ne peut pas être hébergé avec ces réglages. Mettez à jour l'application vers la dernière version et réessayez.",
       "addUserToRaidPartyRoleSlotFull": "Ce rôle est complet pour ce raid : choisissez un autre rôle ou N'importe lequel.",
       "createRaidPartyCompositionConflict": "Ces places par rôle ne conviennent pas à ce raid. Ajustez le nombre d'Attaquants/Protecteurs/Soigneurs et réessayez.",
-      "updateRaidPartyCompositionConflict": "Vous ne pouvez pas retirer des places par rôle déjà occupées par des Dresseurs. Ajoutez plutôt des places, ou attendez qu'ils partent."
+      "updateRaidPartyCompositionConflict": "Vous ne pouvez pas retirer des places par rôle déjà occupées par des Dresseurs. Ajoutez plutôt des places, ou attendez qu'ils partent.",
+      "removeUserFromRaidPartyOver": "Le groupe de raid #{{raidPartyId}} est déjà terminé. Retour à la liste des groupes de raid."
     }
   },
   "share": {
@@ -212,8 +213,8 @@
   "refresh": "Actualiser",
   "highMaxPlayers": {
     "title": "ATTENTION",
-    "description": "Inviting more than 5 remote players is quite tricky! Please make sure you know how to do it.",
-    "button": "Watch how to invite 10 players!",
+    "description": "Inviter plus de 10 joueurs à distance est assez délicat ! Assurez-vous de savoir comment faire. La vidéo montre la technique avec les anciennes vagues de 5 invitations : elle fonctionne exactement de la même façon aujourd'hui, avec 10 invitations par vague.",
+    "button": "Voyez comment inviter un salon complet !",
     "url": "https://youtube.com/shorts/Bn9kwYhm1M0"
   },
   "placeholder": "Saisissez un boss personnalisé à simuler",
@@ -399,7 +400,9 @@
         "label": "Soigneurs",
         "description": "Amenez des Pokémon de soutien à PV élevés comme Leuphorie. Utilisez Régémax pour garder l'équipe en vie."
       },
-      "slotTotal": "{{total}} Dresseurs sur {{max}}"
+      "slotTotal": "{{total}} Dresseurs sur {{max}}",
+      "fewer": "-",
+      "more": "+"
     },
     "yourRole": {
       "title": "Votre rôle",
@@ -410,7 +413,8 @@
       "shortageBody": "{{count}} Dresseurs attendent ce boss : votre raid se remplira vite et vous gagnerez le double de Karma en hébergeant pendant le rush.",
       "shortageBodyGeneric": "Des Dresseurs attendent ce boss : votre raid se remplira vite et héberger pendant le rush rapporte du Karma bonus.",
       "glutBody": "🌊 Il y a beaucoup de salons ouverts pour ce boss en ce moment. Rejoindre un raid presque plein peut être plus rapide que d'en héberger un nouveau."
-    }
+    },
+    "selectTierAndBoss": "Choisissez un niveau de raid et un boss !"
   },
   "filterRaidForm": {
     "title": "Filtrer les groupes de raid",

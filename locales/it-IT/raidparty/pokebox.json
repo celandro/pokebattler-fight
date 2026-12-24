@@ -48,6 +48,10 @@
         },
         "megaFormLevel": {
             "label": "Livello {{form}}"
+        },
+        "megaPlusMove": {
+            "label": "Megattacco",
+            "locked": "Automatico"
         }
     },
     "poketile": {
@@ -93,7 +97,9 @@
             "individualDefense": "$t(pokeform.individualDefense.label) non è un numero tra 0 e 15",
             "individualStamina": "$t(pokeform.individualStamina.label) non è un numero tra 0 e 15",
             "cp": "$t(pokeform.cp.label) non è un numero"
-        }
+        },
+        "luckyValue": "Fortunato: {{value}}",
+        "shinyValue": "Cromatico: {{value}}"
     },
     "bulkDelete": {
         "title": "Elimina più Pokémon",
@@ -115,7 +121,16 @@
         "success": "{{count}} Pokémon verificati! ✓",
         "noneMatched": "Il server non è riuscito ad abbinare nessuno dei Pokémon selezionati in questo screenshot. Rimuovi i soprannomi, assicurati che i CP siano visibili e riprova.",
         "notEnoughCoins": "Monete insufficienti per la verifica.",
-        "failed": "Verifica non riuscita. Riprova."
+        "failed": "Verifica non riuscita. Riprova.",
+        "error": {
+            "unsupportedType": "Questo formato immagine non è supportato. Usa uno screenshot PNG o JPEG.",
+            "tooLarge": "Questo screenshot è troppo grande da caricare. Prova con uno più piccolo.",
+            "badImage": "Impossibile leggere questo screenshot. Fanne uno nuovo e riprova.",
+            "noSelection": "Seleziona almeno un Pokémon da verificare.",
+            "tooMany": "Puoi verificare al massimo 200 Pokémon per screenshot. Deselezionane alcuni e riprova.",
+            "badId": "Uno dei Pokémon selezionati non è ancora salvato nel tuo Pokebox. Salvalo prima, poi verificalo.",
+            "duplicateIds": "Lo stesso Pokémon è stato selezionato due volte. Deseleziona il doppione e riprova."
+        }
     },
     "noPokemon": {
         "title": "Nessun Pokémon trovato",

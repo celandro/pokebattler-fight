@@ -167,7 +167,8 @@
       "createRaidPartyPrecondition": "この設定ではこのレイドを主催できません。アプリを最新バージョンに更新して、もう一度お試しください。",
       "addUserToRaidPartyRoleSlotFull": "このレイドのその役割は満員です。別の役割か「どれでも」を選んでください。",
       "createRaidPartyCompositionConflict": "この役割の枠はこのレイドでは使えません。アタッカー/シールダー/ヒーラーの人数を調整して、もう一度お試しください。",
-      "updateRaidPartyCompositionConflict": "トレーナーがすでに埋めている役割の枠は削除できません。代わりに枠を追加するか、トレーナーが抜けるのを待ってください。"
+      "updateRaidPartyCompositionConflict": "トレーナーがすでに埋めている役割の枠は削除できません。代わりに枠を追加するか、トレーナーが抜けるのを待ってください。",
+      "removeUserFromRaidPartyOver": "レイドパーティ#{{raidPartyId}}はすでに終了しています。レイドパーティの一覧に戻ります。"
     }
   },
   "share": {
@@ -212,8 +213,8 @@
   "refresh": "再読み込み",
   "highMaxPlayers": {
     "title": "注意",
-    "description": "Inviting more than 5 remote players is quite tricky! Please make sure you know how to do it.",
-    "button": "Watch how to invite 10 players!",
+    "description": "リモート参加者を10人より多く招待するのはかなり難しいです！やり方を必ず確認しておきましょう。動画では以前の5人ずつの招待で手順を紹介していますが、今も方法は同じで、1回の招待が10人になっただけです。",
+    "button": "満員のロビーを招待する方法を見る",
     "url": "https://youtube.com/shorts/Bn9kwYhm1M0"
   },
   "placeholder": "シミュレーションするカスタムボスを入力",
@@ -399,7 +400,9 @@
         "label": "ヒーラー",
         "description": "ハピナスのようなHPの高いサポートポケモンを連れてきてください。ダイスピリットでチームを生き残らせます。"
       },
-      "slotTotal": "トレーナー {{total}}/{{max}}人"
+      "slotTotal": "トレーナー {{total}}/{{max}}人",
+      "fewer": "-",
+      "more": "+"
     },
     "yourRole": {
       "title": "あなたの役割",
@@ -410,7 +413,8 @@
       "shortageBody": "{{count}}人のトレーナーがこのボスを待っています。レイドはすぐに人が集まり、混雑中の主催でカルマが2倍になります。",
       "shortageBodyGeneric": "トレーナーがこのボスを待っています。レイドはすぐに人が集まり、混雑中の主催でボーナスのカルマがもらえます。",
       "glutBody": "🌊 このボスは今、空きのあるロビーがたくさんあります。新しく主催するより、もうすぐ満員のレイドに参加するほうが早いかもしれません。"
-    }
+    },
+    "selectTierAndBoss": "レイドのランクとボスの両方を選んでください！"
   },
   "filterRaidForm": {
     "title": "レイドパーティを絞り込む",

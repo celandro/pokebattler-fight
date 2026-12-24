@@ -38,7 +38,9 @@
       "individualDefense": "$t(pokeform.individualDefense.label) n'est pas un nombre entre 0 et 15",
       "individualStamina": "$t(pokeform.individualStamina.label) n'est pas un nombre entre 0 et 15",
       "cp": "$t(pokeform.cp.label) n'est pas un nombre"
-    }
+    },
+    "luckyValue": "Chanceux : {{value}}",
+    "shinyValue": "Chromatique : {{value}}"
   },
   "bulkDelete": {
     "title": "Supprimer des Pokémon en masse",
@@ -96,6 +98,10 @@
     },
     "megaFormLevel": {
       "label": "Niveau {{form}}"
+    },
+    "megaPlusMove": {
+      "label": "Méga-Attaque",
+      "locked": "Automatique"
     }
   },
   "poketile": {
@@ -121,6 +127,15 @@
     "success": "{{count}} Pokémon vérifiés ! ✓",
     "noneMatched": "Le serveur n'a reconnu aucun des Pokémon sélectionnés sur cette capture. Effacez les surnoms, assurez-vous que les PC sont visibles et réessayez.",
     "notEnoughCoins": "Pas assez de pièces pour la vérification.",
-    "failed": "La vérification a échoué. Veuillez réessayer."
+    "failed": "La vérification a échoué. Veuillez réessayer.",
+    "error": {
+      "unsupportedType": "Ce format d'image n'est pas pris en charge. Utilisez une capture d'écran PNG ou JPEG.",
+      "tooLarge": "Cette capture d'écran est trop volumineuse. Essayez-en une plus petite.",
+      "badImage": "Impossible de lire cette capture d'écran. Faites-en une nouvelle et réessayez.",
+      "noSelection": "Sélectionnez au moins un Pokémon à vérifier.",
+      "tooMany": "Vous pouvez vérifier au maximum 200 Pokémon par capture d'écran. Désélectionnez-en et réessayez.",
+      "badId": "L'un des Pokémon sélectionnés n'est pas encore enregistré dans votre Pokebox. Enregistrez-le d'abord, puis vérifiez-le.",
+      "duplicateIds": "Le même Pokémon a été sélectionné deux fois. Désélectionnez le doublon et réessayez."
+    }
   }
 }

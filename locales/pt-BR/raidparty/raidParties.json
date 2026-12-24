@@ -39,7 +39,8 @@
       "createRaidPartyPrecondition": "Esta reide não pode ser hospedada com essas configurações. Atualize o app para a versão mais recente e tente de novo.",
       "addUserToRaidPartyRoleSlotFull": "Essa função está cheia nesta reide — escolha outra função ou Qualquer.",
       "createRaidPartyCompositionConflict": "Essas vagas de função não funcionam para esta reide. Ajuste as quantidades de Atacante/Protetor/Curandeiro e tente de novo.",
-      "updateRaidPartyCompositionConflict": "Você não pode remover vagas de função que já foram ocupadas por treinadores. Adicione vagas ou espere eles saírem."
+      "updateRaidPartyCompositionConflict": "Você não pode remover vagas de função que já foram ocupadas por treinadores. Adicione vagas ou espere eles saírem.",
+      "removeUserFromRaidPartyOver": "O grupo de reide #{{raidPartyId}} já terminou. Voltando para a lista de grupos de reide."
     }
   },
   "share": {
@@ -288,7 +289,9 @@
         "label": "Curandeiros",
         "description": "Leve Pokémon de suporte com muito PS, como Blissey. Use Espírito Max para manter a equipe viva."
       },
-      "slotTotal": "{{total}} de {{max}} treinadores"
+      "slotTotal": "{{total}} de {{max}} treinadores",
+      "fewer": "-",
+      "more": "+"
     },
     "yourRole": {
       "title": "Sua Função",
@@ -350,7 +353,8 @@
       "insufficientCoins": "Você precisa de mais {{moreCoins}} moedas para hospedar esta incursão Karma Boost. Ganhe moedas assistindo anúncios, completando incursões ou comprando um pacote de moedas.",
       "insufficientCoinsJoin": "Você precisa de mais {{moreCoins}} moedas para entrar nesta incursão Karma Boost.",
       "getCoins": "Conseguir moedas"
-    }
+    },
+    "selectTierAndBoss": "Selecione o nível de reide e o chefe!"
   },
   "raidPartyKicked": {
     "title": "Removido da reide",
@@ -363,8 +367,8 @@
   },
   "highMaxPlayers": {
     "title": "ATENÇÃO",
-    "description": "Inviting more than 5 remote players is quite tricky! Please make sure you know how to do it.",
-    "button": "Watch how to invite 10 players!",
+    "description": "Convidar mais de 10 jogadores remotos é bem complicado! Confira se você sabe como fazer. O vídeo mostra a técnica com as antigas levas de 5 convites: hoje funciona exatamente do mesmo jeito, só que com 10 convites por leva.",
+    "button": "Veja como convidar uma sala cheia!",
     "url": "https://youtube.com/shorts/Bn9kwYhm1M0"
   },
   "raidVotingPopup": {

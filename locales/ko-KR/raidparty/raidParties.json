@@ -167,7 +167,8 @@
       "createRaidPartyPrecondition": "이 설정으로는 이 레이드를 열 수 없습니다. 앱을 최신 버전으로 업데이트하고 다시 시도하세요.",
       "addUserToRaidPartyRoleSlotFull": "이 레이드에서 해당 역할이 가득 찼습니다 — 다른 역할이나 '아무거나'를 선택하세요.",
       "createRaidPartyCompositionConflict": "이 레이드에서는 해당 역할 구성을 사용할 수 없습니다. 공격수/실더/힐러 수를 조정하고 다시 시도하세요.",
-      "updateRaidPartyCompositionConflict": "트레이너가 이미 채운 역할 자리는 없앨 수 없습니다. 대신 자리를 추가하거나 트레이너가 나갈 때까지 기다리세요."
+      "updateRaidPartyCompositionConflict": "트레이너가 이미 채운 역할 자리는 없앨 수 없습니다. 대신 자리를 추가하거나 트레이너가 나갈 때까지 기다리세요.",
+      "removeUserFromRaidPartyOver": "레이드 파티 #{{raidPartyId}}은(는) 이미 종료되었습니다. 레이드 파티 목록으로 돌아갑니다."
     }
   },
   "share": {
@@ -212,8 +213,8 @@
   "refresh": "새로고침",
   "highMaxPlayers": {
     "title": "경고",
-    "description": "Inviting more than 5 remote players is quite tricky! Please make sure you know how to do it.",
-    "button": "Watch how to invite 10 players!",
+    "description": "원격 플레이어를 10명 넘게 초대하는 것은 꽤 까다롭습니다! 방법을 꼭 알아 두세요. 영상은 예전의 5명씩 초대하는 방식으로 설명하지만, 지금도 똑같이 작동하며 한 번에 10명씩 초대하는 것만 다릅니다.",
+    "button": "가득 찬 로비를 초대하는 방법 보기!",
     "url": "https://youtube.com/shorts/Bn9kwYhm1M0"
   },
   "placeholder": "시뮬레이션할 맞춤 보스 입력",
@@ -399,7 +400,9 @@
         "label": "힐러",
         "description": "해피너스처럼 HP가 높은 지원 포켓몬을 데려오세요. 다이스피릿으로 팀을 살려 두세요."
       },
-      "slotTotal": "트레이너 {{total}}/{{max}}명"
+      "slotTotal": "트레이너 {{total}}/{{max}}명",
+      "fewer": "-",
+      "more": "+"
     },
     "yourRole": {
       "title": "내 역할",
@@ -410,7 +413,8 @@
       "shortageBody": "트레이너 {{count}}명이 이 보스를 기다리고 있습니다 — 레이드가 빨리 차고, 붐비는 시간에 열면 카르마를 2배로 얻습니다.",
       "shortageBodyGeneric": "트레이너들이 이 보스를 기다리고 있습니다 — 레이드가 빨리 차고, 붐비는 시간에 열면 보너스 카르마를 얻습니다.",
       "glutBody": "🌊 지금 이 보스의 열린 로비가 많습니다. 거의 찬 레이드에 참가하는 것이 새로 여는 것보다 빠를 수 있습니다."
-    }
+    },
+    "selectTierAndBoss": "레이드 티어와 보스를 모두 선택하세요!"
   },
   "filterRaidForm": {
     "title": "레이드 파티 필터",

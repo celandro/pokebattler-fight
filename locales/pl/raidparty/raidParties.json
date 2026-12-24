@@ -176,7 +176,8 @@
       "createRaidPartyPrecondition": "Tego raidu nie można hostować z tymi ustawieniami. Zaktualizuj aplikację do najnowszej wersji i spróbuj ponownie.",
       "addUserToRaidPartyRoleSlotFull": "Ta rola jest już pełna w tym raidzie — wybierz inną rolę lub Dowolną.",
       "createRaidPartyCompositionConflict": "Te miejsca na role nie pasują do tego raidu. Dostosuj liczbę Atakujących/Osłaniających/Leczących i spróbuj ponownie.",
-      "updateRaidPartyCompositionConflict": "Nie możesz usunąć miejsc na role, które trenerzy już zajęli. Zamiast tego dodaj miejsca albo poczekaj, aż wyjdą."
+      "updateRaidPartyCompositionConflict": "Nie możesz usunąć miejsc na role, które trenerzy już zajęli. Zamiast tego dodaj miejsca albo poczekaj, aż wyjdą.",
+      "removeUserFromRaidPartyOver": "Drużyna raidowa #{{raidPartyId}} już się zakończyła. Wracasz do listy drużyn raidowych."
     }
   },
   "share": {
@@ -221,8 +222,8 @@
   "refresh": "Odśwież",
   "highMaxPlayers": {
     "title": "UWAGA",
-    "description": "Inviting more than 5 remote players is quite tricky! Please make sure you know how to do it.",
-    "button": "Watch how to invite 10 players!",
+    "description": "Zaproszenie więcej niż 10 zdalnych graczy to spore wyzwanie! Upewnij się, że wiesz, jak to zrobić. Film pokazuje technikę ze starymi turami po 5 zaproszeń — dziś działa dokładnie tak samo, tylko z 10 zaproszeniami na turę.",
+    "button": "Zobacz, jak zaprosić pełne lobby!",
     "url": "https://youtube.com/shorts/Bn9kwYhm1M0"
   },
   "placeholder": "Wpisz własnego bossa do symulacji",
@@ -386,7 +387,9 @@
         "label": "Leczący",
         "description": "Zabierz wspierające Pokémony z dużą ilością HP, jak Blissey. Używaj Max Spirit, aby utrzymać drużynę przy życiu."
       },
-      "slotTotal": "{{total}} z {{max}} trenerów"
+      "slotTotal": "{{total}} z {{max}} trenerów",
+      "fewer": "-",
+      "more": "+"
     },
     "yourRole": {
       "title": "Twoja rola",
@@ -421,7 +424,8 @@
       "glutBody": "🌊 Na tego bossa jest teraz wiele otwartych lobby. Dołączenie do prawie pełnego raidu może być szybsze niż hostowanie nowego."
     },
     "customRaid": "Hostuj własny raid",
-    "scheduleRaids": "Wróć do zaplanowanych raidów"
+    "scheduleRaids": "Wróć do zaplanowanych raidów",
+    "selectTierAndBoss": "Wybierz poziom raidu i bossa!"
   },
   "filterRaidForm": {
     "title": "Filtruj drużyny raidowe",

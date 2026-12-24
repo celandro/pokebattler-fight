@@ -61,6 +61,10 @@
     },
     "megaFormLevel": {
       "label": "{{form}}-Level"
+    },
+    "megaPlusMove": {
+      "label": "Mega-Attacke",
+      "locked": "Automatisch"
     }
   },
   "poketile": {
@@ -97,6 +101,15 @@
       "cancel": "Abbrechen",
       "submit": "Melden",
       "done": "Fertig"
+    },
+    "error": {
+      "unsupportedType": "Dieses Bildformat wird nicht unterstützt. Verwende einen Screenshot im PNG- oder JPEG-Format.",
+      "tooLarge": "Dieser Screenshot ist zu groß zum Hochladen. Versuche es mit einem kleineren.",
+      "badImage": "Dieser Screenshot konnte nicht gelesen werden. Mach einen neuen und versuche es noch einmal.",
+      "noSelection": "Wähle mindestens ein Pokémon zum Verifizieren aus.",
+      "tooMany": "Du kannst höchstens 200 Pokémon pro Screenshot verifizieren. Wähle einige ab und versuche es noch einmal.",
+      "badId": "Eines der ausgewählten Pokémon ist noch nicht in deiner Pokebox gespeichert. Speichere es zuerst und verifiziere es dann.",
+      "duplicateIds": "Dasselbe Pokémon wurde zweimal ausgewählt. Wähle das Duplikat ab und versuche es noch einmal."
     }
   },
   "addPokemon": "Pokemon hinzufügen",
@@ -131,7 +144,9 @@
       "noDataToImport": "Füge zuerst Pokémon zum Importieren ein.",
       "noPokemonSelected": "Wähle mindestens ein Pokémon zum Importieren aus."
     },
-    "pastePrompt": "Füge hier eine Tabelle deiner Pokémon ein, einschließlich der Kopfzeile (Pokemon, Level, Attack IV, Defense IV, Stamina IV, Fast Move, Charge Move, …)"
+    "pastePrompt": "Füge hier eine Tabelle deiner Pokémon ein, einschließlich der Kopfzeile (Pokemon, Level, Attack IV, Defense IV, Stamina IV, Fast Move, Charge Move, …)",
+    "luckyValue": "Glücks-Pokémon: {{value}}",
+    "shinyValue": "Schillernd: {{value}}"
   },
   "bulkDelete": {
     "title": "Pokémon-Massenlöschung",

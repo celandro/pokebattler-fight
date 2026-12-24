@@ -176,7 +176,8 @@
       "createRaidPartyPrecondition": "Dieser Raid kann mit diesen Einstellungen nicht gehostet werden. Bitte aktualisiere die App auf die neueste Version und versuche es erneut.",
       "addUserToRaidPartyRoleSlotFull": "Diese Rolle ist für diesen Raid voll – wähle eine andere Rolle oder „Beliebig“.",
       "createRaidPartyCompositionConflict": "Diese Rollenplätze passen nicht zu diesem Raid. Passe die Anzahl der Angreifer/Schützer/Heiler an und versuche es erneut.",
-      "updateRaidPartyCompositionConflict": "Du kannst keine Rollenplätze entfernen, die bereits von Trainern besetzt sind. Füge stattdessen Plätze hinzu oder warte, bis sie gehen."
+      "updateRaidPartyCompositionConflict": "Du kannst keine Rollenplätze entfernen, die bereits von Trainern besetzt sind. Füge stattdessen Plätze hinzu oder warte, bis sie gehen.",
+      "removeUserFromRaidPartyOver": "Raid-Party #{{raidPartyId}} ist bereits beendet. Du wirst zur Liste der Raid-Partys zurückgebracht."
     }
   },
   "share": {
@@ -221,8 +222,8 @@
   "refresh": "Aktualisieren",
   "highMaxPlayers": {
     "title": "WARNUNG",
-    "description": "Inviting more than 5 remote players is quite tricky! Please make sure you know how to do it.",
-    "button": "Watch how to invite 10 players!",
+    "description": "Mehr als 10 Fern-Spieler einzuladen ist ziemlich knifflig! Stelle sicher, dass du weißt, wie es geht. Das Video zeigt die Technik mit den alten Wellen zu 5 Einladungen – heute funktioniert sie genauso, nur mit 10 Einladungen pro Welle.",
+    "button": "So lädst du eine volle Lobby ein!",
     "url": "https://youtube.com/shorts/Bn9kwYhm1M0"
   },
   "placeholder": "Eigenen Boss zum Simulieren eingeben",
@@ -386,7 +387,9 @@
         "label": "Heiler",
         "description": "Bring unterstützende Pokémon mit vielen KP wie Heiteira mit. Nutze Dyna-Kampfgeist, um das Team am Leben zu halten."
       },
-      "slotTotal": "{{total}} von {{max}} Trainern"
+      "slotTotal": "{{total}} von {{max}} Trainern",
+      "fewer": "-",
+      "more": "+"
     },
     "yourRole": {
       "title": "Deine Rolle",
@@ -421,7 +424,8 @@
       "glutBody": "🌊 Für diesen Boss gibt es gerade viele offene Lobbys. Einem fast vollen Raid beizutreten geht vielleicht schneller, als einen neuen zu hosten."
     },
     "customRaid": "Eigenen Raid hosten",
-    "scheduleRaids": "Zurück zu geplanten Raids"
+    "scheduleRaids": "Zurück zu geplanten Raids",
+    "selectTierAndBoss": "Wähle eine Raid-Stufe und einen Boss!"
   },
   "filterRaidForm": {
     "title": "Raid Partys filtern",
