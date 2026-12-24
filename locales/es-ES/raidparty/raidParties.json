@@ -39,7 +39,8 @@
       "createRaidPartyPrecondition": "No se puede organizar esta incursión con esta configuración. Actualiza a la última versión de la app y vuelve a intentarlo.",
       "addUserToRaidPartyRoleSlotFull": "Ese rol está completo en esta incursión: elige otro rol o Cualquiera.",
       "createRaidPartyCompositionConflict": "Esos puestos de rol no sirven para esta incursión. Ajusta el número de Atacantes/Protectores/Sanadores y vuelve a intentarlo.",
-      "updateRaidPartyCompositionConflict": "No puedes quitar puestos de rol que ya han ocupado otros Entrenadores. Añade puestos o espera a que salgan."
+      "updateRaidPartyCompositionConflict": "No puedes quitar puestos de rol que ya han ocupado otros Entrenadores. Añade puestos o espera a que salgan.",
+      "removeUserFromRaidPartyOver": "El grupo de incursión #{{raidPartyId}} ya ha terminado. Volviendo a la lista de grupos de incursión."
     }
   },
   "share": {
@@ -84,8 +85,8 @@
   },
   "highMaxPlayers": {
     "title": "ADVERTENCIA",
-    "description": "¡Invitar a más de 5 jugadores remotos es bastante complicado! Por favor, asegúrate de que sabes cómo hacerlo.",
-    "button": "¡Mira cómo invitar a 10 jugadores!",
+    "description": "¡Invitar a más de 10 jugadores remotos es bastante complicado! Asegúrate de saber cómo hacerlo. El vídeo muestra la técnica con las antiguas tandas de 5 invitaciones: hoy funciona exactamente igual, solo que con 10 invitaciones por tanda.",
+    "button": "¡Mira cómo invitar una sala llena!",
     "url": "https://youtube.com/shorts/Bn9kwYhm1M0"
   },
   "placeholder": "Ingresa un jefe personalizado para simular",
@@ -249,7 +250,9 @@
         "label": "Sanadores",
         "description": "Lleva Pokémon de apoyo con muchos PS, como Blissey. Usa Maxivigor para mantener al equipo con vida."
       },
-      "slotTotal": "{{total}} de {{max}} Entrenadores"
+      "slotTotal": "{{total}} de {{max}} Entrenadores",
+      "fewer": "-",
+      "more": "+"
     },
     "yourRole": {
       "title": "Tu rol",
@@ -313,7 +316,8 @@
       "insufficientCoins": "Necesitas {{moreCoins}} monedas más para organizar esta incursión Karma Boost. Consigue monedas viendo anuncios, completando incursiones o comprando un paquete de monedas.",
       "insufficientCoinsJoin": "Necesitas {{moreCoins}} monedas más para unirte a esta incursión Karma Boost.",
       "getCoins": "Conseguir monedas"
-    }
+    },
+    "selectTierAndBoss": "¡Elige el nivel de incursión y el jefe!"
   },
   "filterRaidForm": {
     "title": "Filtrar grupos de incursión",

@@ -41,7 +41,9 @@
       "noDataToImport": "Najpierw wklej Pokémony do zaimportowania.",
       "noPokemonSelected": "Wybierz co najmniej jednego Pokémona do zaimportowania."
     },
-    "pastePrompt": "Wklej tutaj arkusz ze swoimi Pokémonami, łącznie z wierszem nagłówka (Pokemon, Level, Attack IV, Defense IV, Stamina IV, Fast Move, Charge Move, ...)"
+    "pastePrompt": "Wklej tutaj arkusz ze swoimi Pokémonami, łącznie z wierszem nagłówka (Pokemon, Level, Attack IV, Defense IV, Stamina IV, Fast Move, Charge Move, ...)",
+    "luckyValue": "Szczęściarz: {{value}}",
+    "shinyValue": "Lśniący: {{value}}"
   },
   "bulkDelete": {
     "title": "Usuwanie zbiorcze Pokémonów",
@@ -103,6 +105,10 @@
     },
     "megaFormLevel": {
       "label": "Poziom: {{form}}"
+    },
+    "megaPlusMove": {
+      "label": "Mega Atak",
+      "locked": "Automatycznie"
     }
   },
   "poketile": {
@@ -139,6 +145,15 @@
       "cancel": "Anuluj",
       "submit": "Zgłoś",
       "done": "Gotowe"
+    },
+    "error": {
+      "unsupportedType": "Ten format obrazu nie jest obsługiwany. Użyj zrzutu ekranu PNG lub JPEG.",
+      "tooLarge": "Ten zrzut ekranu jest zbyt duży, aby go przesłać. Spróbuj mniejszego.",
+      "badImage": "Nie udało się odczytać tego zrzutu ekranu. Zrób nowy i spróbuj ponownie.",
+      "noSelection": "Wybierz co najmniej jednego Pokémona do weryfikacji.",
+      "tooMany": "Na jednym zrzucie ekranu można zweryfikować najwyżej 200 Pokémonów. Odznacz część i spróbuj ponownie.",
+      "badId": "Jeden z wybranych Pokémonów nie jest jeszcze zapisany w Twoim Pokeboxie. Najpierw go zapisz, potem zweryfikuj.",
+      "duplicateIds": "Ten sam Pokémon został wybrany dwa razy. Odznacz duplikat i spróbuj ponownie."
     }
   },
   "noPokemon": {

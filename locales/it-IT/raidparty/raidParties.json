@@ -167,7 +167,9 @@
                 "label": "Curatori",
                 "description": "Porta Pokémon di supporto con tanti PS, come Blissey. Usa Dynaspirito per tenere in vita la squadra."
             },
-            "slotTotal": "{{total}} di {{max}} Allenatori"
+            "slotTotal": "{{total}} di {{max}} Allenatori",
+            "fewer": "-",
+            "more": "+"
         },
         "yourRole": {
             "title": "Il tuo ruolo",
@@ -178,7 +180,8 @@
             "shortageBody": "{{count}} Allenatori aspettano questo boss: il tuo raid si riempirà in fretta e guadagnerai Karma doppio per ospitare durante il picco.",
             "shortageBodyGeneric": "Ci sono Allenatori che aspettano questo boss: il tuo raid si riempirà in fretta e ospitare durante il picco dà Karma bonus.",
             "glutBody": "🌊 Ci sono molte lobby aperte per questo boss. Entrare in un raid quasi pieno potrebbe essere più veloce che crearne uno nuovo."
-        }
+        },
+        "selectTierAndBoss": "Seleziona sia il livello raid che il boss!"
     },
     "chat": {
         "presets": {
@@ -370,7 +373,8 @@
             "createRaidPartyPrecondition": "Questo raid non può essere ospitato con queste impostazioni. Aggiorna l'app all'ultima versione e riprova.",
             "addUserToRaidPartyRoleSlotFull": "Quel ruolo è al completo per questo raid: scegline un altro o Qualsiasi.",
             "createRaidPartyCompositionConflict": "Questi posti per ruolo non vanno bene per questo raid. Modifica il numero di Attaccanti/Scudieri/Curatori e riprova.",
-            "updateRaidPartyCompositionConflict": "Non puoi rimuovere posti per ruolo già occupati dagli Allenatori. Aggiungi posti o aspetta che escano."
+            "updateRaidPartyCompositionConflict": "Non puoi rimuovere posti per ruolo già occupati dagli Allenatori. Aggiungi posti o aspetta che escano.",
+            "removeUserFromRaidPartyOver": "Il gruppo raid #{{raidPartyId}} è già terminato. Torni all'elenco dei gruppi raid."
         }
     },
     "globalRaidList": {

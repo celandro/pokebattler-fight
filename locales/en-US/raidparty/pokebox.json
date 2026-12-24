@@ -38,7 +38,9 @@
       "individualDefense": "$t(pokeform.individualDefense.label) is not a number between 0 and 15",
       "individualStamina": "$t(pokeform.individualStamina.label) is not a number between 0 and 15",
       "cp": "$t(pokeform.cp.label) is not a number"
-    }
+    },
+    "luckyValue": "Lucky: {{value}}",
+    "shinyValue": "Shiny: {{value}}"
   },
   "bulkDelete": {
     "title": "Bulk Delete Pokemon",
@@ -96,6 +98,10 @@
     },
     "megaFormLevel": {
       "label": "{{form}} Level"
+    },
+    "megaPlusMove": {
+      "label": "Mega Attack",
+      "locked": "Automatic"
     }
   },
   "poketile": {
@@ -115,7 +121,16 @@
     "success": "Verified {{count}} Pokémon! ✓",
     "noneMatched": "The server couldn't match any selected Pokémon in that screenshot. Clear nicknames, make sure the CP is visible, and try again.",
     "notEnoughCoins": "Not enough coins for verification.",
-    "failed": "Verification failed. Please try again."
+    "failed": "Verification failed. Please try again.",
+    "error": {
+      "unsupportedType": "That image format is not supported. Use a PNG or JPEG screenshot.",
+      "tooLarge": "That screenshot is too large to upload. Try a smaller screenshot.",
+      "badImage": "That screenshot could not be read. Take a fresh screenshot and try again.",
+      "noSelection": "Select at least one Pokémon to verify.",
+      "tooMany": "You can verify at most 200 Pokémon per screenshot. Deselect some and try again.",
+      "badId": "One of the selected Pokémon is not saved in your Pokebox yet. Save it first, then verify.",
+      "duplicateIds": "The same Pokémon was selected twice. Deselect the duplicate and try again."
+    }
   },
   "noPokemon": {
     "title": "No Pokemon Found",

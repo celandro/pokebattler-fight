@@ -167,7 +167,8 @@
       "createRaidPartyPrecondition": "無法以這些設定開設此團體戰。請將應用程式更新到最新版本後再試一次。",
       "addUserToRaidPartyRoleSlotFull": "此團體戰的該角色已滿——請選其他角色或「任意」。",
       "createRaidPartyCompositionConflict": "這些角色名額不適用於此團體戰。請調整攻擊手／護盾手／治療手人數後再試一次。",
-      "updateRaidPartyCompositionConflict": "無法移除訓練家已佔用的角色名額。請改為新增名額，或等他們離開。"
+      "updateRaidPartyCompositionConflict": "無法移除訓練家已佔用的角色名額。請改為新增名額，或等他們離開。",
+      "removeUserFromRaidPartyOver": "對戰小隊 #{{raidPartyId}} 已經結束。即將帶你回到對戰小隊列表。"
     }
   },
   "share": {
@@ -212,8 +213,8 @@
   "refresh": "重新整理",
   "highMaxPlayers": {
     "title": "警告",
-    "description": "邀請超過 5 位遠距離玩家非常困難！請確保你知道怎麼做。",
-    "button": "觀看如何邀請 10 位玩家！",
+    "description": "邀請超過 10 位遠距離玩家相當困難！請確認你知道怎麼做。影片以舊版每波 5 個邀請示範這個技巧，現在做法完全相同，只是每波改為 10 個邀請。",
+    "button": "觀看如何邀請滿員的大廳！",
     "url": "https://youtube.com/shorts/Bn9kwYhm1M0"
   },
   "placeholder": "輸入自訂頭目以模擬",
@@ -399,7 +400,9 @@
         "label": "治療手",
         "description": "帶幸福蛋等高 HP 的輔助寶可夢。用極巨氣場讓隊伍撐下去。"
       },
-      "slotTotal": "{{max}} 位訓練家中的 {{total}} 位"
+      "slotTotal": "{{max}} 位訓練家中的 {{total}} 位",
+      "fewer": "-",
+      "more": "+"
     },
     "yourRole": {
       "title": "你的角色",
@@ -410,7 +413,8 @@
       "shortageBody": "有 {{count}} 位訓練家在等這個頭目——你的團體戰很快就會滿員，在熱潮中主揪可獲得雙倍 karma。",
       "shortageBodyGeneric": "有訓練家在等這個頭目——你的團體戰很快就會滿員，在熱潮中主揪可獲得額外 karma。",
       "glutBody": "🌊 目前此頭目有很多開放中的等候室。加入快滿的團體戰可能比新開一場更快。"
-    }
+    },
+    "selectTierAndBoss": "請同時選擇團體戰階級和頭目！"
   },
   "filterRaidForm": {
     "title": "篩選對戰小隊",

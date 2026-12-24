@@ -38,7 +38,9 @@
       "individualDefense": "$t(pokeform.individualDefense.label) 不是 0 到 15 之間的數字",
       "individualStamina": "$t(pokeform.individualStamina.label) 不是 0 到 15 之間的數字",
       "cp": "$t(pokeform.cp.label) 不是數字"
-    }
+    },
+    "luckyValue": "亮晶晶：{{value}}",
+    "shinyValue": "異色：{{value}}"
   },
   "bulkDelete": {
     "title": "批次刪除寶可夢",
@@ -96,6 +98,10 @@
     },
     "megaFormLevel": {
       "label": "{{form}} 等級"
+    },
+    "megaPlusMove": {
+      "label": "超級招式",
+      "locked": "自動"
     }
   },
   "poketile": {
@@ -121,6 +127,15 @@
     "success": "已驗證 {{count}} 隻寶可夢！✓",
     "noneMatched": "伺服器無法在該截圖中比對到任何所選的寶可夢。請清除暱稱、確認 CP 清楚可見後再試一次。",
     "notEnoughCoins": "硬幣不足，無法驗證。",
-    "failed": "驗證失敗，請再試一次。"
+    "failed": "驗證失敗，請再試一次。",
+    "error": {
+      "unsupportedType": "不支援此圖片格式。請使用 PNG 或 JPEG 螢幕截圖。",
+      "tooLarge": "此螢幕截圖太大，無法上傳。請改用較小的截圖。",
+      "badImage": "無法讀取此螢幕截圖。請重新截圖後再試一次。",
+      "noSelection": "請至少選擇一隻要驗證的寶可夢。",
+      "tooMany": "每張螢幕截圖最多可驗證 200 隻寶可夢。請取消選取部分後再試一次。",
+      "badId": "所選的寶可夢中有一隻尚未儲存到你的 Pokebox。請先儲存，再進行驗證。",
+      "duplicateIds": "同一隻寶可夢被選了兩次。請取消重複的選取後再試一次。"
+    }
   }
 }

@@ -19,7 +19,13 @@
         "type": "Type",
         "move": "Attaque",
         "sort": "Tri",
-        "all": "Tous"
+        "all": "Tous",
+        "moves": "Attaques",
+        "allTiers": "Tous les niveaux",
+        "topPerType": "Par type",
+        "topPerTypeAll": "Tous les attaquants",
+        "topPerTypeOption_one": "Top {{count}}",
+        "topPerTypeOption_other": "Top {{count}}"
     },
     "sorts": {
         "POINTS_DESC": "Points",
@@ -48,5 +54,8 @@
         "error": "Impossible de charger les attaquants. Vérifiez votre connexion.",
         "noData": "Aucun attaquant ne correspond à vos filtres.",
         "refresh": "Actualiser"
+    },
+    "list": {
+        "chargedMoveType": "Attaques chargées de type {{type}}"
     }
 }

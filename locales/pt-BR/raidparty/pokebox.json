@@ -21,7 +21,9 @@
     "title": "Importar Pokémons em Massa",
     "importNPokemon": "Importar {{count}}/{{total}}",
     "selectAll": "Selecionar Tudo",
-    "paste": "Colar"
+    "paste": "Colar",
+    "luckyValue": "Sortudo: {{value}}",
+    "shinyValue": "Brilhante: {{value}}"
   },
   "bulkDelete": {
     "clearSelection": "Limpar Seleção",
@@ -61,7 +63,16 @@
     "success": "{{count}} Pokémon verificados! ✓",
     "noneMatched": "O servidor não encontrou nenhum dos Pokémon selecionados nessa captura de tela. Remova os apelidos, verifique se o PC está visível e tente de novo.",
     "notEnoughCoins": "Moedas insuficientes para a verificação.",
-    "failed": "A verificação falhou. Tente de novo."
+    "failed": "A verificação falhou. Tente de novo.",
+    "error": {
+      "unsupportedType": "Esse formato de imagem não é compatível. Use uma captura de tela em PNG ou JPEG.",
+      "tooLarge": "Essa captura de tela é grande demais para enviar. Tente uma menor.",
+      "badImage": "Não foi possível ler essa captura de tela. Faça uma nova e tente novamente.",
+      "noSelection": "Selecione pelo menos um Pokémon para verificar.",
+      "tooMany": "Você pode verificar no máximo 200 Pokémon por captura. Desmarque alguns e tente novamente.",
+      "badId": "Um dos Pokémon selecionados ainda não está salvo na sua Pokebox. Salve-o primeiro e depois verifique.",
+      "duplicateIds": "O mesmo Pokémon foi selecionado duas vezes. Desmarque a cópia e tente novamente."
+    }
   },
   "add": {
     "full": "Sua Pokebox está cheia. Assine para adquirir mais espaço no servidor",
@@ -121,6 +132,10 @@
     },
     "megaFormLevel": {
       "label": "Nível de {{form}}"
+    },
+    "megaPlusMove": {
+      "label": "Mega-ataque",
+      "locked": "Automático"
     }
   },
   "errors": {

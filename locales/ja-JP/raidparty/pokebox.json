@@ -38,7 +38,9 @@
       "individualDefense": "$t(pokeform.individualDefense.label)は0～15の数値ではありません",
       "individualStamina": "$t(pokeform.individualStamina.label)は0～15の数値ではありません",
       "cp": "$t(pokeform.cp.label)は数値ではありません"
-    }
+    },
+    "luckyValue": "キラ：{{value}}",
+    "shinyValue": "色違い：{{value}}"
   },
   "bulkDelete": {
     "title": "ポケモンを一括削除",
@@ -96,6 +98,10 @@
     },
     "megaFormLevel": {
       "label": "{{form}}レベル"
+    },
+    "megaPlusMove": {
+      "label": "メガアタック",
+      "locked": "自動"
     }
   },
   "poketile": {
@@ -121,6 +127,15 @@
     "success": "{{count}}匹のポケモンを認証しました！✓",
     "noneMatched": "スクリーンショット内に、選択したポケモンと一致するものが見つかりませんでした。ニックネームを外し、CPが見えるようにして、もう一度お試しください。",
     "notEnoughCoins": "認証に必要なコインが足りません。",
-    "failed": "認証に失敗しました。もう一度お試しください。"
+    "failed": "認証に失敗しました。もう一度お試しください。",
+    "error": {
+      "unsupportedType": "この画像形式には対応していません。PNGかJPEGのスクリーンショットを使ってください。",
+      "tooLarge": "このスクリーンショットは大きすぎてアップロードできません。小さいものを使ってください。",
+      "badImage": "このスクリーンショットを読み取れませんでした。撮り直してもう一度お試しください。",
+      "noSelection": "認証するポケモンを1匹以上選んでください。",
+      "tooMany": "1枚のスクリーンショットで認証できるポケモンは200匹までです。選択を減らしてもう一度お試しください。",
+      "badId": "選択したポケモンの中にPokeboxに保存されていないものがあります。先に保存してから認証してください。",
+      "duplicateIds": "同じポケモンが2回選択されています。重複を外してもう一度お試しください。"
+    }
   }
 }

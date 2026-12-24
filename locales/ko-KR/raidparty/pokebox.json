@@ -38,7 +38,9 @@
       "individualDefense": "$t(pokeform.individualDefense.label)이(가) 0에서 15 사이의 숫자가 아닙니다",
       "individualStamina": "$t(pokeform.individualStamina.label)이(가) 0에서 15 사이의 숫자가 아닙니다",
       "cp": "$t(pokeform.cp.label)이(가) 숫자가 아닙니다"
-    }
+    },
+    "luckyValue": "반짝반짝: {{value}}",
+    "shinyValue": "색이 다른: {{value}}"
   },
   "bulkDelete": {
     "title": "포켓몬 일괄 삭제",
@@ -96,6 +98,10 @@
     },
     "megaFormLevel": {
       "label": "{{form}} 레벨"
+    },
+    "megaPlusMove": {
+      "label": "메가 어택",
+      "locked": "자동"
     }
   },
   "poketile": {
@@ -121,6 +127,15 @@
     "success": "포켓몬 {{count}}마리를 인증했습니다! ✓",
     "noneMatched": "서버가 해당 스크린샷에서 선택한 포켓몬을 하나도 찾지 못했습니다. 별명을 지우고 CP가 보이는지 확인한 뒤 다시 시도하세요.",
     "notEnoughCoins": "인증에 필요한 코인이 부족합니다.",
-    "failed": "인증에 실패했습니다. 다시 시도해 주세요."
+    "failed": "인증에 실패했습니다. 다시 시도해 주세요.",
+    "error": {
+      "unsupportedType": "지원하지 않는 이미지 형식입니다. PNG 또는 JPEG 스크린샷을 사용하세요.",
+      "tooLarge": "스크린샷이 너무 커서 업로드할 수 없습니다. 더 작은 스크린샷을 사용하세요.",
+      "badImage": "스크린샷을 읽을 수 없습니다. 새로 찍어서 다시 시도하세요.",
+      "noSelection": "인증할 포켓몬을 하나 이상 선택하세요.",
+      "tooMany": "스크린샷 한 장당 최대 200마리까지 인증할 수 있습니다. 일부 선택을 해제하고 다시 시도하세요.",
+      "badId": "선택한 포켓몬 중 아직 Pokebox에 저장되지 않은 것이 있습니다. 먼저 저장한 뒤 인증하세요.",
+      "duplicateIds": "같은 포켓몬이 두 번 선택되었습니다. 중복을 해제하고 다시 시도하세요."
+    }
   }
 }

@@ -18,7 +18,9 @@
     "title": "Tömeges importálás",
     "importNPokemon": "Importálás: {{count}} / {{total}}",
     "selectAll": "Mindet kiválaszt",
-    "paste": "Beillesztés"
+    "paste": "Beillesztés",
+    "luckyValue": "Szerencsés: {{value}}",
+    "shinyValue": "Shiny: {{value}}"
   },
   "bulkDelete": {
     "clearSelection": "Kijelölés törlése",
@@ -82,6 +84,10 @@
     },
     "megaFormLevel": {
       "label": "{{form}} szint"
+    },
+    "megaPlusMove": {
+      "label": "Mega támadás",
+      "locked": "Automatikus"
     }
   },
   "errors": {
@@ -121,6 +127,15 @@
     "success": "{{count}} Pokémon ellenőrizve! ✓",
     "noneMatched": "A szerver egyetlen kiválasztott Pokémont sem tudott azonosítani a képernyőképen. Töröld a beceneveket, ügyelj rá, hogy a CP látható legyen, és próbáld újra.",
     "notEnoughCoins": "Nincs elég érme az ellenőrzéshez.",
-    "failed": "Az ellenőrzés nem sikerült. Próbáld újra."
+    "failed": "Az ellenőrzés nem sikerült. Próbáld újra.",
+    "error": {
+      "unsupportedType": "Ez a képformátum nem támogatott. Használj PNG vagy JPEG képernyőképet.",
+      "tooLarge": "Ez a képernyőkép túl nagy a feltöltéshez. Próbálj egy kisebbet.",
+      "badImage": "A képernyőképet nem sikerült beolvasni. Készíts egy újat, és próbáld újra.",
+      "noSelection": "Válassz ki legalább egy Pokémont az ellenőrzéshez.",
+      "tooMany": "Képernyőképenként legfeljebb 200 Pokémon ellenőrizhető. Vedd ki néhány jelölését, és próbáld újra.",
+      "badId": "Az egyik kiválasztott Pokémon még nincs elmentve a Pokeboxodba. Előbb mentsd el, aztán ellenőrizd.",
+      "duplicateIds": "Ugyanazt a Pokémont kétszer választottad ki. Vedd ki a duplikátum jelölését, és próbáld újra."
+    }
   }
 }
