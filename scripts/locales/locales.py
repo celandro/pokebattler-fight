@@ -20,6 +20,55 @@ TOKENS = re.compile(r'\{\{[^{}]*\}\}|\$t\([^()]*\)|https?://[^\s<>)"]+|</?[A-Za-
 ACCENTED = re.compile('[Pp]ok[éÉ](battler|box|plan)')  # Pokebattler, Pokebox and Pokeplan have no accent (owner's rule)
 
 
+# pokebattler-smecher#504: leagues and cups carry the game's own names. official_names.py writes them here.
+LEAGUE_NAMES = os.path.join(HERE, 'league-names.json')
+LEAGUE_KEYS = ('combat_great_league', 'combat_ultra_league', 'combat_master_league', 'great_league_remix_title',
+               'element_cup_title', 'master_no_legendary', 'ultra_premier_cup_title', 'master_premier_classic_title',
+               'ultra_premier_classic_title')
+# Our league id -> the game's name, or names put together as we show them
+_LEAGUES = {
+    'COMBAT_LEAGUE_DEFAULT_GREAT': '{combat_great_league}',
+    'COMBAT_LEAGUE_DEFAULT_ULTRA': '{combat_ultra_league}',
+    'COMBAT_LEAGUE_DEFAULT_MASTER': '{combat_master_league}',
+    'COMBAT_LEAGUE_PREMIER_CUP': '{master_no_legendary}',
+    'COMBAT_LEAGUE_ULTRA_PREMIER_CUP': '{ultra_premier_cup_title}',
+    'COMBAT_LEAGUE_VS_SEEKER_MASTER_PREMIER_CLASSIC': '{master_premier_classic_title}',
+    'COMBAT_LEAGUE_VS_SEEKER_ULTRA_PREMIER_CLASSIC': '{ultra_premier_classic_title}',
+    'COMBAT_LEAGUE_VS_SEEKER_GREAT_REMIX': '{great_league_remix_title}',
+    'COMBAT_LEAGUE_VS_SEEKER_GREAT_ELEMENT': '{combat_great_league} - {element_cup_title}',
+}
+LEAGUE_TEXTS = [(name, path + [league, last], template) for name, path, last in
+                (('constants.json', ['battlePartyTypes'], 'label'), ('pvp.json', ['navigation', 'leagues'], 'title'))
+                for league, template in _LEAGUES.items()]
+# Names we used to write that are not the game's: no sentence may bring one back
+NOT_THE_GAMES = {
+    'es-ES': 'Copa Élite',
+    'fr-FR': 'Coupe Premier',
+    'id-ID': 'Great League|(?<!Ultra )Premier Cup',
+    'pt-BR': 'Great League|Liga (Great|Ultra|Master|Mestre)\\b|Ultraliga',
+    'ru-RU': '(Супер|Гипер|Грейт|Ультра|Мастер)[- ]лиг|Суперлиг|Гиперлиг|Мастерлиг|Грейт-',
+    'tr-TR': 'Usta Lig\\b|(?<!Ultra )Premier Kupası',
+    'zh-TW': '菁英賽|頂級盃',
+}
+
+
+def expected(template, names):
+    """The text made of the game's names, or None where the game lacks one of them: ours then stays."""
+    try:
+        return template.format(**names)
+    except KeyError:
+        return None
+
+
+def not_the_games(lang, name, key, text, names):
+    for file, path, template in LEAGUE_TEXTS:
+        if file == name and json.dumps(path, ensure_ascii=False) == key:
+            return expected(template, names) not in (None, text)
+    old = NOT_THE_GAMES.get(lang)
+    # the game's own names are never old ones ("Мастер-Лига" against "Мастер-лиг" differs by its capital only)
+    return old is not None and name in ('constants.json', 'pvp.json') and re.search(old, text) is not None
+
+
 def read(path):
     if not os.path.exists(path):
         return {}
@@ -78,6 +127,7 @@ def is_broken(lang, text, english):
 
 def problems(root, lang, allowed):
     """(file, key, English text, why) for each text that LANG lacks, breaks or left in English."""
+    names = read(LEAGUE_NAMES).get(lang, {})
     for name in files(root):
         ours = flat(os.path.join(root, lang, name))
         for key, english in flat(os.path.join(root, 'en-US', name)).items():
@@ -93,6 +143,8 @@ def problems(root, lang, allowed):
                 yield name, key, english, 'broken characters'
             elif ACCENTED.search(text):
                 yield name, key, english, 'accent in a product name'
+            elif not_the_games(lang, name, key, text, names):
+                yield name, key, english, "league name is not the game's"
             elif text == english and has_words(english) and key not in allowed.get(lang, {}).get(name, []):
                 yield name, key, english, 'untranslated'
 

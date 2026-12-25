@@ -1,10 +1,15 @@
 #!/usr/bin/env python3
-"""Fill missing Pokemon, form and move names from Pokemon GO's own texts (fight#557).
+"""Fill missing Pokemon, form and move names from Pokemon GO's own texts (fight#557), and set the league names to
+the game's (pokebattler-smecher#504).
 
   official_names.py TEXTS_DIR      TEXTS_DIR = the Texts folder of a PokeMiners/pogo_assets checkout
 
 A name is matched by its exact English text, so only what the game itself calls it is used. Languages the game
 does not have, and names it does not have, are left for locales.py to list.
+
+League and cup names are not only filled but kept equal to the game's: they are written into the language files and
+into league-names.json, which `locales.py check` compares against. Sentences naming a league are not rewritten
+(they need the language's grammar); the check lists the ones still using a superseded name.
 """
 import collections, glob, json, os, re, sys
 
@@ -45,6 +50,23 @@ def game_texts(top, language):
     return out
 
 
+def leagues(root, top):
+    names = {}
+    for lang in GAME:
+        if not os.path.isdir(os.path.join(root, lang)):
+            continue
+        game = in_language(top, lang)
+        names[lang] = {k: game[k] for k in L.LEAGUE_KEYS if game.get(k)}
+    L.write(L.LEAGUE_NAMES, names)
+    for lang, found in names.items():
+        texts = {}
+        for name, path, template in L.LEAGUE_TEXTS:
+            key = json.dumps(path, ensure_ascii=False)
+            if key in L.flat(os.path.join(root, 'en-US', name)) and L.expected(template, found):
+                texts[name + '|' + key] = L.expected(template, found)
+        L.put(root, lang, [('leagues', texts)])
+
+
 def main(top):
     root = os.path.normpath(os.path.join(L.HERE, '..', '..', 'locales'))
     english = game_texts(top, 'English')
@@ -73,6 +95,7 @@ def main(top):
         texts = {name + '|' + key: text for name, key, text, _ in L.problems(root, lang, {})
                  if L.is_name(name, key) and by_text[json.loads(key)[0]].get(text.lower())}
         L.put(root, lang, [('game', texts)])
+    leagues(root, top)
 
 
 if __name__ == '__main__':
