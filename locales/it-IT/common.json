@@ -76,13 +76,14 @@
         "survives_to_enrage": "Regge fino all'Enrage",
         "survival_time": "Tempo di sopravvivenza"
     },
-    "simulation_plural": "{{count, commas}} simulazioni erano",
+    "simulationCount": "una simulazione",
+    "simulationCount_plural": "{{count, commas}} simulazioni erano",
     "chooseMovesetLabel": "Scegli Moveset",
     "hd": {
         "attackers": "attaccanti",
         "defenders": "difensori",
         "raid": "raid",
-        "text": "$t(simulation, {'count': {{numSims}} }) eseguite per generare questo risultato di alta qualità"
+        "text": "$t(simulationCount, {'count': {{numSims}} }) eseguite per generare questo risultato di alta qualità"
     },
     "name": "Nome",
     "nickname": "Soprannome",
@@ -412,6 +413,7 @@
         "auto": "Auto (migliore)",
         "candyFirst": "🍬 Prima caramelle bonus"
     },
+    "megaName": "Mega",
     "megas": "Mega",
     "battlePartyType": "Tipo di squadra lotta",
     "xlcandy": {

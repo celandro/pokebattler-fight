@@ -161,11 +161,12 @@
     "help": "說明區",
     "about": "關於區"
   },
-  "simulation_plural": "已執行 {{count, commas}} 次模擬",
+  "simulationCount": "已執行 {{count, commas}} 次模擬",
+  "simulationCount_plural": "已執行 {{count, commas}} 次模擬",
   "chooseMovesetLabel": "選擇招式組合",
   "choosePokemonLabel": "選擇寶可夢",
   "hd": {
-    "text": "$t(simulation, {'count': {{numSims}} }) 以產生此高品質模擬",
+    "text": "$t(simulationCount, {'count': {{numSims}} }) 以產生此高品質模擬",
     "attackers": "攻擊方",
     "defenders": "防守方",
     "raid": "團體戰"
@@ -191,6 +192,7 @@
   "upgrade": "升級你的帳號",
   "trainer": "訓練家",
   "trainers": "訓練家",
+  "megaName": "超級",
   "megas": "超級",
   "more": "更多",
   "pokemon": "寶可夢",

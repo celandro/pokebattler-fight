@@ -95,10 +95,11 @@
     "eta": "Simulando… ~{{eta}} s",
     "busy": "Ocupado, tentando de novo…"
   },
-  "simulation_plural": "{{count,commas}} simulações foram",
+  "simulationCount": "uma simulação foi",
+  "simulationCount_plural": "{{count,commas}} simulações foram",
   "chooseMovesetLabel": "Escolha o Ataque",
   "hd": {
-    "text": "$t(simulation, {'count': {{numSims}} }) executadas para gerar esta simulação de alta qualidade",
+    "text": "$t(simulationCount, {'count': {{numSims}} }) executadas para gerar esta simulação de alta qualidade",
     "attackers": "atacantes",
     "defenders": "defensores",
     "raid": "reide"
@@ -403,6 +404,7 @@
     "auto": "Automático (melhor classificada)",
     "candyFirst": "🍬 Doces bônus primeiro"
   },
+  "megaName": "Mega",
   "megas": "Megas",
   "numMegas": {
     "title": "Megas Adicionais",

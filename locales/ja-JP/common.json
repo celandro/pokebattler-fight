@@ -161,11 +161,12 @@
     "help": "ヘルプ",
     "about": "概要"
   },
-  "simulation_plural": "{{count, commas}}回のシミュレーション",
+  "simulationCount": "{{count, commas}}回のシミュレーション",
+  "simulationCount_plural": "{{count, commas}}回のシミュレーション",
   "chooseMovesetLabel": "わざの組み合わせを選択",
   "choosePokemonLabel": "ポケモンを選択",
   "hd": {
-    "text": "この高品質なシミュレーションは$t(simulation, {'count': {{numSims}} })をもとに生成されています",
+    "text": "この高品質なシミュレーションは$t(simulationCount, {'count': {{numSims}} })をもとに生成されています",
     "attackers": "アタッカー",
     "defenders": "ディフェンダー",
     "raid": "レイド"
@@ -191,6 +192,7 @@
   "upgrade": "アカウントをアップグレード",
   "trainer": "トレーナー",
   "trainers": "トレーナー",
+  "megaName": "メガ",
   "megas": "メガシンカ",
   "more": "もっと見る",
   "pokemon": "ポケモン",
