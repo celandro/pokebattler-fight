@@ -38,7 +38,9 @@
       "individualDefense": "$t(pokeform.individualDefense.label)不是 0 到 15 之间的数字",
       "individualStamina": "$t(pokeform.individualStamina.label)不是 0 到 15 之间的数字",
       "cp": "$t(pokeform.cp.label)不是数字"
-    }
+    },
+    "luckyValue": "亮晶晶：{{value}}",
+    "shinyValue": "异色：{{value}}"
   },
   "bulkDelete": {
     "title": "批量删除宝可梦",
@@ -96,6 +98,10 @@
     },
     "megaFormLevel": {
       "label": "{{form}} 等级"
+    },
+    "megaPlusMove": {
+      "label": "超级招式",
+      "locked": "自动"
     }
   },
   "poketile": {
@@ -121,6 +127,15 @@
     "success": "已验证 {{count}} 只宝可梦！✓",
     "noneMatched": "服务器无法在该截图中匹配任何所选宝可梦。请清除昵称、确保 CP 可见后重试。",
     "notEnoughCoins": "硬币不足，无法验证。",
-    "failed": "验证失败，请重试。"
+    "failed": "验证失败，请重试。",
+    "error": {
+      "unsupportedType": "不支持该图片格式。请使用 PNG 或 JPEG 截图。",
+      "tooLarge": "截图过大，无法上传。请换一张较小的截图。",
+      "badImage": "无法读取该截图。请重新截图后再试。",
+      "noSelection": "请至少选择一只要验证的宝可梦。",
+      "tooMany": "每张截图最多可验证 200 只宝可梦。请取消选择一些后再试。",
+      "badId": "所选宝可梦中有一只尚未保存到你的宝可梦盒子。请先保存，再验证。",
+      "duplicateIds": "同一只宝可梦被选了两次。请取消重复项后再试。"
+    }
   }
 }

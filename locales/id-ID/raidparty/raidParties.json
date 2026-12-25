@@ -167,7 +167,8 @@
       "createRaidPartyPrecondition": "Raid ini tidak bisa diadakan dengan pengaturan ini. Perbarui ke versi aplikasi terbaru lalu coba lagi.",
       "addUserToRaidPartyRoleSlotFull": "Peran itu sudah penuh untuk raid ini — pilih peran lain atau Apa Saja.",
       "createRaidPartyCompositionConflict": "Slot peran itu tidak cocok untuk raid ini. Atur jumlah Penyerang/Shielder/Healer lalu coba lagi.",
-      "updateRaidPartyCompositionConflict": "Kamu tidak bisa menghapus slot peran yang sudah diisi Trainer. Sebagai gantinya tambahkan slot, atau tunggu mereka keluar."
+      "updateRaidPartyCompositionConflict": "Kamu tidak bisa menghapus slot peran yang sudah diisi Trainer. Sebagai gantinya tambahkan slot, atau tunggu mereka keluar.",
+      "removeUserFromRaidPartyOver": "Raid Party #{{raidPartyId}} sudah berakhir. Kembali ke daftar Raid Party."
     }
   },
   "share": {
@@ -399,7 +400,9 @@
         "label": "Healer",
         "description": "Bawa Pokémon pendukung ber-HP tinggi seperti Blissey. Pakai Spirit Max agar tim tetap bertahan."
       },
-      "slotTotal": "{{total}} dari {{max}} Trainer"
+      "slotTotal": "{{total}} dari {{max}} Trainer",
+      "fewer": "-",
+      "more": "+"
     },
     "yourRole": {
       "title": "Peranmu",
@@ -410,7 +413,8 @@
       "shortageBody": "{{count}} Trainer sedang menunggu bos ini — raidmu akan cepat penuh dan kamu mendapat Karma ganda karena jadi tuan rumah saat ramai.",
       "shortageBodyGeneric": "Para Trainer sedang menunggu bos ini — raidmu akan cepat penuh, dan jadi tuan rumah saat ramai memberi Karma bonus.",
       "glutBody": "🌊 Saat ini ada banyak lobi terbuka untuk bos ini. Ikut raid yang hampir penuh mungkin lebih cepat daripada mengadakan yang baru."
-    }
+    },
+    "selectTierAndBoss": "Pilih tingkat raid dan bosnya!"
   },
   "filterRaidForm": {
     "title": "Filter Raid Party",
@@ -434,7 +438,8 @@
       "THANKS": "Makasih! 🙏"
     },
     "costHint": "Pesan siap pakai seharga 1 koin — diterjemahkan ke bahasa setiap Trainer.",
-    "notEnoughCoins": "Kamu butuh koin untuk mengirim pesan chat. Dapatkan dengan raid atau kunjungi Toko."
+    "notEnoughCoins": "Kamu butuh koin untuk mengirim pesan chat. Dapatkan dengan raid atau kunjungi Toko.",
+    "rateLimited": "Kamu sudah mencapai batas pesan untuk raid ini. Coba lagi nanti."
   },
   "provisional": {
     "on": "On",
@@ -490,5 +495,82 @@
     "notifyMe": "🔔 Beri tahu aku saat ada yang mengadakan bos ini",
     "notifyMeSet": "✅ Kamu akan diberi tahu saat bos ini diadakan",
     "limitReached": "Kamu sudah memasang jumlah notifikasi raid maksimum."
+  },
+  "raidAlerts": {
+    "title": "Peringatan raid saya",
+    "description": "Kamu mendapat peringatan setiap kali Trainer menjadi tuan rumah salah satu bos ini, sampai kamu ikut raid. Peringatan berakhir setelah 24 jam.",
+    "alertMe": "Ingatkan saya",
+    "on": "Peringatan aktif",
+    "bellLabel": "Peringatan raid untuk {{defender}}",
+    "isOn": "Kamu mendapat peringatan saat Trainer menjadi tuan rumah {{defender}}.",
+    "offer": "Dapatkan peringatan saat Trainer menjadi tuan rumah {{defender}}.",
+    "offerBoth": "Dapatkan peringatan saat Trainer menjadi tuan rumah {{defender}}, sebagai raid atau Max Battle.",
+    "wanted": "{{count}} Trainer menginginkan ini",
+    "wanted_one": "{{count}} Trainer menginginkan ini",
+    "until": "Aktif sampai {{time}}",
+    "onceUntil": "Satu peringatan, sampai {{time}}",
+    "remove": "Hapus",
+    "removeLabel": "Hapus peringatan raid untuk {{defender}}",
+    "none": "Belum ada peringatan raid. Ketuk lonceng di samping bos raid untuk membuatnya.",
+    "noneShort": "Belum ada peringatan raid",
+    "countOn": "{{count}} peringatan aktif",
+    "countOn_one": "{{count}} peringatan aktif",
+    "myAlerts": "Peringatan raid saya ({{count}})",
+    "limit": "Kamu bisa punya {{count}} peringatan raid sekaligus. Hapus satu untuk menambah yang lain.",
+    "paused": "Peringatan raid dijeda: kamu Offline di halaman Raid, atau notifikasi \"Pasokan & permintaan raid\" nonaktif.",
+    "blocked": "Notifikasi untuk aplikasi ini nonaktif, jadi peringatan raid tidak bisa sampai kepadamu.",
+    "onFailed": "Peringatan raid tidak bisa diaktifkan. Coba lagi.",
+    "offFailed": "Peringatan raid tidak bisa dihapus. Coba lagi.",
+    "openNowTitle": "Raid {{defender}} sedang dibuka",
+    "openNow": "Peringatanmu juga aktif, untuk raid yang dibuka nanti.",
+    "openNowOnly": "Ikut sebelum penuh.",
+    "seeRaid": "Lihat raid",
+    "empty": "Belum ada raid yang bisa diikuti sekarang. Pilih bos dan dapatkan peringatan saat Trainer menjadi tuan rumahnya.",
+    "emptyBoss": "Belum ada raid {{defender}} yang bisa diikuti sekarang. Dapatkan peringatan saat Trainer menjadi tuan rumahnya.",
+    "chooseBoss": "Pilih bos",
+    "countdown": {
+      "soon": "Raid ini akan terbuka untukmu sebentar lagi.",
+      "now": "Raid ini sekarang terbuka untukmu.",
+      "joinIn": "Bisa ikut dalam {{time}}"
+    },
+    "push": {
+      "join": "Gabung",
+      "stop": "Hentikan peringatan",
+      "joinedTitle": "Kamu masuk raid {{defender}}",
+      "joined": "Kirim permintaan pertemanan ke {{host}} agar kamu bisa diundang.",
+      "joinedFriend": "{{host}} adalah temanmu. Bersiaplah menerima undangan.",
+      "waitTitle": "Raid {{defender}} segera dibuka",
+      "wait": "Kamu bisa ikut pukul {{time}}. Kamu akan diingatkan saat itu.",
+      "nowTitle": "Ikut raid {{defender}} sekarang",
+      "now": "Raid ini sudah terbuka untukmu.",
+      "fullTitle": "Raid {{defender}} sudah penuh",
+      "endedTitle": "Raid {{defender}} sudah tidak dibuka",
+      "staysOn": "Peringatanmu tetap aktif untuk raid berikutnya.",
+      "appTitle": "Selesaikan bergabung ke raid {{defender}}",
+      "app": {
+        "settings": "Ketuk untuk menambahkan nama Trainer dan Kode Temanmu.",
+        "role": "Ketuk untuk memilih peranmu.",
+        "team": "Raid ini memerlukan tim terverifikasi. Ketuk untuk melihat caranya.",
+        "coins": "Ikut raid ini memerlukan koin. Ketuk untuk melihat raid.",
+        "openApp": "Ketuk untuk membuka aplikasi dan bergabung."
+      },
+      "failedTitle": "Tidak bisa ikut raid {{defender}}",
+      "stopFailedTitle": "Tidak bisa menghentikan peringatan {{defender}}",
+      "failed": "Terjadi kesalahan. Coba lagi.",
+      "nowCoins": "Kamu bisa ikut lebih awal seharga maksimal {{coins}} koin.",
+      "price": "Ikut lebih awal sekarang seharga {{coins}} koin. Kamu bisa ikut gratis pukul {{time}}."
+    },
+    "early": {
+      "title": "Ikut lebih awal dengan koin",
+      "description": "Peringatan ini dikirim lebih dulu, dan kamu bisa ikut sebelum Trainer lain. Kamu hanya membayar saat ikut lebih awal, dan tidak pernah lebih dari harga di sini.",
+      "alsoAlerts": "Pilihan ini juga berlaku untuk peringatan raid-mu: dikirim lebih dulu.",
+      "off": "Nonaktif",
+      "option": "{{seconds}} detik lebih awal, maksimal {{coins}} koin",
+      "upTo": "Ikut lebih awal seharga maksimal {{coins}} koin",
+      "costs": "Ikut sekarang seharga maksimal {{coins}} koin. Mulai {{time}} gratis.",
+      "short": "Kamu punya {{coins}} koin. Sampai koinmu cukup, peringatanmu datang tanpa ikut lebih awal.",
+      "failed": "Pilihanmu tidak bisa disimpan. Coba lagi.",
+      "price": "Ikut lebih awal sekarang seharga {{coins}} koin, lebih dari yang kamu setujui. Kamu tidak membayar apa pun."
+    }
   }
 }

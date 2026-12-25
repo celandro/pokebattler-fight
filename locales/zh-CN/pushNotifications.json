@@ -196,5 +196,37 @@
   "LIVE_ACTIVITY_START": {
     "title": "{{defender}} 团体战队伍",
     "body": "你已被加入团体战队伍。在此实时关注。"
+  },
+  "RAID_ALERT": {
+    "line3": "",
+    "line4": "",
+    "title": "发现 {{defender}} 团体战！",
+    "subtitle": "你订阅了提醒",
+    "line1": "{{tier}} {{defender}}。空位：{{openSeats}}。",
+    "line2": "在你加入团体战之前，提醒会一直开启。"
+  },
+  "RAID_UP": {
+    "title": "$t(pushNotifications:LIVE_ACTIVITY_START.title)",
+    "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
+    "line2": "$t(pushNotifications:MEMBER_READY.line2)",
+    "line3": "",
+    "line4": "",
+    "line1": "你的团体战队伍已开启。"
+  },
+  "RAID_ADDED": {
+    "title": "$t(pushNotifications:LIVE_ACTIVITY_START.title)",
+    "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
+    "line2": "",
+    "line3": "",
+    "line4": "",
+    "line1": "你已被加入团体战队伍。"
+  },
+  "RAID_ALERT_COINS": {
+    "line3": "",
+    "line4": "",
+    "title": "发现 {{defender}} 团体战！",
+    "subtitle": "你订阅了提醒",
+    "line1": "{{tier}} {{defender}}。空位：{{openSeats}}。",
+    "line2": "提前加入最多需要 {{coins}} 金币。"
   }
 }

@@ -38,7 +38,9 @@
       "individualDefense": "$t(pokeform.individualDefense.label) bukan angka antara 0 dan 15",
       "individualStamina": "$t(pokeform.individualStamina.label) bukan angka antara 0 dan 15",
       "cp": "$t(pokeform.cp.label) bukan angka"
-    }
+    },
+    "luckyValue": "Lucky: {{value}}",
+    "shinyValue": "Shiny: {{value}}"
   },
   "bulkDelete": {
     "title": "Hapus Massal Pokémon",
@@ -96,6 +98,10 @@
     },
     "megaFormLevel": {
       "label": "Level {{form}}"
+    },
+    "megaPlusMove": {
+      "label": "Serangan Mega",
+      "locked": "Otomatis"
     }
   },
   "poketile": {
@@ -121,6 +127,15 @@
     "success": "{{count}} Pokémon terverifikasi! ✓",
     "noneMatched": "Server tidak bisa mencocokkan Pokémon mana pun yang dipilih di tangkapan layar itu. Hapus nama panggilan, pastikan CP terlihat, lalu coba lagi.",
     "notEnoughCoins": "Koin tidak cukup untuk verifikasi.",
-    "failed": "Verifikasi gagal. Silakan coba lagi."
+    "failed": "Verifikasi gagal. Silakan coba lagi.",
+    "error": {
+      "unsupportedType": "Format gambar itu tidak didukung. Gunakan tangkapan layar PNG atau JPEG.",
+      "tooLarge": "Tangkapan layar itu terlalu besar untuk diunggah. Coba yang lebih kecil.",
+      "badImage": "Tangkapan layar itu tidak bisa dibaca. Ambil tangkapan layar baru lalu coba lagi.",
+      "noSelection": "Pilih minimal satu Pokémon untuk diverifikasi.",
+      "tooMany": "Kamu bisa memverifikasi paling banyak 200 Pokémon per tangkapan layar. Batalkan pilihan beberapa lalu coba lagi.",
+      "badId": "Salah satu Pokémon yang dipilih belum tersimpan di Pokebox-mu. Simpan dulu, lalu verifikasi.",
+      "duplicateIds": "Pokémon yang sama dipilih dua kali. Batalkan pilihan duplikatnya lalu coba lagi."
+    }
   }
 }

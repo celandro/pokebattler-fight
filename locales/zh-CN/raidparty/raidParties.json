@@ -167,7 +167,8 @@
       "createRaidPartyPrecondition": "无法以这些设置主持团体战。请将应用更新到最新版本后重试。",
       "addUserToRaidPartyRoleSlotFull": "该团体战的这个角色已满——请选其他角色或“任意”。",
       "createRaidPartyCompositionConflict": "这些角色名额不适用于该团体战。请调整攻击手/护盾手/治疗手人数后重试。",
-      "updateRaidPartyCompositionConflict": "无法移除训练家已占用的角色名额。请改为增加名额，或等他们离开。"
+      "updateRaidPartyCompositionConflict": "无法移除训练家已占用的角色名额。请改为增加名额，或等他们离开。",
+      "removeUserFromRaidPartyOver": "团体战队伍 #{{raidPartyId}} 已结束。正在返回团体战队伍列表。"
     }
   },
   "share": {
@@ -399,7 +400,9 @@
         "label": "治疗手",
         "description": "带幸福蛋等高 HP 的辅助宝可梦。用极巨气场让队伍活下去。"
       },
-      "slotTotal": "{{total}}/{{max}} 位训练家"
+      "slotTotal": "{{total}}/{{max}} 位训练家",
+      "fewer": "-",
+      "more": "+"
     },
     "yourRole": {
       "title": "你的角色",
@@ -410,7 +413,8 @@
       "shortageBody": "{{count}} 位训练家正在等这个头目——你的团体战很快就会满员，在高峰期主持可获得双倍 Karma。",
       "shortageBodyGeneric": "有训练家正在等这个头目——你的团体战很快就会满员，在高峰期主持可获得额外 Karma。",
       "glutBody": "🌊 目前这个头目有很多开放中的等候室。加入快满员的团体战可能比新开一场更快。"
-    }
+    },
+    "selectTierAndBoss": "请同时选择团体战等级和头目！"
   },
   "filterRaidForm": {
     "title": "筛选团体战队伍",
@@ -434,7 +438,8 @@
       "THANKS": "谢谢！🙏"
     },
     "costHint": "预设消息每条 1 硬币——会翻译成每位训练家的语言。",
-    "notEnoughCoins": "发送聊天消息需要硬币。打团体战可获得，或前往商店。"
+    "notEnoughCoins": "发送聊天消息需要硬币。打团体战可获得，或前往商店。",
+    "rateLimited": "你在本场团体战的消息数量已达上限。请稍后再试。"
   },
   "provisional": {
     "on": "On",
@@ -490,5 +495,82 @@
     "notifyMe": "🔔 有人主持该头目时通知我",
     "notifyMeSet": "✅ 有人主持该头目时会通知你",
     "limitReached": "你设置的团体战通知已达上限。"
+  },
+  "raidAlerts": {
+    "title": "我的团体战提醒",
+    "description": "在你加入团体战之前，每当有训练家开启这些头目的团体战，你都会收到提醒。提醒在 24 小时后结束。",
+    "alertMe": "提醒我",
+    "on": "提醒已开启",
+    "bellLabel": "{{defender}} 团体战提醒",
+    "isOn": "当有训练家开启 {{defender}} 团体战时，你会收到提醒。",
+    "offer": "有训练家开启 {{defender}} 团体战时接收提醒。",
+    "offerBoth": "有训练家开启 {{defender}} 的团体战或极巨对战时接收提醒。",
+    "wanted": "{{count}} 位训练家想要",
+    "wanted_one": "{{count}} 位训练家想要",
+    "until": "开启至 {{time}}",
+    "onceUntil": "提醒一次，有效至 {{time}}",
+    "remove": "移除",
+    "removeLabel": "移除 {{defender}} 团体战提醒",
+    "none": "还没有团体战提醒。点按团体战头目旁的铃铛即可添加。",
+    "noneShort": "还没有团体战提醒",
+    "countOn": "{{count}} 个提醒已开启",
+    "countOn_one": "{{count}} 个提醒已开启",
+    "myAlerts": "我的团体战提醒（{{count}}）",
+    "limit": "最多同时设置 {{count}} 个团体战提醒。移除一个后才能添加新的。",
+    "paused": "团体战提醒已暂停：你在团体战页面处于离线状态，或“团体战供需”通知已关闭。",
+    "blocked": "此应用的通知已关闭，团体战提醒无法送达。",
+    "onFailed": "无法开启团体战提醒。请重试。",
+    "offFailed": "无法移除团体战提醒。请重试。",
+    "openNowTitle": "现在有 {{defender}} 团体战开启",
+    "openNow": "提醒也已开启，用于之后开启的团体战。",
+    "openNowOnly": "趁还没满员快加入。",
+    "seeRaid": "查看团体战",
+    "empty": "目前没有可加入的团体战。选择一个头目，有训练家开启时接收提醒。",
+    "emptyBoss": "目前没有可加入的 {{defender}} 团体战。有训练家开启时接收提醒。",
+    "chooseBoss": "选择头目",
+    "countdown": {
+      "soon": "这场团体战马上就对你开放。",
+      "now": "这场团体战现已对你开放。",
+      "joinIn": "{{time}} 后可加入"
+    },
+    "push": {
+      "join": "加入",
+      "stop": "停止提醒",
+      "joinedTitle": "你已加入 {{defender}} 团体战",
+      "joined": "请向 {{host}} 发送好友申请，以便对方邀请你。",
+      "joinedFriend": "{{host}} 是你的好友。准备接收邀请。",
+      "waitTitle": "{{defender}} 团体战即将开放",
+      "wait": "你可在 {{time}} 加入，届时会提醒你。",
+      "nowTitle": "立即加入 {{defender}} 团体战",
+      "now": "团体战已对你开放。",
+      "fullTitle": "{{defender}} 团体战已满员",
+      "endedTitle": "{{defender}} 团体战已不再开放",
+      "staysOn": "提醒会保持开启，等待下一场。",
+      "appTitle": "完成加入 {{defender}} 团体战",
+      "app": {
+        "settings": "点按添加你的训练家名称和好友代码。",
+        "role": "点按选择你的角色。",
+        "team": "这场团体战需要已验证的队伍。点按查看方法。",
+        "coins": "加入这场团体战需要金币。点按查看团体战。",
+        "openApp": "点按打开应用并加入。"
+      },
+      "failedTitle": "无法加入 {{defender}} 团体战",
+      "stopFailedTitle": "无法停止 {{defender}} 提醒",
+      "failed": "出了点问题。请重试。",
+      "nowCoins": "最多花费 {{coins}} 金币即可提前加入。",
+      "price": "现在提前加入需要 {{coins}} 金币。{{time}} 起可免费加入。"
+    },
+    "early": {
+      "title": "用金币提前加入",
+      "description": "这些提醒会优先发送，你可以比其他训练家先加入。只有提前加入时才付费，且绝不超过此处的价格。",
+      "alsoAlerts": "此选择同样适用于你的团体战提醒：会优先发送。",
+      "off": "关闭",
+      "option": "提前 {{seconds}} 秒，最多 {{coins}} 金币",
+      "upTo": "提前加入，最多 {{coins}} 金币",
+      "costs": "现在加入最多需要 {{coins}} 金币。{{time}} 起免费。",
+      "short": "你有 {{coins}} 金币。在金币足够之前，提醒不含提前加入。",
+      "failed": "无法保存你的选择。请重试。",
+      "price": "现在提前加入需要 {{coins}} 金币，超过了你同意的数额。你未支付任何费用。"
+    }
   }
 }

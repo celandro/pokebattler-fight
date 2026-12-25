@@ -196,5 +196,37 @@
   "LIVE_ACTIVITY_START": {
     "title": "ปาร์ตี้เรด {{defender}}",
     "body": "คุณถูกเพิ่มเข้าปาร์ตี้เรด ติดตามสดได้ที่นี่"
+  },
+  "RAID_ALERT": {
+    "line3": "",
+    "line4": "",
+    "title": "พบเรด {{defender}}!",
+    "subtitle": "คุณขอรับการแจ้งเตือนไว้",
+    "line1": "{{tier}} {{defender}} ที่ว่าง: {{openSeats}}",
+    "line2": "การแจ้งเตือนของคุณจะเปิดอยู่จนกว่าคุณจะเข้าร่วมเรด"
+  },
+  "RAID_UP": {
+    "title": "$t(pushNotifications:LIVE_ACTIVITY_START.title)",
+    "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
+    "line2": "$t(pushNotifications:MEMBER_READY.line2)",
+    "line3": "",
+    "line4": "",
+    "line1": "ปาร์ตี้เรดของคุณเปิดแล้ว"
+  },
+  "RAID_ADDED": {
+    "title": "$t(pushNotifications:LIVE_ACTIVITY_START.title)",
+    "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
+    "line2": "",
+    "line3": "",
+    "line4": "",
+    "line1": "คุณถูกเพิ่มเข้าปาร์ตี้เรดแล้ว"
+  },
+  "RAID_ALERT_COINS": {
+    "line3": "",
+    "line4": "",
+    "title": "พบเรด {{defender}}!",
+    "subtitle": "คุณขอรับการแจ้งเตือนไว้",
+    "line1": "{{tier}} {{defender}} ที่ว่าง: {{openSeats}}",
+    "line2": "เข้าร่วมก่อนใช้สูงสุด {{coins}} เหรียญ"
   }
 }

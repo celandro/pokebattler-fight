@@ -167,7 +167,8 @@
       "createRaidPartyPrecondition": "Bu akın bu ayarlarla düzenlenemez. Lütfen uygulamayı en son sürüme güncelleyip tekrar dene.",
       "addUserToRaidPartyRoleSlotFull": "Bu akında o rol dolu — başka bir rol ya da Herhangi seçeneğini seç.",
       "createRaidPartyCompositionConflict": "Bu rol yuvaları bu akına uymuyor. Saldırgan/Kalkancı/İyileştirici sayılarını ayarlayıp tekrar dene.",
-      "updateRaidPartyCompositionConflict": "Eğitmenlerin doldurduğu rol yuvalarını kaldıramazsın. Bunun yerine yuva ekle ya da ayrılmalarını bekle."
+      "updateRaidPartyCompositionConflict": "Eğitmenlerin doldurduğu rol yuvalarını kaldıramazsın. Bunun yerine yuva ekle ya da ayrılmalarını bekle.",
+      "removeUserFromRaidPartyOver": "#{{raidPartyId}} numaralı akın grubu sona erdi. Akın grupları listesine dönülüyor."
     }
   },
   "share": {
@@ -399,7 +400,9 @@
         "label": "İyileştiriciler",
         "description": "Blissey gibi yüksek HP'li destek Pokémon'ları getir. Takımı hayatta tutmak için Maksi Ruh kullan."
       },
-      "slotTotal": "{{max}} eğitmenden {{total}}"
+      "slotTotal": "{{max}} eğitmenden {{total}}",
+      "fewer": "-",
+      "more": "+"
     },
     "yourRole": {
       "title": "Rolün",
@@ -410,7 +413,8 @@
       "shortageBody": "{{count}} eğitmen bu patronu bekliyor — akının hızlı dolacak ve yoğunluk sırasında düzenlediğin için iki kat karma kazanacaksın.",
       "shortageBodyGeneric": "Eğitmenler bu patronu bekliyor — akının hızlı dolacak ve yoğunluk sırasında düzenlemek bonus karma kazandırır.",
       "glutBody": "🌊 Şu anda bu patron için çok sayıda açık lobi var. Neredeyse dolu bir akına katılmak yeni bir tane düzenlemekten daha hızlı olabilir."
-    }
+    },
+    "selectTierAndBoss": "Hem akın seviyesini hem patronu seç!"
   },
   "filterRaidForm": {
     "title": "Akın Gruplarını Filtrele",
@@ -434,7 +438,8 @@
       "THANKS": "Teşekkürler! 🙏"
     },
     "costHint": "Hazır mesajlar 1 jeton — her eğitmenin diline çevrilir.",
-    "notEnoughCoins": "Sohbet mesajı göndermek için jeton gerekiyor. Akın yaparak kazan veya Mağaza'yı ziyaret et."
+    "notEnoughCoins": "Sohbet mesajı göndermek için jeton gerekiyor. Akın yaparak kazan veya Mağaza'yı ziyaret et.",
+    "rateLimited": "Bu akın için mesaj sınırına ulaştın. Daha sonra tekrar dene."
   },
   "provisional": {
     "on": "On",
@@ -490,5 +495,82 @@
     "notifyMe": "🔔 Biri bu patronu düzenlediğinde bana haber ver",
     "notifyMeSet": "✅ Bu patron düzenlendiğinde bildirim alacaksın",
     "limitReached": "Zaten en fazla sayıda akın bildirimi ayarladın."
+  },
+  "raidAlerts": {
+    "title": "Akın uyarılarım",
+    "description": "Bir akına katılana kadar, bir eğitmen bu patronlardan birine her ev sahipliği yaptığında uyarı alırsın. Uyarı 24 saat sonra sona erer.",
+    "alertMe": "Beni uyar",
+    "on": "Uyarı açık",
+    "bellLabel": "{{defender}} için akın uyarısı",
+    "isOn": "Bir eğitmen {{defender}} için ev sahipliği yaptığında uyarı alırsın.",
+    "offer": "Bir eğitmen {{defender}} için ev sahipliği yaptığında uyarı al.",
+    "offerBoth": "Bir eğitmen {{defender}} için akın veya Max Savaşı açtığında uyarı al.",
+    "wanted": "{{count}} eğitmen bunu istiyor",
+    "wanted_one": "{{count}} eğitmen bunu istiyor",
+    "until": "{{time}} saatine kadar açık",
+    "onceUntil": "Tek uyarı, {{time}} saatine kadar",
+    "remove": "Kaldır",
+    "removeLabel": "{{defender}} akın uyarısını kaldır",
+    "none": "Henüz akın uyarın yok. Eklemek için bir akın patronunun yanındaki zile dokun.",
+    "noneShort": "Henüz akın uyarısı yok",
+    "countOn": "{{count}} uyarı açık",
+    "countOn_one": "{{count}} uyarı açık",
+    "myAlerts": "Akın uyarılarım ({{count}})",
+    "limit": "Aynı anda {{count}} akın uyarın olabilir. Yenisini eklemek için birini kaldır.",
+    "paused": "Akın uyarıları duraklatıldı: Akın sayfasında Çevrim dışısın veya \"Akın arz ve talebi\" bildirimleri kapalı.",
+    "blocked": "Bu uygulamanın bildirimleri kapalı, bu yüzden akın uyarıları sana ulaşamaz.",
+    "onFailed": "Akın uyarısı açılamadı. Lütfen tekrar dene.",
+    "offFailed": "Akın uyarısı kaldırılamadı. Lütfen tekrar dene.",
+    "openNowTitle": "Şu an açık bir {{defender}} akını var",
+    "openNow": "Sonradan açılacak akınlar için uyarın da açık.",
+    "openNowOnly": "Dolmadan katıl.",
+    "seeRaid": "Akını gör",
+    "empty": "Şu anda katılacak akın yok. Bir patron seç ve bir eğitmen ev sahipliği yaptığında uyarı al.",
+    "emptyBoss": "Şu anda katılacak {{defender}} akını yok. Bir eğitmen ev sahipliği yaptığında uyarı al.",
+    "chooseBoss": "Patron seç",
+    "countdown": {
+      "soon": "Bu akın birazdan sana açılacak.",
+      "now": "Bu akın artık sana açık.",
+      "joinIn": "{{time}} sonra katıl"
+    },
+    "push": {
+      "join": "Katıl",
+      "stop": "Uyarıları durdur",
+      "joinedTitle": "{{defender}} akınındasın",
+      "joined": "Davet edilebilmek için {{host}} kullanıcısına arkadaşlık isteği gönder.",
+      "joinedFriend": "{{host}} arkadaşın. Davete hazır ol.",
+      "waitTitle": "{{defender}} akını yakında açılıyor",
+      "wait": "{{time}} saatinde katılabilirsin. O zaman bir hatırlatma alırsın.",
+      "nowTitle": "{{defender}} akınına şimdi katıl",
+      "now": "Akın sana açık.",
+      "fullTitle": "{{defender}} akını doldu",
+      "endedTitle": "{{defender}} akını artık açık değil",
+      "staysOn": "Uyarın sonraki akın için açık kalır.",
+      "appTitle": "{{defender}} akınına katılımı tamamla",
+      "app": {
+        "settings": "Eğitmen adını ve arkadaş kodunu eklemek için dokun.",
+        "role": "Rolünü seçmek için dokun.",
+        "team": "Bu akın doğrulanmış bir takım gerektiriyor. Nasıl yapılacağını görmek için dokun.",
+        "coins": "Bu akına katılmak jeton gerektirir. Akını görmek için dokun.",
+        "openApp": "Uygulamayı açıp katılmak için dokun."
+      },
+      "failedTitle": "{{defender}} akınına katılınamadı",
+      "stopFailedTitle": "{{defender}} uyarıları durdurulamadı",
+      "failed": "Bir şeyler ters gitti. Lütfen tekrar dene.",
+      "nowCoins": "En fazla {{coins}} jetonla erken katılabilirsin.",
+      "price": "Şimdi erken katılmak {{coins}} jeton. {{time}} saatinde ücretsiz katılabilirsin."
+    },
+    "early": {
+      "title": "Jetonla erken katıl",
+      "description": "Bu uyarılar önce gönderilir ve diğer eğitmenlerden önce katılabilirsin. Yalnızca erken katıldığında ödersin ve asla buradaki fiyattan fazlasını ödemezsin.",
+      "alsoAlerts": "Bu seçim akın uyarıların için de geçerli: önce gönderilirler.",
+      "off": "Kapalı",
+      "option": "{{seconds}} saniye erken, en fazla {{coins}} jeton",
+      "upTo": "En fazla {{coins}} jetonla erken katılır",
+      "costs": "Şimdi katılmak en fazla {{coins}} jeton. {{time}} saatinden itibaren ücretsiz.",
+      "short": "{{coins}} jetonun var. Yeterli jetonun olana kadar uyarıların erken katılım olmadan gelir.",
+      "failed": "Seçimin kaydedilemedi. Lütfen tekrar dene.",
+      "price": "Şimdi erken katılmak {{coins}} jeton; bu, kabul ettiğinden fazla. Hiçbir ödeme yapmadın."
+    }
   }
 }

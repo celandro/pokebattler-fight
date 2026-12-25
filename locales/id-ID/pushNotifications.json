@@ -196,5 +196,37 @@
   "LIVE_ACTIVITY_START": {
     "title": "Raid Party {{defender}}",
     "body": "Kamu ditambahkan ke Raid Party. Ikuti langsung di sini."
+  },
+  "RAID_ALERT": {
+    "line3": "",
+    "line4": "",
+    "title": "Raid {{defender}} ditemukan!",
+    "subtitle": "Kamu meminta peringatan",
+    "line1": "{{tier}} {{defender}}. Slot terbuka: {{openSeats}}.",
+    "line2": "Peringatanmu tetap aktif sampai kamu ikut raid."
+  },
+  "RAID_UP": {
+    "title": "$t(pushNotifications:LIVE_ACTIVITY_START.title)",
+    "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
+    "line2": "$t(pushNotifications:MEMBER_READY.line2)",
+    "line3": "",
+    "line4": "",
+    "line1": "Raid party-mu sudah dibuka."
+  },
+  "RAID_ADDED": {
+    "title": "$t(pushNotifications:LIVE_ACTIVITY_START.title)",
+    "subtitle": "$t(pushNotifications:defaultBody.subtitle)",
+    "line2": "",
+    "line3": "",
+    "line4": "",
+    "line1": "Kamu ditambahkan ke raid party."
+  },
+  "RAID_ALERT_COINS": {
+    "line3": "",
+    "line4": "",
+    "title": "Raid {{defender}} ditemukan!",
+    "subtitle": "Kamu meminta peringatan",
+    "line1": "{{tier}} {{defender}}. Slot terbuka: {{openSeats}}.",
+    "line2": "Ikut lebih awal seharga maksimal {{coins}} koin."
   }
 }

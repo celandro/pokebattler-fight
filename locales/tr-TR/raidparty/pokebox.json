@@ -38,7 +38,9 @@
       "individualDefense": "$t(pokeform.individualDefense.label) 0 ile 15 arasında bir sayı değil",
       "individualStamina": "$t(pokeform.individualStamina.label) 0 ile 15 arasında bir sayı değil",
       "cp": "$t(pokeform.cp.label) bir sayı değil"
-    }
+    },
+    "luckyValue": "Şanslı: {{value}}",
+    "shinyValue": "Parlak: {{value}}"
   },
   "bulkDelete": {
     "title": "Toplu Pokémon Sil",
@@ -96,6 +98,10 @@
     },
     "megaFormLevel": {
       "label": "{{form}} Seviyesi"
+    },
+    "megaPlusMove": {
+      "label": "Mega Saldırı",
+      "locked": "Otomatik"
     }
   },
   "poketile": {
@@ -121,6 +127,15 @@
     "success": "{{count}} Pokémon doğrulandı! ✓",
     "noneMatched": "Sunucu seçili Pokémon'ların hiçbirini o ekran görüntüsüyle eşleştiremedi. Takma adları temizle, CP'nin göründüğünden emin ol ve tekrar dene.",
     "notEnoughCoins": "Doğrulama için yeterli jeton yok.",
-    "failed": "Doğrulama başarısız oldu. Lütfen tekrar dene."
+    "failed": "Doğrulama başarısız oldu. Lütfen tekrar dene.",
+    "error": {
+      "unsupportedType": "Bu görüntü biçimi desteklenmiyor. PNG veya JPEG ekran görüntüsü kullan.",
+      "tooLarge": "Bu ekran görüntüsü yüklenemeyecek kadar büyük. Daha küçük bir tane dene.",
+      "badImage": "Bu ekran görüntüsü okunamadı. Yeni bir ekran görüntüsü alıp tekrar dene.",
+      "noSelection": "Doğrulamak için en az bir Pokémon seç.",
+      "tooMany": "Her ekran görüntüsünde en fazla 200 Pokémon doğrulayabilirsin. Bazılarının seçimini kaldırıp tekrar dene.",
+      "badId": "Seçilen Pokémon'lardan biri henüz Pokebox'ına kaydedilmemiş. Önce kaydet, sonra doğrula.",
+      "duplicateIds": "Aynı Pokémon iki kez seçildi. Yinelenenin seçimini kaldırıp tekrar dene."
+    }
   }
 }
