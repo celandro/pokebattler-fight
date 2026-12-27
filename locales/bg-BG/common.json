@@ -161,11 +161,12 @@
     "help": "Раздел „Помощ“",
     "about": "Раздел „За сайта“"
   },
-  "simulation_plural": "{{count, commas}} симулации бяха",
+  "simulationCount": "една симулация беше",
+  "simulationCount_plural": "{{count, commas}} симулации бяха",
   "chooseMovesetLabel": "Избери комплект атаки",
   "choosePokemonLabel": "Избери Покемон",
   "hd": {
-    "text": "$t(simulation, {'count': {{numSims}} }) направени за тази висококачествена симулация",
+    "text": "$t(simulationCount, {'count': {{numSims}} }) направени за тази висококачествена симулация",
     "attackers": "нападатели",
     "defenders": "защитници",
     "raid": "рейд"
@@ -191,6 +192,7 @@
   "upgrade": "Надгради акаунта си",
   "trainer": "Треньор",
   "trainers": "Треньори",
+  "megaName": "Мега",
   "megas": "Мега",
   "more": "Още",
   "pokemon": "Покемон",

@@ -94,10 +94,11 @@
     "eta": "Simuliere … ~{{eta}} s",
     "busy": "Ausgelastet, neuer Versuch …"
   },
-  "simulation_plural": "{{count, commas}} Simulationen wurden",
+  "simulationCount": "eine Simulation",
+  "simulationCount_plural": "{{count, commas}} Simulationen wurden",
   "chooseMovesetLabel": "Attackenmuster auswählen",
   "hd": {
-    "text": "$t(simulation, {'count': {{numSims}} }) wurden ausgeführt um diese hochqualitative Simulation",
+    "text": "$t(simulationCount, {'count': {{numSims}} }) wurden ausgeführt um diese hochqualitative Simulation",
     "attackers": "Angreifer",
     "defenders": "Verteidiger",
     "raid": "Raid"
@@ -392,6 +393,7 @@
     "auto": "Auto (bestplatziert)",
     "candyFirst": "🍬 Bonus-Bonbons zuerst"
   },
+  "megaName": "Mega",
   "megas": "Mega",
   "choosePokemonLabel": "Pokémon auswählen",
   "xlcandy": {

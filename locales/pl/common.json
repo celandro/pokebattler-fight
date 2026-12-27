@@ -120,10 +120,11 @@
     "eta": "Symulowanie… ~{{eta}} s",
     "busy": "Serwer zajęty, ponawiam…"
   },
-  "simulation_plural": "{{count, commas}} symulacje były",
+  "simulationCount": "{{count, commas}} symulacji",
+  "simulationCount_plural": "{{count, commas}} symulacje były",
   "chooseMovesetLabel": "Wybierz Zestaw Ataków",
   "hd": {
-    "text": "$t(simulation, {'count': {{numSims}} }) wykonane do przeprowadzenia tej wysokiej jakości symulacji",
+    "text": "$t(simulationCount, {'count': {{numSims}} }) wykonane do przeprowadzenia tej wysokiej jakości symulacji",
     "attackers": "Atakujący",
     "defenders": "Obrońcy",
     "raid": "Raid"
@@ -410,6 +411,7 @@
     "auto": "Auto (najwyżej oceniona)",
     "candyFirst": "🍬 Najpierw bonusowe cukierki"
   },
+  "megaName": "Mega",
   "megas": "Megas",
   "xlcandy": {
     "title": "Dostępne cukierki XL"

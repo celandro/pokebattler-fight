@@ -161,11 +161,12 @@
     "help": "Yardım bölümü",
     "about": "Hakkında bölümü"
   },
-  "simulation_plural": "{{count, commas}} simülasyon",
+  "simulationCount": "bir simülasyon",
+  "simulationCount_plural": "{{count, commas}} simülasyon",
   "chooseMovesetLabel": "Saldırı Seti Seç",
   "choosePokemonLabel": "Pokémon Seç",
   "hd": {
-    "text": "Bu yüksek kaliteli simülasyonu üretmek için $t(simulation, {'count': {{numSims}} }) yapıldı",
+    "text": "Bu yüksek kaliteli simülasyonu üretmek için $t(simulationCount, {'count': {{numSims}} }) yapıldı",
     "attackers": "saldırganlar",
     "defenders": "savunanlar",
     "raid": "akın"
@@ -191,6 +192,7 @@
   "upgrade": "Hesabını Yükselt",
   "trainer": "Eğitmen",
   "trainers": "Eğitmenler",
+  "megaName": "Mega",
   "megas": "Megalar",
   "more": "Daha Fazla",
   "pokemon": "Pokémon",

@@ -87,12 +87,13 @@
     "help": "Rubrique d'aide",
     "about": "Rubrique à propos"
   },
-  "simulation_plural": "{{count,commas}} simulations étaient",
+  "simulationCount": "une simulation",
+  "simulationCount_plural": "{{count,commas}} simulations étaient",
   "hd": {
     "attackers": "Attaquants",
     "defenders": "défenseurs",
     "raid": "raid",
-    "text": "$t(simulation, {'count': {{numSims}} }) ont été réalisées pour générer cette simulation de haute qualité"
+    "text": "$t(simulationCount, {'count': {{numSims}} }) ont été réalisées pour générer cette simulation de haute qualité"
   },
   "name": "Nom",
   "nickname": "Pseudonyme",
@@ -359,6 +360,7 @@
   "ivs": "IV",
   "discordName": "Nom d'utilisateur Discord",
   "upgrade": "Améliorez votre compte",
+  "megaName": "Méga",
   "megas": "Méga",
   "battlePartyType": "Type d'équipe de combat",
   "profiles": "Profils",
